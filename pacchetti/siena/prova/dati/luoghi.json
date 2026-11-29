@@ -1261,7 +1261,39 @@
       "es": "Según la ficha de la Vía Francígena en la Toscana, en la entrada de la basílica hay una pedana. No hay más detalles disponibles: puedes llamar al +39 0577 49406 para informarte."
      }
     }
-   }
+   },
+   "immagine": {
+    "autore": "Gabbg82 (Wikipedia in italiano)",
+    "licenza": "Pubblico dominio",
+    "fonte": "https://commons.wikimedia.org/wiki/File:SienaSanFrancesco.JPG"
+   },
+   "galleria": [
+    {
+     "autore": "Gabbg82 (Wikipedia in italiano)",
+     "licenza": "Pubblico dominio",
+     "fonte": "https://commons.wikimedia.org/wiki/File:SienaSanFrancesco.JPG"
+    },
+    {
+     "autore": "Tango7174",
+     "licenza": "CC BY-SA 4.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Toscana_Siena8_tango7174.jpg"
+    },
+    {
+     "autore": "Tango7174",
+     "licenza": "CC BY-SA 4.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Toscana_Siena9_tango7174.jpg"
+    },
+    {
+     "autore": "LigaDue",
+     "licenza": "CC BY-SA 4.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:SanFrancescoSienaApse3.jpg"
+    },
+    {
+     "autore": "Ambrogio Lorenzetti",
+     "licenza": "Pubblico dominio",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Lorenzetti_Ambrogio_martyrdom-of-the-franciscans-.jpg"
+    }
+   ]
   },
   {
    "id": "santuario-di-santa-caterina",
@@ -1379,6 +1411,11 @@
      "autore": "Sailko",
      "licenza": "CC BY 3.0",
      "fonte": "https://commons.wikimedia.org/wiki/File:Santuario_di_santa_caterina,_oratorio_Superiore_o_della_cucina_01.jpg"
+    },
+    {
+     "autore": "Francesco Vanni",
+     "licenza": "Pubblico dominio",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Francesco_Vanni_01.jpg"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "versione": "458f1985f1d8",
+ "versione": "f0a537388716",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -54,6 +54,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-domenico_6.webp",
    "sha256": "cb1018c85e6b79b0ae92d869726f596824450fa7f74f3f43663e310aae21b09a",
    "byte": 207502
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-francesco.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-francesco.webp",
+   "sha256": "b99ddd5cf5753419f38c76fdaff10d53cba522e5faa447b831fb186b1f35ddbf",
+   "byte": 211332
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-francesco_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-francesco_2.webp",
+   "sha256": "ec04be034e574777dcb78b3fb9771bb4b3b2d95b56b4f65d346aad5ef31f5f07",
+   "byte": 95004
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-francesco_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-francesco_3.webp",
+   "sha256": "89a8a95773e0310d345e3f3d54f1cd2df0db4ccd88c2530da6a130efdd684fb4",
+   "byte": 78714
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-francesco_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-francesco_4.webp",
+   "sha256": "bd4c532e9e7cff7710c085db1f05f254e4b0c84f7975ea078194a5d5ded88a23",
+   "byte": 91854
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-francesco_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-francesco_5.webp",
+   "sha256": "3639e0162dfeccb81ff247e661a92b99f241018167dc309b25c2babd70b69d20",
+   "byte": 448728
   },
   {
    "path": "assets/luoghi/battistero-di-san-giovanni.webp",
@@ -246,6 +276,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/santuario-di-santa-caterina_3.webp",
    "sha256": "07395e18567946e48d3ab86e23ff3462566add4103c4a2dbd3a527d456675316",
    "byte": 163446
+  },
+  {
+   "path": "assets/luoghi/santuario-di-santa-caterina_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/santuario-di-santa-caterina_4.webp",
+   "sha256": "867526b110484b484f9ea44f8c86a61677ba31f1c514215007a4c55271404c44",
+   "byte": 89798
   },
   {
    "path": "assets/luoghi/torre-del-mangia.webp",
@@ -3802,8 +3838,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "6f0aa618275475cc7450fe665927c9c6bf088a9a59f26630fe15261cbb661a25",
-   "byte": 423
+   "sha256": "4451074e412d7bdc644df0286f3057f902a6cc64c71ded49f6698c832bf99bc1",
+   "byte": 457
   },
   {
    "path": "dati/itinerari.json",
@@ -3814,8 +3850,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "563dc8e1020d5d72250d1601fa36d1b06789b27f418a6c77d073379dc832d8da",
-   "byte": 137079
+   "sha256": "dedab246e9391cded8cf19becaa2da59201db8c29d35ca65dbdffdb58b901e84",
+   "byte": 138453
   },
   {
    "path": "dati/mappa.json",
@@ -3879,12 +3915,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "720eb312c802",
-   "da": "f07af2a9b768",
-   "data": "2026-11-27",
-   "byte": 691940
-  },
   {
    "versione": "55c5868abd8d",
    "da": "720eb312c802",
@@ -4055,6 +4085,17 @@
    ],
    "foto_nuove": 9,
    "byte": 1426022
+  },
+  {
+   "versione": "f0a537388716",
+   "da": "458f1985f1d8",
+   "data": "2026-11-29",
+   "luoghi_aggiornati": 2,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 6,
+   "byte": 1154340
   }
  ]
 }
