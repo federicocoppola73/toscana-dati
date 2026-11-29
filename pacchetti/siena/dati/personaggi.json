@@ -1299,7 +1299,8 @@
       },
       "luoghi": [
         "piazza-del-campo",
-        "palazzo-pubblico-museo-civico"
+        "palazzo-pubblico-museo-civico",
+        "collegiata-di-santa-maria-in-provenzano"
       ],
       "luoghiNote": {
         "piazza-del-campo": {
@@ -1332,6 +1333,22 @@
             "fr": "Il représente le centre des institutions communales dans lesquelles il exerça des fonctions de gouvernement.",
             "de": "Er steht für das Zentrum der kommunalen Institutionen, in denen er Regierungsämter bekleidete.",
             "es": "Representa el centro de las instituciones comunales en las que desempeñó cargos de gobierno."
+          }
+        },
+        "collegiata-di-santa-maria-in-provenzano": {
+          "tipo": {
+            "it": "Legame storico – contesto",
+            "en": "Historical link – context",
+            "fr": "Lien historique – contexte",
+            "de": "Historischer Bezug – Kontext",
+            "es": "Vínculo histórico – contexto"
+          },
+          "testo": {
+            "it": "Il suo nome è ricordato nella piazza e nel quartiere di Provenzano.",
+            "en": "His name is remembered in the square and the district of Provenzano.",
+            "fr": "Son nom est rappelé dans la place et dans le quartier de Provenzano.",
+            "de": "Sein Name lebt im Platz und im Viertel Provenzano fort.",
+            "es": "Su nombre se recuerda en la plaza y en el barrio de Provenzano."
           }
         }
       },
@@ -1546,7 +1563,8 @@
         "santuario-di-santa-caterina",
         "basilica-di-san-domenico",
         "piazza-del-campo",
-        "fontebranda"
+        "fontebranda",
+        "collegiata-di-santa-maria-in-provenzano"
       ],
       "luoghiNote": {
         "santuario-di-santa-caterina": {
@@ -1611,6 +1629,22 @@
             "fr": "Elle naquit dans le quartier de Fontebranda en 1347.",
             "de": "Sie wurde 1347 im Viertel Fontebranda geboren.",
             "es": "Nació en el barrio de Fontebranda en 1347."
+          }
+        },
+        "collegiata-di-santa-maria-in-provenzano": {
+          "tipo": {
+            "it": "Legame di tradizione",
+            "en": "Link of tradition",
+            "fr": "Lien de tradition",
+            "de": "Überlieferter Bezug",
+            "es": "Vínculo de tradición"
+          },
+          "testo": {
+            "it": "Il santuario si collega alla tradizione religiosa e spirituale della città, senza che le si attribuisca un rapporto diretto con la costruzione della chiesa.",
+            "en": "The sanctuary is linked to the city's religious and spiritual tradition, without any direct role being attributed to her in the building of the church.",
+            "fr": "Le sanctuaire se rattache à la tradition religieuse et spirituelle de la ville, sans qu'on lui attribue de rôle direct dans la construction de l'église.",
+            "de": "Das Heiligtum knüpft an die religiöse und spirituelle Tradition der Stadt an, ohne dass ihr eine direkte Rolle beim Bau der Kirche zugeschrieben wird.",
+            "es": "El santuario se vincula con la tradición religiosa y espiritual de la ciudad, sin atribuirle una relación directa con la construcción de la iglesia."
           }
         }
       },
@@ -3297,7 +3331,8 @@
       },
       "luoghi": [
         "palazzo-pubblico-museo-civico",
-        "piazza-del-campo"
+        "piazza-del-campo",
+        "collegiata-di-santa-maria-in-provenzano"
       ],
       "luoghiNote": {
         "palazzo-pubblico-museo-civico": {
@@ -3330,6 +3365,22 @@
             "fr": "Elle représente le cœur civique de Sienne et le lieu idéal pour expliquer comment la ville garda son identité tout en perdant son indépendance.",
             "de": "Er ist das bürgerliche Herz Sienas und der ideale Ort, um zu erklären, wie die Stadt ihre Identität bewahrte, obwohl sie ihre Unabhängigkeit verlor.",
             "es": "Representa el corazón cívico de Siena y el lugar ideal para explicar cómo la ciudad mantuvo su identidad aun perdiendo la independencia."
+          }
+        },
+        "collegiata-di-santa-maria-in-provenzano": {
+          "tipo": {
+            "it": "Legame storico – contesto",
+            "en": "Historical link – context",
+            "fr": "Lien historique – contexte",
+            "de": "Historischer Bezug – Kontext",
+            "es": "Vínculo histórico – contexto"
+          },
+          "testo": {
+            "it": "Era granduca di Toscana durante la realizzazione del santuario.",
+            "en": "He was Grand Duke of Tuscany while the sanctuary was being built.",
+            "fr": "Il était grand-duc de Toscane pendant la réalisation du sanctuaire.",
+            "de": "Er war Großherzog der Toskana, als das Heiligtum errichtet wurde.",
+            "es": "Era gran duque de Toscana durante la construcción del santuario."
           }
         }
       },
@@ -3523,7 +3574,8 @@
         ]
       },
       "luoghi": [
-        "cattedrale-di-santa-maria-assunta"
+        "cattedrale-di-santa-maria-assunta",
+        "piazza-salimbeni-e-palazzo-salimbeni"
       ],
       "luoghiNote": {
         "cattedrale-di-santa-maria-assunta": {
@@ -3540,6 +3592,22 @@
             "fr": "Bandini occupa d'importantes charges ecclésiastiques et fut archidiacre de la cathédrale.",
             "de": "Bandini hatte bedeutende kirchliche Ämter inne und war Archidiakon der Kathedrale.",
             "es": "Bandini desempeñó importantes cargos eclesiásticos y fue arcediano de la catedral."
+          }
+        },
+        "piazza-salimbeni-e-palazzo-salimbeni": {
+          "tipo": {
+            "it": "Legame diretto – monumento",
+            "en": "Direct link – monument",
+            "fr": "Lien direct – monument",
+            "de": "Direkter Bezug – Denkmal",
+            "es": "Vínculo directo – monumento"
+          },
+          "testo": {
+            "it": "Al centro della piazza si trova il monumento a lui dedicato.",
+            "en": "In the centre of the square stands the monument dedicated to him.",
+            "fr": "Au centre de la place se trouve le monument qui lui est dédié.",
+            "de": "In der Mitte des Platzes steht das ihm gewidmete Denkmal.",
+            "es": "En el centro de la plaza se encuentra el monumento que le está dedicado."
           }
         }
       },
@@ -4065,7 +4133,8 @@
         ]
       },
       "luoghi": [
-        "piazza-del-campo"
+        "piazza-del-campo",
+        "palazzo-chigi-saracini"
       ],
       "luoghiNote": {
         "piazza-del-campo": {
@@ -4082,6 +4151,22 @@
             "fr": "Le palais familial se dresse à quelques pas de la place, créant un lien direct entre son histoire personnelle et le cœur civique de Sienne.",
             "de": "Der Familienpalast liegt nur wenige Schritte von der Piazza entfernt und schafft eine direkte Verbindung zwischen seiner persönlichen Geschichte und dem bürgerlichen Herzen Sienas.",
             "es": "El palacio familiar se alza a pocos pasos de la plaza, creando un vínculo directo entre su historia personal y el corazón cívico de Siena."
+          }
+        },
+        "palazzo-chigi-saracini": {
+          "tipo": {
+            "it": "Legame diretto – casa",
+            "en": "Direct link – home",
+            "fr": "Lien direct – maison",
+            "de": "Direkter Bezug – Wohnhaus",
+            "es": "Vínculo directo – casa"
+          },
+          "testo": {
+            "it": "Collezionista e amante della musica, nel 1932 fondò nel palazzo l'Accademia Musicale Chigiana.",
+            "en": "A collector and music lover, he founded the Accademia Musicale Chigiana in the palace in 1932.",
+            "fr": "Collectionneur et passionné de musique, il fonda en 1932 l'Accademia Musicale Chigiana dans le palais.",
+            "de": "Als Sammler und Musikliebhaber gründete er 1932 im Palast die Accademia Musicale Chigiana.",
+            "es": "Coleccionista y amante de la música, fundó en 1932 en el palacio la Accademia Musicale Chigiana."
           }
         }
       },

@@ -1,5 +1,5 @@
 {
- "versione": "86763d2aa527",
+ "versione": "659d6c4b5ad3",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3952,8 +3952,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "e85dd126ccb9e47f33d0762ad4d9fa45e4610721c415632dd129d26ba85a642e",
-   "byte": 163963
+   "sha256": "422cb1b860f11df97476957d659d2ab4bb23c03dd671e4ba94662fd2d1924898",
+   "byte": 212090
   },
   {
    "path": "dati/mappa.json",
@@ -3976,8 +3976,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/personaggi.json",
-   "sha256": "436704c63a0d113feca2235da37b3e2a5c2616a9af7a629f9f9849271fad3907",
-   "byte": 554431
+   "sha256": "b239eba1faff849b343dd8aeb05356fc9185caa46cebd18ae95fa23ec4b3b745",
+   "byte": 559236
   },
   {
    "path": "dati/principali.json",
@@ -4017,17 +4017,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "6d1a69164722",
-   "da": "bef93f0e4701",
-   "data": "2026-11-27",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 4,
-   "byte": 557186
-  },
   {
    "versione": "7360da4f14df",
    "da": "6d1a69164722",
@@ -4211,6 +4200,18 @@
     "Fontebranda"
    ],
    "byte": 718394
+  },
+  {
+   "versione": "659d6c4b5ad3",
+   "da": "86763d2aa527",
+   "data": "2026-11-29",
+   "luoghi_nuovi": [
+    "Piazza Salimbeni e Palazzo Salimbeni",
+    "Palazzo Chigi Saracini",
+    "Basilica di San Clemente in Santa Maria dei Servi",
+    "Insigne Collegiata di Santa Maria in Provenzano"
+   ],
+   "byte": 771326
   }
  ]
 }
