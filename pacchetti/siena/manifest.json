@@ -1,5 +1,5 @@
 {
- "versione": "67fe9e50895a",
+ "versione": "c31a95f85599",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3706,8 +3706,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/curiosita.json",
-   "sha256": "350b5ccc870e56a52be2744c6d5201bfd93cc4bb920d840647acf5b4b4463136",
-   "byte": 2429
+   "sha256": "4f34b6c93ca3ad4a4e30837126fa5bb3bc7b72df60e620b239eec1bf7aef8a2b",
+   "byte": 3792
   },
   {
    "path": "dati/eventi.json",
@@ -3730,8 +3730,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "54f2e22f67a2a9d63a9c78192ae52727b99e99038fa5de287cc6306531b75213",
-   "byte": 123640
+   "sha256": "12cc438b64759b7c573c70d0f222d8a89712c5f01ec5082149eaf9d0c1613ae7",
+   "byte": 133408
   },
   {
    "path": "dati/mappa.json",
@@ -3795,12 +3795,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "5dcc9ece204c",
-   "da": "8bc2e6770aaa",
-   "data": "2026-11-27",
-   "byte": 439402
-  },
   {
    "versione": "64c2f18e1456",
    "da": "5dcc9ece204c",
@@ -3957,6 +3951,16 @@
    ],
    "curiosita_nuove": 1,
    "byte": 126069
+  },
+  {
+   "versione": "c31a95f85599",
+   "da": "67fe9e50895a",
+   "data": "2026-11-29",
+   "luoghi_nuovi": [
+    "Museo di Storia Naturale dell'Accademia dei Fisiocritici"
+   ],
+   "curiosita_nuove": 1,
+   "byte": 137200
   }
  ]
 }

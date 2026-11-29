@@ -38,6 +38,25 @@
         "es": "Es una de las fuentes medievales menos conocidas por los visitantes, pero merece una parada por su arquitectura."
       },
       "luogo_id": "fonte-nuova-d-ovile"
+    },
+    {
+      "id": "museo-di-storia-naturale-dei-fisiocritici",
+      "titolo": {
+        "it": "Museo dei Fisiocritici: la scienza nel monastero di Santa Mustiola",
+        "en": "Fisiocritici Museum: science in the monastery of Santa Mustiola",
+        "fr": "Musée des Fisiocritici : la science dans le monastère de Santa Mustiola",
+        "de": "Fisiocritici-Museum: Wissenschaft im Kloster Santa Mustiola",
+        "es": "Museo de los Fisiocritici: la ciencia en el monasterio de Santa Mustiola"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Ospitato nell'antico monastero camaldolese di Santa Mustiola, questo museo è una delle sorprese più interessanti di Siena.",
+        "en": "Housed in the former Camaldolese monastery of Santa Mustiola, this museum is one of the most interesting surprises in Siena.",
+        "fr": "Installé dans l'ancien monastère camaldule de Santa Mustiola, ce musée est l'une des surprises les plus intéressantes de Sienne.",
+        "de": "Untergebracht im ehemaligen Kamaldulenserkloster Santa Mustiola, ist dieses Museum eine der interessantesten Überraschungen Sienas.",
+        "es": "Alojado en el antiguo monasterio camaldulense de Santa Mustiola, este museo es una de las sorpresas más interesantes de Siena."
+      },
+      "luogo_id": "museo-di-storia-naturale-dei-fisiocritici"
     }
   ]
 }

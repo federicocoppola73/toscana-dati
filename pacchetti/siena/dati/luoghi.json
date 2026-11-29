@@ -1473,6 +1473,156 @@
       "immagine": null,
       "galleria": null,
       "curiosita": true
+    },
+    {
+      "id": "museo-di-storia-naturale-dei-fisiocritici",
+      "nome": "Museo di Storia Naturale dell'Accademia dei Fisiocritici",
+      "categoria": "musei",
+      "sestiere": "Centro",
+      "latitudine": 43.31429,
+      "longitudine": 11.33093,
+      "descrizione": {
+        "it": "Ospitato nell'antico monastero camaldolese di Santa Mustiola, questo museo è una delle sorprese più interessanti di Siena. L'Accademia dei Fisiocritici fu fondata nel 1691 con l'obiettivo di studiare i fenomeni naturali attraverso l'osservazione e la sperimentazione. Il museo conserva collezioni di zoologia, botanica, geologia e anatomia, con reperti e strumenti scientifici storici.",
+        "en": "Housed in the former Camaldolese monastery of Santa Mustiola, this museum is one of the most interesting surprises in Siena. The Accademia dei Fisiocritici was founded in 1691 with the aim of studying natural phenomena through observation and experiment. The museum keeps collections of zoology, botany, geology and anatomy, with specimens and historical scientific instruments.",
+        "fr": "Installé dans l'ancien monastère camaldule de Santa Mustiola, ce musée est l'une des surprises les plus intéressantes de Sienne. L'Accademia dei Fisiocritici fut fondée en 1691 dans le but d'étudier les phénomènes naturels par l'observation et l'expérimentation. Le musée conserve des collections de zoologie, de botanique, de géologie et d'anatomie, avec des spécimens et des instruments scientifiques historiques.",
+        "de": "Untergebracht im ehemaligen Kamaldulenserkloster Santa Mustiola, ist dieses Museum eine der interessantesten Überraschungen Sienas. Die Accademia dei Fisiocritici wurde 1691 mit dem Ziel gegründet, Naturphänomene durch Beobachtung und Experiment zu erforschen. Das Museum bewahrt zoologische, botanische, geologische und anatomische Sammlungen mit Fundstücken und historischen wissenschaftlichen Instrumenten.",
+        "es": "Alojado en el antiguo monasterio camaldulense de Santa Mustiola, este museo es una de las sorpresas más interesantes de Siena. La Accademia dei Fisiocritici se fundó en 1691 con el objetivo de estudiar los fenómenos naturales mediante la observación y la experimentación. El museo conserva colecciones de zoología, botánica, geología y anatomía, con piezas e instrumentos científicos históricos."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Lo scheletro della balenottera",
+            "en": "The rorqual skeleton",
+            "fr": "Le squelette de la baleine",
+            "de": "Das Skelett des Furchenwals",
+            "es": "El esqueleto del rorcual"
+          },
+          "testo": {
+            "it": "Nel cortile interno è esposto lo scheletro di una balenottera lungo circa 15 metri, diventato il simbolo del museo.",
+            "en": "In the inner courtyard stands the skeleton of a rorqual about 15 metres long, which has become the museum's symbol.",
+            "fr": "Dans la cour intérieure est exposé le squelette d'une baleine d'environ 15 mètres de long, devenu le symbole du musée.",
+            "de": "Im Innenhof ist das etwa 15 Meter lange Skelett eines Furchenwals ausgestellt, das zum Wahrzeichen des Museums geworden ist.",
+            "es": "En el patio interior se expone el esqueleto de un rorcual de unos 15 metros de largo, convertido en el símbolo del museo."
+          }
+        },
+        {
+          "titolo": {
+            "it": "La meteorite di Siena",
+            "en": "The Siena meteorite",
+            "fr": "La météorite de Sienne",
+            "de": "Der Meteorit von Siena",
+            "es": "El meteorito de Siena"
+          },
+          "testo": {
+            "it": "Conserva un campione della cosiddetta meteorite di Siena, collegata a una caduta di meteoriti avvenuta nella campagna senese nel 1794.",
+            "en": "It keeps a sample of the so-called Siena meteorite, linked to a fall of meteorites in the Sienese countryside in 1794.",
+            "fr": "Il conserve un échantillon de la météorite dite de Sienne, liée à une chute de météorites survenue dans la campagne siennoise en 1794.",
+            "de": "Es bewahrt eine Probe des sogenannten Meteoriten von Siena auf, der mit einem Meteoritenfall im sienesischen Umland im Jahr 1794 zusammenhängt.",
+            "es": "Conserva una muestra del llamado meteorito de Siena, vinculado a una caída de meteoritos ocurrida en la campiña sienesa en 1794."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Soci illustri",
+            "en": "Illustrious members",
+            "fr": "Des membres illustres",
+            "de": "Berühmte Mitglieder",
+            "es": "Socios ilustres"
+          },
+          "testo": {
+            "it": "L'Accademia ebbe tra i suoi soci studiosi di fama internazionale, tra cui Alessandro Volta, Carlo Linneo e Louis Pasteur.",
+            "en": "The Academy counted among its members internationally renowned scholars, including Alessandro Volta, Carl Linnaeus and Louis Pasteur.",
+            "fr": "L'Académie compta parmi ses membres des savants de renommée internationale, dont Alessandro Volta, Carl von Linné et Louis Pasteur.",
+            "de": "Zu den Mitgliedern der Akademie zählten international berühmte Gelehrte, darunter Alessandro Volta, Carl von Linné und Louis Pasteur.",
+            "es": "La Academia tuvo entre sus socios a estudiosos de fama internacional, entre ellos Alessandro Volta, Carlos Linneo y Louis Pasteur."
+          }
+        },
+        {
+          "titolo": {
+            "it": "I funghi da riconoscere",
+            "en": "Mushrooms to recognise",
+            "fr": "Des champignons à reconnaître",
+            "de": "Pilze erkennen",
+            "es": "Setas para reconocer"
+          },
+          "testo": {
+            "it": "Una collezione di modelli e disegni di funghi fu realizzata per aiutare anche le persone meno istruite a distinguere quelli commestibili da quelli velenosi.",
+            "en": "A collection of models and drawings of mushrooms was made to help even less educated people tell edible ones from poisonous ones.",
+            "fr": "Une collection de modèles et de dessins de champignons fut réalisée pour aider même les personnes les moins instruites à distinguer les comestibles des vénéneux.",
+            "de": "Eine Sammlung von Modellen und Zeichnungen von Pilzen wurde angefertigt, um auch weniger gebildeten Menschen zu helfen, essbare von giftigen zu unterscheiden.",
+            "es": "Se realizó una colección de modelos y dibujos de hongos para ayudar incluso a las personas menos instruidas a distinguir los comestibles de los venenosos."
+          }
+        }
+      ],
+      "orari": [
+        {
+          "giorni": "lun-ven",
+          "ore": "9:00–16:30",
+          "periodo": "04-01/10-31"
+        },
+        {
+          "giorni": "sab",
+          "ore": "14:00–19:00",
+          "periodo": "04-01/10-31"
+        },
+        {
+          "giorni": "dom",
+          "ore": "11:00–17:30",
+          "periodo": "04-01/10-31"
+        },
+        {
+          "giorni": "lun-ven",
+          "ore": "9:00–15:00",
+          "periodo": "11-01/03-31"
+        },
+        {
+          "giorni": "sab",
+          "ore": "13:00–18:00",
+          "periodo": "11-01/03-31"
+        }
+      ],
+      "biglietto": {
+        "intero": 5,
+        "ridotto": 3
+      },
+      "nota": {
+        "it": "Piazzetta Silvio Gigli 2. Biglietto famiglia 13 €. Ultimo ingresso 30 minuti prima della chiusura.",
+        "en": "Piazzetta Silvio Gigli 2. Family ticket €13. Last entry 30 minutes before closing.",
+        "fr": "Piazzetta Silvio Gigli 2. Billet famille 13 €. Dernière entrée 30 minutes avant la fermeture.",
+        "de": "Piazzetta Silvio Gigli 2. Familienticket 13 €. Letzter Einlass 30 Minuten vor Schließung.",
+        "es": "Piazzetta Silvio Gigli 2. Entrada familiar 13 €. Última entrada 30 minutos antes del cierre."
+      },
+      "sito": "https://www.fisiocritici.it",
+      "accessibilita": {
+        "fonte": "Accademia dei Fisiocritici",
+        "verificato": "2026-11-29",
+        "voci": {
+          "motoria": {
+            "it": "Il museo è accessibile tramite montacarichi, tranne l'ipogeo.",
+            "en": "The museum is accessible by service lift, except for the hypogeum.",
+            "fr": "Le musée est accessible par monte-charge, sauf l'hypogée.",
+            "de": "Das Museum ist über einen Lastenaufzug zugänglich, mit Ausnahme des Hypogäums.",
+            "es": "El museo es accesible mediante montacargas, excepto el hipogeo."
+          },
+          "tattile": {
+            "it": "Sono disponibili percorsi tattili per persone ipovedenti e non vedenti, su prenotazione.",
+            "en": "Tactile routes for partially sighted and blind visitors are available on booking.",
+            "fr": "Des parcours tactiles pour personnes malvoyantes et non voyantes sont disponibles sur réservation.",
+            "de": "Taktile Rundgänge für sehbehinderte und blinde Menschen sind nach Voranmeldung verfügbar.",
+            "es": "Hay recorridos táctiles para personas con baja visión y ciegas, con reserva previa."
+          }
+        }
+      },
+      "nomi": {
+        "it": "Museo di Storia Naturale dell'Accademia dei Fisiocritici",
+        "en": "Natural History Museum of the Accademia dei Fisiocritici",
+        "fr": "Musée d'histoire naturelle de l'Accademia dei Fisiocritici",
+        "de": "Naturhistorisches Museum der Accademia dei Fisiocritici",
+        "es": "Museo de Historia Natural de la Accademia dei Fisiocritici"
+      },
+      "immagine": null,
+      "galleria": null,
+      "curiosita": true
     }
   ]
 }
