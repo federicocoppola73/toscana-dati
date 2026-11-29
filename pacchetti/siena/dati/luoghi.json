@@ -1388,6 +1388,91 @@
       "immagine": null,
       "galleria": null,
       "curiosita": true
+    },
+    {
+      "id": "fonte-nuova-d-ovile",
+      "nome": "Fonte Nuova d'Ovile",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.323181,
+      "longitudine": 11.330553,
+      "descrizione": {
+        "it": "È una delle fonti medievali meno conosciute dai visitatori, ma merita una sosta per la sua architettura. Costruita tra la fine del Duecento e l'inizio del Trecento, presenta una grande vasca e una struttura in laterizio con archi ogivali. Non era un semplice elemento decorativo: serviva concretamente alla vita quotidiana del quartiere, per l'approvvigionamento idrico, il lavaggio e l'abbeveraggio degli animali.",
+        "en": "It is one of the medieval fountains least known to visitors, but it deserves a stop for its architecture. Built between the late thirteenth and early fourteenth century, it has a large basin and a brick structure with pointed arches. It was not merely decorative: it served the daily life of the neighbourhood, for water supply, washing and watering animals.",
+        "fr": "C'est l'une des fontaines médiévales les moins connues des visiteurs, mais elle mérite une halte pour son architecture. Construite entre la fin du XIIIe et le début du XIVe siècle, elle présente un grand bassin et une structure en brique avec des arcs en ogive. Ce n'était pas un simple élément décoratif : elle servait concrètement à la vie quotidienne du quartier, pour l'approvisionnement en eau, le lavage et l'abreuvement des animaux.",
+        "de": "Sie ist einer der mittelalterlichen Brunnen, die Besuchern am wenigsten bekannt sind, verdient aber wegen ihrer Architektur einen Halt. Zwischen Ende des 13. und Anfang des 14. Jahrhunderts erbaut, besitzt sie ein großes Becken und eine Ziegelstruktur mit Spitzbögen. Sie war kein bloßes Zierelement: Sie diente dem Alltag des Viertels, für die Wasserversorgung, zum Waschen und zum Tränken der Tiere.",
+        "es": "Es una de las fuentes medievales menos conocidas por los visitantes, pero merece una parada por su arquitectura. Construida entre finales del siglo XIII y principios del XIV, presenta una gran pila y una estructura de ladrillo con arcos apuntados. No era un simple elemento decorativo: servía concretamente a la vida cotidiana del barrio, para el abastecimiento de agua, el lavado y el abrevadero de los animales."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Acqua per i mestieri",
+            "en": "Water for the trades",
+            "fr": "De l'eau pour les métiers",
+            "de": "Wasser für das Handwerk",
+            "es": "Agua para los oficios"
+          },
+          "testo": {
+            "it": "La fonte era importante anche per le attività artigianali che avevano bisogno di acqua, comprese quelle legate alla lavorazione delle pelli.",
+            "en": "The fountain was also important for craft activities that needed water, including those linked to leather working.",
+            "fr": "La fontaine était importante aussi pour les activités artisanales qui avaient besoin d'eau, notamment celles liées au travail des peaux.",
+            "de": "Der Brunnen war auch für Handwerksbetriebe wichtig, die Wasser brauchten, darunter solche, die mit der Lederverarbeitung zu tun hatten.",
+            "es": "La fuente era importante también para las actividades artesanales que necesitaban agua, incluidas las relacionadas con el trabajo de las pieles."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Una risorsa strategica",
+            "en": "A strategic resource",
+            "fr": "Une ressource stratégique",
+            "de": "Eine strategische Ressource",
+            "es": "Un recurso estratégico"
+          },
+          "testo": {
+            "it": "La sua posizione all'interno delle mura aveva un valore strategico: in caso di assedio, disporre di una fonte interna era essenziale.",
+            "en": "Its position inside the walls had strategic value: in case of siege, having an internal source of water was essential.",
+            "fr": "Sa position à l'intérieur des murs avait une valeur stratégique : en cas de siège, disposer d'une source interne était essentiel.",
+            "de": "Ihre Lage innerhalb der Mauern hatte strategischen Wert: Im Belagerungsfall war eine Quelle im Inneren unverzichtbar.",
+            "es": "Su posición dentro de las murallas tenía un valor estratégico: en caso de asedio, disponer de una fuente interior era esencial."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un sistema idrico articolato",
+            "en": "An elaborate water system",
+            "fr": "Un système hydraulique élaboré",
+            "de": "Ein ausgeklügeltes Wassersystem",
+            "es": "Un sistema hídrico articulado"
+          },
+          "testo": {
+            "it": "È una buona occasione per capire come Siena avesse costruito un sistema di approvvigionamento idrico molto articolato, collegato ai Bottini sotterranei.",
+            "en": "It is a good chance to see how Siena had built a very elaborate water supply system, connected to the underground Bottini.",
+            "fr": "C'est une bonne occasion de comprendre comment Sienne avait construit un système d'approvisionnement en eau très élaboré, relié aux Bottini souterrains.",
+            "de": "Sie ist eine gute Gelegenheit zu verstehen, wie Siena ein sehr ausgeklügeltes Wasserversorgungssystem aufgebaut hatte, das mit den unterirdischen Bottini verbunden war.",
+            "es": "Es una buena ocasión para entender cómo Siena había construido un sistema de abastecimiento de agua muy articulado, conectado con los Bottini subterráneos."
+          }
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Via del Pian d'Ovile. Struttura all'aperto nel tessuto urbano, senza un orario di visita regolamentato; l'accessibilità dipende dalle condizioni della strada e dell'area circostante. Visita dall'esterno, senza biglietto: la pavimentazione storica e le pendenze possono creare difficoltà a chi ha mobilità ridotta.",
+        "en": "Via del Pian d'Ovile. An open-air structure in the urban fabric, with no regulated visiting hours; access depends on the condition of the street and the surrounding area. Visited from the outside, no ticket needed: the historic paving and slopes may be difficult for people with reduced mobility.",
+        "fr": "Via del Pian d'Ovile. Structure en plein air dans le tissu urbain, sans horaires de visite réglementés ; l'accessibilité dépend de l'état de la rue et de la zone environnante. Visite de l'extérieur, sans billet : le revêtement historique et les pentes peuvent poser des difficultés aux personnes à mobilité réduite.",
+        "de": "Via del Pian d'Ovile. Eine Struktur unter freiem Himmel im Stadtgefüge, ohne geregelte Besuchszeiten; die Zugänglichkeit hängt vom Zustand der Straße und der Umgebung ab. Besichtigung von außen, ohne Eintrittskarte: Das historische Pflaster und das Gefälle können für Menschen mit eingeschränkter Mobilität schwierig sein.",
+        "es": "Via del Pian d'Ovile. Estructura al aire libre en el tejido urbano, sin un horario de visita regulado; la accesibilidad depende del estado de la calle y de la zona circundante. Visita desde el exterior, sin entrada: el pavimento histórico y las pendientes pueden dificultar el paso a las personas con movilidad reducida."
+      },
+      "nomi": {
+        "it": "Fonte Nuova d'Ovile",
+        "en": "Fonte Nuova d'Ovile",
+        "fr": "Fonte Nuova d'Ovile",
+        "de": "Fonte Nuova d'Ovile",
+        "es": "Fonte Nuova d'Ovile"
+      },
+      "immagine": null,
+      "galleria": null,
+      "curiosita": true
     }
   ]
 }

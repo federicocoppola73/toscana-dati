@@ -19,6 +19,25 @@
         "es": "Un valle verde que parece pertenecer a otra época, escondido a pocos pasos de la Piazza del Campo."
       },
       "luogo_id": "orto-de-pecci"
+    },
+    {
+      "id": "fonte-nuova-d-ovile",
+      "titolo": {
+        "it": "Fonte Nuova d'Ovile: la fonte medievale che pochi conoscono",
+        "en": "Fonte Nuova d'Ovile: the medieval fountain few people know",
+        "fr": "Fonte Nuova d'Ovile : la fontaine médiévale que peu de gens connaissent",
+        "de": "Fonte Nuova d'Ovile: der mittelalterliche Brunnen, den nur wenige kennen",
+        "es": "Fonte Nuova d'Ovile: la fuente medieval que pocos conocen"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "È una delle fonti medievali meno conosciute dai visitatori, ma merita una sosta per la sua architettura.",
+        "en": "It is one of the medieval fountains least known to visitors, but it deserves a stop for its architecture.",
+        "fr": "C'est l'une des fontaines médiévales les moins connues des visiteurs, mais elle mérite une halte pour son architecture.",
+        "de": "Sie ist einer der mittelalterlichen Brunnen, die Besuchern am wenigsten bekannt sind, verdient aber wegen ihrer Architektur einen Halt.",
+        "es": "Es una de las fuentes medievales menos conocidas por los visitantes, pero merece una parada por su arquitectura."
+      },
+      "luogo_id": "fonte-nuova-d-ovile"
     }
   ]
 }
