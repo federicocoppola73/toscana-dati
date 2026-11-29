@@ -1513,8 +1513,33 @@
         "de": "Orto de' Pecci",
         "es": "Orto de' Pecci"
       },
-      "immagine": null,
-      "galleria": null,
+      "immagine": {
+        "autore": "Sailko",
+        "licenza": "CC BY 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Siena,_valdimontone,_orto_medievale_dei_pecci,_04.jpg"
+      },
+      "galleria": [
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0",
+          "fonte": "https://commons.wikimedia.org/wiki/File:Siena,_valdimontone,_orto_medievale_dei_pecci,_04.jpg"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0",
+          "fonte": "https://commons.wikimedia.org/wiki/File:Siena,_valdimontone,_orto_medievale_dei_pecci,_00.jpg"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/File:SienaOrtoDePecci3.jpg"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0",
+          "fonte": "https://commons.wikimedia.org/wiki/File:Siena,_valdimontone,_orto_medievale_dei_pecci,_05.jpg"
+        }
+      ],
       "curiosita": true
     },
     {
