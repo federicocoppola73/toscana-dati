@@ -1623,8 +1623,28 @@
         "de": "Fonte Nuova d'Ovile",
         "es": "Fonte Nuova d'Ovile"
       },
-      "immagine": null,
-      "galleria": null,
+      "immagine": {
+        "autore": "LigaDue",
+        "licenza": "CC BY-SA 4.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:SienaFontenuova2.jpg"
+      },
+      "galleria": [
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/File:SienaFontenuova2.jpg"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0",
+          "fonte": "https://commons.wikimedia.org/wiki/File:Fonte_Nuova_di_notte,_03.jpg"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/File:SienaFontenuova4.jpg"
+        }
+      ],
       "curiosita": true
     },
     {

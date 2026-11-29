@@ -1,5 +1,5 @@
 {
- "versione": "6c31773d4551",
+ "versione": "633a43b9fc70",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -144,6 +144,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/cattedrale-di-santa-maria-assunta_5.webp",
    "sha256": "31ae3a6df02a5e1658f97c0d8d804542cd60509957b430bafea5238bc428fe05",
    "byte": 260958
+  },
+  {
+   "path": "assets/luoghi/fonte-nuova-d-ovile.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fonte-nuova-d-ovile.webp",
+   "sha256": "ae8ed67121ee1ffe925bfcf0156776fdd874005dac55052878956afabf457ebe",
+   "byte": 100400
+  },
+  {
+   "path": "assets/luoghi/fonte-nuova-d-ovile_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fonte-nuova-d-ovile_2.webp",
+   "sha256": "9fc081686508344e661ddbe759fcb85259a383d1d307e2c98f11d71e75bb9979",
+   "byte": 305176
+  },
+  {
+   "path": "assets/luoghi/fonte-nuova-d-ovile_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fonte-nuova-d-ovile_3.webp",
+   "sha256": "445f159c4e06a52e1390a91371c37efe36d5fbc3fcb5a0e56dcc22c1fcbfe56c",
+   "byte": 253630
   },
   {
    "path": "assets/luoghi/libreria-piccolomini.webp",
@@ -3862,8 +3880,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "85aee88e5844539728b7e0c911a7671ef472d26197bc782068665fea9031490b",
-   "byte": 479
+   "sha256": "5d204367ebdbd4480328b265dcb3c9dc4bb8bab44ace988586c4cd902e218fa9",
+   "byte": 507
   },
   {
    "path": "dati/itinerari.json",
@@ -3874,8 +3892,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "5208cc7f4344951061fb5e98de5f0ed91becc0a01f3221b2975a8304f3dd6f26",
-   "byte": 139384
+   "sha256": "3d9ce0b4d22923450b4037c29f2305904c025d9b2777d9e6a00ad5d9dd0be9d7",
+   "byte": 140054
   },
   {
    "path": "dati/mappa.json",
@@ -3939,12 +3957,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "d38b893caec6",
-   "da": "bc9e8e586ff6",
-   "data": "2026-11-27",
-   "byte": 756145
-  },
   {
    "versione": "7f7788fd05f5",
    "da": "d38b893caec6",
@@ -4129,6 +4141,17 @@
    ],
    "foto_nuove": 4,
    "byte": 1200909
+  },
+  {
+   "versione": "633a43b9fc70",
+   "da": "6c31773d4551",
+   "data": "2026-11-29",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 3,
+   "byte": 799767
   }
  ]
 }
