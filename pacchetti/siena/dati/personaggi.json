@@ -2759,7 +2759,11 @@
             "es": "El pontífice encargó al Vecchietta un retablo para la catedral de Pienza. La relación es, por tanto, directa y está documentada a través de un encargo artístico."
           }
         }
-      ]
+      ],
+      "ritratto": {
+        "autore": "Sailko",
+        "licenza": "CC BY 3.0"
+      }
     },
     {
       "id": "baldassarre-peruzzi",
@@ -2897,7 +2901,11 @@
             "es": "En 1531 Peruzzi fue encargado de evaluar los trabajos realizados por Beccafumi para el pavimento de la catedral, en particular la escena de Moisés recibiendo las tablas de la Ley. Se trata de una relación profesional documentada."
           }
         }
-      ]
+      ],
+      "ritratto": {
+        "autore": "Nicolas de Larmessin ed Esme de Boulonais",
+        "licenza": "Pubblico dominio"
+      }
     },
     {
       "id": "pandolfo-petrucci",
@@ -3814,7 +3822,11 @@
             "es": "Ambos fueron protagonistas de la cultura histórico-artística italiana del siglo XX. Brandi se centró sobre todo en la crítica y la teoría de la restauración, mientras que Bianchi Bandinelli se dedicó a la arqueología y a la historia del arte antiguo. Su relación debe presentarse como cercanía cultural y disciplinar."
           }
         }
-      ]
+      ],
+      "ritratto": {
+        "autore": "Autore non indicato",
+        "licenza": "Pubblico dominio"
+      }
     },
     {
       "id": "ettore-bastianini",

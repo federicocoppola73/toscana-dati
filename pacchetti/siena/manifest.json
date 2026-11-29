@@ -1,5 +1,5 @@
 {
- "versione": "da43c92b6488",
+ "versione": "657be57626e6",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3734,6 +3734,12 @@
    "byte": 35958
   },
   {
+   "path": "assets/personaggi/baldassarre-peruzzi.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/personaggi/baldassarre-peruzzi.webp",
+   "sha256": "4894532645c380de75bae60621a4b97a0297fe2144edb126c5c1baf77190dd98",
+   "byte": 132462
+  },
+  {
    "path": "assets/personaggi/bernardino-da-siena.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/personaggi/bernardino-da-siena.webp",
    "sha256": "454bb36840e43a3bca9a179d6c0efee69954ef7697e24292c9689a59f0519e1c",
@@ -3750,6 +3756,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/personaggi/cecco-angiolieri.webp",
    "sha256": "99cdcf933344e90b3668d5ab15e741034520e1ff2654f1f44c14681d2fe780c4",
    "byte": 13460
+  },
+  {
+   "path": "assets/personaggi/cesare-brandi.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/personaggi/cesare-brandi.webp",
+   "sha256": "7bcb2f598231b5b4f5e385cbbc0768194b842dcd0bd07764442ff66d9820266d",
+   "byte": 25168
   },
   {
    "path": "assets/personaggi/cosimo-i-de-medici.webp",
@@ -3804,6 +3816,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/personaggi/jacopo-della-quercia.webp",
    "sha256": "b95bbbe4788eea2b22668de9615854982a0fbfb058f554b4fc081f1cafa31b7d",
    "byte": 203002
+  },
+  {
+   "path": "assets/personaggi/lorenzo-di-pietro-il-vecchietta.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/personaggi/lorenzo-di-pietro-il-vecchietta.webp",
+   "sha256": "37bd53e18f11b50e311c60a44807525587ea636fb364747b51b1b13a9be4558c",
+   "byte": 27062
   },
   {
    "path": "assets/personaggi/nicola-pisano.webp",
@@ -3958,8 +3976,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/personaggi.json",
-   "sha256": "ed0af7c0fb989fba9cab0181c6914238db7014cf05b778a1e97df52c42e2f4cf",
-   "byte": 552334
+   "sha256": "f26b100677818d8f15bb34ebb30f2d2384f59b876ffc6c7dfe3efecadedea012",
+   "byte": 552659
   },
   {
    "path": "dati/principali.json",
@@ -3999,17 +4017,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "446a023c0331",
-   "da": "fc6078417344",
-   "data": "2026-11-27",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1057118
-  },
   {
    "versione": "bef93f0e4701",
    "da": "446a023c0331",
@@ -4199,6 +4206,12 @@
    ],
    "foto_nuove": 6,
    "byte": 989971
+  },
+  {
+   "versione": "657be57626e6",
+   "da": "da43c92b6488",
+   "data": "2026-11-29",
+   "byte": 737351
   }
  ]
 }
