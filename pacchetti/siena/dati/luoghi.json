@@ -3287,6 +3287,146 @@
         "intero": 14,
         "ridotto": 3
       }
+    },
+    {
+      "id": "sinagoga-e-museo-ebraico-di-siena",
+      "nome": "Sinagoga e Museo Ebraico di Siena",
+      "categoria": "musei",
+      "sestiere": "Centro",
+      "latitudine": 43.318142,
+      "longitudine": 11.333047,
+      "descrizione": {
+        "it": "La Sinagoga di Siena è una delle testimonianze più importanti della presenza ebraica nella storia della città. Si trova nel cuore dell'antico ghetto ebraico, a poca distanza da Piazza del Campo, in un'area che per secoli fu il centro della vita della comunità israelitica senese.\n\nL'edificio attuale fu inaugurato nel 1786 e rappresenta un significativo esempio di architettura sinagogale italiana del periodo. La facciata esterna è relativamente sobria, mentre gli ambienti interni presentano decorazioni eleganti, arredi storici e una ricca ornamentazione. La sala di preghiera è caratterizzata da colori, elementi decorativi e dettagli che riflettono la tradizione religiosa e culturale ebraica.\n\nLa visita comprende anche il Museo Ebraico, allestito nell'antico matroneo, lo spazio che un tempo era riservato alle donne durante le celebrazioni. Il percorso museale presenta documenti, libri di preghiera, oggetti rituali e testimonianze che raccontano la lunga storia della comunità ebraica senese.\n\nIl complesso permette di approfondire un aspetto importante della storia cittadina, spesso meno conosciuto rispetto alle grandi vicende politiche e artistiche della Siena medievale.",
+        "en": "The Synagogue of Siena is one of the most important witnesses to the Jewish presence in the city's history. It stands in the heart of the old Jewish ghetto, a short distance from Piazza del Campo, in an area that for centuries was the centre of life for the Sienese Jewish community.\n\nThe present building was inaugurated in 1786 and is a significant example of Italian synagogue architecture of the period. The outer façade is relatively sober, while the interior rooms have elegant decoration, historic furnishings and rich ornament. The prayer hall is marked by colours, decorative elements and details that reflect Jewish religious and cultural tradition.\n\nThe visit also includes the Jewish Museum, set up in the old women's gallery, the space once reserved for women during services. The museum route presents documents, prayer books, ritual objects and testimonies that tell the long history of the Sienese Jewish community.\n\nThe complex lets you explore an important aspect of the city's history, often less known than the great political and artistic events of medieval Siena.",
+        "fr": "La Synagogue de Sienne est l'un des témoignages les plus importants de la présence juive dans l'histoire de la ville. Elle se trouve au cœur de l'ancien ghetto juif, à peu de distance de la Piazza del Campo, dans un quartier qui fut pendant des siècles le centre de la vie de la communauté israélite siennoise.\n\nL'édifice actuel fut inauguré en 1786 et constitue un exemple significatif d'architecture synagogale italienne de l'époque. La façade extérieure est relativement sobre, tandis que les espaces intérieurs présentent des décorations élégantes, un mobilier historique et une riche ornementation. La salle de prière se caractérise par des couleurs, des éléments décoratifs et des détails qui reflètent la tradition religieuse et culturelle juive.\n\nLa visite comprend aussi le Musée juif, installé dans l'ancien matronée, l'espace autrefois réservé aux femmes pendant les célébrations. Le parcours muséal présente des documents, des livres de prière, des objets rituels et des témoignages qui racontent la longue histoire de la communauté juive siennoise.\n\nL'ensemble permet d'approfondir un aspect important de l'histoire de la ville, souvent moins connu que les grands événements politiques et artistiques de la Sienne médiévale.",
+        "de": "Die Synagoge von Siena ist eines der wichtigsten Zeugnisse der jüdischen Präsenz in der Geschichte der Stadt. Sie liegt im Herzen des alten jüdischen Ghettos, unweit der Piazza del Campo, in einem Viertel, das jahrhundertelang das Zentrum des Lebens der sienesischen israelitischen Gemeinde war.\n\nDas heutige Gebäude wurde 1786 eingeweiht und ist ein bedeutendes Beispiel italienischer Synagogenarchitektur dieser Zeit. Die Außenfassade ist verhältnismäßig schlicht, während die Innenräume elegante Dekorationen, historische Einrichtung und reichen Schmuck zeigen. Der Gebetsraum zeichnet sich durch Farben, Dekorelemente und Details aus, die die jüdische religiöse und kulturelle Tradition widerspiegeln.\n\nZum Besuch gehört auch das Jüdische Museum, das in der alten Frauenempore eingerichtet ist, dem Raum, der früher bei den Gottesdiensten den Frauen vorbehalten war. Der Museumsrundgang zeigt Dokumente, Gebetbücher, rituelle Gegenstände und Zeugnisse, die die lange Geschichte der sienesischen jüdischen Gemeinde erzählen.\n\nDer Komplex erlaubt es, einen wichtigen Aspekt der Stadtgeschichte zu vertiefen, der oft weniger bekannt ist als die großen politischen und künstlerischen Ereignisse des mittelalterlichen Siena.",
+        "es": "La Sinagoga de Siena es uno de los testimonios más importantes de la presencia judía en la historia de la ciudad. Se encuentra en el corazón del antiguo gueto judío, a poca distancia de la Piazza del Campo, en una zona que durante siglos fue el centro de la vida de la comunidad israelita sienesa.\n\nEl edificio actual se inauguró en 1786 y es un ejemplo significativo de arquitectura sinagogal italiana de la época. La fachada exterior es relativamente sobria, mientras que los interiores presentan decoraciones elegantes, mobiliario histórico y una rica ornamentación. La sala de oración se caracteriza por colores, elementos decorativos y detalles que reflejan la tradición religiosa y cultural judía.\n\nLa visita incluye también el Museo Judío, instalado en el antiguo matroneo, el espacio que antaño estaba reservado a las mujeres durante las celebraciones. El recorrido del museo presenta documentos, libros de oración, objetos rituales y testimonios que cuentan la larga historia de la comunidad judía sienesa.\n\nEl complejo permite profundizar en un aspecto importante de la historia de la ciudad, a menudo menos conocido que los grandes acontecimientos políticos y artísticos de la Siena medieval."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Inaugurata nel 1786",
+            "en": "Inaugurated in 1786",
+            "fr": "Inaugurée en 1786",
+            "de": "1786 eingeweiht",
+            "es": "Inaugurada en 1786"
+          },
+          "testo": {
+            "it": "La sinagoga attuale fu inaugurata nel 1786.",
+            "en": "The present synagogue was inaugurated in 1786.",
+            "fr": "La synagogue actuelle fut inaugurée en 1786.",
+            "de": "Die heutige Synagoge wurde 1786 eingeweiht.",
+            "es": "La sinagoga actual se inauguró en 1786."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Nel ghetto",
+            "en": "In the ghetto",
+            "fr": "Dans le ghetto",
+            "de": "Im Ghetto",
+            "es": "En el gueto"
+          },
+          "testo": {
+            "it": "Sorge nell'area dell'antico ghetto ebraico.",
+            "en": "It stands in the area of the old Jewish ghetto.",
+            "fr": "Elle se dresse dans le quartier de l'ancien ghetto juif.",
+            "de": "Sie steht im Gebiet des alten jüdischen Ghettos.",
+            "es": "Se alza en la zona del antiguo gueto judío."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Il matroneo",
+            "en": "The women's gallery",
+            "fr": "Le matronée",
+            "de": "Die Frauenempore",
+            "es": "El matroneo"
+          },
+          "testo": {
+            "it": "Il Museo Ebraico è ospitato nell'antico matroneo femminile.",
+            "en": "The Jewish Museum is housed in the old women's gallery.",
+            "fr": "Le Musée juif est installé dans l'ancien matronée.",
+            "de": "Das Jüdische Museum ist in der alten Frauenempore untergebracht.",
+            "es": "El Museo Judío está instalado en el antiguo matroneo."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Una storia lunga secoli",
+            "en": "A history of many centuries",
+            "fr": "Une histoire de plusieurs siècles",
+            "de": "Eine jahrhundertelange Geschichte",
+            "es": "Una historia de siglos"
+          },
+          "testo": {
+            "it": "La comunità ebraica senese è documentata da molti secoli.",
+            "en": "The Sienese Jewish community is documented over many centuries.",
+            "fr": "La communauté juive siennoise est documentée depuis de nombreux siècles.",
+            "de": "Die sienesische jüdische Gemeinde ist seit vielen Jahrhunderten belegt.",
+            "es": "La comunidad judía sienesa está documentada desde hace muchos siglos."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Convivenza e trasformazioni",
+            "en": "Coexistence and change",
+            "fr": "Coexistence et transformations",
+            "de": "Zusammenleben und Wandel",
+            "es": "Convivencia y transformaciones"
+          },
+          "testo": {
+            "it": "La visita offre un'interessante testimonianza della convivenza, delle relazioni e delle trasformazioni sociali della città.",
+            "en": "The visit offers an interesting testimony to the city's coexistence, relationships and social change.",
+            "fr": "La visite offre un témoignage intéressant de la coexistence, des relations et des transformations sociales de la ville.",
+            "de": "Der Besuch bietet ein interessantes Zeugnis des Zusammenlebens, der Beziehungen und des sozialen Wandels der Stadt.",
+            "es": "La visita ofrece un interesante testimonio de la convivencia, las relaciones y las transformaciones sociales de la ciudad."
+          }
+        }
+      ],
+      "nota": {
+        "it": "Vicolo delle Scotte 14. Chiuso il sabato e durante le festività ebraiche. Ultimo ingresso 30 minuti prima della chiusura. Il biglietto si può acquistare online. Intero €5, ridotto €4.",
+        "en": "Vicolo delle Scotte 14. Closed on Saturdays and during Jewish holidays. Last entry 30 minutes before closing. Tickets can be bought online. Full price €5, reduced €4.",
+        "fr": "Vicolo delle Scotte 14. Fermé le samedi et pendant les fêtes juives. Dernière entrée 30 minutes avant la fermeture. Le billet peut être acheté en ligne. Plein tarif 5 €, tarif réduit 4 €.",
+        "de": "Vicolo delle Scotte 14. Samstags und an jüdischen Feiertagen geschlossen. Letzter Einlass 30 Minuten vor Schließung. Tickets können online gekauft werden. Vollpreis 5 €, ermäßigt 4 €.",
+        "es": "Vicolo delle Scotte 14. Cerrado los sábados y durante las festividades judías. Última entrada 30 minutos antes del cierre. La entrada puede comprarse en línea. General 5 €, reducida 4 €."
+      },
+      "sito": "https://www.jewishsiena.it/",
+      "wikipedia": {
+        "en": "Synagogue of Siena"
+      },
+      "nomi": {
+        "en": "Synagogue and Jewish Museum of Siena",
+        "fr": "Synagogue et Musée juif de Sienne",
+        "de": "Synagoge und Jüdisches Museum von Siena",
+        "es": "Sinagoga y Museo Judío de Siena"
+      },
+      "biglietto": {
+        "intero": 5,
+        "ridotto": 4
+      },
+      "orari": [
+        {
+          "giorni": "lun-ven",
+          "ore": "10:30–15:00",
+          "periodo": "11-01/03-31"
+        },
+        {
+          "giorni": "dom",
+          "ore": "10:00–13:30, 14:00–18:00",
+          "periodo": "11-01/03-31"
+        },
+        {
+          "giorni": "lun-gio, dom",
+          "ore": "10:30–13:30, 14:00–18:00",
+          "periodo": "04-01/10-31"
+        },
+        {
+          "giorni": "ven",
+          "ore": "10:30–15:30",
+          "periodo": "04-01/10-31"
+        }
+      ]
     }
   ]
 }

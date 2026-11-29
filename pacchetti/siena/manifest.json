@@ -1,5 +1,5 @@
 {
- "versione": "6a79e8c7b533",
+ "versione": "33f50caf8d02",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3952,8 +3952,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "474bfdc322db2003f13b4c8c70402c192ff86ec1915b98efa509f835594191ec",
-   "byte": 308882
+   "sha256": "ab6d4aec8b24a0a837db2fcf9b969369c8606ae12678b24f6ae123979bd2d8b3",
+   "byte": 321019
   },
   {
    "path": "dati/mappa.json",
@@ -4017,12 +4017,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "181be77fc146",
-   "da": "c3efc2413fd1",
-   "data": "2026-11-27",
-   "byte": 552334
-  },
   {
    "versione": "c948459d2912",
    "da": "181be77fc146",
@@ -4212,6 +4206,15 @@
     "Oratorio di San Bernardino e Museo Diocesano d'Arte Sacra"
    ],
    "byte": 887032
+  },
+  {
+   "versione": "33f50caf8d02",
+   "da": "6a79e8c7b533",
+   "data": "2026-11-29",
+   "luoghi_nuovi": [
+    "Sinagoga e Museo Ebraico di Siena"
+   ],
+   "byte": 321019
   }
  ]
 }
