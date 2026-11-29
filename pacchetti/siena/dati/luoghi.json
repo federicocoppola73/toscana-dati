@@ -2563,6 +2563,350 @@
         "de": "Pinacoteca Nazionale Siena",
         "es": "Pinacoteca Nazionale de Siena"
       }
+    },
+    {
+      "id": "orto-botanico-universita-di-siena",
+      "nome": "Orto Botanico dell'Università di Siena",
+      "categoria": "giardini",
+      "sestiere": "Centro",
+      "latitudine": 43.3135472,
+      "longitudine": 11.33168944,
+      "descrizione": {
+        "it": "L'Orto Botanico dell'Università di Siena è un importante spazio naturalistico e scientifico situato all'interno delle mura medievali, nella parte meridionale del centro storico. Si estende in una valletta tra Porta Tufi e Porta San Marco e rappresenta uno dei luoghi più interessanti per scoprire il patrimonio botanico e naturalistico della città.\n\nLe sue origini risalgono al XVIII secolo, quando l'Università di Siena promosse la realizzazione di un orto destinato allo studio e alla coltivazione delle piante medicinali, allora conosciute come piante dei semplici. Nel 1784 l'orto assunse una vera e propria funzione universitaria e scientifica. Nel 1856 venne trasferito nell'attuale sede, dove fu progressivamente ampliato e arricchito.\n\nOggi il giardino ospita numerose specie vegetali provenienti da diverse parti del mondo, organizzate in settori dedicati alla flora locale, alle piante mediterranee, alle specie esotiche e alle piante di interesse alimentare e medicinale. Sono presenti anche serre e ambienti specifici che permettono di osservare specie che difficilmente potrebbero vivere all'aperto nel clima toscano.\n\nL'Orto Botanico svolge una duplice funzione: da una parte è un centro di ricerca e conservazione della biodiversità, dall'altra rappresenta un luogo di divulgazione scientifica e un'oasi verde nel cuore della città.",
+        "en": "The Botanical Garden of the University of Siena is an important natural and scientific space inside the medieval walls, in the southern part of the historic centre. It stretches across a small valley between Porta Tufi and Porta San Marco and is one of the most interesting places to discover the city's botanical and natural heritage.\n\nIts origins go back to the eighteenth century, when the University of Siena promoted the creation of a garden for the study and cultivation of medicinal plants, then known as simples. In 1784 the garden took on a true university and scientific function. In 1856 it was moved to its present site, where it was gradually enlarged and enriched.\n\nToday the garden hosts many plant species from different parts of the world, arranged in sectors devoted to local flora, Mediterranean plants, exotic species and plants of food and medicinal interest. There are also greenhouses and dedicated environments where you can see species that could hardly live outdoors in the Tuscan climate.\n\nThe Botanical Garden has a dual role: on one hand it is a centre for research and the conservation of biodiversity, on the other a place of scientific outreach and a green oasis in the heart of the city.",
+        "fr": "Le Jardin botanique de l'Université de Sienne est un important espace naturel et scientifique situé à l'intérieur des murs médiévaux, dans la partie méridionale du centre historique. Il s'étend dans un petit vallon entre la Porta Tufi et la Porta San Marco et constitue l'un des lieux les plus intéressants pour découvrir le patrimoine botanique et naturel de la ville.\n\nSes origines remontent au XVIIIe siècle, quand l'Université de Sienne promut la création d'un jardin destiné à l'étude et à la culture des plantes médicinales, alors appelées simples. En 1784, le jardin prit une véritable fonction universitaire et scientifique. En 1856, il fut transféré sur son site actuel, où il fut progressivement agrandi et enrichi.\n\nAujourd'hui, le jardin abrite de nombreuses espèces végétales venues de différentes parties du monde, organisées en secteurs consacrés à la flore locale, aux plantes méditerranéennes, aux espèces exotiques et aux plantes d'intérêt alimentaire et médicinal. Il y a aussi des serres et des milieux spécifiques qui permettent d'observer des espèces qui pourraient difficilement vivre en plein air dans le climat toscan.\n\nLe Jardin botanique a une double fonction : d'un côté, c'est un centre de recherche et de conservation de la biodiversité ; de l'autre, un lieu de vulgarisation scientifique et une oasis verte au cœur de la ville.",
+        "de": "Der Botanische Garten der Universität Siena ist ein bedeutender Natur- und Wissenschaftsraum innerhalb der mittelalterlichen Mauern, im südlichen Teil der Altstadt. Er erstreckt sich in einer kleinen Talmulde zwischen Porta Tufi und Porta San Marco und ist einer der interessantesten Orte, um das botanische und natürliche Erbe der Stadt zu entdecken.\n\nSeine Ursprünge reichen ins 18. Jahrhundert zurück, als die Universität Siena die Anlage eines Gartens für das Studium und den Anbau von Heilpflanzen förderte, die damals Simplicia genannt wurden. 1784 erhielt der Garten eine echte universitäre und wissenschaftliche Funktion. 1856 wurde er an den heutigen Standort verlegt, wo er nach und nach erweitert und bereichert wurde.\n\nHeute beherbergt der Garten zahlreiche Pflanzenarten aus verschiedenen Teilen der Welt, gegliedert in Bereiche für die lokale Flora, mediterrane Pflanzen, exotische Arten sowie Nutz- und Heilpflanzen. Es gibt auch Gewächshäuser und besondere Räume, in denen du Arten sehen kannst, die im toskanischen Klima kaum im Freien gedeihen würden.\n\nDer Botanische Garten hat eine doppelte Funktion: Einerseits ist er ein Zentrum für Forschung und den Erhalt der Biodiversität, andererseits ein Ort der Wissenschaftsvermittlung und eine grüne Oase im Herzen der Stadt.",
+        "es": "El Jardín Botánico de la Universidad de Siena es un importante espacio natural y científico situado dentro de las murallas medievales, en la parte meridional del centro histórico. Se extiende por un pequeño valle entre la Porta Tufi y la Porta San Marco y es uno de los lugares más interesantes para descubrir el patrimonio botánico y natural de la ciudad.\n\nSus orígenes se remontan al siglo XVIII, cuando la Universidad de Siena promovió la creación de un huerto destinado al estudio y el cultivo de las plantas medicinales, entonces conocidas como simples. En 1784 el huerto adquirió una verdadera función universitaria y científica. En 1856 se trasladó a su sede actual, donde fue ampliado y enriquecido progresivamente.\n\nHoy el jardín alberga numerosas especies vegetales de distintas partes del mundo, organizadas en sectores dedicados a la flora local, las plantas mediterráneas, las especies exóticas y las plantas de interés alimentario y medicinal. Hay también invernaderos y ambientes específicos que permiten observar especies que difícilmente podrían vivir al aire libre en el clima toscano.\n\nEl Jardín Botánico cumple una doble función: por un lado es un centro de investigación y conservación de la biodiversidad; por otro, un lugar de divulgación científica y un oasis verde en el corazón de la ciudad."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Le piante dei semplici",
+            "en": "The plants called simples",
+            "fr": "Les plantes appelées simples",
+            "de": "Die Simplicia",
+            "es": "Las plantas llamadas simples"
+          },
+          "testo": {
+            "it": "Le origini sono legate all'antica tradizione universitaria dello studio delle piante medicinali.",
+            "en": "Its origins are tied to the old university tradition of studying medicinal plants.",
+            "fr": "Ses origines sont liées à l'ancienne tradition universitaire de l'étude des plantes médicinales.",
+            "de": "Seine Ursprünge hängen mit der alten universitären Tradition des Studiums der Heilpflanzen zusammen.",
+            "es": "Sus orígenes están ligados a la antigua tradición universitaria del estudio de las plantas medicinales."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Circa 2,5 ettari",
+            "en": "About 2.5 hectares",
+            "fr": "Environ 2,5 hectares",
+            "de": "Etwa 2,5 Hektar",
+            "es": "Unas 2,5 hectáreas"
+          },
+          "testo": {
+            "it": "L'orto attuale occupa un'area di circa 2,5 ettari.",
+            "en": "The present garden covers an area of about 2.5 hectares.",
+            "fr": "Le jardin actuel occupe une surface d'environ 2,5 hectares.",
+            "de": "Der heutige Garten nimmt eine Fläche von etwa 2,5 Hektar ein.",
+            "es": "El huerto actual ocupa una superficie de unas 2,5 hectáreas."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Migliaia di specie",
+            "en": "Thousands of species",
+            "fr": "Des milliers d'espèces",
+            "de": "Tausende von Arten",
+            "es": "Miles de especies"
+          },
+          "testo": {
+            "it": "Ospita migliaia di specie vegetali.",
+            "en": "It hosts thousands of plant species.",
+            "fr": "Il abrite des milliers d'espèces végétales.",
+            "de": "Er beherbergt Tausende von Pflanzenarten.",
+            "es": "Alberga miles de especies vegetales."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Serre e limonaia",
+            "en": "Greenhouses and lemon house",
+            "fr": "Serres et orangerie",
+            "de": "Gewächshäuser und Zitronenhaus",
+            "es": "Invernaderos y limonar"
+          },
+          "testo": {
+            "it": "Sono presenti serre, una limonaia e settori dedicati alle piante mediterranee ed esotiche.",
+            "en": "There are greenhouses, a lemon house and sectors devoted to Mediterranean and exotic plants.",
+            "fr": "Il y a des serres, une orangerie et des secteurs consacrés aux plantes méditerranéennes et exotiques.",
+            "de": "Es gibt Gewächshäuser, ein Zitronenhaus und Bereiche für mediterrane und exotische Pflanzen.",
+            "es": "Hay invernaderos, un limonar y sectores dedicados a las plantas mediterráneas y exóticas."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un patrimonio scientifico",
+            "en": "A scientific heritage",
+            "fr": "Un patrimoine scientifique",
+            "de": "Ein wissenschaftliches Erbe",
+            "es": "Un patrimonio científico"
+          },
+          "testo": {
+            "it": "La struttura conserva anche un importante patrimonio botanico e scientifico legato alla storia dell'Università.",
+            "en": "The site also keeps an important botanical and scientific heritage tied to the history of the University.",
+            "fr": "Le site conserve aussi un important patrimoine botanique et scientifique lié à l'histoire de l'Université.",
+            "de": "Die Anlage bewahrt auch ein bedeutendes botanisches und wissenschaftliches Erbe, das mit der Geschichte der Universität verbunden ist.",
+            "es": "El lugar conserva también un importante patrimonio botánico y científico ligado a la historia de la Universidad."
+          }
+        }
+      ],
+      "nota": {
+        "it": "Via Pier Andrea Mattioli 4. Gli orari possono variare secondo la stagione e le attività universitarie: verifica il calendario aggiornato prima della visita. Tariffe e modalità di ingresso vanno controllate presso l'Università.",
+        "en": "Via Pier Andrea Mattioli 4. Hours may vary with the season and university activities: check the up-to-date calendar before your visit. Prices and entry arrangements should be checked with the University.",
+        "fr": "Via Pier Andrea Mattioli 4. Les horaires peuvent varier selon la saison et les activités universitaires : vérifie le calendrier à jour avant la visite. Les tarifs et les modalités d'entrée sont à vérifier auprès de l'Université.",
+        "de": "Via Pier Andrea Mattioli 4. Die Öffnungszeiten können je nach Jahreszeit und Universitätsaktivitäten variieren: Prüfe vor dem Besuch den aktuellen Kalender. Preise und Zugangsmodalitäten sind bei der Universität zu erfragen.",
+        "es": "Via Pier Andrea Mattioli 4. Los horarios pueden variar según la estación y las actividades universitarias: consulta el calendario actualizado antes de la visita. Las tarifas y las condiciones de entrada deben comprobarse en la Universidad."
+      },
+      "sito": "https://www.unisi.it/",
+      "wikipedia": {
+        "en": "Orto botanico dell'Università di Siena"
+      },
+      "nomi": {
+        "en": "Botanical Garden of the University of Siena",
+        "fr": "Jardin botanique de l'Université de Sienne",
+        "de": "Botanischer Garten der Universität Siena",
+        "es": "Jardín Botánico de la Universidad de Siena"
+      }
+    },
+    {
+      "id": "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne",
+      "nome": "Palazzo Piccolomini – Archivio di Stato e Museo delle Biccherne",
+      "categoria": "palazzi",
+      "sestiere": "Centro",
+      "latitudine": 43.319058,
+      "longitudine": 11.332813,
+      "descrizione": {
+        "it": "Palazzo Piccolomini è uno dei più importanti esempi di architettura rinascimentale civile di Siena. Situato lungo Banchi di Sotto, a breve distanza da Piazza del Campo, fu costruito a partire dalla seconda metà del Quattrocento per una famiglia appartenente all'alta aristocrazia cittadina, strettamente legata alla figura di Papa Pio II Piccolomini.\n\nL'edificio presenta una facciata elegante, caratterizzata da una regolare successione di finestre e da elementi architettonici tipici del Rinascimento. La sua realizzazione testimonia il desiderio delle grandi famiglie senesi di affermare prestigio e ricchezza anche attraverso la costruzione di dimore private di grande valore artistico.\n\nOggi il palazzo ospita l'Archivio di Stato di Siena, una delle istituzioni documentarie più importanti per lo studio della storia cittadina. Al suo interno si conserva un patrimonio straordinario di documenti amministrativi, politici, economici e sociali che raccontano la vita della Repubblica senese e le trasformazioni della città nel corso dei secoli.\n\nParticolarmente interessante è il Museo delle Biccherne, che custodisce una collezione di tavolette dipinte utilizzate in origine come copertine dei registri contabili della Biccherna, l'antica magistratura finanziaria del Comune di Siena. Questi oggetti, realizzati tra il XIII e il XVII secolo, uniscono la funzione amministrativa a quella artistica e costituiscono una testimonianza eccezionale della cultura figurativa senese.",
+        "en": "Palazzo Piccolomini is one of the most important examples of Renaissance civil architecture in Siena. Located along Banchi di Sotto, a short distance from Piazza del Campo, it was built from the second half of the fifteenth century for a family of the city's high aristocracy, closely tied to the figure of Pope Pius II Piccolomini.\n\nThe building has an elegant façade, marked by a regular sequence of windows and by architectural elements typical of the Renaissance. Its construction reflects the wish of the great Sienese families to assert prestige and wealth also by building private residences of great artistic value.\n\nToday the palace houses the State Archive of Siena, one of the most important documentary institutions for the study of the city's history. Inside is kept an extraordinary heritage of administrative, political, economic and social documents that tell of life in the Sienese Republic and of the city's transformations over the centuries.\n\nOf particular interest is the Museo delle Biccherne, which keeps a collection of painted panels originally used as covers for the account books of the Biccherna, the old financial magistracy of the Comune of Siena. These objects, made between the thirteenth and seventeenth centuries, join an administrative function with an artistic one and are an exceptional witness to Sienese figurative culture.",
+        "fr": "Le Palazzo Piccolomini est l'un des plus importants exemples d'architecture civile de la Renaissance à Sienne. Situé le long de Banchi di Sotto, à courte distance de la Piazza del Campo, il fut construit à partir de la seconde moitié du XVe siècle pour une famille de la haute aristocratie de la ville, étroitement liée à la figure du pape Pie II Piccolomini.\n\nL'édifice présente une façade élégante, caractérisée par une succession régulière de fenêtres et par des éléments architecturaux typiques de la Renaissance. Sa réalisation témoigne du désir des grandes familles siennoises d'affirmer prestige et richesse aussi par la construction de demeures privées de grande valeur artistique.\n\nAujourd'hui, le palais abrite les Archives d'État de Sienne, l'une des institutions documentaires les plus importantes pour l'étude de l'histoire de la ville. On y conserve un patrimoine extraordinaire de documents administratifs, politiques, économiques et sociaux qui racontent la vie de la République siennoise et les transformations de la ville au fil des siècles.\n\nLe Museo delle Biccherne, qui conserve une collection de tablettes peintes utilisées à l'origine comme couvertures des registres comptables de la Biccherna, l'ancienne magistrature financière de la Commune de Sienne, est particulièrement intéressant. Ces objets, réalisés entre le XIIIe et le XVIIe siècle, unissent la fonction administrative à la fonction artistique et constituent un témoignage exceptionnel de la culture figurative siennoise.",
+        "de": "Der Palazzo Piccolomini ist eines der wichtigsten Beispiele ziviler Renaissancearchitektur in Siena. Er liegt an der Banchi di Sotto, nicht weit von der Piazza del Campo, und wurde ab der zweiten Hälfte des 15. Jahrhunderts für eine Familie des hohen Stadtadels erbaut, die eng mit der Gestalt von Papst Pius II. Piccolomini verbunden war.\n\nDas Gebäude hat eine elegante Fassade, geprägt von einer regelmäßigen Abfolge von Fenstern und von architektonischen Elementen, die für die Renaissance typisch sind. Seine Errichtung zeugt vom Wunsch der großen sienesischen Familien, Ansehen und Reichtum auch durch den Bau privater Residenzen von hohem künstlerischem Wert zu zeigen.\n\nHeute beherbergt der Palast das Staatsarchiv von Siena, eine der wichtigsten Dokumentationseinrichtungen für das Studium der Stadtgeschichte. Im Inneren wird ein außergewöhnlicher Bestand an Verwaltungs-, politischen, wirtschaftlichen und sozialen Dokumenten bewahrt, die vom Leben der sienesischen Republik und von den Veränderungen der Stadt im Lauf der Jahrhunderte erzählen.\n\nBesonders interessant ist das Museo delle Biccherne, das eine Sammlung bemalter Holztäfelchen bewahrt, die ursprünglich als Einbanddeckel der Rechnungsbücher der Biccherna dienten, der alten Finanzbehörde der Kommune Siena. Diese zwischen dem 13. und 17. Jahrhundert entstandenen Objekte verbinden Verwaltungs- und Kunstfunktion und sind ein außergewöhnliches Zeugnis der sienesischen Bildkultur.",
+        "es": "El Palazzo Piccolomini es uno de los ejemplos más importantes de arquitectura civil renacentista de Siena. Situado en la calle Banchi di Sotto, a poca distancia de la Piazza del Campo, se construyó a partir de la segunda mitad del siglo XV para una familia de la alta aristocracia de la ciudad, estrechamente ligada a la figura del papa Pío II Piccolomini.\n\nEl edificio presenta una elegante fachada, caracterizada por una sucesión regular de ventanas y por elementos arquitectónicos típicos del Renacimiento. Su construcción refleja el deseo de las grandes familias sienesas de afirmar prestigio y riqueza también mediante la construcción de residencias privadas de gran valor artístico.\n\nHoy el palacio alberga el Archivo de Estado de Siena, una de las instituciones documentales más importantes para el estudio de la historia de la ciudad. En su interior se conserva un patrimonio extraordinario de documentos administrativos, políticos, económicos y sociales que cuentan la vida de la República sienesa y las transformaciones de la ciudad a lo largo de los siglos.\n\nEspecialmente interesante es el Museo delle Biccherne, que custodia una colección de tablillas pintadas utilizadas originalmente como cubiertas de los registros contables de la Biccherna, la antigua magistratura financiera del Comune de Siena. Estos objetos, realizados entre los siglos XIII y XVII, unen la función administrativa con la artística y constituyen un testimonio excepcional de la cultura figurativa sienesa."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Dal 1469",
+            "en": "Since 1469",
+            "fr": "Depuis 1469",
+            "de": "Seit 1469",
+            "es": "Desde 1469"
+          },
+          "testo": {
+            "it": "La costruzione del palazzo iniziò nel 1469.",
+            "en": "Construction of the palace began in 1469.",
+            "fr": "La construction du palais commença en 1469.",
+            "de": "Der Bau des Palastes begann 1469.",
+            "es": "La construcción del palacio comenzó en 1469."
+          }
+        },
+        {
+          "titolo": {
+            "it": "La famiglia Piccolomini",
+            "en": "The Piccolomini family",
+            "fr": "La famille Piccolomini",
+            "de": "Die Familie Piccolomini",
+            "es": "La familia Piccolomini"
+          },
+          "testo": {
+            "it": "Il palazzo è legato alla famiglia Piccolomini, una delle più importanti della storia senese.",
+            "en": "The palace is tied to the Piccolomini family, one of the most important in Sienese history.",
+            "fr": "Le palais est lié à la famille Piccolomini, l'une des plus importantes de l'histoire siennoise.",
+            "de": "Der Palast ist mit der Familie Piccolomini verbunden, einer der wichtigsten der sienesischen Geschichte.",
+            "es": "El palacio está ligado a la familia Piccolomini, una de las más importantes de la historia sienesa."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Registri con la copertina dipinta",
+            "en": "Account books with painted covers",
+            "fr": "Des registres à couverture peinte",
+            "de": "Rechnungsbücher mit bemaltem Einband",
+            "es": "Registros con cubierta pintada"
+          },
+          "testo": {
+            "it": "Il Museo delle Biccherne conserva tavolette dipinte utilizzate per rivestire gli antichi registri contabili comunali.",
+            "en": "The Museo delle Biccherne keeps painted panels that were used to cover the old municipal account books.",
+            "fr": "Le Museo delle Biccherne conserve des tablettes peintes utilisées pour couvrir les anciens registres comptables communaux.",
+            "de": "Das Museo delle Biccherne bewahrt bemalte Täfelchen, die als Einband der alten kommunalen Rechnungsbücher dienten.",
+            "es": "El Museo delle Biccherne conserva tablillas pintadas que se usaban para cubrir los antiguos registros contables municipales."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Cosa raffigurano",
+            "en": "What they show",
+            "fr": "Ce qu'elles représentent",
+            "de": "Was sie zeigen",
+            "es": "Qué representan"
+          },
+          "testo": {
+            "it": "Le tavolette rappresentano magistrati, scene religiose, episodi storici e momenti della vita cittadina.",
+            "en": "The panels show magistrates, religious scenes, historical episodes and moments of city life.",
+            "fr": "Les tablettes représentent des magistrats, des scènes religieuses, des épisodes historiques et des moments de la vie de la ville.",
+            "de": "Die Täfelchen zeigen Magistrate, religiöse Szenen, historische Episoden und Momente des Stadtlebens.",
+            "es": "Las tablillas representan magistrados, escenas religiosas, episodios históricos y momentos de la vida ciudadana."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Arte e amministrazione",
+            "en": "Art and administration",
+            "fr": "Art et administration",
+            "de": "Kunst und Verwaltung",
+            "es": "Arte y administración"
+          },
+          "testo": {
+            "it": "La collezione permette di comprendere come arte e amministrazione pubblica fossero strettamente legate nella Siena medievale.",
+            "en": "The collection helps you see how art and public administration were closely linked in medieval Siena.",
+            "fr": "La collection permet de comprendre à quel point l'art et l'administration publique étaient étroitement liés dans la Sienne médiévale.",
+            "de": "Die Sammlung zeigt, wie eng Kunst und öffentliche Verwaltung im mittelalterlichen Siena verbunden waren.",
+            "es": "La colección permite comprender cómo el arte y la administración pública estaban estrechamente unidos en la Siena medieval."
+          }
+        }
+      ],
+      "nota": {
+        "it": "Banchi di Sotto 52. Il Museo delle Biccherne è aperto al pubblico secondo un calendario specifico, con visite e aperture accompagnate; le condizioni di accesso all'Archivio di Stato sono diverse da quelle del museo. Orari, prenotazioni e tariffe vanno verificati sul sito istituzionale prima della visita.",
+        "en": "Banchi di Sotto 52. The Museo delle Biccherne is open to the public according to a specific calendar, with accompanied visits and openings; access conditions for the State Archive differ from those of the museum. Hours, bookings and prices should be checked on the official website before your visit.",
+        "fr": "Banchi di Sotto 52. Le Museo delle Biccherne est ouvert au public selon un calendrier spécifique, avec des visites et ouvertures accompagnées ; les conditions d'accès aux Archives d'État sont différentes de celles du musée. Horaires, réservations et tarifs sont à vérifier sur le site institutionnel avant la visite.",
+        "de": "Banchi di Sotto 52. Das Museo delle Biccherne ist nach einem eigenen Kalender für die Öffentlichkeit geöffnet, mit begleiteten Besuchen und Öffnungen; die Zugangsbedingungen zum Staatsarchiv unterscheiden sich von denen des Museums. Zeiten, Reservierungen und Preise sind vor dem Besuch auf der offiziellen Website zu prüfen.",
+        "es": "Banchi di Sotto 52. El Museo delle Biccherne abre al público según un calendario específico, con visitas y aperturas acompañadas; las condiciones de acceso al Archivo de Estado son distintas de las del museo. Los horarios, las reservas y las tarifas deben comprobarse en el sitio institucional antes de la visita."
+      },
+      "sito": "https://archiviodistatosiena.cultura.gov.it/",
+      "wikipedia": {
+        "en": "Palazzo Piccolomini (Siena)"
+      },
+      "nomi": {
+        "en": "Palazzo Piccolomini – State Archive and Museo delle Biccherne",
+        "fr": "Palazzo Piccolomini – Archives d'État et Museo delle Biccherne",
+        "de": "Palazzo Piccolomini – Staatsarchiv und Museo delle Biccherne",
+        "es": "Palazzo Piccolomini – Archivo de Estado y Museo delle Biccherne"
+      }
+    },
+    {
+      "id": "loggia-della-mercanzia",
+      "nome": "Loggia della Mercanzia",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.31899,
+      "longitudine": 11.33124,
+      "descrizione": {
+        "it": "La Loggia della Mercanzia è uno dei più significativi monumenti rinascimentali di Siena e rappresenta una testimonianza importante della potenza economica e commerciale raggiunta dalla città durante il Medioevo e il Rinascimento.\n\nSi trova nella cosiddetta Croce del Travaglio, uno dei punti più importanti del centro storico, dove si incontrano tre delle principali strade cittadine. La sua posizione non è casuale: questo era uno dei luoghi più frequentati della vita commerciale e amministrativa della città.\n\nLa loggia venne realizzata nel Quattrocento come sede e spazio di rappresentanza della Mercanzia, l'istituzione che regolava le attività commerciali e i rapporti economici tra mercanti e operatori cittadini. La struttura è caratterizzata da eleganti arcate, pilastri e decorazioni marmoree che testimoniano il passaggio dallo stile gotico alla sensibilità rinascimentale.\n\nDi particolare interesse sono le statue e i rilievi che decorano la loggia, realizzati da alcuni dei più importanti scultori attivi a Siena nel XV secolo. Le figure rappresentano santi protettori della città e personaggi legati alla tradizione religiosa senese.\n\nOggi la Loggia della Mercanzia costituisce una tappa molto interessante durante una passeggiata nel centro storico. La sua collocazione, a pochi passi da Piazza del Campo, permette di inserirla facilmente in un itinerario dedicato ai principali monumenti civili della città.",
+        "en": "The Loggia della Mercanzia is one of the most significant Renaissance monuments in Siena and an important witness to the economic and commercial power the city reached during the Middle Ages and the Renaissance.\n\nIt stands at the so-called Croce del Travaglio, one of the most important points of the historic centre, where three of the city's main streets meet. Its position is no accident: this was one of the busiest places in the city's commercial and administrative life.\n\nThe loggia was built in the fifteenth century as the seat and representative space of the Mercanzia, the institution that regulated commercial activity and economic relations between merchants and the city's traders. The structure is marked by elegant arches, pillars and marble decoration that show the passage from the Gothic style to Renaissance sensibility.\n\nOf particular interest are the statues and reliefs that decorate the loggia, made by some of the most important sculptors active in Siena in the fifteenth century. The figures represent the city's patron saints and figures tied to the Sienese religious tradition.\n\nToday the Loggia della Mercanzia is a very interesting stop on a walk through the historic centre. Its location, a few steps from Piazza del Campo, makes it easy to include in an itinerary of the city's main civic monuments.",
+        "fr": "La Loggia della Mercanzia est l'un des monuments Renaissance les plus significatifs de Sienne et un témoignage important de la puissance économique et commerciale atteinte par la ville au Moyen Âge et à la Renaissance.\n\nElle se trouve à la Croce del Travaglio, l'un des points les plus importants du centre historique, où se croisent trois des principales rues de la ville. Sa position n'est pas due au hasard : c'était l'un des lieux les plus fréquentés de la vie commerciale et administrative de la ville.\n\nLa loggia fut réalisée au XVe siècle comme siège et espace de représentation de la Mercanzia, l'institution qui réglementait les activités commerciales et les rapports économiques entre marchands et opérateurs de la ville. La structure se caractérise par d'élégantes arcades, des piliers et des décorations de marbre qui témoignent du passage du style gothique à la sensibilité de la Renaissance.\n\nLes statues et les reliefs qui ornent la loggia, réalisés par certains des plus importants sculpteurs actifs à Sienne au XVe siècle, présentent un intérêt particulier. Les figures représentent des saints protecteurs de la ville et des personnages liés à la tradition religieuse siennoise.\n\nAujourd'hui, la Loggia della Mercanzia est une étape très intéressante lors d'une promenade dans le centre historique. Sa situation, à quelques pas de la Piazza del Campo, permet de l'inclure facilement dans un itinéraire consacré aux principaux monuments civils de la ville.",
+        "de": "Die Loggia della Mercanzia ist eines der bedeutendsten Renaissancemonumente Sienas und ein wichtiges Zeugnis der wirtschaftlichen und kommerziellen Macht, die die Stadt im Mittelalter und in der Renaissance erreichte.\n\nSie steht an der sogenannten Croce del Travaglio, einem der wichtigsten Punkte der Altstadt, an dem drei der Hauptstraßen der Stadt aufeinandertreffen. Ihre Lage ist kein Zufall: Dies war einer der meistfrequentierten Orte des Handels- und Verwaltungslebens der Stadt.\n\nDie Loggia wurde im 15. Jahrhundert als Sitz und Repräsentationsraum der Mercanzia errichtet, der Institution, die die Handelstätigkeit und die wirtschaftlichen Beziehungen zwischen Kaufleuten und städtischen Händlern regelte. Die Struktur ist geprägt von eleganten Arkaden, Pfeilern und Marmorschmuck, die den Übergang vom gotischen Stil zur Renaissance-Empfindung zeigen.\n\nVon besonderem Interesse sind die Statuen und Reliefs, die die Loggia schmücken und von einigen der wichtigsten im 15. Jahrhundert in Siena tätigen Bildhauern geschaffen wurden. Die Figuren stellen Schutzheilige der Stadt und Gestalten der sienesischen religiösen Tradition dar.\n\nHeute ist die Loggia della Mercanzia eine sehr interessante Station auf einem Spaziergang durch die Altstadt. Ihre Lage, wenige Schritte von der Piazza del Campo entfernt, erlaubt es, sie leicht in eine Route zu den wichtigsten Zivilbauten der Stadt aufzunehmen.",
+        "es": "La Loggia della Mercanzia es uno de los monumentos renacentistas más significativos de Siena y un testimonio importante del poder económico y comercial alcanzado por la ciudad durante la Edad Media y el Renacimiento.\n\nSe encuentra en la llamada Croce del Travaglio, uno de los puntos más importantes del centro histórico, donde confluyen tres de las principales calles de la ciudad. Su posición no es casual: era uno de los lugares más concurridos de la vida comercial y administrativa de la ciudad.\n\nLa logia se construyó en el siglo XV como sede y espacio de representación de la Mercanzia, la institución que regulaba las actividades comerciales y las relaciones económicas entre mercaderes y operadores de la ciudad. La estructura se caracteriza por elegantes arcadas, pilares y decoraciones marmóreas que testimonian el paso del estilo gótico a la sensibilidad renacentista.\n\nDe especial interés son las estatuas y los relieves que decoran la logia, realizados por algunos de los escultores más importantes activos en Siena en el siglo XV. Las figuras representan santos protectores de la ciudad y personajes ligados a la tradición religiosa sienesa.\n\nHoy la Loggia della Mercanzia es una parada muy interesante en un paseo por el centro histórico. Su ubicación, a pocos pasos de la Piazza del Campo, permite incluirla fácilmente en un itinerario dedicado a los principales monumentos civiles de la ciudad."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Un'opera del Quattrocento",
+            "en": "A fifteenth-century work",
+            "fr": "Une œuvre du XVe siècle",
+            "de": "Ein Werk des 15. Jahrhunderts",
+            "es": "Una obra del siglo XV"
+          },
+          "testo": {
+            "it": "La loggia risale al XV secolo.",
+            "en": "The loggia dates from the fifteenth century.",
+            "fr": "La loggia remonte au XVe siècle.",
+            "de": "Die Loggia stammt aus dem 15. Jahrhundert.",
+            "es": "La logia se remonta al siglo XV."
+          }
+        },
+        {
+          "titolo": {
+            "it": "La Mercanzia",
+            "en": "The Mercanzia",
+            "fr": "La Mercanzia",
+            "de": "Die Mercanzia",
+            "es": "La Mercanzia"
+          },
+          "testo": {
+            "it": "Era legata all'attività della Mercanzia, importante istituzione economica e commerciale senese.",
+            "en": "It was tied to the Mercanzia, an important Sienese economic and commercial institution.",
+            "fr": "Elle était liée à l'activité de la Mercanzia, importante institution économique et commerciale siennoise.",
+            "de": "Sie war mit der Tätigkeit der Mercanzia verbunden, einer wichtigen sienesischen Wirtschafts- und Handelsinstitution.",
+            "es": "Estaba ligada a la actividad de la Mercanzia, importante institución económica y comercial sienesa."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un incrocio storico",
+            "en": "A historic crossroads",
+            "fr": "Un carrefour historique",
+            "de": "Eine historische Kreuzung",
+            "es": "Una encrucijada histórica"
+          },
+          "testo": {
+            "it": "La sua posizione coincide con uno dei principali incroci del centro storico.",
+            "en": "Its position coincides with one of the main crossroads of the historic centre.",
+            "fr": "Sa position coïncide avec l'un des principaux carrefours du centre historique.",
+            "de": "Ihre Lage fällt mit einer der wichtigsten Kreuzungen der Altstadt zusammen.",
+            "es": "Su posición coincide con una de las principales encrucijadas del centro histórico."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Santi e rilievi",
+            "en": "Saints and reliefs",
+            "fr": "Saints et reliefs",
+            "de": "Heilige und Reliefs",
+            "es": "Santos y relieves"
+          },
+          "testo": {
+            "it": "Le decorazioni comprendono statue di santi e rilievi marmorei.",
+            "en": "The decoration includes statues of saints and marble reliefs.",
+            "fr": "Les décorations comprennent des statues de saints et des reliefs de marbre.",
+            "de": "Zum Schmuck gehören Statuen von Heiligen und Marmorreliefs.",
+            "es": "Las decoraciones incluyen estatuas de santos y relieves marmóreos."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Il Circolo degli Uniti",
+            "en": "The Circolo degli Uniti",
+            "fr": "Le Circolo degli Uniti",
+            "de": "Der Circolo degli Uniti",
+            "es": "El Circolo degli Uniti"
+          },
+          "testo": {
+            "it": "L'edificio è oggi legato al Circolo degli Uniti, storica istituzione cittadina fondata nel 1657.",
+            "en": "The building is today tied to the Circolo degli Uniti, a historic city institution founded in 1657.",
+            "fr": "L'édifice est aujourd'hui lié au Circolo degli Uniti, institution historique de la ville fondée en 1657.",
+            "de": "Das Gebäude ist heute mit dem Circolo degli Uniti verbunden, einer 1657 gegründeten historischen Institution der Stadt.",
+            "es": "El edificio está hoy ligado al Circolo degli Uniti, histórica institución ciudadana fundada en 1657."
+          }
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Croce del Travaglio, all'incrocio tra Via Banchi di Sopra, Via di Città e Via Banchi di Sotto. La loggia è liberamente osservabile dall'esterno e non è previsto biglietto per la visita esterna. L'accesso agli ambienti interni non è normalmente disponibile come visita turistica autonoma: eventuali aperture straordinarie vanno verificate con il Circolo degli Uniti.",
+        "en": "Croce del Travaglio, at the crossing of Via Banchi di Sopra, Via di Città and Via Banchi di Sotto. The loggia can be freely viewed from outside and no ticket is needed for the exterior visit. Access to the interior is not normally available as an independent tourist visit: any special openings should be checked with the Circolo degli Uniti.",
+        "fr": "Croce del Travaglio, au croisement de la Via Banchi di Sopra, de la Via di Città et de la Via Banchi di Sotto. La loggia peut être librement observée de l'extérieur et aucun billet n'est prévu pour la visite extérieure. L'accès aux espaces intérieurs n'est normalement pas disponible comme visite touristique autonome : les éventuelles ouvertures exceptionnelles sont à vérifier auprès du Circolo degli Uniti.",
+        "de": "Croce del Travaglio, an der Kreuzung von Via Banchi di Sopra, Via di Città und Via Banchi di Sotto. Die Loggia kann frei von außen betrachtet werden, für die Außenbesichtigung ist kein Ticket nötig. Der Zugang zu den Innenräumen ist normalerweise nicht als eigenständiger touristischer Besuch möglich: Eventuelle Sonderöffnungen sind beim Circolo degli Uniti zu erfragen.",
+        "es": "Croce del Travaglio, en el cruce de Via Banchi di Sopra, Via di Città y Via Banchi di Sotto. La logia puede verse libremente desde el exterior y no hace falta entrada para la visita exterior. El acceso a los interiores no suele estar disponible como visita turística autónoma: las posibles aperturas extraordinarias deben comprobarse con el Circolo degli Uniti."
+      },
+      "wikipedia": {
+        "en": "Loggia della Mercanzia"
+      },
+      "nomi": {
+        "en": "Loggia della Mercanzia",
+        "fr": "Loggia della Mercanzia",
+        "de": "Loggia della Mercanzia",
+        "es": "Loggia della Mercanzia"
+      }
     }
   ]
 }

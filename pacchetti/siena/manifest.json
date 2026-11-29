@@ -1,5 +1,5 @@
 {
- "versione": "5a79a1516b90",
+ "versione": "fbb2a52b7512",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3952,8 +3952,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "cc3e2dda686e5613f6d2a6635999e31e5d791c0366989cd5b6b796dd5c47c664",
-   "byte": 225689
+   "sha256": "bfc8ca95263ee07e86f024d7f8f5db8de439cf7db11eac5cfd14830f0083f3ba",
+   "byte": 266781
   },
   {
    "path": "dati/mappa.json",
@@ -3976,8 +3976,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/personaggi.json",
-   "sha256": "3eab0e1bdfea4ecd3c7557e94392237c7fc5e35809f6a5c5a7bcd27c3b5c3353",
-   "byte": 564286
+   "sha256": "5de9e2d61462a35e552dbe0f383512c10efa39a0a95337ebca2c8ca54e916de1",
+   "byte": 569060
   },
   {
    "path": "dati/principali.json",
@@ -4017,17 +4017,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "90961fdbb04a",
-   "da": "7360da4f14df",
-   "data": "2026-11-27",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 2,
-   "byte": 328953
-  },
   {
    "versione": "5b268cb7e8fc",
    "da": "90961fdbb04a",
@@ -4210,6 +4199,17 @@
     "Pinacoteca Nazionale di Siena"
    ],
    "byte": 789975
+  },
+  {
+   "versione": "fbb2a52b7512",
+   "da": "5a79a1516b90",
+   "data": "2026-11-29",
+   "luoghi_nuovi": [
+    "Orto Botanico dell'Università di Siena",
+    "Palazzo Piccolomini – Archivio di Stato e Museo delle Biccherne",
+    "Loggia della Mercanzia"
+   ],
+   "byte": 835841
   }
  ]
 }

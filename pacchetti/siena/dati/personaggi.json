@@ -810,7 +810,8 @@
         "palazzo-pubblico-museo-civico",
         "santa-maria-della-scala",
         "piazza-del-campo",
-        "pinacoteca-nazionale-di-siena"
+        "pinacoteca-nazionale-di-siena",
+        "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne"
       ],
       "luoghiNote": {
         "palazzo-pubblico-museo-civico": {
@@ -875,6 +876,22 @@
             "fr": "Important peintre du XIVe siècle, représenté dans la collection.",
             "de": "Bedeutender Maler des 14. Jahrhunderts, in der Sammlung vertreten.",
             "es": "Importante pintor del siglo XIV, representado en la colección."
+          }
+        },
+        "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne": {
+          "tipo": {
+            "it": "Riferimento artistico",
+            "en": "Artistic reference",
+            "fr": "Référence artistique",
+            "de": "Künstlerischer Bezug",
+            "es": "Referencia artística"
+          },
+          "testo": {
+            "it": "Importante riferimento della pittura senese e della rappresentazione del governo cittadino.",
+            "en": "An important reference for Sienese painting and for the depiction of city government.",
+            "fr": "Référence importante de la peinture siennoise et de la représentation du gouvernement de la ville.",
+            "de": "Wichtiger Bezugspunkt der sienesischen Malerei und der Darstellung der Stadtregierung.",
+            "es": "Importante referencia de la pintura sienesa y de la representación del gobierno de la ciudad."
           }
         }
       },
@@ -1954,7 +1971,8 @@
       },
       "luoghi": [
         "cattedrale-di-santa-maria-assunta",
-        "libreria-piccolomini"
+        "libreria-piccolomini",
+        "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne"
       ],
       "luoghiNote": {
         "cattedrale-di-santa-maria-assunta": {
@@ -1987,6 +2005,22 @@
             "fr": "Le cycle de fresques du Pinturicchio raconte des épisodes de sa vie.",
             "de": "Pinturicchios Freskenzyklus erzählt Episoden aus seinem Leben.",
             "es": "El ciclo de frescos de Pinturicchio narra episodios de su vida."
+          }
+        },
+        "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne": {
+          "tipo": {
+            "it": "Legame con la famiglia",
+            "en": "Family link",
+            "fr": "Lien avec la famille",
+            "de": "Bezug zur Familie",
+            "es": "Vínculo con la familia"
+          },
+          "testo": {
+            "it": "Papa senese e protagonista del Rinascimento italiano: il palazzo è legato alla sua famiglia.",
+            "en": "A Sienese pope and a protagonist of the Italian Renaissance: the palace is tied to his family.",
+            "fr": "Pape siennois et protagoniste de la Renaissance italienne : le palais est lié à sa famille.",
+            "de": "Sienesischer Papst und Protagonist der italienischen Renaissance: Der Palast ist mit seiner Familie verbunden.",
+            "es": "Papa sienés y protagonista del Renacimiento italiano: el palacio está ligado a su familia."
           }
         }
       },
@@ -2110,7 +2144,8 @@
         "piazza-del-campo",
         "santa-maria-della-scala",
         "battistero-di-san-giovanni",
-        "cattedrale-di-santa-maria-assunta"
+        "cattedrale-di-santa-maria-assunta",
+        "loggia-della-mercanzia"
       ],
       "luoghiNote": {
         "piazza-del-campo": {
@@ -2175,6 +2210,22 @@
             "fr": "Il permet d'approfondir le contexte artistique et religieux dans lequel il œuvra.",
             "de": "Er erlaubt es, den künstlerischen und religiösen Zusammenhang seines Wirkens zu vertiefen.",
             "es": "Permite profundizar en el contexto artístico y religioso en el que trabajó."
+          }
+        },
+        "loggia-della-mercanzia": {
+          "tipo": {
+            "it": "Legame storico – contesto",
+            "en": "Historical link – context",
+            "fr": "Lien historique – contexte",
+            "de": "Historischer Bezug – Kontext",
+            "es": "Vínculo histórico – contexto"
+          },
+          "testo": {
+            "it": "Uno dei grandi scultori senesi del primo Quattrocento, legato alla cultura artistica dell'epoca.",
+            "en": "One of the great Sienese sculptors of the early fifteenth century, tied to the artistic culture of the time.",
+            "fr": "L'un des grands sculpteurs siennois du début du XVe siècle, lié à la culture artistique de l'époque.",
+            "de": "Einer der großen sienesischen Bildhauer des frühen 15. Jahrhunderts, verbunden mit der Kunstkultur seiner Zeit.",
+            "es": "Uno de los grandes escultores sieneses de principios del siglo XV, ligado a la cultura artística de la época."
           }
         }
       },
@@ -2839,7 +2890,8 @@
       "luoghi": [
         "santa-maria-della-scala",
         "cattedrale-di-santa-maria-assunta",
-        "battistero-di-san-giovanni"
+        "battistero-di-san-giovanni",
+        "loggia-della-mercanzia"
       ],
       "luoghiNote": {
         "santa-maria-della-scala": {
@@ -2888,6 +2940,22 @@
             "fr": "Il conserve les fresques réalisées par l'artiste dans le cycle décoratif du XVe siècle.",
             "de": "Es bewahrt die Fresken auf, die der Künstler im Rahmen des Dekorationszyklus des 15. Jahrhunderts schuf.",
             "es": "Conserva los frescos realizados por el artista dentro del ciclo decorativo del siglo XV."
+          }
+        },
+        "loggia-della-mercanzia": {
+          "tipo": {
+            "it": "Autore di opere",
+            "en": "Author of works",
+            "fr": "Auteur d'œuvres",
+            "de": "Urheber von Werken",
+            "es": "Autor de obras"
+          },
+          "testo": {
+            "it": "Autore di importanti opere scultoree della loggia.",
+            "en": "Author of important sculptural works of the loggia.",
+            "fr": "Auteur d'importantes œuvres sculptées de la loggia.",
+            "de": "Urheber bedeutender Skulpturen der Loggia.",
+            "es": "Autor de importantes obras escultóricas de la logia."
           }
         }
       },
@@ -3577,8 +3645,27 @@
           "Su actividad reformadora se desarrolló también gracias a encuestas y relevamientos sobre la situación económica y administrativa de las distintas áreas del Gran Ducado."
         ]
       },
-      "luoghi": [],
-      "luoghiNote": {},
+      "luoghi": [
+        "orto-botanico-universita-di-siena"
+      ],
+      "luoghiNote": {
+        "orto-botanico-universita-di-siena": {
+          "tipo": {
+            "it": "Legame storico – contesto",
+            "en": "Historical link – context",
+            "fr": "Lien historique – contexte",
+            "de": "Historischer Bezug – Kontext",
+            "es": "Vínculo histórico – contexto"
+          },
+          "testo": {
+            "it": "Protagonista della riorganizzazione delle istituzioni scientifiche toscane nel XVIII secolo.",
+            "en": "A protagonist of the reorganisation of Tuscany's scientific institutions in the eighteenth century.",
+            "fr": "Protagoniste de la réorganisation des institutions scientifiques toscanes au XVIIIe siècle.",
+            "de": "Protagonist der Neuordnung der toskanischen wissenschaftlichen Einrichtungen im 18. Jahrhundert.",
+            "es": "Protagonista de la reorganización de las instituciones científicas toscanas en el siglo XVIII."
+          }
+        }
+      },
       "collegati": [
         {
           "id": "sallustio-bandini",
