@@ -3038,6 +3038,255 @@
           }
         }
       }
+    },
+    {
+      "id": "cripta-del-duomo-di-siena",
+      "nome": "Cripta del Duomo di Siena",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.3177,
+      "longitudine": 11.329,
+      "descrizione": {
+        "it": "La Cripta del Duomo di Siena è uno degli ambienti più sorprendenti del complesso della Cattedrale. Si tratta di uno spazio sotterraneo scoperto soltanto nel 1999, durante alcuni lavori di ristrutturazione e ricerca archeologica. Per secoli era rimasto nascosto e murato, conservando al suo interno un eccezionale ciclo di pitture medievali.\n\nGli affreschi, realizzati nella seconda metà del Duecento, rappresentano scene della vita di Cristo e costituiscono una testimonianza preziosa della pittura senese precedente alla grande stagione di Duccio, Simone Martini e dei fratelli Lorenzetti.\n\nLe decorazioni si sono conservate in condizioni particolarmente interessanti perché l'ambiente rimase chiuso per molto tempo, protetto dagli agenti esterni e dalle trasformazioni successive dell'edificio. La visita permette di osservare da vicino colori, figure e dettagli narrativi che restituiscono l'aspetto della pittura religiosa medievale.\n\nLa Cripta è una tappa importante per comprendere la storia più antica della Cattedrale e le trasformazioni architettoniche del complesso. La sua scoperta ha inoltre aggiunto un tassello fondamentale alla conoscenza della Siena medievale.",
+        "en": "The Crypt of Siena Cathedral is one of the most surprising spaces in the Cathedral complex. It is an underground space discovered only in 1999, during renovation work and archaeological research. For centuries it had stayed hidden and walled up, keeping inside an exceptional cycle of medieval paintings.\n\nThe frescoes, made in the second half of the thirteenth century, show scenes from the life of Christ and are a precious witness to Sienese painting before the great season of Duccio, Simone Martini and the Lorenzetti brothers.\n\nThe decorations have survived in particularly interesting condition because the space stayed closed for a long time, protected from outside agents and from later changes to the building. The visit lets you see up close the colours, figures and narrative details that bring back the look of medieval religious painting.\n\nThe Crypt is an important stop for understanding the oldest history of the Cathedral and the architectural transformations of the complex. Its discovery has also added a fundamental piece to our knowledge of medieval Siena.",
+        "fr": "La crypte de la cathédrale de Sienne est l'un des espaces les plus surprenants de l'ensemble de la cathédrale. C'est un espace souterrain découvert seulement en 1999, lors de travaux de rénovation et de recherches archéologiques. Pendant des siècles, il était resté caché et muré, conservant à l'intérieur un cycle exceptionnel de peintures médiévales.\n\nLes fresques, réalisées dans la seconde moitié du XIIIe siècle, représentent des scènes de la vie du Christ et constituent un précieux témoignage de la peinture siennoise antérieure à la grande saison de Duccio, Simone Martini et des frères Lorenzetti.\n\nLes décorations se sont conservées dans des conditions particulièrement intéressantes parce que l'espace resta fermé longtemps, protégé des agents extérieurs et des transformations ultérieures de l'édifice. La visite permet d'observer de près les couleurs, les figures et les détails narratifs qui restituent l'aspect de la peinture religieuse médiévale.\n\nLa crypte est une étape importante pour comprendre l'histoire la plus ancienne de la cathédrale et les transformations architecturales de l'ensemble. Sa découverte a en outre ajouté une pièce fondamentale à la connaissance de la Sienne médiévale.",
+        "de": "Die Krypta des Doms von Siena ist einer der überraschendsten Räume des Kathedralkomplexes. Es ist ein unterirdischer Raum, der erst 1999 bei Renovierungsarbeiten und archäologischen Untersuchungen entdeckt wurde. Jahrhundertelang war er verborgen und zugemauert geblieben und bewahrte in seinem Inneren einen außergewöhnlichen Zyklus mittelalterlicher Malereien.\n\nDie Fresken, in der zweiten Hälfte des 13. Jahrhunderts entstanden, zeigen Szenen aus dem Leben Christi und sind ein kostbares Zeugnis der sienesischen Malerei vor der großen Epoche von Duccio, Simone Martini und den Brüdern Lorenzetti.\n\nDie Ausmalungen sind in besonders interessantem Zustand erhalten, weil der Raum lange verschlossen blieb, geschützt vor äußeren Einflüssen und vor späteren Umbauten des Gebäudes. Beim Besuch kannst du Farben, Figuren und erzählerische Details aus nächster Nähe betrachten, die das Aussehen der mittelalterlichen religiösen Malerei wiedergeben.\n\nDie Krypta ist eine wichtige Station, um die älteste Geschichte der Kathedrale und die architektonischen Veränderungen des Komplexes zu verstehen. Ihre Entdeckung hat außerdem ein grundlegendes Puzzlestück zur Kenntnis des mittelalterlichen Siena hinzugefügt.",
+        "es": "La Cripta del Duomo de Siena es uno de los espacios más sorprendentes del complejo de la catedral. Se trata de un espacio subterráneo descubierto solo en 1999, durante unas obras de reforma e investigación arqueológica. Durante siglos había permanecido oculto y tapiado, conservando en su interior un ciclo excepcional de pinturas medievales.\n\nLos frescos, realizados en la segunda mitad del siglo XIII, representan escenas de la vida de Cristo y constituyen un testimonio precioso de la pintura sienesa anterior a la gran época de Duccio, Simone Martini y los hermanos Lorenzetti.\n\nLas decoraciones se han conservado en condiciones especialmente interesantes porque el ambiente permaneció cerrado mucho tiempo, protegido de los agentes externos y de las transformaciones posteriores del edificio. La visita permite observar de cerca colores, figuras y detalles narrativos que devuelven el aspecto de la pintura religiosa medieval.\n\nLa Cripta es una parada importante para comprender la historia más antigua de la catedral y las transformaciones arquitectónicas del complejo. Su descubrimiento ha añadido además una pieza fundamental al conocimiento de la Siena medieval."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Scoperta nel 1999",
+            "en": "Discovered in 1999",
+            "fr": "Découverte en 1999",
+            "de": "1999 entdeckt",
+            "es": "Descubierta en 1999"
+          },
+          "testo": {
+            "it": "Fu scoperta nel 1999 durante lavori nel complesso del Duomo.",
+            "en": "It was discovered in 1999 during work in the Duomo complex.",
+            "fr": "Elle fut découverte en 1999 lors de travaux dans l'ensemble du Duomo.",
+            "de": "Sie wurde 1999 bei Arbeiten im Domkomplex entdeckt.",
+            "es": "Fue descubierta en 1999 durante obras en el complejo del Duomo."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Affreschi duecenteschi",
+            "en": "Thirteenth-century frescoes",
+            "fr": "Fresques du XIIIe siècle",
+            "de": "Fresken des 13. Jahrhunderts",
+            "es": "Frescos del siglo XIII"
+          },
+          "testo": {
+            "it": "Gli affreschi risalgono alla seconda metà del XIII secolo.",
+            "en": "The frescoes date from the second half of the thirteenth century.",
+            "fr": "Les fresques remontent à la seconde moitié du XIIIe siècle.",
+            "de": "Die Fresken stammen aus der zweiten Hälfte des 13. Jahrhunderts.",
+            "es": "Los frescos se remontan a la segunda mitad del siglo XIII."
+          }
+        },
+        {
+          "titolo": {
+            "it": "La vita di Cristo",
+            "en": "The life of Christ",
+            "fr": "La vie du Christ",
+            "de": "Das Leben Christi",
+            "es": "La vida de Cristo"
+          },
+          "testo": {
+            "it": "Le pitture raccontano episodi della vita di Cristo.",
+            "en": "The paintings tell episodes from the life of Christ.",
+            "fr": "Les peintures racontent des épisodes de la vie du Christ.",
+            "de": "Die Malereien erzählen Episoden aus dem Leben Christi.",
+            "es": "Las pinturas cuentan episodios de la vida de Cristo."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Murata per secoli",
+            "en": "Walled up for centuries",
+            "fr": "Murée pendant des siècles",
+            "de": "Jahrhundertelang zugemauert",
+            "es": "Tapiada durante siglos"
+          },
+          "testo": {
+            "it": "L'ambiente era rimasto nascosto e murato per secoli.",
+            "en": "The space had stayed hidden and walled up for centuries.",
+            "fr": "L'espace était resté caché et muré pendant des siècles.",
+            "de": "Der Raum war jahrhundertelang verborgen und zugemauert geblieben.",
+            "es": "El ambiente había permanecido oculto y tapiado durante siglos."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Il merito dell'isolamento",
+            "en": "Thanks to isolation",
+            "fr": "Grâce à l'isolement",
+            "de": "Dank der Abgeschiedenheit",
+            "es": "Gracias al aislamiento"
+          },
+          "testo": {
+            "it": "La conservazione degli affreschi è legata proprio al lungo periodo di isolamento.",
+            "en": "The preservation of the frescoes is tied precisely to the long period of isolation.",
+            "fr": "La conservation des fresques est liée justement à la longue période d'isolement.",
+            "de": "Die Erhaltung der Fresken hängt gerade mit der langen Zeit der Abgeschiedenheit zusammen.",
+            "es": "La conservación de los frescos está ligada precisamente al largo período de aislamiento."
+          }
+        }
+      ],
+      "nota": {
+        "it": "Piazza del Duomo. La Cripta è visitabile nell'ambito del Complesso monumentale del Duomo. Dal 16 novembre al 24 dicembre 2026: 10:30–17:30, ultimo ingresso mezz'ora prima della chiusura. L'accesso è compreso nell'OPA SI PASS (tariffa intera ordinaria €14, con possibili variazioni stagionali). Audioguida gratuita disponibile sullo smartphone. Gli orari cambiano nel corso dell'anno: verifica sul sito prima della visita.",
+        "en": "Piazza del Duomo. The Crypt can be visited as part of the Duomo monumental complex. From 16 November to 24 December 2026: 10:30–17:30, last entry half an hour before closing. Access is included in the OPA SI PASS (standard full price €14, with possible seasonal changes). Free audioguide available on your smartphone. Hours change through the year: check the website before your visit.",
+        "fr": "Piazza del Duomo. La crypte se visite dans le cadre du complexe monumental du Duomo. Du 16 novembre au 24 décembre 2026 : 10h30–17h30, dernière entrée une demi-heure avant la fermeture. L'accès est compris dans l'OPA SI PASS (tarif plein ordinaire 14 €, avec d'éventuelles variations saisonnières). Audioguide gratuit disponible sur smartphone. Les horaires changent au fil de l'année : vérifie sur le site avant la visite.",
+        "de": "Piazza del Duomo. Die Krypta kann im Rahmen des Denkmalkomplexes des Doms besichtigt werden. Vom 16. November bis 24. Dezember 2026: 10:30–17:30 Uhr, letzter Einlass eine halbe Stunde vor Schließung. Der Zugang ist im OPA SI PASS enthalten (regulärer Vollpreis 14 €, saisonale Änderungen möglich). Kostenlose Audioguide-App für das Smartphone. Die Zeiten ändern sich im Lauf des Jahres: Prüfe vor dem Besuch die Website.",
+        "es": "Piazza del Duomo. La Cripta puede visitarse dentro del Complejo monumental del Duomo. Del 16 de noviembre al 24 de diciembre de 2026: 10:30–17:30, última entrada media hora antes del cierre. El acceso está incluido en el OPA SI PASS (tarifa general ordinaria 14 €, con posibles variaciones estacionales). Audioguía gratuita disponible en el smartphone. Los horarios cambian a lo largo del año: consulta el sitio antes de la visita."
+      },
+      "sito": "https://operaduomo.siena.it/cripta/",
+      "wikipedia": {
+        "en": "Siena Cathedral"
+      },
+      "nomi": {
+        "en": "Crypt of Siena Cathedral",
+        "fr": "Crypte de la cathédrale de Sienne",
+        "de": "Krypta des Doms von Siena",
+        "es": "Cripta del Duomo de Siena"
+      },
+      "biglietto": {
+        "intero": 14,
+        "ridotto": 3
+      },
+      "accessibilita": {
+        "fonte": "https://operaduomo.siena.it/",
+        "verificato": "2026-11-27",
+        "voci": {
+          "motoria": {
+            "it": "Il Duomo è accessibile tramite una rampa dedicata sul lato sinistro dell'edificio. Il Museo, la Cripta e il Battistero al momento non dispongono di strumenti che permettano l'accesso alle persone con disabilità motorie.",
+            "en": "The Cathedral is accessible via a dedicated ramp on the left side of the building. The Museum, the Crypt and the Baptistery currently have no means of access for visitors with mobility disabilities.",
+            "fr": "La cathédrale est accessible par une rampe dédiée sur le côté gauche du bâtiment. Le musée, la crypte et le baptistère ne disposent actuellement d'aucun moyen d'accès pour les personnes à mobilité réduite.",
+            "de": "Der Dom ist über eine eigene Rampe an der linken Gebäudeseite zugänglich. Museum, Krypta und Baptisterium verfügen derzeit über keine Hilfen für den Zugang von Menschen mit Bewegungseinschränkung.",
+            "es": "La catedral es accesible mediante una rampa específica en el lado izquierdo del edificio. El Museo, la Cripta y el Baptisterio no disponen actualmente de medios que permitan el acceso a personas con discapacidad motriz."
+          }
+        }
+      }
+    },
+    {
+      "id": "oratorio-di-san-bernardino-e-museo-diocesano",
+      "nome": "Oratorio di San Bernardino e Museo Diocesano d'Arte Sacra",
+      "categoria": "chiese",
+      "sestiere": "Centro",
+      "latitudine": 43.32222,
+      "longitudine": 11.334477,
+      "descrizione": {
+        "it": "L'Oratorio di San Bernardino è un complesso religioso e artistico situato nei pressi della Basilica di San Francesco. È dedicato a San Bernardino da Siena, uno dei personaggi religiosi più importanti della storia cittadina e protagonista della predicazione francescana del Quattrocento.\n\nL'edificio è legato alla Compagnia di San Bernardino, confraternita che ebbe un ruolo significativo nella vita religiosa e sociale della città. Gli ambienti dell'oratorio conservano decorazioni e opere d'arte che testimoniano la devozione nei confronti del santo e la ricchezza della produzione artistica senese.\n\nIl complesso ospita il Museo Diocesano d'Arte Sacra, che raccoglie dipinti, sculture e oggetti provenienti da chiese e istituzioni religiose del territorio. La collezione permette di seguire l'evoluzione dell'arte senese dal Medioevo al Rinascimento.\n\nTra le opere più interessanti si trovano la Madonna di Tressa, tavola del XIII secolo, e la Pietà del Vecchietta, importante testimonianza della scultura e della pittura senese del Quattrocento.\n\nLa visita è particolarmente utile per approfondire il rapporto tra spiritualità, confraternite e produzione artistica nella Siena medievale e rinascimentale.",
+        "en": "The Oratory of San Bernardino is a religious and artistic complex near the Basilica of San Francesco. It is dedicated to Saint Bernardino of Siena, one of the most important religious figures in the city's history and a protagonist of fifteenth-century Franciscan preaching.\n\nThe building is tied to the Compagnia di San Bernardino, a confraternity that played a significant role in the city's religious and social life. The rooms of the oratory keep decorations and works of art that bear witness to devotion to the saint and to the richness of Sienese artistic production.\n\nThe complex houses the Diocesan Museum of Sacred Art, which gathers paintings, sculptures and objects from churches and religious institutions of the area. The collection lets you follow the evolution of Sienese art from the Middle Ages to the Renaissance.\n\nAmong the most interesting works are the Madonna di Tressa, a thirteenth-century panel, and Vecchietta's Pietà, an important witness to fifteenth-century Sienese sculpture and painting.\n\nThe visit is especially useful for exploring the relationship between spirituality, confraternities and artistic production in medieval and Renaissance Siena.",
+        "fr": "L'Oratoire de San Bernardino est un ensemble religieux et artistique situé près de la basilique San Francesco. Il est dédié à saint Bernardin de Sienne, l'une des figures religieuses les plus importantes de l'histoire de la ville et protagoniste de la prédication franciscaine du XVe siècle.\n\nL'édifice est lié à la Compagnia di San Bernardino, confrérie qui joua un rôle important dans la vie religieuse et sociale de la ville. Les salles de l'oratoire conservent des décorations et des œuvres d'art qui témoignent de la dévotion envers le saint et de la richesse de la production artistique siennoise.\n\nL'ensemble abrite le Musée diocésain d'art sacré, qui réunit des peintures, des sculptures et des objets provenant d'églises et d'institutions religieuses du territoire. La collection permet de suivre l'évolution de l'art siennois du Moyen Âge à la Renaissance.\n\nParmi les œuvres les plus intéressantes figurent la Madonna di Tressa, panneau du XIIIe siècle, et la Pietà du Vecchietta, important témoignage de la sculpture et de la peinture siennoises du XVe siècle.\n\nLa visite est particulièrement utile pour approfondir le rapport entre spiritualité, confréries et production artistique dans la Sienne médiévale et Renaissance.",
+        "de": "Das Oratorium von San Bernardino ist ein religiöser und künstlerischer Komplex in der Nähe der Basilika San Francesco. Es ist dem heiligen Bernhardin von Siena gewidmet, einer der wichtigsten religiösen Gestalten der Stadtgeschichte und Protagonist der franziskanischen Predigt des 15. Jahrhunderts.\n\nDas Gebäude ist mit der Compagnia di San Bernardino verbunden, einer Bruderschaft, die im religiösen und sozialen Leben der Stadt eine bedeutende Rolle spielte. Die Räume des Oratoriums bewahren Ausschmückungen und Kunstwerke, die von der Verehrung des Heiligen und vom Reichtum der sienesischen Kunstproduktion zeugen.\n\nDer Komplex beherbergt das Diözesanmuseum für sakrale Kunst, das Gemälde, Skulpturen und Objekte aus Kirchen und religiösen Einrichtungen der Umgebung versammelt. Die Sammlung erlaubt es, die Entwicklung der sienesischen Kunst vom Mittelalter bis zur Renaissance zu verfolgen.\n\nZu den interessantesten Werken zählen die Madonna di Tressa, eine Tafel des 13. Jahrhunderts, und die Pietà des Vecchietta, ein wichtiges Zeugnis der sienesischen Skulptur und Malerei des 15. Jahrhunderts.\n\nDer Besuch ist besonders nützlich, um das Verhältnis von Spiritualität, Bruderschaften und Kunstproduktion im mittelalterlichen und Renaissance-Siena zu vertiefen.",
+        "es": "El Oratorio de San Bernardino es un complejo religioso y artístico situado cerca de la Basílica de San Francesco. Está dedicado a San Bernardino de Siena, una de las figuras religiosas más importantes de la historia de la ciudad y protagonista de la predicación franciscana del siglo XV.\n\nEl edificio está ligado a la Compagnia di San Bernardino, cofradía que tuvo un papel significativo en la vida religiosa y social de la ciudad. Las salas del oratorio conservan decoraciones y obras de arte que testimonian la devoción al santo y la riqueza de la producción artística sienesa.\n\nEl complejo alberga el Museo Diocesano de Arte Sacro, que reúne pinturas, esculturas y objetos procedentes de iglesias e instituciones religiosas del territorio. La colección permite seguir la evolución del arte sienés de la Edad Media al Renacimiento.\n\nEntre las obras más interesantes se encuentran la Madonna di Tressa, tabla del siglo XIII, y la Pietà del Vecchietta, importante testimonio de la escultura y la pintura sienesas del siglo XV.\n\nLa visita es especialmente útil para profundizar en la relación entre espiritualidad, cofradías y producción artística en la Siena medieval y renacentista."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "San Bernardino, nato nel 1380",
+            "en": "Saint Bernardino, born in 1380",
+            "fr": "Saint Bernardin, né en 1380",
+            "de": "Der heilige Bernhardin, geboren 1380",
+            "es": "San Bernardino, nacido en 1380"
+          },
+          "testo": {
+            "it": "Il complesso è dedicato a San Bernardino da Siena, nato nel 1380.",
+            "en": "The complex is dedicated to Saint Bernardino of Siena, born in 1380.",
+            "fr": "L'ensemble est dédié à saint Bernardin de Sienne, né en 1380.",
+            "de": "Der Komplex ist dem heiligen Bernhardin von Siena gewidmet, der 1380 geboren wurde.",
+            "es": "El complejo está dedicado a San Bernardino de Siena, nacido en 1380."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Opere dal territorio",
+            "en": "Works from the territory",
+            "fr": "Des œuvres du territoire",
+            "de": "Werke aus der Umgebung",
+            "es": "Obras del territorio"
+          },
+          "testo": {
+            "it": "Il Museo Diocesano conserva opere provenienti da diverse chiese del territorio.",
+            "en": "The Diocesan Museum keeps works from several churches of the area.",
+            "fr": "Le Musée diocésain conserve des œuvres provenant de diverses églises du territoire.",
+            "de": "Das Diözesanmuseum bewahrt Werke aus verschiedenen Kirchen der Umgebung.",
+            "es": "El Museo Diocesano conserva obras procedentes de diversas iglesias del territorio."
+          }
+        },
+        {
+          "titolo": {
+            "it": "La Madonna di Tressa",
+            "en": "The Madonna di Tressa",
+            "fr": "La Madonna di Tressa",
+            "de": "Die Madonna di Tressa",
+            "es": "La Madonna di Tressa"
+          },
+          "testo": {
+            "it": "La Madonna di Tressa risale al 1235 circa.",
+            "en": "The Madonna di Tressa dates from about 1235.",
+            "fr": "La Madonna di Tressa remonte à environ 1235.",
+            "de": "Die Madonna di Tressa stammt von etwa 1235.",
+            "es": "La Madonna di Tressa se remonta hacia 1235."
+          }
+        },
+        {
+          "titolo": {
+            "it": "La Pietà del Vecchietta",
+            "en": "Vecchietta's Pietà",
+            "fr": "La Pietà du Vecchietta",
+            "de": "Die Pietà des Vecchietta",
+            "es": "La Pietà del Vecchietta"
+          },
+          "testo": {
+            "it": "La Pietà del Vecchietta è una delle opere più significative della raccolta.",
+            "en": "Vecchietta's Pietà is one of the most significant works in the collection.",
+            "fr": "La Pietà du Vecchietta est l'une des œuvres les plus significatives de la collection.",
+            "de": "Die Pietà des Vecchietta ist eines der bedeutendsten Werke der Sammlung.",
+            "es": "La Pietà del Vecchietta es una de las obras más significativas de la colección."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Opere che non sono più al loro posto",
+            "en": "Works no longer in their place",
+            "fr": "Des œuvres hors de leur lieu d'origine",
+            "de": "Werke, die nicht mehr an ihrem Ort sind",
+            "es": "Obras que ya no están en su lugar"
+          },
+          "testo": {
+            "it": "Il museo permette di conoscere anche opere che non si trovano più nelle loro sedi originarie.",
+            "en": "The museum also lets you see works that are no longer in their original places.",
+            "fr": "Le musée permet aussi de connaître des œuvres qui ne se trouvent plus dans leur lieu d'origine.",
+            "de": "Das Museum erlaubt es auch, Werke kennenzulernen, die nicht mehr an ihrem ursprünglichen Ort sind.",
+            "es": "El museo permite conocer también obras que ya no se encuentran en sus sedes originales."
+          }
+        }
+      ],
+      "nota": {
+        "it": "Piazza San Francesco. Dal 1° aprile al 31 ottobre 2026: tutti i giorni 13:30–18:30, ultimo ingresso mezz'ora prima della chiusura. Dal 1° novembre 2026 al 31 marzo 2027: chiuso al pubblico secondo il calendario pubblicato. L'accesso al Museo Diocesano è compreso nell'OPA SI PASS (biglietto intero ordinario €14, con possibili variazioni stagionali).",
+        "en": "Piazza San Francesco. From 1 April to 31 October 2026: every day 13:30–18:30, last entry half an hour before closing. From 1 November 2026 to 31 March 2027: closed to the public according to the published calendar. Access to the Diocesan Museum is included in the OPA SI PASS (standard full ticket €14, with possible seasonal changes).",
+        "fr": "Piazza San Francesco. Du 1er avril au 31 octobre 2026 : tous les jours 13h30–18h30, dernière entrée une demi-heure avant la fermeture. Du 1er novembre 2026 au 31 mars 2027 : fermé au public selon le calendrier publié. L'accès au Musée diocésain est compris dans l'OPA SI PASS (billet plein ordinaire 14 €, avec d'éventuelles variations saisonnières).",
+        "de": "Piazza San Francesco. Vom 1. April bis 31. Oktober 2026: täglich 13:30–18:30 Uhr, letzter Einlass eine halbe Stunde vor Schließung. Vom 1. November 2026 bis 31. März 2027: laut veröffentlichtem Kalender für die Öffentlichkeit geschlossen. Der Zugang zum Diözesanmuseum ist im OPA SI PASS enthalten (regulärer Vollpreis 14 €, saisonale Änderungen möglich).",
+        "es": "Piazza San Francesco. Del 1 de abril al 31 de octubre de 2026: todos los días 13:30–18:30, última entrada media hora antes del cierre. Del 1 de noviembre de 2026 al 31 de marzo de 2027: cerrado al público según el calendario publicado. El acceso al Museo Diocesano está incluido en el OPA SI PASS (entrada general ordinaria 14 €, con posibles variaciones estacionales)."
+      },
+      "sito": "https://operaduomo.siena.it/oratorio-di-san-bernardino/",
+      "wikipedia": {
+        "en": "Oratory of the Compagnia di San Bernardino"
+      },
+      "nomi": {
+        "en": "Oratory of San Bernardino and Diocesan Museum of Sacred Art",
+        "fr": "Oratoire de San Bernardino et Musée diocésain d'art sacré",
+        "de": "Oratorium von San Bernardino und Diözesanmuseum für sakrale Kunst",
+        "es": "Oratorio de San Bernardino y Museo Diocesano de Arte Sacro"
+      },
+      "biglietto": {
+        "intero": 14,
+        "ridotto": 3
+      }
     }
   ]
 }

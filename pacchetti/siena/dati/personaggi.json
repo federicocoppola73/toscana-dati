@@ -446,7 +446,9 @@
         "piazza-del-campo",
         "palazzo-pubblico-museo-civico",
         "pinacoteca-nazionale-di-siena",
-        "museo-dell-opera-del-duomo"
+        "museo-dell-opera-del-duomo",
+        "cripta-del-duomo-di-siena",
+        "oratorio-di-san-bernardino-e-museo-diocesano"
       ],
       "luoghiNote": {
         "cattedrale-di-santa-maria-assunta": {
@@ -527,6 +529,38 @@
             "fr": "Auteur de la célèbre Maestà, conservée dans le musée.",
             "de": "Urheber der berühmten Maestà, die im Museum bewahrt wird.",
             "es": "Autor de la célebre Maestà, conservada en el museo."
+          }
+        },
+        "cripta-del-duomo-di-siena": {
+          "tipo": {
+            "it": "Legame storico – contesto",
+            "en": "Historical link – context",
+            "fr": "Lien historique – contexte",
+            "de": "Historischer Bezug – Kontext",
+            "es": "Vínculo histórico – contexto"
+          },
+          "testo": {
+            "it": "Rappresenta la grande stagione della pittura senese sviluppatasi poco dopo la realizzazione degli affreschi.",
+            "en": "He stands for the great season of Sienese painting that developed shortly after the frescoes were made.",
+            "fr": "Il représente la grande saison de la peinture siennoise qui se développa peu après la réalisation des fresques.",
+            "de": "Er steht für die große Epoche der sienesischen Malerei, die sich kurz nach der Entstehung der Fresken entfaltete.",
+            "es": "Representa la gran época de la pintura sienesa que se desarrolló poco después de la realización de los frescos."
+          }
+        },
+        "oratorio-di-san-bernardino-e-museo-diocesano": {
+          "tipo": {
+            "it": "Legame storico – contesto",
+            "en": "Historical link – context",
+            "fr": "Lien historique – contexte",
+            "de": "Historischer Bezug – Kontext",
+            "es": "Vínculo histórico – contexto"
+          },
+          "testo": {
+            "it": "Riferimento fondamentale per la tradizione pittorica senese.",
+            "en": "A fundamental reference for the Sienese painting tradition.",
+            "fr": "Référence fondamentale pour la tradition picturale siennoise.",
+            "de": "Grundlegender Bezugspunkt der sienesischen Maltradition.",
+            "es": "Referencia fundamental de la tradición pictórica sienesa."
           }
         }
       },
@@ -640,7 +674,8 @@
         "palazzo-pubblico-museo-civico",
         "cattedrale-di-santa-maria-assunta",
         "basilica-di-san-francesco",
-        "pinacoteca-nazionale-di-siena"
+        "pinacoteca-nazionale-di-siena",
+        "cripta-del-duomo-di-siena"
       ],
       "luoghiNote": {
         "palazzo-pubblico-museo-civico": {
@@ -705,6 +740,22 @@
             "fr": "Protagoniste du gothique international, présent parmi les artistes de la collection.",
             "de": "Protagonist der internationalen Gotik, unter den Künstlern der Sammlung vertreten.",
             "es": "Protagonista del gótico internacional, presente entre los artistas de la colección."
+          }
+        },
+        "cripta-del-duomo-di-siena": {
+          "tipo": {
+            "it": "Legame storico – contesto",
+            "en": "Historical link – context",
+            "fr": "Lien historique – contexte",
+            "de": "Historischer Bezug – Kontext",
+            "es": "Vínculo histórico – contexto"
+          },
+          "testo": {
+            "it": "Protagonista della successiva evoluzione della pittura senese.",
+            "en": "A protagonist of the later evolution of Sienese painting.",
+            "fr": "Protagoniste de l'évolution ultérieure de la peinture siennoise.",
+            "de": "Protagonist der späteren Entwicklung der sienesischen Malerei.",
+            "es": "Protagonista de la evolución posterior de la pintura sienesa."
           }
         }
       },
@@ -828,7 +879,8 @@
         "santa-maria-della-scala",
         "piazza-del-campo",
         "pinacoteca-nazionale-di-siena",
-        "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne"
+        "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne",
+        "cripta-del-duomo-di-siena"
       ],
       "luoghiNote": {
         "palazzo-pubblico-museo-civico": {
@@ -909,6 +961,22 @@
             "fr": "Référence importante de la peinture siennoise et de la représentation du gouvernement de la ville.",
             "de": "Wichtiger Bezugspunkt der sienesischen Malerei und der Darstellung der Stadtregierung.",
             "es": "Importante referencia de la pintura sienesa y de la representación del gobierno de la ciudad."
+          }
+        },
+        "cripta-del-duomo-di-siena": {
+          "tipo": {
+            "it": "Legame storico – contesto",
+            "en": "Historical link – context",
+            "fr": "Lien historique – contexte",
+            "de": "Historischer Bezug – Kontext",
+            "es": "Vínculo histórico – contexto"
+          },
+          "testo": {
+            "it": "Importante riferimento per comprendere lo sviluppo artistico del Trecento senese.",
+            "en": "An important reference for understanding the artistic development of fourteenth-century Siena.",
+            "fr": "Référence importante pour comprendre le développement artistique de la Sienne du XIVe siècle.",
+            "de": "Wichtiger Bezugspunkt, um die künstlerische Entwicklung des sienesischen Trecento zu verstehen.",
+            "es": "Importante referencia para comprender el desarrollo artístico de la Siena del siglo XIV."
           }
         }
       },
@@ -1019,7 +1087,8 @@
       },
       "luoghi": [
         "santa-maria-della-scala",
-        "pinacoteca-nazionale-di-siena"
+        "pinacoteca-nazionale-di-siena",
+        "cripta-del-duomo-di-siena"
       ],
       "luoghiNote": {
         "santa-maria-della-scala": {
@@ -1052,6 +1121,22 @@
             "fr": "Important peintre du XIVe siècle, représenté dans la collection.",
             "de": "Bedeutender Maler des 14. Jahrhunderts, in der Sammlung vertreten.",
             "es": "Importante pintor del siglo XIV, representado en la colección."
+          }
+        },
+        "cripta-del-duomo-di-siena": {
+          "tipo": {
+            "it": "Legame storico – contesto",
+            "en": "Historical link – context",
+            "fr": "Lien historique – contexte",
+            "de": "Historischer Bezug – Kontext",
+            "es": "Vínculo histórico – contexto"
+          },
+          "testo": {
+            "it": "Importante riferimento per comprendere lo sviluppo artistico del Trecento senese.",
+            "en": "An important reference for understanding the artistic development of fourteenth-century Siena.",
+            "fr": "Référence importante pour comprendre le développement artistique de la Sienne du XIVe siècle.",
+            "de": "Wichtiger Bezugspunkt, um die künstlerische Entwicklung des sienesischen Trecento zu verstehen.",
+            "es": "Importante referencia para comprender el desarrollo artístico de la Siena del siglo XIV."
           }
         }
       },
@@ -1883,7 +1968,8 @@
       "luoghi": [
         "santa-maria-della-scala",
         "basilica-di-san-francesco",
-        "piazza-del-campo"
+        "piazza-del-campo",
+        "oratorio-di-san-bernardino-e-museo-diocesano"
       ],
       "luoghiNote": {
         "santa-maria-della-scala": {
@@ -1932,6 +2018,22 @@
             "fr": "Elle permet de raconter le contexte urbain dans lequel se déroulèrent ses prédications et ses interventions publiques.",
             "de": "Er lässt den städtischen Rahmen erzählen, in dem seine Predigten und öffentlichen Auftritte stattfanden.",
             "es": "Permite contar el contexto ciudadano en el que se desarrollaron sus predicaciones y sus intervenciones públicas."
+          }
+        },
+        "oratorio-di-san-bernardino-e-museo-diocesano": {
+          "tipo": {
+            "it": "Legame diretto – dedicazione",
+            "en": "Direct link – dedication",
+            "fr": "Lien direct – dédicace",
+            "de": "Direkter Bezug – Widmung",
+            "es": "Vínculo directo – dedicación"
+          },
+          "testo": {
+            "it": "Predicatore francescano e figura centrale della spiritualità senese: il complesso è dedicato a lui.",
+            "en": "A Franciscan preacher and central figure of Sienese spirituality: the complex is dedicated to him.",
+            "fr": "Prédicateur franciscain et figure centrale de la spiritualité siennoise : l'ensemble lui est dédié.",
+            "de": "Franziskanischer Prediger und zentrale Gestalt der sienesischen Spiritualität: Der Komplex ist ihm gewidmet.",
+            "es": "Predicador franciscano y figura central de la espiritualidad sienesa: el complejo está dedicado a él."
           }
         }
       },
@@ -2942,7 +3044,8 @@
         "santa-maria-della-scala",
         "cattedrale-di-santa-maria-assunta",
         "battistero-di-san-giovanni",
-        "loggia-della-mercanzia"
+        "loggia-della-mercanzia",
+        "oratorio-di-san-bernardino-e-museo-diocesano"
       ],
       "luoghiNote": {
         "santa-maria-della-scala": {
@@ -3007,6 +3110,22 @@
             "fr": "Auteur d'importantes œuvres sculptées de la loggia.",
             "de": "Urheber bedeutender Skulpturen der Loggia.",
             "es": "Autor de importantes obras escultóricas de la logia."
+          }
+        },
+        "oratorio-di-san-bernardino-e-museo-diocesano": {
+          "tipo": {
+            "it": "Opere conservate",
+            "en": "Works kept here",
+            "fr": "Œuvres conservées",
+            "de": "Hier bewahrte Werke",
+            "es": "Obras conservadas"
+          },
+          "testo": {
+            "it": "Artista senese, autore della Pietà conservata nel museo.",
+            "en": "A Sienese artist, author of the Pietà kept in the museum.",
+            "fr": "Artiste siennois, auteur de la Pietà conservée dans le musée.",
+            "de": "Sienesischer Künstler, Urheber der im Museum bewahrten Pietà.",
+            "es": "Artista sienés, autor de la Pietà conservada en el museo."
           }
         }
       },

@@ -1,5 +1,5 @@
 {
- "versione": "5672d5755fed",
+ "versione": "6a79e8c7b533",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3952,8 +3952,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "9b1306aeb5f9511df621d3857803ffe55281a7c550c7237ac192802f4a817a5f",
-   "byte": 281807
+   "sha256": "474bfdc322db2003f13b4c8c70402c192ff86ec1915b98efa509f835594191ec",
+   "byte": 308882
   },
   {
    "path": "dati/mappa.json",
@@ -3976,8 +3976,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/personaggi.json",
-   "sha256": "9f1723da734f7dd461c8665a4972199cef73f686590709c75f8d219b3d640ca9",
-   "byte": 571602
+   "sha256": "45c6d8c922e7582acf5830b43cfa24ec9560bcbd8df59a313a383dc8136c0f24",
+   "byte": 578150
   },
   {
    "path": "dati/principali.json",
@@ -4017,12 +4017,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "c3efc2413fd1",
-   "da": "5b268cb7e8fc",
-   "data": "2026-11-27",
-   "byte": 494114
-  },
   {
    "versione": "181be77fc146",
    "da": "c3efc2413fd1",
@@ -4208,6 +4202,16 @@
     "Museo dell'Opera del Duomo"
    ],
    "byte": 853409
+  },
+  {
+   "versione": "6a79e8c7b533",
+   "da": "5672d5755fed",
+   "data": "2026-11-29",
+   "luoghi_nuovi": [
+    "Cripta del Duomo di Siena",
+    "Oratorio di San Bernardino e Museo Diocesano d'Arte Sacra"
+   ],
+   "byte": 887032
   }
  ]
 }
