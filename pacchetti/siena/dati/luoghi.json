@@ -2465,6 +2465,104 @@
         "de": "Stiftskirche Santa Maria in Provenzano",
         "es": "Colegiata de Santa Maria in Provenzano"
       }
+    },
+    {
+      "id": "pinacoteca-nazionale-di-siena",
+      "nome": "Pinacoteca Nazionale di Siena",
+      "categoria": "musei",
+      "sestiere": "Centro",
+      "latitudine": 43.31568,
+      "longitudine": 11.33059,
+      "descrizione": {
+        "it": "La Pinacoteca Nazionale di Siena è uno dei musei più importanti d'Italia per la conoscenza e la conservazione della pittura senese. La sua collezione permette di seguire l'evoluzione artistica della città dal XIII al XVII secolo, attraverso dipinti su tavola, fondi oro, polittici e opere provenienti da chiese, conventi e collezioni private.\n\nIl museo è ospitato principalmente all'interno di due importanti palazzi storici: Palazzo Buonsignori e Palazzo Brigidi. Gli ambienti espositivi permettono di ammirare opere appartenenti a diverse epoche, dalle prime testimonianze della pittura medievale fino alle espressioni artistiche del Rinascimento e del Manierismo.\n\nLa raccolta è particolarmente preziosa perché documenta lo sviluppo di una scuola pittorica con caratteristiche proprie, distinta ma contemporanea rispetto alla tradizione fiorentina. La pittura senese si distingue spesso per l'eleganza delle figure, la raffinatezza dei colori, l'attenzione ai dettagli decorativi e la ricchezza delle composizioni.\n\nTra gli artisti rappresentati figurano alcuni dei maggiori protagonisti della storia dell'arte italiana, come Duccio di Buoninsegna, Simone Martini, Pietro e Ambrogio Lorenzetti, Giovanni di Paolo, Sassetta, Matteo di Giovanni e Domenico Beccafumi.\n\nLa Pinacoteca costituisce quindi una tappa fondamentale per comprendere il patrimonio artistico della città e per approfondire le opere che si incontrano anche nella Cattedrale, nella Libreria Piccolomini e nelle altre chiese senesi.",
+        "en": "The Pinacoteca Nazionale of Siena is one of the most important museums in Italy for the knowledge and conservation of Sienese painting. Its collection lets you follow the city's artistic evolution from the thirteenth to the seventeenth century, through panel paintings, gold grounds, polyptychs and works from churches, convents and private collections.\n\nThe museum is housed mainly in two important historic palaces: Palazzo Buonsignori and Palazzo Brigidi. The exhibition rooms let you admire works from different periods, from the earliest evidence of medieval painting to the artistic expressions of the Renaissance and Mannerism.\n\nThe collection is especially precious because it documents the development of a school of painting with its own character, distinct from yet contemporary with the Florentine tradition. Sienese painting is often marked by the elegance of its figures, the refinement of its colours, the attention to decorative detail and the richness of its compositions.\n\nAmong the artists represented are some of the greatest figures in the history of Italian art, such as Duccio di Buoninsegna, Simone Martini, Pietro and Ambrogio Lorenzetti, Giovanni di Paolo, Sassetta, Matteo di Giovanni and Domenico Beccafumi.\n\nThe Pinacoteca is therefore an essential stop for understanding the city's artistic heritage and for exploring more deeply the works you also meet in the Cathedral, the Piccolomini Library and Siena's other churches.",
+        "fr": "La Pinacothèque nationale de Sienne est l'un des musées les plus importants d'Italie pour la connaissance et la conservation de la peinture siennoise. Sa collection permet de suivre l'évolution artistique de la ville du XIIIe au XVIIe siècle, à travers des peintures sur panneau, des fonds d'or, des polyptyques et des œuvres provenant d'églises, de couvents et de collections privées.\n\nLe musée est installé principalement dans deux importants palais historiques : le Palazzo Buonsignori et le Palazzo Brigidi. Les salles d'exposition permettent d'admirer des œuvres de différentes époques, des premiers témoignages de la peinture médiévale jusqu'aux expressions artistiques de la Renaissance et du Maniérisme.\n\nLa collection est particulièrement précieuse car elle documente le développement d'une école picturale aux caractéristiques propres, distincte mais contemporaine de la tradition florentine. La peinture siennoise se distingue souvent par l'élégance des figures, le raffinement des couleurs, l'attention aux détails décoratifs et la richesse des compositions.\n\nParmi les artistes représentés figurent quelques-uns des plus grands protagonistes de l'histoire de l'art italien, comme Duccio di Buoninsegna, Simone Martini, Pietro et Ambrogio Lorenzetti, Giovanni di Paolo, Sassetta, Matteo di Giovanni et Domenico Beccafumi.\n\nLa Pinacothèque constitue donc une étape fondamentale pour comprendre le patrimoine artistique de la ville et approfondir les œuvres que l'on rencontre aussi à la cathédrale, à la Libreria Piccolomini et dans les autres églises siennoises.",
+        "de": "Die Pinacoteca Nazionale von Siena ist eines der wichtigsten Museen Italiens für die Kenntnis und Bewahrung der sienesischen Malerei. Ihre Sammlung erlaubt es, die künstlerische Entwicklung der Stadt vom 13. bis zum 17. Jahrhundert zu verfolgen, anhand von Tafelbildern, Goldgründen, Polyptychen und Werken aus Kirchen, Klöstern und Privatsammlungen.\n\nDas Museum ist hauptsächlich in zwei bedeutenden historischen Palästen untergebracht: dem Palazzo Buonsignori und dem Palazzo Brigidi. In den Ausstellungsräumen kannst du Werke aus verschiedenen Epochen bewundern, von den frühesten Zeugnissen der mittelalterlichen Malerei bis zu den Ausdrucksformen von Renaissance und Manierismus.\n\nDie Sammlung ist besonders wertvoll, weil sie die Entwicklung einer Malschule mit eigenen Merkmalen dokumentiert, die sich von der florentinischen Tradition unterscheidet, aber zeitgleich mit ihr besteht. Die sienesische Malerei zeichnet sich oft durch die Eleganz der Figuren, die Raffinesse der Farben, die Aufmerksamkeit für dekorative Details und den Reichtum der Kompositionen aus.\n\nUnter den vertretenen Künstlern finden sich einige der größten Namen der italienischen Kunstgeschichte, wie Duccio di Buoninsegna, Simone Martini, Pietro und Ambrogio Lorenzetti, Giovanni di Paolo, Sassetta, Matteo di Giovanni und Domenico Beccafumi.\n\nDie Pinacoteca ist daher eine wesentliche Station, um das künstlerische Erbe der Stadt zu verstehen und die Werke zu vertiefen, denen du auch im Dom, in der Libreria Piccolomini und in Sienas anderen Kirchen begegnest.",
+        "es": "La Pinacoteca Nazionale de Siena es uno de los museos más importantes de Italia para el conocimiento y la conservación de la pintura sienesa. Su colección permite seguir la evolución artística de la ciudad del siglo XIII al XVII, a través de pinturas sobre tabla, fondos de oro, polípticos y obras procedentes de iglesias, conventos y colecciones privadas.\n\nEl museo se aloja principalmente en dos importantes palacios históricos: el Palazzo Buonsignori y el Palazzo Brigidi. Las salas de exposición permiten admirar obras de distintas épocas, desde los primeros testimonios de la pintura medieval hasta las expresiones artísticas del Renacimiento y el Manierismo.\n\nLa colección es especialmente valiosa porque documenta el desarrollo de una escuela pictórica con características propias, distinta pero contemporánea de la tradición florentina. La pintura sienesa se distingue a menudo por la elegancia de las figuras, la delicadeza de los colores, la atención a los detalles decorativos y la riqueza de las composiciones.\n\nEntre los artistas representados figuran algunos de los mayores protagonistas de la historia del arte italiano, como Duccio di Buoninsegna, Simone Martini, Pietro y Ambrogio Lorenzetti, Giovanni di Paolo, Sassetta, Matteo di Giovanni y Domenico Beccafumi.\n\nLa Pinacoteca constituye así una parada fundamental para comprender el patrimonio artístico de la ciudad y profundizar en las obras que también se encuentran en la Catedral, en la Libreria Piccolomini y en las demás iglesias sienesas."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Pittura senese medievale",
+            "en": "Medieval Sienese painting",
+            "fr": "Peinture siennoise médiévale",
+            "de": "Mittelalterliche sienesische Malerei",
+            "es": "Pintura sienesa medieval"
+          },
+          "testo": {
+            "it": "La collezione è considerata una delle più importanti raccolte di pittura senese medievale.",
+            "en": "The collection is considered one of the most important collections of medieval Sienese painting.",
+            "fr": "La collection est considérée comme l'une des plus importantes de peinture siennoise médiévale.",
+            "de": "Die Sammlung gilt als eine der wichtigsten Sammlungen mittelalterlicher sienesischer Malerei.",
+            "es": "La colección se considera una de las más importantes de pintura sienesa medieval."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Opere dal territorio",
+            "en": "Works from the territory",
+            "fr": "Des œuvres du territoire",
+            "de": "Werke aus der Umgebung",
+            "es": "Obras del territorio"
+          },
+          "testo": {
+            "it": "Conserva opere provenienti da numerose chiese e istituzioni religiose del territorio.",
+            "en": "It keeps works from many churches and religious institutions of the area.",
+            "fr": "Elle conserve des œuvres provenant de nombreuses églises et institutions religieuses du territoire.",
+            "de": "Sie bewahrt Werke aus zahlreichen Kirchen und religiösen Einrichtungen der Umgebung.",
+            "es": "Conserva obras procedentes de numerosas iglesias e instituciones religiosas del territorio."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Siena e Firenze a confronto",
+            "en": "Siena and Florence compared",
+            "fr": "Sienne et Florence en comparaison",
+            "de": "Siena und Florenz im Vergleich",
+            "es": "Siena y Florencia frente a frente"
+          },
+          "testo": {
+            "it": "Permette di confrontare lo sviluppo della pittura senese con quello della scuola fiorentina.",
+            "en": "It lets you compare the development of Sienese painting with that of the Florentine school.",
+            "fr": "Elle permet de comparer le développement de la peinture siennoise à celui de l'école florentine.",
+            "de": "Sie erlaubt es, die Entwicklung der sienesischen Malerei mit der der florentinischen Schule zu vergleichen.",
+            "es": "Permite comparar el desarrollo de la pintura sienesa con el de la escuela florentina."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un palazzo gotico",
+            "en": "A Gothic palace",
+            "fr": "Un palais gothique",
+            "de": "Ein gotischer Palast",
+            "es": "Un palacio gótico"
+          },
+          "testo": {
+            "it": "Palazzo Buonsignori è esso stesso un importante esempio di architettura gotica senese.",
+            "en": "Palazzo Buonsignori is itself an important example of Sienese Gothic architecture.",
+            "fr": "Le Palazzo Buonsignori est lui-même un important exemple d'architecture gothique siennoise.",
+            "de": "Der Palazzo Buonsignori ist selbst ein wichtiges Beispiel sienesischer Gotik.",
+            "es": "El Palazzo Buonsignori es en sí mismo un importante ejemplo de arquitectura gótica sienesa."
+          }
+        }
+      ],
+      "nota": {
+        "it": "Via San Pietro 29. Il museo è attualmente chiuso al pubblico per importanti lavori di ristrutturazione finanziati dal PNRR: la chiusura è iniziata il 26 gennaio 2026 e non sono disponibili normali visite. Tariffe e nuovi orari andranno verificati alla riapertura, la cui data non è confermata.",
+        "en": "Via San Pietro 29. The museum is currently closed to the public for major renovation work funded by the PNRR: the closure began on 26 January 2026 and regular visits are not available. Prices and new hours will have to be checked at reopening, whose date is not confirmed.",
+        "fr": "Via San Pietro 29. Le musée est actuellement fermé au public pour d'importants travaux de rénovation financés par le PNRR : la fermeture a commencé le 26 janvier 2026 et les visites habituelles ne sont pas disponibles. Les tarifs et les nouveaux horaires devront être vérifiés à la réouverture, dont la date n'est pas confirmée.",
+        "de": "Via San Pietro 29. Das Museum ist derzeit wegen umfangreicher, durch den PNRR finanzierter Renovierungsarbeiten für die Öffentlichkeit geschlossen: Die Schließung begann am 26. Januar 2026, reguläre Besuche sind nicht möglich. Preise und neue Öffnungszeiten sind bei der Wiedereröffnung zu prüfen, deren Datum nicht bestätigt ist.",
+        "es": "Via San Pietro 29. El museo está actualmente cerrado al público por importantes obras de reforma financiadas por el PNRR: el cierre comenzó el 26 de enero de 2026 y no hay visitas normales. Las tarifas y los nuevos horarios deberán comprobarse a la reapertura, cuya fecha no está confirmada."
+      },
+      "sito": "https://www.pinacotecanazionalesiena.it/",
+      "wikipedia": {
+        "en": "Pinacoteca Nazionale (Siena)"
+      },
+      "nomi": {
+        "en": "Pinacoteca Nazionale of Siena",
+        "fr": "Pinacothèque nationale de Sienne",
+        "de": "Pinacoteca Nazionale Siena",
+        "es": "Pinacoteca Nazionale de Siena"
+      }
     }
   ]
 }

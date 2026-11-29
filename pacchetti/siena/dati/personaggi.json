@@ -444,7 +444,8 @@
       "luoghi": [
         "cattedrale-di-santa-maria-assunta",
         "piazza-del-campo",
-        "palazzo-pubblico-museo-civico"
+        "palazzo-pubblico-museo-civico",
+        "pinacoteca-nazionale-di-siena"
       ],
       "luoghiNote": {
         "cattedrale-di-santa-maria-assunta": {
@@ -493,6 +494,22 @@
             "fr": "Siège du gouvernement communal, il représente le contexte politique et économique dans lequel la Commune commandait des œuvres d'art de grand prestige.",
             "de": "Als Sitz der Stadtregierung steht er für den politischen und wirtschaftlichen Zusammenhang, in dem die Kommune hochrangige Kunstwerke in Auftrag gab.",
             "es": "Sede del gobierno comunal, representa el contexto político y económico en el que el Comune encargaba obras de arte de gran prestigio."
+          }
+        },
+        "pinacoteca-nazionale-di-siena": {
+          "tipo": {
+            "it": "Opere conservate",
+            "en": "Works kept here",
+            "fr": "Œuvres conservées",
+            "de": "Hier bewahrte Werke",
+            "es": "Obras conservadas"
+          },
+          "testo": {
+            "it": "Maestro della pittura senese medievale: la sua arte è rappresentata nella collezione.",
+            "en": "Master of medieval Sienese painting: his art is represented in the collection.",
+            "fr": "Maître de la peinture siennoise médiévale : son art est représenté dans la collection.",
+            "de": "Meister der mittelalterlichen sienesischen Malerei: Seine Kunst ist in der Sammlung vertreten.",
+            "es": "Maestro de la pintura sienesa medieval: su arte está representado en la colección."
           }
         }
       },
@@ -605,7 +622,8 @@
       "luoghi": [
         "palazzo-pubblico-museo-civico",
         "cattedrale-di-santa-maria-assunta",
-        "basilica-di-san-francesco"
+        "basilica-di-san-francesco",
+        "pinacoteca-nazionale-di-siena"
       ],
       "luoghiNote": {
         "palazzo-pubblico-museo-civico": {
@@ -654,6 +672,22 @@
             "fr": "L'église est liée à la tradition de la sépulture de l'artiste, même si la reconstitution des faits funéraires comporte des éléments à traiter avec prudence.",
             "de": "Die Kirche ist mit der Überlieferung von der Grablege des Künstlers verbunden, auch wenn die Rekonstruktion der Bestattungsumstände Elemente enthält, die mit Vorsicht zu behandeln sind.",
             "es": "La iglesia está ligada a la tradición de la sepultura del artista, aunque la reconstrucción de los hechos funerarios presenta elementos que deben tratarse con cautela."
+          }
+        },
+        "pinacoteca-nazionale-di-siena": {
+          "tipo": {
+            "it": "Opere conservate",
+            "en": "Works kept here",
+            "fr": "Œuvres conservées",
+            "de": "Hier bewahrte Werke",
+            "es": "Obras conservadas"
+          },
+          "testo": {
+            "it": "Protagonista del gotico internazionale, presente tra gli artisti della raccolta.",
+            "en": "A protagonist of the International Gothic, among the artists in the collection.",
+            "fr": "Protagoniste du gothique international, présent parmi les artistes de la collection.",
+            "de": "Protagonist der internationalen Gotik, unter den Künstlern der Sammlung vertreten.",
+            "es": "Protagonista del gótico internacional, presente entre los artistas de la colección."
           }
         }
       },
@@ -775,7 +809,8 @@
       "luoghi": [
         "palazzo-pubblico-museo-civico",
         "santa-maria-della-scala",
-        "piazza-del-campo"
+        "piazza-del-campo",
+        "pinacoteca-nazionale-di-siena"
       ],
       "luoghiNote": {
         "palazzo-pubblico-museo-civico": {
@@ -824,6 +859,22 @@
             "fr": "Elle représente le cœur politique et civil de la ville où Ambrogio mena la part la plus importante de son activité.",
             "de": "Er ist das politische und bürgerliche Herz der Stadt, in der Ambrogio den wichtigsten Teil seines Schaffens verbrachte.",
             "es": "Representa el corazón político y civil de la ciudad en la que Ambrogio desarrolló la parte más importante de su actividad."
+          }
+        },
+        "pinacoteca-nazionale-di-siena": {
+          "tipo": {
+            "it": "Opere conservate",
+            "en": "Works kept here",
+            "fr": "Œuvres conservées",
+            "de": "Hier bewahrte Werke",
+            "es": "Obras conservadas"
+          },
+          "testo": {
+            "it": "Importante pittore del Trecento, rappresentato nella collezione.",
+            "en": "An important fourteenth-century painter, represented in the collection.",
+            "fr": "Important peintre du XIVe siècle, représenté dans la collection.",
+            "de": "Bedeutender Maler des 14. Jahrhunderts, in der Sammlung vertreten.",
+            "es": "Importante pintor del siglo XIV, representado en la colección."
           }
         }
       },
@@ -933,7 +984,8 @@
         ]
       },
       "luoghi": [
-        "santa-maria-della-scala"
+        "santa-maria-della-scala",
+        "pinacoteca-nazionale-di-siena"
       ],
       "luoghiNote": {
         "santa-maria-della-scala": {
@@ -950,6 +1002,22 @@
             "fr": "Le lieu d'une commande réalisée avec son frère Ambrogio, aujourd'hui connue par des témoignages historiques.",
             "de": "Hier befand sich ein gemeinsam mit seinem Bruder Ambrogio ausgeführter Auftrag, der heute nur aus historischen Zeugnissen bekannt ist.",
             "es": "Fue sede de un encargo realizado junto con su hermano Ambrogio, hoy conocido a través de testimonios históricos."
+          }
+        },
+        "pinacoteca-nazionale-di-siena": {
+          "tipo": {
+            "it": "Opere conservate",
+            "en": "Works kept here",
+            "fr": "Œuvres conservées",
+            "de": "Hier bewahrte Werke",
+            "es": "Obras conservadas"
+          },
+          "testo": {
+            "it": "Importante pittore del Trecento, rappresentato nella collezione.",
+            "en": "An important fourteenth-century painter, represented in the collection.",
+            "fr": "Important peintre du XIVe siècle, représenté dans la collection.",
+            "de": "Bedeutender Maler des 14. Jahrhunderts, in der Sammlung vertreten.",
+            "es": "Importante pintor del siglo XIV, representado en la colección."
           }
         }
       },
@@ -2340,7 +2408,8 @@
         ]
       },
       "luoghi": [
-        "cattedrale-di-santa-maria-assunta"
+        "cattedrale-di-santa-maria-assunta",
+        "pinacoteca-nazionale-di-siena"
       ],
       "luoghiNote": {
         "cattedrale-di-santa-maria-assunta": {
@@ -2357,6 +2426,22 @@
             "fr": "Il conserve l'incrustation du Massacre des Innocents, liée à son projet.",
             "de": "Er bewahrt die Intarsie des Kindermords, die auf seinen Entwurf zurückgeht.",
             "es": "Conserva la taracea de la Matanza de los Inocentes, ligada a su proyecto."
+          }
+        },
+        "pinacoteca-nazionale-di-siena": {
+          "tipo": {
+            "it": "Opere conservate",
+            "en": "Works kept here",
+            "fr": "Œuvres conservées",
+            "de": "Hier bewahrte Werke",
+            "es": "Obras conservadas"
+          },
+          "testo": {
+            "it": "Pittore senese del Quattrocento, citato tra gli artisti della raccolta.",
+            "en": "A fifteenth-century Sienese painter, named among the artists in the collection.",
+            "fr": "Peintre siennois du XVe siècle, cité parmi les artistes de la collection.",
+            "de": "Sienesischer Maler des 15. Jahrhunderts, unter den Künstlern der Sammlung genannt.",
+            "es": "Pintor sienés del siglo XV, citado entre los artistas de la colección."
           }
         }
       },
@@ -2597,7 +2682,8 @@
       },
       "luoghi": [
         "cattedrale-di-santa-maria-assunta",
-        "palazzo-pubblico-museo-civico"
+        "palazzo-pubblico-museo-civico",
+        "pinacoteca-nazionale-di-siena"
       ],
       "luoghiNote": {
         "cattedrale-di-santa-maria-assunta": {
@@ -2630,6 +2716,22 @@
             "fr": "Dans la Sala del Concistoro, il abrite l'un de ses principaux cycles de fresques.",
             "de": "In der Sala del Concistoro befindet sich einer seiner wichtigsten Freskenzyklen.",
             "es": "En la Sala del Concistoro alberga uno de sus principales ciclos de frescos."
+          }
+        },
+        "pinacoteca-nazionale-di-siena": {
+          "tipo": {
+            "it": "Opere conservate",
+            "en": "Works kept here",
+            "fr": "Œuvres conservées",
+            "de": "Hier bewahrte Werke",
+            "es": "Obras conservadas"
+          },
+          "testo": {
+            "it": "Protagonista della pittura manierista senese, presente nella raccolta.",
+            "en": "A protagonist of Sienese Mannerist painting, present in the collection.",
+            "fr": "Protagoniste de la peinture maniériste siennoise, présent dans la collection.",
+            "de": "Protagonist der sienesischen manieristischen Malerei, in der Sammlung vertreten.",
+            "es": "Protagonista de la pintura manierista sienesa, presente en la colección."
           }
         }
       },

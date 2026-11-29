@@ -1,5 +1,5 @@
 {
- "versione": "659d6c4b5ad3",
+ "versione": "5a79a1516b90",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3952,8 +3952,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "422cb1b860f11df97476957d659d2ab4bb23c03dd671e4ba94662fd2d1924898",
-   "byte": 212090
+   "sha256": "cc3e2dda686e5613f6d2a6635999e31e5d791c0366989cd5b6b796dd5c47c664",
+   "byte": 225689
   },
   {
    "path": "dati/mappa.json",
@@ -3976,8 +3976,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/personaggi.json",
-   "sha256": "b239eba1faff849b343dd8aeb05356fc9185caa46cebd18ae95fa23ec4b3b745",
-   "byte": 559236
+   "sha256": "3eab0e1bdfea4ecd3c7557e94392237c7fc5e35809f6a5c5a7bcd27c3b5c3353",
+   "byte": 564286
   },
   {
    "path": "dati/principali.json",
@@ -4017,17 +4017,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "7360da4f14df",
-   "da": "6d1a69164722",
-   "data": "2026-11-27",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 3,
-   "byte": 619196
-  },
   {
    "versione": "90961fdbb04a",
    "da": "7360da4f14df",
@@ -4212,6 +4201,15 @@
     "Insigne Collegiata di Santa Maria in Provenzano"
    ],
    "byte": 771326
+  },
+  {
+   "versione": "5a79a1516b90",
+   "da": "659d6c4b5ad3",
+   "data": "2026-11-29",
+   "luoghi_nuovi": [
+    "Pinacoteca Nazionale di Siena"
+   ],
+   "byte": 789975
   }
  ]
 }
