@@ -1114,7 +1114,44 @@
     "fr": "Basilique San Domenico",
     "de": "Basilika San Domenico",
     "es": "Basílica de San Domenico"
-   }
+   },
+   "immagine": {
+    "autore": "Berthold Werner",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Italy,_Siena,_Basilica_Cateriniana_di_San_Domenico_BW_2021-09-24_12-30-17_v1.jpg"
+   },
+   "galleria": [
+    {
+     "autore": "Berthold Werner",
+     "licenza": "CC BY-SA 4.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Italy,_Siena,_Basilica_Cateriniana_di_San_Domenico_BW_2021-09-24_12-30-17_v1.jpg"
+    },
+    {
+     "autore": "Gryffindor",
+     "licenza": "CC BY-SA 3.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:San_Domenico_Siena_Apr_2008_(20)_detail.JPG"
+    },
+    {
+     "autore": "Luca Aless",
+     "licenza": "CC BY-SA 3.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Siena_-_Basilica_di_San_Domenico_2.jpg"
+    },
+    {
+     "autore": "Gennadii Saus i Segura",
+     "licenza": "CC BY-SA 4.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Interno_della_Basilica_di_San_Domenico,_Siena.jpg"
+    },
+    {
+     "autore": "Friedhelm Dröge",
+     "licenza": "CC BY-SA 4.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Siena_Basilica_di_San_Domenico_fd_(5).JPG"
+    },
+    {
+     "autore": "Sailko",
+     "licenza": "CC BY 3.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:San_domenico_di_siena,_chiostro,_02.jpg"
+    }
+   ]
   },
   {
    "id": "basilica-di-san-francesco",
@@ -1321,7 +1358,29 @@
     "fr": "Sanctuaire de sainte Catherine",
     "de": "Heiligtum der heiligen Katharina",
     "es": "Santuario de santa Catalina"
-   }
+   },
+   "immagine": {
+    "autore": "Sailko",
+    "licenza": "CC BY 3.0",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Santuario_di_santa_caterina,_portico_dei_Comuni_d'Italia,_1941-47.jpg"
+   },
+   "galleria": [
+    {
+     "autore": "Sailko",
+     "licenza": "CC BY 3.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Santuario_di_santa_caterina,_portico_dei_Comuni_d'Italia,_1941-47.jpg"
+    },
+    {
+     "autore": "Sailko",
+     "licenza": "CC BY 3.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Santuario_di_santa_caterina,_chiesa_del_crocifisso.jpg"
+    },
+    {
+     "autore": "Sailko",
+     "licenza": "CC BY 3.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Santuario_di_santa_caterina,_oratorio_Superiore_o_della_cucina_01.jpg"
+    }
+   ]
   }
  ]
 }

@@ -1,12 +1,14 @@
 {
  "_nota": "Generato da strumenti/prepara_pacchetto.py: foto presenti in assets/",
  "luoghi": {
+  "basilica-di-san-domenico": 5,
   "battistero-di-san-giovanni": 4,
   "cattedrale-di-santa-maria-assunta": 4,
   "libreria-piccolomini": 4,
   "palazzo-pubblico-museo-civico": 4,
   "piazza-del-campo": 3,
   "santa-maria-della-scala": 4,
+  "santuario-di-santa-caterina": 2,
   "torre-del-mangia": 4
  },
  "cibi": [],
