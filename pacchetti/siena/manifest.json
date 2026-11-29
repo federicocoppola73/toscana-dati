@@ -1,5 +1,5 @@
 {
- "versione": "3bdf5574a3df",
+ "versione": "23db637c33a9",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -58,26 +58,26 @@
   {
    "path": "assets/luoghi/basilica-di-san-francesco.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-francesco.webp",
-   "sha256": "b99ddd5cf5753419f38c76fdaff10d53cba522e5faa447b831fb186b1f35ddbf",
-   "byte": 211332
+   "sha256": "bd4c532e9e7cff7710c085db1f05f254e4b0c84f7975ea078194a5d5ded88a23",
+   "byte": 91854
   },
   {
    "path": "assets/luoghi/basilica-di-san-francesco_2.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-francesco_2.webp",
-   "sha256": "c1a6fa525e413222877b9e29f438f4b47e23500c47e71098c120dc205602503a",
-   "byte": 154268
+   "sha256": "b99ddd5cf5753419f38c76fdaff10d53cba522e5faa447b831fb186b1f35ddbf",
+   "byte": 211332
   },
   {
    "path": "assets/luoghi/basilica-di-san-francesco_3.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-francesco_3.webp",
-   "sha256": "f65190d4065aed1d18889f2f15cf0263e5e0ad76d56915b977c1ea141c55c4c6",
-   "byte": 100640
+   "sha256": "c1a6fa525e413222877b9e29f438f4b47e23500c47e71098c120dc205602503a",
+   "byte": 154268
   },
   {
    "path": "assets/luoghi/basilica-di-san-francesco_4.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-francesco_4.webp",
-   "sha256": "bd4c532e9e7cff7710c085db1f05f254e4b0c84f7975ea078194a5d5ded88a23",
-   "byte": 91854
+   "sha256": "f65190d4065aed1d18889f2f15cf0263e5e0ad76d56915b977c1ea141c55c4c6",
+   "byte": 100640
   },
   {
    "path": "assets/luoghi/basilica-di-san-francesco_5.webp",
@@ -3850,8 +3850,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "dedab246e9391cded8cf19becaa2da59201db8c29d35ca65dbdffdb58b901e84",
-   "byte": 138453
+   "sha256": "4251bfc8946acd20aa33fa49887e7c3fbcefef76ab5bceec568e3fdeef780b03",
+   "byte": 138430
   },
   {
    "path": "dati/mappa.json",
@@ -3915,12 +3915,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "22af9bec646b",
-   "da": "55c5868abd8d",
-   "data": "2026-11-27",
-   "byte": 1269032
-  },
   {
    "versione": "bc9e8e586ff6",
    "da": "22af9bec646b",
@@ -4096,6 +4090,16 @@
    "da": "f0a537388716",
    "data": "2026-11-29",
    "byte": 354570
+  },
+  {
+   "versione": "23db637c33a9",
+   "da": "3bdf5574a3df",
+   "data": "2026-11-29",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "byte": 696524
   }
  ]
 }

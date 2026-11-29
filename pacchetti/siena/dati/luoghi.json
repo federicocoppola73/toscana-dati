@@ -1263,11 +1263,16 @@
         }
       },
       "immagine": {
-        "autore": "Gabbg82 (Wikipedia in italiano)",
-        "licenza": "Pubblico dominio",
-        "fonte": "https://commons.wikimedia.org/wiki/File:SienaSanFrancesco.JPG"
+        "autore": "LigaDue",
+        "licenza": "CC BY-SA 4.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:SanFrancescoSienaApse3.jpg"
       },
       "galleria": [
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/File:SanFrancescoSienaApse3.jpg"
+        },
         {
           "autore": "Gabbg82 (Wikipedia in italiano)",
           "licenza": "Pubblico dominio",
@@ -1282,11 +1287,6 @@
           "autore": "Tango7174",
           "licenza": "CC BY-SA 4.0",
           "fonte": "https://commons.wikimedia.org/wiki/File:Toscana_Siena9_tango7174.jpg"
-        },
-        {
-          "autore": "LigaDue",
-          "licenza": "CC BY-SA 4.0",
-          "fonte": "https://commons.wikimedia.org/wiki/File:SanFrancescoSienaApse3.jpg"
         },
         {
           "autore": "Ambrogio Lorenzetti",
