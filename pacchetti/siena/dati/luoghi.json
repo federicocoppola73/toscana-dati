@@ -1801,6 +1801,240 @@
         }
       ],
       "curiosita": true
+    },
+    {
+      "id": "fortezza-medicea",
+      "nome": "Fortezza Medicea",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.322161,
+      "longitudine": 11.323389,
+      "descrizione": {
+        "it": "La Fortezza Medicea, conosciuta anche come Forte di Santa Barbara, è uno dei monumenti più rappresentativi della Siena del Cinquecento. La sua costruzione iniziò nel 1561 per volontà di Cosimo I de' Medici, pochi anni dopo la definitiva sconfitta della Repubblica di Siena nel 1555. La fortezza aveva una funzione prevalentemente militare e strategica: serviva a controllare la città e a prevenire eventuali rivolte contro il nuovo dominio fiorentino.\n\nL'edificio presenta una caratteristica pianta quadrangolare, con quattro imponenti bastioni angolari collegati da possenti mura in mattoni. La struttura, tipica delle fortificazioni rinascimentali progettate per resistere all'artiglieria, era concepita per garantire un efficace controllo del territorio circostante.\n\nCon il progressivo venir meno della sua funzione militare, la fortezza perse importanza e venne successivamente trasformata in uno spazio pubblico. Nel 1937 fu destinata a giardino pubblico. Oggi rappresenta uno dei luoghi più piacevoli della città per passeggiare, rilassarsi e ammirare Siena dall'alto delle sue mura. Al suo interno si svolgono anche manifestazioni culturali, concerti ed eventi.",
+        "en": "The Fortezza Medicea, also known as the Forte di Santa Barbara, is one of the most representative monuments of sixteenth-century Siena. Its construction began in 1561 at the wish of Cosimo I de' Medici, a few years after the final defeat of the Republic of Siena in 1555. The fortress had a mainly military and strategic function: it served to control the city and to prevent any revolt against the new Florentine rule.\n\nThe building has a characteristic quadrangular plan, with four imposing corner bastions linked by powerful brick walls. The structure, typical of Renaissance fortifications designed to withstand artillery, was conceived to ensure effective control of the surrounding territory.\n\nAs its military function gradually faded, the fortress lost importance and was later turned into a public space. In 1937 it became a public garden. Today it is one of the most pleasant places in the city to stroll, relax and admire Siena from the top of its walls. Cultural events, concerts and other events are also held inside.",
+        "fr": "La Fortezza Medicea, aussi appelée Forte di Santa Barbara, est l'un des monuments les plus représentatifs de la Sienne du XVIe siècle. Sa construction débuta en 1561 par la volonté de Cosme Ier de Médicis, quelques années après la défaite définitive de la République de Sienne en 1555. La forteresse avait une fonction surtout militaire et stratégique : elle servait à contrôler la ville et à prévenir d'éventuelles révoltes contre la nouvelle domination florentine.\n\nL'édifice présente un plan quadrangulaire caractéristique, avec quatre imposants bastions d'angle reliés par de puissantes murailles en briques. La structure, typique des fortifications de la Renaissance conçues pour résister à l'artillerie, était pensée pour garantir un contrôle efficace du territoire environnant.\n\nAvec la disparition progressive de sa fonction militaire, la forteresse perdit de son importance et fut ensuite transformée en espace public. En 1937, elle fut destinée à devenir un jardin public. Aujourd'hui, c'est l'un des lieux les plus agréables de la ville pour se promener, se détendre et admirer Sienne du haut de ses murs. On y organise aussi des manifestations culturelles, des concerts et des événements.",
+        "de": "Die Fortezza Medicea, auch Forte di Santa Barbara genannt, ist eines der repräsentativsten Monumente des Siena des 16. Jahrhunderts. Ihr Bau begann 1561 auf Wunsch von Cosimo I. de' Medici, wenige Jahre nach der endgültigen Niederlage der Republik Siena im Jahr 1555. Die Festung hatte überwiegend eine militärische und strategische Funktion: Sie diente dazu, die Stadt zu kontrollieren und mögliche Aufstände gegen die neue florentinische Herrschaft zu verhindern.\n\nDas Gebäude hat einen charakteristischen viereckigen Grundriss mit vier mächtigen Eckbastionen, die durch kräftige Backsteinmauern verbunden sind. Die Anlage, typisch für Festungen der Renaissance, die der Artillerie standhalten sollten, war darauf angelegt, eine wirksame Kontrolle des umliegenden Gebiets zu gewährleisten.\n\nMit dem allmählichen Wegfall ihrer militärischen Funktion verlor die Festung an Bedeutung und wurde später in einen öffentlichen Raum umgewandelt. 1937 wurde sie zum öffentlichen Park bestimmt. Heute gehört sie zu den angenehmsten Orten der Stadt, um zu spazieren, sich zu entspannen und Siena von der Höhe ihrer Mauern aus zu bewundern. In ihrem Inneren finden auch kulturelle Veranstaltungen, Konzerte und Events statt.",
+        "es": "La Fortezza Medicea, conocida también como Forte di Santa Barbara, es uno de los monumentos más representativos de la Siena del siglo XVI. Su construcción comenzó en 1561 por voluntad de Cosme I de Médici, pocos años después de la derrota definitiva de la República de Siena en 1555. La fortaleza tenía una función principalmente militar y estratégica: servía para controlar la ciudad y prevenir posibles revueltas contra el nuevo dominio florentino.\n\nEl edificio presenta una característica planta cuadrangular, con cuatro imponentes baluartes en las esquinas unidos por poderosas murallas de ladrillo. La estructura, típica de las fortificaciones renacentistas diseñadas para resistir a la artillería, estaba concebida para garantizar un control eficaz del territorio circundante.\n\nCon la progresiva pérdida de su función militar, la fortaleza perdió importancia y fue transformada después en un espacio público. En 1937 se destinó a jardín público. Hoy es uno de los lugares más agradables de la ciudad para pasear, relajarse y admirar Siena desde lo alto de sus murallas. En su interior se celebran también manifestaciones culturales, conciertos y eventos."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Sulle tracce di una struttura spagnola",
+            "en": "On the site of a Spanish structure",
+            "fr": "Sur le site d'une structure espagnole",
+            "de": "Auf dem Gelände einer spanischen Anlage",
+            "es": "Sobre una estructura española"
+          },
+          "testo": {
+            "it": "La fortezza fu costruita nell'area di una precedente struttura militare spagnola.",
+            "en": "The fortress was built on the site of an earlier Spanish military structure.",
+            "fr": "La forteresse fut construite sur l'emplacement d'une précédente structure militaire espagnole.",
+            "de": "Die Festung wurde auf dem Gelände einer früheren spanischen Militäranlage errichtet.",
+            "es": "La fortaleza se construyó en el área de una anterior estructura militar española."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un simbolo di sottomissione",
+            "en": "A symbol of submission",
+            "fr": "Un symbole de soumission",
+            "de": "Ein Symbol der Unterwerfung",
+            "es": "Un símbolo de sometimiento"
+          },
+          "testo": {
+            "it": "La sua realizzazione rappresentò un simbolo concreto della sottomissione di Siena al dominio mediceo.",
+            "en": "Its construction was a concrete symbol of Siena's submission to Medici rule.",
+            "fr": "Sa réalisation fut un symbole concret de la soumission de Sienne à la domination médicéenne.",
+            "de": "Ihr Bau war ein greifbares Symbol für die Unterwerfung Sienas unter die Herrschaft der Medici.",
+            "es": "Su construcción fue un símbolo concreto del sometimiento de Siena al dominio mediceo."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un secondo nome",
+            "en": "A second name",
+            "fr": "Un second nom",
+            "de": "Ein zweiter Name",
+            "es": "Un segundo nombre"
+          },
+          "testo": {
+            "it": "È conosciuta anche come Forte di Santa Barbara.",
+            "en": "It is also known as the Forte di Santa Barbara.",
+            "fr": "Elle est aussi connue sous le nom de Forte di Santa Barbara.",
+            "de": "Sie ist auch als Forte di Santa Barbara bekannt.",
+            "es": "Se la conoce también como Forte di Santa Barbara."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Una vista sulla città",
+            "en": "A view over the city",
+            "fr": "Une vue sur la ville",
+            "de": "Ein Blick auf die Stadt",
+            "es": "Una vista sobre la ciudad"
+          },
+          "testo": {
+            "it": "Dalle mura si possono ammirare il centro storico, la Torre del Mangia, il Duomo e le colline circostanti.",
+            "en": "From the walls you can admire the historic centre, the Torre del Mangia, the Duomo and the surrounding hills.",
+            "fr": "Depuis les murs, on peut admirer le centre historique, la Torre del Mangia, le Duomo et les collines environnantes.",
+            "de": "Von den Mauern aus kannst du die Altstadt, den Torre del Mangia, den Dom und die umliegenden Hügel bewundern.",
+            "es": "Desde las murallas se pueden admirar el centro histórico, la Torre del Mangia, el Duomo y las colinas circundantes."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Cultura e musica",
+            "en": "Culture and music",
+            "fr": "Culture et musique",
+            "de": "Kultur und Musik",
+            "es": "Cultura y música"
+          },
+          "testo": {
+            "it": "Oggi ospita attività culturali e musicali, tra cui iniziative legate a Siena Jazz.",
+            "en": "Today it hosts cultural and musical activities, including initiatives linked to Siena Jazz.",
+            "fr": "Aujourd'hui, elle accueille des activités culturelles et musicales, dont des initiatives liées à Siena Jazz.",
+            "de": "Heute finden hier kulturelle und musikalische Aktivitäten statt, darunter Initiativen rund um Siena Jazz.",
+            "es": "Hoy acoge actividades culturales y musicales, entre ellas iniciativas ligadas a Siena Jazz."
+          }
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Piazza Caduti delle Forze Armate. Aperta tutto l'anno. Ingresso al parco e alle mura gratuito, senza prenotazione. Eventuali strutture interne ed eventi possono avere orari e tariffe differenti.",
+        "en": "Piazza Caduti delle Forze Armate. Open all year round. Free entry to the park and the walls, no booking needed. Any interior facilities and events may have different hours and prices.",
+        "fr": "Piazza Caduti delle Forze Armate. Ouverte toute l'année. Entrée gratuite au parc et aux remparts, sans réservation. Les éventuelles structures intérieures et les événements peuvent avoir des horaires et des tarifs différents.",
+        "de": "Piazza Caduti delle Forze Armate. Das ganze Jahr geöffnet. Der Eintritt in den Park und auf die Mauern ist kostenlos, eine Reservierung ist nicht nötig. Eventuelle Einrichtungen im Inneren und Veranstaltungen können andere Öffnungszeiten und Preise haben.",
+        "es": "Piazza Caduti delle Forze Armate. Abierta todo el año. Entrada gratuita al parque y a las murallas, sin reserva. Las posibles estructuras interiores y los eventos pueden tener horarios y tarifas diferentes."
+      },
+      "sito": "https://www.comune.siena.it/luogo/fortezza-medicea",
+      "wikipedia": {
+        "en": "Fortezza Medicea (Siena)"
+      },
+      "nomi": {
+        "en": "Medici Fortress",
+        "fr": "Forteresse des Médicis",
+        "de": "Medici-Festung",
+        "es": "Fortaleza Medicea"
+      }
+    },
+    {
+      "id": "fontebranda",
+      "nome": "Fontebranda",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.319167,
+      "longitudine": 11.327638,
+      "descrizione": {
+        "it": "Fontebranda è una delle fontane medievali più importanti e suggestive di Siena, nonché una delle testimonianze più significative dell'antico sistema di approvvigionamento idrico cittadino. Le sue origini sono molto antiche: la fonte è documentata già nel 1081, ma l'aspetto che possiamo ammirare oggi deriva principalmente dalla ricostruzione medievale del XIII secolo, completata nel 1246.\n\nLa struttura è caratterizzata da una facciata in mattoni e travertino con tre grandi arcate gotiche, che racchiudono altrettante vasche. In origine queste vasche erano destinate a funzioni differenti: una per l'acqua potabile, una per abbeverare gli animali e una per il lavaggio dei panni.\n\nL'acqua rappresentava una risorsa fondamentale per la vita quotidiana e per le attività economiche della Siena medievale. Veniva utilizzata anche da artigiani, tintori e conciatori, che avevano bisogno di grandi quantità d'acqua per lavorare.\n\nFontebranda era collegata all'antica rete sotterranea dei Bottini, un complesso sistema di gallerie costruite per raccogliere e trasportare l'acqua all'interno della città. La fonte si trova nel quartiere omonimo, uno dei più caratteristici di Siena, ed è strettamente legata alla vita di Santa Caterina, nata proprio in questa zona.",
+        "en": "Fontebranda is one of the most important and evocative medieval fountains in Siena, and one of the most significant witnesses of the city's ancient water-supply system. Its origins are very old: the spring is documented as early as 1081, but the appearance we admire today derives mainly from the medieval reconstruction of the thirteenth century, completed in 1246.\n\nThe structure is characterised by a brick-and-travertine façade with three large Gothic arches, enclosing as many basins. Originally these basins served different purposes: one for drinking water, one for watering animals and one for washing clothes.\n\nWater was a fundamental resource for daily life and for the economic activities of medieval Siena. It was also used by craftsmen, dyers and tanners, who needed large quantities of water for their work.\n\nFontebranda was connected to the ancient underground network of the Bottini, a complex system of tunnels built to collect and carry water into the city. The fountain stands in the district of the same name, one of the most characteristic in Siena, and is closely tied to the life of Saint Catherine, who was born in this very area.",
+        "fr": "Fontebranda est l'une des fontaines médiévales les plus importantes et les plus évocatrices de Sienne, ainsi que l'un des témoignages les plus significatifs de l'ancien système d'approvisionnement en eau de la ville. Ses origines sont très anciennes : la source est documentée dès 1081, mais l'aspect que nous pouvons admirer aujourd'hui provient principalement de la reconstruction médiévale du XIIIe siècle, achevée en 1246.\n\nLa structure se caractérise par une façade en briques et en travertin avec trois grandes arcades gothiques, qui renferment autant de bassins. À l'origine, ces bassins avaient des fonctions différentes : l'un pour l'eau potable, l'un pour abreuver les animaux et l'un pour le lavage du linge.\n\nL'eau représentait une ressource fondamentale pour la vie quotidienne et pour les activités économiques de la Sienne médiévale. Elle était aussi utilisée par les artisans, les teinturiers et les tanneurs, qui avaient besoin de grandes quantités d'eau pour travailler.\n\nFontebranda était reliée à l'ancien réseau souterrain des Bottini, un système complexe de galeries construites pour recueillir et acheminer l'eau à l'intérieur de la ville. La fontaine se trouve dans le quartier du même nom, l'un des plus caractéristiques de Sienne, et elle est étroitement liée à la vie de sainte Catherine, née précisément dans ce quartier.",
+        "de": "Fontebranda ist einer der wichtigsten und stimmungsvollsten mittelalterlichen Brunnen Sienas und eines der bedeutendsten Zeugnisse des alten Wasserversorgungssystems der Stadt. Ihre Ursprünge sind sehr alt: Die Quelle ist bereits 1081 belegt, doch das Erscheinungsbild, das wir heute bewundern können, geht hauptsächlich auf den mittelalterlichen Wiederaufbau des 13. Jahrhunderts zurück, der 1246 abgeschlossen wurde.\n\nDie Anlage zeichnet sich durch eine Fassade aus Backstein und Travertin mit drei großen gotischen Bögen aus, die ebenso viele Becken umschließen. Ursprünglich dienten diese Becken unterschiedlichen Zwecken: eines für Trinkwasser, eines zum Tränken der Tiere und eines zum Waschen der Wäsche.\n\nWasser war eine grundlegende Ressource für das tägliche Leben und für die wirtschaftlichen Tätigkeiten des mittelalterlichen Siena. Es wurde auch von Handwerkern, Färbern und Gerbern genutzt, die für ihre Arbeit große Mengen Wasser brauchten.\n\nFontebranda war mit dem antiken unterirdischen Netz der Bottini verbunden, einem komplexen System von Stollen, die gebaut wurden, um Wasser zu sammeln und in die Stadt zu leiten. Der Brunnen liegt im gleichnamigen Viertel, einem der charakteristischsten Sienas, und ist eng mit dem Leben der heiligen Katharina verbunden, die genau in dieser Gegend geboren wurde.",
+        "es": "Fontebranda es una de las fuentes medievales más importantes y sugestivas de Siena, además de uno de los testimonios más significativos del antiguo sistema de abastecimiento de agua de la ciudad. Sus orígenes son muy antiguos: la fuente está documentada ya en 1081, pero el aspecto que podemos admirar hoy deriva principalmente de la reconstrucción medieval del siglo XIII, completada en 1246.\n\nLa estructura se caracteriza por una fachada de ladrillo y travertino con tres grandes arcos góticos, que encierran otras tantas pilas. En origen estas pilas estaban destinadas a funciones distintas: una para el agua potable, una para abrevar a los animales y una para el lavado de los paños.\n\nEl agua era un recurso fundamental para la vida cotidiana y para las actividades económicas de la Siena medieval. La utilizaban también artesanos, tintoreros y curtidores, que necesitaban grandes cantidades de agua para trabajar.\n\nFontebranda estaba conectada con la antigua red subterránea de los Bottini, un complejo sistema de galerías construidas para recoger y transportar el agua dentro de la ciudad. La fuente se encuentra en el barrio del mismo nombre, uno de los más característicos de Siena, y está estrechamente ligada a la vida de santa Catalina, nacida precisamente en esta zona."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Documentata dal 1081",
+            "en": "Documented since 1081",
+            "fr": "Documentée dès 1081",
+            "de": "Seit 1081 belegt",
+            "es": "Documentada desde 1081"
+          },
+          "testo": {
+            "it": "La fonte è documentata già nel 1081.",
+            "en": "The fountain is documented as early as 1081.",
+            "fr": "La fontaine est documentée dès 1081.",
+            "de": "Der Brunnen ist bereits 1081 belegt.",
+            "es": "La fuente está documentada ya en 1081."
+          }
+        },
+        {
+          "titolo": {
+            "it": "L'ampliamento del 1193",
+            "en": "The enlargement of 1193",
+            "fr": "L'agrandissement de 1193",
+            "de": "Die Erweiterung von 1193",
+            "es": "La ampliación de 1193"
+          },
+          "testo": {
+            "it": "Nel 1193 venne ampliata da Bellamino.",
+            "en": "In 1193 it was enlarged by Bellamino.",
+            "fr": "En 1193, elle fut agrandie par Bellamino.",
+            "de": "1193 wurde er von Bellamino erweitert.",
+            "es": "En 1193 fue ampliada por Bellamino."
+          }
+        },
+        {
+          "titolo": {
+            "it": "La struttura del 1246",
+            "en": "The structure of 1246",
+            "fr": "La structure de 1246",
+            "de": "Die Anlage von 1246",
+            "es": "La estructura de 1246"
+          },
+          "testo": {
+            "it": "La struttura attuale risale principalmente al 1246.",
+            "en": "The present structure dates mainly from 1246.",
+            "fr": "La structure actuelle remonte principalement à 1246.",
+            "de": "Die heutige Anlage stammt hauptsächlich aus dem Jahr 1246.",
+            "es": "La estructura actual se remonta principalmente a 1246."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Tre vasche, tre usi",
+            "en": "Three basins, three uses",
+            "fr": "Trois bassins, trois usages",
+            "de": "Drei Becken, drei Zwecke",
+            "es": "Tres pilas, tres usos"
+          },
+          "testo": {
+            "it": "Le vasche avevano funzioni distinte per persone, animali e attività di lavaggio.",
+            "en": "The basins had distinct functions for people, animals and washing.",
+            "fr": "Les bassins avaient des fonctions distinctes pour les personnes, les animaux et le lavage.",
+            "de": "Die Becken hatten getrennte Aufgaben für Menschen, Tiere und das Waschen.",
+            "es": "Las pilas tenían funciones distintas para las personas, los animales y el lavado."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Il riferimento di Dante",
+            "en": "Dante's reference",
+            "fr": "La référence de Dante",
+            "de": "Dantes Erwähnung",
+            "es": "La referencia de Dante"
+          },
+          "testo": {
+            "it": "Dante Alighieri cita Fontebranda nell'Inferno, canto XXX, anche se l'identificazione precisa del riferimento è discussa dagli studiosi.",
+            "en": "Dante Alighieri mentions Fontebranda in the Inferno, canto XXX, although the exact identification of the reference is debated by scholars.",
+            "fr": "Dante Alighieri cite Fontebranda dans l'Enfer, chant XXX, même si l'identification précise de la référence est discutée par les spécialistes.",
+            "de": "Dante Alighieri erwähnt Fontebranda im Inferno, 30. Gesang, auch wenn die genaue Zuordnung der Stelle unter Gelehrten umstritten ist.",
+            "es": "Dante Alighieri cita Fontebranda en el Infierno, canto XXX, aunque la identificación exacta de la referencia es discutida por los estudiosos."
+          }
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Via di Fontebranda. Monumento all'aperto, liberamente accessibile. Ingresso gratuito. Non sono previsti orari di apertura vincolanti.",
+        "en": "Via di Fontebranda. Open-air monument, freely accessible. Free entry. There are no fixed opening hours.",
+        "fr": "Via di Fontebranda. Monument en plein air, librement accessible. Entrée gratuite. Il n'y a pas d'horaires d'ouverture imposés.",
+        "de": "Via di Fontebranda. Denkmal unter freiem Himmel, frei zugänglich. Der Eintritt ist kostenlos. Es gibt keine festen Öffnungszeiten.",
+        "es": "Via di Fontebranda. Monumento al aire libre, de libre acceso. Entrada gratuita. No hay horarios de apertura obligatorios."
+      },
+      "sito": "https://www.visitsiena.it/faq-attrattori",
+      "wikipedia": {
+        "en": "Fontebranda, Siena"
+      },
+      "nomi": {
+        "en": "Fontebranda",
+        "fr": "Fontebranda",
+        "de": "Fontebranda",
+        "es": "Fontebranda"
+      }
     }
   ]
 }

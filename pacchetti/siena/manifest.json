@@ -1,5 +1,5 @@
 {
- "versione": "657be57626e6",
+ "versione": "86763d2aa527",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3952,8 +3952,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "1dac4251b24d321701056c3abd6939c5c67e7c19cc25b656059c095430b0bdc2",
-   "byte": 140232
+   "sha256": "e85dd126ccb9e47f33d0762ad4d9fa45e4610721c415632dd129d26ba85a642e",
+   "byte": 163963
   },
   {
    "path": "dati/mappa.json",
@@ -3976,8 +3976,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/personaggi.json",
-   "sha256": "f26b100677818d8f15bb34ebb30f2d2384f59b876ffc6c7dfe3efecadedea012",
-   "byte": 552659
+   "sha256": "436704c63a0d113feca2235da37b3e2a5c2616a9af7a629f9f9849271fad3907",
+   "byte": 554431
   },
   {
    "path": "dati/principali.json",
@@ -4017,17 +4017,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "bef93f0e4701",
-   "da": "446a023c0331",
-   "data": "2026-11-27",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1045355
-  },
   {
    "versione": "6d1a69164722",
    "da": "bef93f0e4701",
@@ -4212,6 +4201,16 @@
    "da": "da43c92b6488",
    "data": "2026-11-29",
    "byte": 737351
+  },
+  {
+   "versione": "86763d2aa527",
+   "da": "657be57626e6",
+   "data": "2026-11-29",
+   "luoghi_nuovi": [
+    "Fortezza Medicea",
+    "Fontebranda"
+   ],
+   "byte": 718394
   }
  ]
 }

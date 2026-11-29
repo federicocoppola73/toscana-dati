@@ -1545,7 +1545,8 @@
       "luoghi": [
         "santuario-di-santa-caterina",
         "basilica-di-san-domenico",
-        "piazza-del-campo"
+        "piazza-del-campo",
+        "fontebranda"
       ],
       "luoghiNote": {
         "santuario-di-santa-caterina": {
@@ -1594,6 +1595,22 @@
             "fr": "Elle permet de raconter la Sienne communale dans laquelle Catherine intervint aussi par son influence morale et politique.",
             "de": "Er lässt das kommunale Siena erzählen, in dem Katharina auch durch ihren moralischen und politischen Einfluss wirkte.",
             "es": "Permite contar la Siena comunal en la que Catalina intervino también mediante su influencia moral y política."
+          }
+        },
+        "fontebranda": {
+          "tipo": {
+            "it": "Legame diretto – quartiere natale",
+            "en": "Direct link – birth district",
+            "fr": "Lien direct – quartier natal",
+            "de": "Direkter Bezug – Geburtsviertel",
+            "es": "Vínculo directo – barrio natal"
+          },
+          "testo": {
+            "it": "Nacque nel quartiere di Fontebranda, nel 1347.",
+            "en": "She was born in the Fontebranda district in 1347.",
+            "fr": "Elle naquit dans le quartier de Fontebranda en 1347.",
+            "de": "Sie wurde 1347 im Viertel Fontebranda geboren.",
+            "es": "Nació en el barrio de Fontebranda en 1347."
           }
         }
       },
@@ -3134,7 +3151,8 @@
       },
       "luoghi": [
         "piazza-del-campo",
-        "palazzo-pubblico-museo-civico"
+        "palazzo-pubblico-museo-civico",
+        "fortezza-medicea"
       ],
       "luoghiNote": {
         "piazza-del-campo": {
@@ -3167,6 +3185,22 @@
             "fr": "C'est le lieu symbole des institutions communales et républicaines progressivement soumises au nouveau pouvoir grand-ducal.",
             "de": "Er ist der Symbolort der kommunalen und republikanischen Institutionen, die nach und nach der neuen großherzoglichen Macht unterstellt wurden.",
             "es": "Es el lugar símbolo de las instituciones comunales y republicanas que fueron sometidas progresivamente al nuevo poder granducal."
+          }
+        },
+        "fortezza-medicea": {
+          "tipo": {
+            "it": "Legame diretto – opera",
+            "en": "Direct link – work",
+            "fr": "Lien direct – œuvre",
+            "de": "Direkter Bezug – Werk",
+            "es": "Vínculo directo – obra"
+          },
+          "testo": {
+            "it": "Ne volle la costruzione dopo la sconfitta della Repubblica di Siena: la fortezza serviva a controllare la città.",
+            "en": "He ordered its construction after the defeat of the Republic of Siena: the fortress served to control the city.",
+            "fr": "Il en voulut la construction après la défaite de la République de Sienne : la forteresse servait à contrôler la ville.",
+            "de": "Er ließ sie nach der Niederlage der Republik Siena errichten: Die Festung diente der Kontrolle der Stadt.",
+            "es": "Quiso su construcción tras la derrota de la República de Siena: la fortaleza servía para controlar la ciudad."
           }
         }
       },
