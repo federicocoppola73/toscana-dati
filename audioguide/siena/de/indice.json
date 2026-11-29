@@ -1,5 +1,5 @@
 {
- "versione": "c7009194611b",
+ "versione": "2c463027f1c0",
  "voce": "de-DE-Chirp3-HD-Kore",
  "luoghi": {
   "basilica-di-san-domenico": {
@@ -89,6 +89,51 @@
     }
    ]
   },
+  "fonte-nuova-d-ovile": {
+   "byte": 1511612,
+   "secondi": 252,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "fonte-nuova-d-ovile.mp3",
+     "byte": 1511612,
+     "secondi": 252,
+     "sha256": "4528abd57b5a5afd3afefb8a66267c19767f6e1ae1f9066bc7e855a8bf7025e7",
+     "testo": "3cd48e64c645fac1"
+    }
+   ]
+  },
+  "fontebranda": {
+   "byte": 1027916,
+   "secondi": 171,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "fontebranda.mp3",
+     "byte": 1027916,
+     "secondi": 171,
+     "sha256": "819670a2894f3bb38daa7f2a19143ab26c90a964be2de62f00f76f926c92d776",
+     "testo": "861ce37e165af148"
+    }
+   ]
+  },
+  "fortezza-medicea": {
+   "byte": 986300,
+   "secondi": 164,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "fortezza-medicea.mp3",
+     "byte": 986300,
+     "secondi": 164,
+     "sha256": "420e56b2f057ca13898b78da57b96a66cec5776c0e44bcb2f65a64185f640308",
+     "testo": "de91a6d878379dbc"
+    }
+   ]
+  },
   "libreria-piccolomini": {
    "byte": 1086812,
    "secondi": 181,
@@ -101,6 +146,51 @@
      "secondi": 181,
      "sha256": "2d3a1f96c941dec26da579217ee65846218b411e723e22f47ecc2d3e2ed1a5e6",
      "testo": "a2d0c535fd14077b"
+    }
+   ]
+  },
+  "museo-di-storia-naturale-dei-fisiocritici": {
+   "byte": 2337308,
+   "secondi": 390,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "museo-di-storia-naturale-dei-fisiocritici.mp3",
+     "byte": 2337308,
+     "secondi": 390,
+     "sha256": "6ca204421caa70a41c6c509e05dbcfa253a07c6036aa16c9abcfc2ba6355e6fe",
+     "testo": "f2ff6058b070d6bd"
+    }
+   ]
+  },
+  "oratorio-di-san-bernardino-e-museo-diocesano": {
+   "byte": 987740,
+   "secondi": 165,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "oratorio-di-san-bernardino-e-museo-diocesano.mp3",
+     "byte": 987740,
+     "secondi": 165,
+     "sha256": "125da753d59555df3c95838df6768ab5dba6a5baa0a8121605e119c63129f680",
+     "testo": "e238f9a7d917a521"
+    }
+   ]
+  },
+  "orto-de-pecci": {
+   "byte": 1289132,
+   "secondi": 215,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "orto-de-pecci.mp3",
+     "byte": 1289132,
+     "secondi": 215,
+     "sha256": "570f58a49c61fb6307089ac830e9c9356501e609ff8522dff518ad5d5b330bbb",
+     "testo": "9d477f636595e048"
     }
    ]
   },
@@ -134,6 +224,36 @@
     }
    ]
   },
+  "pinacoteca-nazionale-di-siena": {
+   "byte": 1067804,
+   "secondi": 178,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "pinacoteca-nazionale-di-siena.mp3",
+     "byte": 1067804,
+     "secondi": 178,
+     "sha256": "8f9ee751415745167187dae8987081e17f9cf394024d08e123c1e3bab3dc10f2",
+     "testo": "d84dbbd4f937251c"
+    }
+   ]
+  },
+  "porta-camollia": {
+   "byte": 770588,
+   "secondi": 128,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "porta-camollia.mp3",
+     "byte": 770588,
+     "secondi": 128,
+     "sha256": "2859fab888c71a4ee1ee666b809d34c8312c92f93791d1b16bbc4a9ada071582",
+     "testo": "991c8066fd44e94b"
+    }
+   ]
+  },
   "santa-maria-della-scala": {
    "byte": 958652,
    "secondi": 160,
@@ -161,6 +281,21 @@
      "secondi": 199,
      "sha256": "797e658a53c58670755ee9782bdc6d613b8d4ebe78767487e1bf1c03e064de1a",
      "testo": "a80451849661d027"
+    }
+   ]
+  },
+  "sinagoga-e-museo-ebraico-di-siena": {
+   "byte": 1061612,
+   "secondi": 177,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "sinagoga-e-museo-ebraico-di-siena.mp3",
+     "byte": 1061612,
+     "secondi": 177,
+     "sha256": "ce1fef87b5f35237f7d2caeb60ac4885af8e1db59352eebe9e5245ecbc63ac6d",
+     "testo": "7c22bff5d8c2026d"
     }
    ]
   },
