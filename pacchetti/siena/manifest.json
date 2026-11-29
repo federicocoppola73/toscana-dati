@@ -1,5 +1,5 @@
 {
- "versione": "337594b428a9",
+ "versione": "da43c92b6488",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -200,6 +200,36 @@
    "byte": 224836
   },
   {
+   "path": "assets/luoghi/museo-di-storia-naturale-dei-fisiocritici.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-di-storia-naturale-dei-fisiocritici.webp",
+   "sha256": "c702e1695243d3d47945d2f8c2f0784bd9e2924f0c4285c4726e456f4dbd0360",
+   "byte": 78444
+  },
+  {
+   "path": "assets/luoghi/museo-di-storia-naturale-dei-fisiocritici_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-di-storia-naturale-dei-fisiocritici_2.webp",
+   "sha256": "ed3a7c138142e414ce698c3474611fe47effc874edbb79819c4d1c6048a1efda",
+   "byte": 133692
+  },
+  {
+   "path": "assets/luoghi/museo-di-storia-naturale-dei-fisiocritici_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-di-storia-naturale-dei-fisiocritici_3.webp",
+   "sha256": "1c76ffc59f3dc3efa5efeb817e89a218a53d6d4c25d3d1655f59ef5c1f15d4d2",
+   "byte": 123410
+  },
+  {
+   "path": "assets/luoghi/museo-di-storia-naturale-dei-fisiocritici_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-di-storia-naturale-dei-fisiocritici_4.webp",
+   "sha256": "44743e1c874a3bc4a5bc068ac7904623318e6f03f1e87d1b608ac7ef88647652",
+   "byte": 253452
+  },
+  {
+   "path": "assets/luoghi/museo-di-storia-naturale-dei-fisiocritici_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-di-storia-naturale-dei-fisiocritici_5.webp",
+   "sha256": "f450ccd77c30a78477d761f17d683a7a8cdc5197b27439f987b8c3b19efb19bf",
+   "byte": 120792
+  },
+  {
    "path": "assets/luoghi/orto-de-pecci.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/orto-de-pecci.webp",
    "sha256": "4a00b22d6d121d446fcb239eb93a932d8a90a314c1bf7458b256e7651c300c80",
@@ -276,6 +306,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/piazza-del-campo_4.webp",
    "sha256": "190fe22e9758b19814e0e977aa9d46899c96515067d8f74a390ded6562c4f02b",
    "byte": 134476
+  },
+  {
+   "path": "assets/luoghi/piazza-del-campo_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/piazza-del-campo_5.webp",
+   "sha256": "ac4fb893daccd829fbab4cdc5831b3f8a36d66e1bcd8555fd09a5163aed0651d",
+   "byte": 139392
   },
   {
    "path": "assets/luoghi/santa-maria-della-scala.webp",
@@ -3886,8 +3922,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "11f2c67e23a9cd49bd3a3e3f70ab313f242fe0161e540de0afd72fae39bb3f9b",
-   "byte": 507
+   "sha256": "99405e9cc6eab9d89234c0951eabf9a750aa93f7ac138924cf3622dd2fa8d59a",
+   "byte": 557
   },
   {
    "path": "dati/itinerari.json",
@@ -3898,8 +3934,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "d9e0ad08a6a402fd55e8d3f9a686b89f0802b598c996081b9d4b21ea0341bbf7",
-   "byte": 140234
+   "sha256": "1dac4251b24d321701056c3abd6939c5c67e7c19cc25b656059c095430b0bdc2",
+   "byte": 140232
   },
   {
    "path": "dati/mappa.json",
@@ -3963,17 +3999,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "fc6078417344",
-   "da": "7f7788fd05f5",
-   "data": "2026-11-27",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1234690
-  },
   {
    "versione": "446a023c0331",
    "da": "fc6078417344",
@@ -4163,6 +4188,17 @@
    ],
    "foto_nuove": 1,
    "byte": 253843
+  },
+  {
+   "versione": "da43c92b6488",
+   "da": "337594b428a9",
+   "data": "2026-11-29",
+   "luoghi_aggiornati": 8,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 6,
+   "byte": 989971
   }
  ]
 }

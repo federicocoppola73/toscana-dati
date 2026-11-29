@@ -1,5 +1,5 @@
 {
- "versione": "ee0cd242b884",
+ "versione": "cd3de75da54c",
  "tipo": "prova",
  "file": [
   {
@@ -211,6 +211,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/piazza-del-campo_4.webp",
    "sha256": "190fe22e9758b19814e0e977aa9d46899c96515067d8f74a390ded6562c4f02b",
    "byte": 134476
+  },
+  {
+   "path": "assets/luoghi/piazza-del-campo_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/piazza-del-campo_5.webp",
+   "sha256": "ac4fb893daccd829fbab4cdc5831b3f8a36d66e1bcd8555fd09a5163aed0651d",
+   "byte": 139392
   },
   {
    "path": "assets/luoghi/santa-maria-della-scala.webp",
@@ -3659,7 +3665,7 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/prova/dati/immagini.json",
-   "sha256": "4451074e412d7bdc644df0286f3057f902a6cc64c71ded49f6698c832bf99bc1",
+   "sha256": "87ad046ffae3a5f8ada9c426afe2837f24e2b93a6191219581987e8584866f0d",
    "byte": 457
   },
   {
@@ -3671,8 +3677,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/prova/dati/luoghi.json",
-   "sha256": "dab7a4eb64e37bd7bbc7370d7ea05a424c4f018e2959b10f8ea154a317266fdf",
-   "byte": 105914
+   "sha256": "9e94332151d53a756c9b251ee550ccddddec83f15a9e7d94de2eb3e1cfbeadb4",
+   "byte": 105333
   },
   {
    "path": "dati/mappa.json",

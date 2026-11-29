@@ -608,6 +608,11 @@
         {
           "autore": "Zairon",
           "licenza": "CC BY 4.0"
+        },
+        {
+          "autore": "Perituss",
+          "licenza": "CC0",
+          "fonte": "https://commons.wikimedia.org/wiki/File:Piazza_del_Campo_2014_01.jpg"
         }
       ]
     },
@@ -1025,11 +1030,6 @@
       },
       "galleria": [
         {
-          "autore": "Jastrow",
-          "licenza": "Pubblico dominio",
-          "fonte": "https://commons.wikimedia.org/wiki/File:Facade_Santa_Maria_della_Scala.jpg"
-        },
-        {
           "autore": "Gennadii Saus i Segura",
           "licenza": "CC BY-SA 4.0",
           "fonte": "https://commons.wikimedia.org/wiki/File:Santissima_Annunziata,_Siena,_Santa_Maria_della_Scala.jpg"
@@ -1121,11 +1121,6 @@
         "fonte": "https://commons.wikimedia.org/wiki/File:Italy,_Siena,_Basilica_Cateriniana_di_San_Domenico_BW_2021-09-24_12-30-17_v1.jpg"
       },
       "galleria": [
-        {
-          "autore": "Berthold Werner",
-          "licenza": "CC BY-SA 4.0",
-          "fonte": "https://commons.wikimedia.org/wiki/File:Italy,_Siena,_Basilica_Cateriniana_di_San_Domenico_BW_2021-09-24_12-30-17_v1.jpg"
-        },
         {
           "autore": "Gryffindor",
           "licenza": "CC BY-SA 3.0",
@@ -1269,11 +1264,6 @@
       },
       "galleria": [
         {
-          "autore": "LigaDue",
-          "licenza": "CC BY-SA 4.0",
-          "fonte": "https://commons.wikimedia.org/wiki/File:SanFrancescoSienaApse3.jpg"
-        },
-        {
           "autore": "Gabbg82 (Wikipedia in italiano)",
           "licenza": "Pubblico dominio",
           "fonte": "https://commons.wikimedia.org/wiki/File:SienaSanFrancesco.JPG"
@@ -1400,11 +1390,6 @@
         {
           "autore": "Sailko",
           "licenza": "CC BY 3.0",
-          "fonte": "https://commons.wikimedia.org/wiki/File:Santuario_di_santa_caterina,_portico_dei_Comuni_d'Italia,_1941-47.jpg"
-        },
-        {
-          "autore": "Sailko",
-          "licenza": "CC BY 3.0",
           "fonte": "https://commons.wikimedia.org/wiki/File:Santuario_di_santa_caterina,_chiesa_del_crocifisso.jpg"
         },
         {
@@ -1522,11 +1507,6 @@
         {
           "autore": "Sailko",
           "licenza": "CC BY 3.0",
-          "fonte": "https://commons.wikimedia.org/wiki/File:Siena,_valdimontone,_orto_medievale_dei_pecci,_04.jpg"
-        },
-        {
-          "autore": "Sailko",
-          "licenza": "CC BY 3.0",
           "fonte": "https://commons.wikimedia.org/wiki/File:Siena,_valdimontone,_orto_medievale_dei_pecci,_00.jpg"
         },
         {
@@ -1629,11 +1609,6 @@
         "fonte": "https://commons.wikimedia.org/wiki/File:SienaFontenuova2.jpg"
       },
       "galleria": [
-        {
-          "autore": "LigaDue",
-          "licenza": "CC BY-SA 4.0",
-          "fonte": "https://commons.wikimedia.org/wiki/File:SienaFontenuova2.jpg"
-        },
         {
           "autore": "Sailko",
           "licenza": "CC BY 3.0",
@@ -1798,8 +1773,33 @@
         "de": "Naturhistorisches Museum der Accademia dei Fisiocritici",
         "es": "Museo de Historia Natural de la Accademia dei Fisiocritici"
       },
-      "immagine": null,
-      "galleria": null,
+      "immagine": {
+        "autore": "Sailko",
+        "licenza": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Entrata_accademia_dei_fisiocritici.JPG"
+      },
+      "galleria": [
+        {
+          "autore": "Stefano Ricci Cortili",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/File:Accademia_dei_fisiocritici_(cortile_interno)_veduta_notturna_-_Siena_-_italy.tif"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0",
+          "fonte": "https://commons.wikimedia.org/wiki/File:Accademia_dei_fisiocritici,_ex-chiostro_04.JPG"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0",
+          "fonte": "https://commons.wikimedia.org/wiki/File:Accademia_dei_fisiocritici,_giardino_01.JPG"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0",
+          "fonte": "https://commons.wikimedia.org/wiki/File:Accademia_dei_fisiocritici,_tavolo_con_mappamondo_intarsiato_in_pietra.JPG"
+        }
+      ],
       "curiosita": true
     }
   ]
