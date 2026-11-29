@@ -1,5 +1,5 @@
 {
- "versione": "fbb2a52b7512",
+ "versione": "5672d5755fed",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3952,8 +3952,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "bfc8ca95263ee07e86f024d7f8f5db8de439cf7db11eac5cfd14830f0083f3ba",
-   "byte": 266781
+   "sha256": "9b1306aeb5f9511df621d3857803ffe55281a7c550c7237ac192802f4a817a5f",
+   "byte": 281807
   },
   {
    "path": "dati/mappa.json",
@@ -3976,8 +3976,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/personaggi.json",
-   "sha256": "5de9e2d61462a35e552dbe0f383512c10efa39a0a95337ebca2c8ca54e916de1",
-   "byte": 569060
+   "sha256": "9f1723da734f7dd461c8665a4972199cef73f686590709c75f8d219b3d640ca9",
+   "byte": 571602
   },
   {
    "path": "dati/principali.json",
@@ -4017,17 +4017,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "5b268cb7e8fc",
-   "da": "90961fdbb04a",
-   "data": "2026-11-27",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1178373
-  },
   {
    "versione": "c3efc2413fd1",
    "da": "5b268cb7e8fc",
@@ -4210,6 +4199,15 @@
     "Loggia della Mercanzia"
    ],
    "byte": 835841
+  },
+  {
+   "versione": "5672d5755fed",
+   "da": "fbb2a52b7512",
+   "data": "2026-11-29",
+   "luoghi_nuovi": [
+    "Museo dell'Opera del Duomo"
+   ],
+   "byte": 853409
   }
  ]
 }

@@ -2907,6 +2907,137 @@
         "de": "Loggia della Mercanzia",
         "es": "Loggia della Mercanzia"
       }
+    },
+    {
+      "id": "museo-dell-opera-del-duomo",
+      "nome": "Museo dell'Opera del Duomo",
+      "categoria": "musei",
+      "sestiere": "Centro",
+      "latitudine": 43.3177,
+      "longitudine": 11.3296,
+      "descrizione": {
+        "it": "Il Museo dell'Opera del Duomo è uno dei principali musei di Siena e custodisce una parte fondamentale del patrimonio artistico proveniente dalla Cattedrale di Santa Maria Assunta. Fu istituito per conservare e valorizzare opere che, per ragioni di tutela e conservazione, non potevano più rimanere nella loro collocazione originaria.\n\nIl museo si trova all'interno degli ambienti dell'antica struttura progettata per il grandioso ampliamento del Duomo, iniziato nel XIV secolo e mai portato a termine. Il progetto avrebbe dovuto trasformare la Cattedrale senese in una delle chiese più grandi d'Europa, ma fu interrotto a causa della peste del 1348 e di problemi strutturali ed economici.\n\nTra i capolavori più importanti spicca la Maestà di Duccio di Buoninsegna, realizzata tra il 1308 e il 1311 per l'altare maggiore della Cattedrale. L'opera è una delle massime espressioni della pittura italiana del Trecento. Il museo conserva inoltre sculture, dipinti, arredi liturgici e opere provenienti dal complesso della Cattedrale.\n\nUna delle esperienze più suggestive è la salita al Facciatone, parte del progetto incompiuto del Duomo Nuovo, dalla quale si gode una straordinaria vista panoramica sul centro storico di Siena.",
+        "en": "The Museo dell'Opera del Duomo is one of Siena's main museums and keeps a fundamental part of the artistic heritage that comes from the Cathedral of Santa Maria Assunta. It was founded to preserve and showcase works that, for reasons of protection and conservation, could no longer stay in their original place.\n\nThe museum stands within the rooms of the old structure designed for the grand enlargement of the Duomo, begun in the fourteenth century and never completed. The project would have turned the Sienese Cathedral into one of the largest churches in Europe, but it was halted by the plague of 1348 and by structural and economic problems.\n\nAmong the most important masterpieces stands Duccio di Buoninsegna's Maestà, made between 1308 and 1311 for the Cathedral's high altar. The work is one of the supreme expressions of fourteenth-century Italian painting. The museum also keeps sculptures, paintings, liturgical furnishings and works from the Cathedral complex.\n\nOne of the most evocative experiences is the climb up the Facciatone, part of the unfinished project of the Duomo Nuovo, from which you enjoy an extraordinary panoramic view over Siena's historic centre.",
+        "fr": "Le Museo dell'Opera del Duomo est l'un des principaux musées de Sienne et conserve une partie fondamentale du patrimoine artistique provenant de la cathédrale Santa Maria Assunta. Il fut créé pour conserver et mettre en valeur des œuvres qui, pour des raisons de protection et de conservation, ne pouvaient plus rester à leur emplacement d'origine.\n\nLe musée se trouve dans les espaces de l'ancienne structure conçue pour le grandiose agrandissement du Duomo, commencé au XIVe siècle et jamais achevé. Le projet aurait dû transformer la cathédrale siennoise en l'une des plus grandes églises d'Europe, mais il fut interrompu par la peste de 1348 et par des problèmes structurels et économiques.\n\nParmi les chefs-d'œuvre les plus importants se détache la Maestà de Duccio di Buoninsegna, réalisée entre 1308 et 1311 pour le maître-autel de la cathédrale. L'œuvre est l'une des plus hautes expressions de la peinture italienne du XIVe siècle. Le musée conserve aussi des sculptures, des peintures, du mobilier liturgique et des œuvres provenant de l'ensemble de la cathédrale.\n\nL'une des expériences les plus évocatrices est la montée au Facciatone, partie du projet inachevé du Duomo Nuovo, d'où l'on jouit d'une extraordinaire vue panoramique sur le centre historique de Sienne.",
+        "de": "Das Museo dell'Opera del Duomo ist eines der wichtigsten Museen Sienas und bewahrt einen grundlegenden Teil des künstlerischen Erbes aus der Kathedrale Santa Maria Assunta. Es wurde gegründet, um Werke zu bewahren und zur Geltung zu bringen, die aus Schutz- und Erhaltungsgründen nicht länger an ihrem ursprünglichen Platz bleiben konnten.\n\nDas Museum befindet sich in den Räumen der alten Struktur, die für die grandiose Erweiterung des Doms geplant wurde, im 14. Jahrhundert begonnen und nie vollendet. Das Projekt hätte die sienesische Kathedrale zu einer der größten Kirchen Europas gemacht, wurde aber durch die Pest von 1348 und durch strukturelle und wirtschaftliche Probleme unterbrochen.\n\nZu den bedeutendsten Meisterwerken zählt die Maestà von Duccio di Buoninsegna, zwischen 1308 und 1311 für den Hochaltar der Kathedrale geschaffen. Das Werk ist einer der höchsten Ausdrücke der italienischen Malerei des 14. Jahrhunderts. Das Museum bewahrt außerdem Skulpturen, Gemälde, liturgisches Gerät und Werke aus dem Komplex der Kathedrale.\n\nEines der eindrucksvollsten Erlebnisse ist der Aufstieg auf den Facciatone, Teil des unvollendeten Projekts des Duomo Nuovo, von dem du einen außergewöhnlichen Panoramablick über die Altstadt Sienas hast.",
+        "es": "El Museo dell'Opera del Duomo es uno de los principales museos de Siena y custodia una parte fundamental del patrimonio artístico procedente de la Catedral de Santa Maria Assunta. Se creó para conservar y poner en valor obras que, por razones de protección y conservación, ya no podían permanecer en su ubicación original.\n\nEl museo se encuentra en las dependencias de la antigua estructura proyectada para la grandiosa ampliación del Duomo, iniciada en el siglo XIV y nunca terminada. El proyecto habría convertido la catedral sienesa en una de las iglesias más grandes de Europa, pero se interrumpió por la peste de 1348 y por problemas estructurales y económicos.\n\nEntre las obras maestras más importantes destaca la Maestà de Duccio di Buoninsegna, realizada entre 1308 y 1311 para el altar mayor de la catedral. La obra es una de las máximas expresiones de la pintura italiana del siglo XIV. El museo conserva además esculturas, pinturas, mobiliario litúrgico y obras procedentes del complejo de la catedral.\n\nUna de las experiencias más sugestivas es la subida al Facciatone, parte del proyecto inacabado del Duomo Nuovo, desde la que se disfruta de una extraordinaria vista panorámica sobre el centro histórico de Siena."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "La Maestà di Duccio",
+            "en": "Duccio's Maestà",
+            "fr": "La Maestà de Duccio",
+            "de": "Duccios Maestà",
+            "es": "La Maestà de Duccio"
+          },
+          "testo": {
+            "it": "La Maestà di Duccio fu realizzata tra il 1308 e il 1311.",
+            "en": "Duccio's Maestà was made between 1308 and 1311.",
+            "fr": "La Maestà de Duccio fut réalisée entre 1308 et 1311.",
+            "de": "Duccios Maestà entstand zwischen 1308 und 1311.",
+            "es": "La Maestà de Duccio se realizó entre 1308 y 1311."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Opere nate per il Duomo",
+            "en": "Works made for the Duomo",
+            "fr": "Des œuvres nées pour le Duomo",
+            "de": "Für den Dom geschaffene Werke",
+            "es": "Obras nacidas para el Duomo"
+          },
+          "testo": {
+            "it": "Il museo conserva opere originariamente destinate alla Cattedrale.",
+            "en": "The museum keeps works originally made for the Cathedral.",
+            "fr": "Le musée conserve des œuvres destinées à l'origine à la cathédrale.",
+            "de": "Das Museum bewahrt Werke, die ursprünglich für die Kathedrale bestimmt waren.",
+            "es": "El museo conserva obras destinadas originalmente a la catedral."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Ciò che resta del Duomo Nuovo",
+            "en": "What remains of the Duomo Nuovo",
+            "fr": "Ce qui reste du Duomo Nuovo",
+            "de": "Was vom Duomo Nuovo bleibt",
+            "es": "Lo que queda del Duomo Nuovo"
+          },
+          "testo": {
+            "it": "Il Facciatone è ciò che resta del progetto di ampliamento del Duomo del XIV secolo.",
+            "en": "The Facciatone is what remains of the fourteenth-century project to enlarge the Duomo.",
+            "fr": "Le Facciatone est ce qui reste du projet d'agrandissement du Duomo du XIVe siècle.",
+            "de": "Der Facciatone ist das, was vom Erweiterungsprojekt des Doms aus dem 14. Jahrhundert übrig ist.",
+            "es": "El Facciatone es lo que queda del proyecto de ampliación del Duomo del siglo XIV."
+          }
+        },
+        {
+          "titolo": {
+            "it": "La peste del 1348",
+            "en": "The plague of 1348",
+            "fr": "La peste de 1348",
+            "de": "Die Pest von 1348",
+            "es": "La peste de 1348"
+          },
+          "testo": {
+            "it": "La peste del 1348 contribuì all'interruzione dei lavori del Duomo Nuovo.",
+            "en": "The plague of 1348 contributed to halting work on the Duomo Nuovo.",
+            "fr": "La peste de 1348 contribua à l'interruption des travaux du Duomo Nuovo.",
+            "de": "Die Pest von 1348 trug zum Abbruch der Arbeiten am Duomo Nuovo bei.",
+            "es": "La peste de 1348 contribuyó a la interrupción de las obras del Duomo Nuovo."
+          }
+        },
+        {
+          "titolo": {
+            "it": "L'ambizione di Siena",
+            "en": "Siena's ambition",
+            "fr": "L'ambition de Sienne",
+            "de": "Der Ehrgeiz Sienas",
+            "es": "La ambición de Siena"
+          },
+          "testo": {
+            "it": "Il museo permette di comprendere l'ambizione artistica e architettonica della Siena medievale.",
+            "en": "The museum helps you grasp the artistic and architectural ambition of medieval Siena.",
+            "fr": "Le musée permet de comprendre l'ambition artistique et architecturale de la Sienne médiévale.",
+            "de": "Das Museum lässt den künstlerischen und architektonischen Ehrgeiz des mittelalterlichen Siena verstehen.",
+            "es": "El museo permite comprender la ambición artística y arquitectónica de la Siena medieval."
+          }
+        }
+      ],
+      "nota": {
+        "it": "Piazza del Duomo 8. Il museo fa parte del Complesso monumentale del Duomo. Dal 16 novembre al 24 dicembre 2026: 10:30–17:30, ultimo ingresso mezz'ora prima della chiusura. Il biglietto OPA SI PASS comprende Museo dell'Opera, Cattedrale, Libreria Piccolomini, Battistero, Cripta e Facciatone: tariffa intera ordinaria €14, con possibili variazioni stagionali. Audioguida gratuita disponibile sullo smartphone. Gli orari cambiano nel corso dell'anno: verifica sul sito prima della visita.",
+        "en": "Piazza del Duomo 8. The museum is part of the Duomo monumental complex. From 16 November to 24 December 2026: 10:30–17:30, last entry half an hour before closing. The OPA SI PASS ticket covers the Museo dell'Opera, the Cathedral, the Piccolomini Library, the Baptistery, the Crypt and the Facciatone: standard full price €14, with possible seasonal changes. Free audioguide available on your smartphone. Hours change through the year: check the website before your visit.",
+        "fr": "Piazza del Duomo 8. Le musée fait partie du complexe monumental du Duomo. Du 16 novembre au 24 décembre 2026 : 10h30–17h30, dernière entrée une demi-heure avant la fermeture. Le billet OPA SI PASS comprend le Museo dell'Opera, la cathédrale, la Libreria Piccolomini, le baptistère, la crypte et le Facciatone : tarif plein ordinaire 14 €, avec d'éventuelles variations saisonnières. Audioguide gratuit disponible sur smartphone. Les horaires changent au fil de l'année : vérifie sur le site avant la visite.",
+        "de": "Piazza del Duomo 8. Das Museum gehört zum Denkmalkomplex des Doms. Vom 16. November bis 24. Dezember 2026: 10:30–17:30 Uhr, letzter Einlass eine halbe Stunde vor Schließung. Das Ticket OPA SI PASS umfasst Museo dell'Opera, Kathedrale, Libreria Piccolomini, Baptisterium, Krypta und Facciatone: regulärer Vollpreis 14 €, saisonale Änderungen möglich. Kostenlose Audioguide-App für das Smartphone. Die Zeiten ändern sich im Lauf des Jahres: Prüfe vor dem Besuch die Website.",
+        "es": "Piazza del Duomo 8. El museo forma parte del Complejo monumental del Duomo. Del 16 de noviembre al 24 de diciembre de 2026: 10:30–17:30, última entrada media hora antes del cierre. La entrada OPA SI PASS incluye Museo dell'Opera, Catedral, Libreria Piccolomini, Baptisterio, Cripta y Facciatone: tarifa general ordinaria 14 €, con posibles variaciones estacionales. Audioguía gratuita disponible en el smartphone. Los horarios cambian a lo largo del año: consulta el sitio antes de la visita."
+      },
+      "sito": "https://operaduomo.siena.it/museo-dellopera/",
+      "wikipedia": {
+        "en": "Museo dell'Opera del Duomo (Siena)"
+      },
+      "nomi": {
+        "en": "Cathedral Museum (Museo dell'Opera del Duomo)",
+        "fr": "Musée de l'Œuvre de la Cathédrale (Museo dell'Opera del Duomo)",
+        "de": "Dommuseum (Museo dell'Opera del Duomo)",
+        "es": "Museo de la Obra de la Catedral (Museo dell'Opera del Duomo)"
+      },
+      "biglietto": {
+        "intero": 14,
+        "ridotto": 3
+      },
+      "accessibilita": {
+        "fonte": "https://operaduomo.siena.it/",
+        "verificato": "2026-11-27",
+        "voci": {
+          "motoria": {
+            "it": "Il Duomo è accessibile tramite una rampa dedicata sul lato sinistro dell'edificio. Il Museo, la Cripta e il Battistero al momento non dispongono di strumenti che permettano l'accesso alle persone con disabilità motorie.",
+            "en": "The Cathedral is accessible via a dedicated ramp on the left side of the building. The Museum, the Crypt and the Baptistery currently have no means of access for visitors with mobility disabilities.",
+            "fr": "La cathédrale est accessible par une rampe dédiée sur le côté gauche du bâtiment. Le musée, la crypte et le baptistère ne disposent actuellement d'aucun moyen d'accès pour les personnes à mobilité réduite.",
+            "de": "Der Dom ist über eine eigene Rampe an der linken Gebäudeseite zugänglich. Museum, Krypta und Baptisterium verfügen derzeit über keine Hilfen für den Zugang von Menschen mit Bewegungseinschränkung.",
+            "es": "La catedral es accesible mediante una rampa específica en el lado izquierdo del edificio. El Museo, la Cripta y el Baptisterio no disponen actualmente de medios que permitan el acceso a personas con discapacidad motriz."
+          }
+        }
+      }
     }
   ]
 }

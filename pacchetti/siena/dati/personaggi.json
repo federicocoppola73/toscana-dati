@@ -445,7 +445,8 @@
         "cattedrale-di-santa-maria-assunta",
         "piazza-del-campo",
         "palazzo-pubblico-museo-civico",
-        "pinacoteca-nazionale-di-siena"
+        "pinacoteca-nazionale-di-siena",
+        "museo-dell-opera-del-duomo"
       ],
       "luoghiNote": {
         "cattedrale-di-santa-maria-assunta": {
@@ -510,6 +511,22 @@
             "fr": "Maître de la peinture siennoise médiévale : son art est représenté dans la collection.",
             "de": "Meister der mittelalterlichen sienesischen Malerei: Seine Kunst ist in der Sammlung vertreten.",
             "es": "Maestro de la pintura sienesa medieval: su arte está representado en la colección."
+          }
+        },
+        "museo-dell-opera-del-duomo": {
+          "tipo": {
+            "it": "Opere conservate",
+            "en": "Works kept here",
+            "fr": "Œuvres conservées",
+            "de": "Hier bewahrte Werke",
+            "es": "Obras conservadas"
+          },
+          "testo": {
+            "it": "Autore della celebre Maestà, conservata nel museo.",
+            "en": "Author of the famous Maestà, kept in the museum.",
+            "fr": "Auteur de la célèbre Maestà, conservée dans le musée.",
+            "de": "Urheber der berühmten Maestà, die im Museum bewahrt wird.",
+            "es": "Autor de la célebre Maestà, conservada en el museo."
           }
         }
       },
@@ -1154,7 +1171,8 @@
         ]
       },
       "luoghi": [
-        "cattedrale-di-santa-maria-assunta"
+        "cattedrale-di-santa-maria-assunta",
+        "museo-dell-opera-del-duomo"
       ],
       "luoghiNote": {
         "cattedrale-di-santa-maria-assunta": {
@@ -1171,6 +1189,22 @@
             "fr": "Nicola et son atelier sont liés à la décoration sculptée de la cathédrale et aux œuvres réalisées pour l'ensemble.",
             "de": "Nicola und seine Werkstatt sind mit dem Skulpturenschmuck des Doms und den für den Komplex geschaffenen Werken verbunden.",
             "es": "Nicola y su taller están ligados a la decoración escultórica de la catedral y a las obras realizadas para el conjunto."
+          }
+        },
+        "museo-dell-opera-del-duomo": {
+          "tipo": {
+            "it": "Legame storico – contesto",
+            "en": "Historical link – context",
+            "fr": "Lien historique – contexte",
+            "de": "Historischer Bezug – Kontext",
+            "es": "Vínculo histórico – contexto"
+          },
+          "testo": {
+            "it": "Maestro della scultura medievale, autore del pulpito della Cattedrale.",
+            "en": "A master of medieval sculpture, author of the Cathedral's pulpit.",
+            "fr": "Maître de la sculpture médiévale, auteur de la chaire de la cathédrale.",
+            "de": "Meister der mittelalterlichen Skulptur, Urheber der Kanzel der Kathedrale.",
+            "es": "Maestro de la escultura medieval, autor del púlpito de la catedral."
           }
         }
       },
@@ -1270,7 +1304,8 @@
         ]
       },
       "luoghi": [
-        "cattedrale-di-santa-maria-assunta"
+        "cattedrale-di-santa-maria-assunta",
+        "museo-dell-opera-del-duomo"
       ],
       "luoghiNote": {
         "cattedrale-di-santa-maria-assunta": {
@@ -1287,6 +1322,22 @@
             "fr": "Giovanni fut maître d'œuvre de la cathédrale de 1287 à 1296 et contribua à sa conception et à son développement architectural.",
             "de": "Giovanni war von 1287 bis 1296 Dombaumeister der Kathedrale und trug zu ihrer Planung und architektonischen Entwicklung bei.",
             "es": "Giovanni fue maestro de obras de la catedral entre 1287 y 1296 y contribuyó a su proyecto y a su desarrollo arquitectónico."
+          }
+        },
+        "museo-dell-opera-del-duomo": {
+          "tipo": {
+            "it": "Opere conservate",
+            "en": "Works kept here",
+            "fr": "Œuvres conservées",
+            "de": "Hier bewahrte Werke",
+            "es": "Obras conservadas"
+          },
+          "testo": {
+            "it": "Scultore e architetto: le sue statue originali della facciata del Duomo sono conservate nel museo.",
+            "en": "Sculptor and architect: his original statues from the Duomo's façade are kept in the museum.",
+            "fr": "Sculpteur et architecte : ses statues originales de la façade du Duomo sont conservées dans le musée.",
+            "de": "Bildhauer und Architekt: Seine originalen Statuen von der Domfassade werden im Museum bewahrt.",
+            "es": "Escultor y arquitecto: sus estatuas originales de la fachada del Duomo se conservan en el museo."
           }
         }
       },
