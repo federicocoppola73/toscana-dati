@@ -3427,6 +3427,136 @@
           "periodo": "04-01/10-31"
         }
       ]
+    },
+    {
+      "id": "bottini-di-siena",
+      "nome": "Bottini di Siena",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.3185,
+      "longitudine": 11.33,
+      "descrizione": {
+        "it": "I Bottini di Siena sono una delle opere di ingegneria idraulica medievale più straordinarie della Toscana. Si tratta di una rete di gallerie sotterranee scavate nel tufo e nel terreno, realizzate per raccogliere, convogliare e distribuire l'acqua all'interno della città.\n\nIl sistema si sviluppò nel corso dei secoli medievali per rispondere a una necessità fondamentale: garantire l'approvvigionamento idrico a una città che, per la sua posizione collinare, non disponeva di grandi corsi d'acqua superficiali. Le gallerie intercettavano le infiltrazioni e le acque sotterranee, conducendole verso le fonti pubbliche.\n\nI due principali sistemi sono il Bottino Maestro, che alimentava le fonti della parte settentrionale della città, e il Bottino di Fontebranda, collegato alla grande fonte omonima. La rete si estende per chilometri sotto il centro storico e rappresenta un'opera di grande abilità tecnica, realizzata senza i moderni strumenti di misurazione.\n\nI Bottini sono strettamente collegati alle fonti medievali di Siena e raccontano il rapporto tra la città, l'acqua e la vita quotidiana dei suoi abitanti. Alcuni tratti possono essere visitati attraverso visite organizzate e autorizzate.",
+        "en": "The Bottini of Siena are one of the most extraordinary works of medieval hydraulic engineering in Tuscany. They are a network of underground tunnels dug into the tuff and the ground, built to collect, channel and distribute water inside the city.\n\nThe system developed through the medieval centuries to meet a basic need: to secure the water supply of a city that, because of its hilltop position, had no large surface watercourses. The tunnels intercepted seepage and groundwater, leading it to the public fountains.\n\nThe two main systems are the Bottino Maestro, which fed the fountains of the northern part of the city, and the Bottino di Fontebranda, linked to the great fountain of the same name. The network extends for kilometres beneath the historic centre and is a work of great technical skill, built without modern measuring instruments.\n\nThe Bottini are closely tied to Siena's medieval fountains and tell of the relationship between the city, water and the daily life of its inhabitants. Some stretches can be visited through organised and authorised tours.",
+        "fr": "Les Bottini de Sienne sont l'une des œuvres d'ingénierie hydraulique médiévale les plus extraordinaires de Toscane. Il s'agit d'un réseau de galeries souterraines creusées dans le tuf et dans le sol, réalisées pour recueillir, acheminer et distribuer l'eau à l'intérieur de la ville.\n\nLe système se développa au cours des siècles médiévaux pour répondre à un besoin fondamental : garantir l'approvisionnement en eau d'une ville qui, du fait de sa position sur les collines, ne disposait pas de grands cours d'eau de surface. Les galeries interceptaient les infiltrations et les eaux souterraines, les conduisant vers les fontaines publiques.\n\nLes deux principaux systèmes sont le Bottino Maestro, qui alimentait les fontaines de la partie nord de la ville, et le Bottino di Fontebranda, relié à la grande fontaine du même nom. Le réseau s'étend sur des kilomètres sous le centre historique et représente une œuvre de grande habileté technique, réalisée sans les instruments de mesure modernes.\n\nLes Bottini sont étroitement liés aux fontaines médiévales de Sienne et racontent le rapport entre la ville, l'eau et la vie quotidienne de ses habitants. Certains tronçons peuvent être visités lors de visites organisées et autorisées.",
+        "de": "Die Bottini von Siena sind eines der außergewöhnlichsten Werke mittelalterlicher Wasserbautechnik in der Toskana. Es ist ein Netz unterirdischer Stollen, die in den Tuff und das Erdreich gegraben wurden, um das Wasser in der Stadt zu sammeln, zu leiten und zu verteilen.\n\nDas System entwickelte sich im Lauf der mittelalterlichen Jahrhunderte, um ein grundlegendes Bedürfnis zu erfüllen: die Wasserversorgung einer Stadt zu sichern, die wegen ihrer Hügellage keine großen oberirdischen Wasserläufe hatte. Die Stollen fingen Sickerwasser und Grundwasser ab und leiteten es zu den öffentlichen Brunnen.\n\nDie beiden wichtigsten Systeme sind der Bottino Maestro, der die Brunnen im nördlichen Teil der Stadt speiste, und der Bottino di Fontebranda, der mit dem gleichnamigen großen Brunnen verbunden ist. Das Netz erstreckt sich über Kilometer unter der Altstadt und ist ein Werk großen technischen Geschicks, errichtet ohne moderne Messinstrumente.\n\nDie Bottini sind eng mit den mittelalterlichen Brunnen Sienas verbunden und erzählen vom Verhältnis zwischen Stadt, Wasser und dem Alltag ihrer Bewohner. Einige Abschnitte können bei organisierten und genehmigten Führungen besichtigt werden.",
+        "es": "Los Bottini de Siena son una de las obras de ingeniería hidráulica medieval más extraordinarias de la Toscana. Se trata de una red de galerías subterráneas excavadas en la toba y en el terreno, realizadas para recoger, conducir y distribuir el agua dentro de la ciudad.\n\nEl sistema se desarrolló a lo largo de los siglos medievales para responder a una necesidad fundamental: garantizar el abastecimiento de agua de una ciudad que, por su posición en una colina, no disponía de grandes cursos de agua superficiales. Las galerías interceptaban las filtraciones y las aguas subterráneas, conduciéndolas hacia las fuentes públicas.\n\nLos dos sistemas principales son el Bottino Maestro, que alimentaba las fuentes de la parte septentrional de la ciudad, y el Bottino di Fontebranda, conectado con la gran fuente del mismo nombre. La red se extiende kilómetros bajo el centro histórico y representa una obra de gran habilidad técnica, realizada sin los instrumentos de medición modernos.\n\nLos Bottini están estrechamente ligados a las fuentes medievales de Siena y cuentan la relación entre la ciudad, el agua y la vida cotidiana de sus habitantes. Algunos tramos pueden visitarse mediante visitas organizadas y autorizadas."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Sottoterra",
+            "en": "Underground",
+            "fr": "Sous terre",
+            "de": "Unter der Erde",
+            "es": "Bajo tierra"
+          },
+          "testo": {
+            "it": "Le gallerie sono scavate prevalentemente nel sottosuolo e presentano dimensioni variabili.",
+            "en": "The tunnels are dug mostly underground and vary in size.",
+            "fr": "Les galeries sont creusées surtout dans le sous-sol et sont de dimensions variables.",
+            "de": "Die Stollen sind überwiegend im Untergrund gegraben und unterschiedlich groß.",
+            "es": "Las galerías están excavadas sobre todo en el subsuelo y tienen dimensiones variables."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un'opera medievale",
+            "en": "A medieval work",
+            "fr": "Une œuvre médiévale",
+            "de": "Ein mittelalterliches Werk",
+            "es": "Una obra medieval"
+          },
+          "testo": {
+            "it": "Il sistema si sviluppò soprattutto durante il Medioevo.",
+            "en": "The system developed mainly during the Middle Ages.",
+            "fr": "Le système se développa surtout pendant le Moyen Âge.",
+            "de": "Das System entwickelte sich vor allem im Mittelalter.",
+            "es": "El sistema se desarrolló sobre todo durante la Edad Media."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Acqua per le fonti",
+            "en": "Water for the fountains",
+            "fr": "De l'eau pour les fontaines",
+            "de": "Wasser für die Brunnen",
+            "es": "Agua para las fuentes"
+          },
+          "testo": {
+            "it": "I Bottini alimentavano numerose fonti pubbliche cittadine.",
+            "en": "The Bottini fed many of the city's public fountains.",
+            "fr": "Les Bottini alimentaient de nombreuses fontaines publiques de la ville.",
+            "de": "Die Bottini speisten zahlreiche öffentliche Brunnen der Stadt.",
+            "es": "Los Bottini alimentaban numerosas fuentes públicas de la ciudad."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Due sistemi",
+            "en": "Two systems",
+            "fr": "Deux systèmes",
+            "de": "Zwei Systeme",
+            "es": "Dos sistemas"
+          },
+          "testo": {
+            "it": "La rete comprende il Bottino Maestro e il Bottino di Fontebranda.",
+            "en": "The network includes the Bottino Maestro and the Bottino di Fontebranda.",
+            "fr": "Le réseau comprend le Bottino Maestro et le Bottino di Fontebranda.",
+            "de": "Das Netz umfasst den Bottino Maestro und den Bottino di Fontebranda.",
+            "es": "La red comprende el Bottino Maestro y el Bottino di Fontebranda."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Una manutenzione costante",
+            "en": "Constant maintenance",
+            "fr": "Un entretien constant",
+            "de": "Ständige Wartung",
+            "es": "Un mantenimiento constante"
+          },
+          "testo": {
+            "it": "La manutenzione dei canali richiedeva competenze tecniche e un'organizzazione costante.",
+            "en": "Maintaining the channels required technical skill and constant organisation.",
+            "fr": "L'entretien des canaux exigeait des compétences techniques et une organisation constante.",
+            "de": "Die Wartung der Kanäle erforderte technisches Können und ständige Organisation.",
+            "es": "El mantenimiento de los canales exigía competencias técnicas y una organización constante."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Una lezione di ingegneria",
+            "en": "A lesson in engineering",
+            "fr": "Une leçon d'ingénierie",
+            "de": "Eine Lektion in Ingenieurskunst",
+            "es": "Una lección de ingeniería"
+          },
+          "testo": {
+            "it": "Le gallerie sono ancora oggi una testimonianza della capacità medievale di gestire le risorse idriche.",
+            "en": "The tunnels are still today a testimony to the medieval ability to manage water resources.",
+            "fr": "Les galeries sont aujourd'hui encore un témoignage de la capacité médiévale à gérer les ressources en eau.",
+            "de": "Die Stollen sind noch heute ein Zeugnis der mittelalterlichen Fähigkeit, Wasserressourcen zu verwalten.",
+            "es": "Las galerías siguen siendo hoy un testimonio de la capacidad medieval de gestionar los recursos hídricos."
+          }
+        }
+      ],
+      "nota": {
+        "it": "Rete sotterranea diffusa nel centro storico: non esiste un unico ingresso turistico, e il punto sulla mappa indica solo il centro storico, non un ingresso. I Bottini non sono liberamente accessibili: le visite sono soggette ad autorizzazione e vanno organizzate in anticipo. Il regolamento comunale prevede una richiesta scritta con almeno 15 giorni di anticipo; le visite avvengono con accompagnamento autorizzato e in piccoli gruppi, per ragioni di sicurezza. Tariffe, disponibilità e modalità vanno richieste al Comune di Siena.",
+        "en": "An underground network spread across the historic centre: there is no single tourist entrance, and the point on the map only marks the historic centre, not an entrance. The Bottini are not freely accessible: visits require authorisation and must be arranged in advance. The municipal regulation requires a written request at least 15 days ahead; visits take place with an authorised guide and in small groups, for safety reasons. Prices, availability and arrangements must be requested from the Comune di Siena.",
+        "fr": "Réseau souterrain réparti dans le centre historique : il n'existe pas d'entrée touristique unique, et le point sur la carte indique seulement le centre historique, pas une entrée. Les Bottini ne sont pas librement accessibles : les visites sont soumises à autorisation et doivent être organisées à l'avance. Le règlement municipal prévoit une demande écrite au moins 15 jours à l'avance ; les visites se font avec un accompagnateur autorisé et en petits groupes, pour des raisons de sécurité. Tarifs, disponibilités et modalités sont à demander à la Commune de Sienne.",
+        "de": "Unterirdisches Netz, das sich unter der Altstadt verteilt: Es gibt keinen einzelnen touristischen Eingang, und der Punkt auf der Karte markiert nur die Altstadt, keinen Eingang. Die Bottini sind nicht frei zugänglich: Besuche bedürfen einer Genehmigung und müssen im Voraus organisiert werden. Die städtische Verordnung sieht einen schriftlichen Antrag mindestens 15 Tage vorher vor; die Besuche finden aus Sicherheitsgründen mit genehmigter Begleitung und in kleinen Gruppen statt. Preise, Verfügbarkeit und Modalitäten sind bei der Stadt Siena zu erfragen.",
+        "es": "Red subterránea repartida por el centro histórico: no existe una única entrada turística, y el punto del mapa indica solo el centro histórico, no una entrada. Los Bottini no son de libre acceso: las visitas están sujetas a autorización y deben organizarse con antelación. El reglamento municipal prevé una solicitud por escrito con al menos 15 días de antelación; las visitas se hacen con acompañamiento autorizado y en grupos pequeños, por razones de seguridad. Las tarifas, la disponibilidad y las modalidades deben solicitarse al Ayuntamiento de Siena."
+      },
+      "sito": "https://www.ladianasiena.it/",
+      "wikipedia": {
+        "en": "Bottini of Siena"
+      },
+      "nomi": {
+        "en": "Bottini of Siena (medieval underground aqueducts)",
+        "fr": "Bottini de Sienne (aqueducs souterrains médiévaux)",
+        "de": "Bottini von Siena (mittelalterliche unterirdische Wasserleitungen)",
+        "es": "Bottini de Siena (acueductos subterráneos medievales)"
+      }
     }
   ]
 }

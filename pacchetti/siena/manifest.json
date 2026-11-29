@@ -1,5 +1,5 @@
 {
- "versione": "33f50caf8d02",
+ "versione": "f57386073343",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3952,8 +3952,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "ab6d4aec8b24a0a837db2fcf9b969369c8606ae12678b24f6ae123979bd2d8b3",
-   "byte": 321019
+   "sha256": "78a764385365533ed031d878c9b4d62986b09906b826660d0d66db108d7ddc59",
+   "byte": 335353
   },
   {
    "path": "dati/mappa.json",
@@ -4017,16 +4017,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "c948459d2912",
-   "da": "181be77fc146",
-   "data": "2026-11-29",
-   "luoghi_nuovi": [
-    "Orto de' Pecci"
-   ],
-   "curiosita_nuove": 1,
-   "byte": 117016
-  },
   {
    "versione": "67fe9e50895a",
    "da": "c948459d2912",
@@ -4215,6 +4205,15 @@
     "Sinagoga e Museo Ebraico di Siena"
    ],
    "byte": 321019
+  },
+  {
+   "versione": "f57386073343",
+   "da": "33f50caf8d02",
+   "data": "2026-11-29",
+   "luoghi_nuovi": [
+    "Bottini di Siena"
+   ],
+   "byte": 335353
   }
  ]
 }
