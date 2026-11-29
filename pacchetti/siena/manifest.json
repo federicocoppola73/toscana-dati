@@ -1,5 +1,5 @@
 {
- "versione": "633a43b9fc70",
+ "versione": "337594b428a9",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -162,6 +162,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fonte-nuova-d-ovile_3.webp",
    "sha256": "445f159c4e06a52e1390a91371c37efe36d5fbc3fcb5a0e56dcc22c1fcbfe56c",
    "byte": 253630
+  },
+  {
+   "path": "assets/luoghi/fonte-nuova-d-ovile_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fonte-nuova-d-ovile_4.webp",
+   "sha256": "15a3e829ec41dcf3b8fa2be202e73f42f1deca47703888919eac05beecbe444b",
+   "byte": 113102
   },
   {
    "path": "assets/luoghi/libreria-piccolomini.webp",
@@ -3880,7 +3886,7 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "5d204367ebdbd4480328b265dcb3c9dc4bb8bab44ace988586c4cd902e218fa9",
+   "sha256": "11f2c67e23a9cd49bd3a3e3f70ab313f242fe0161e540de0afd72fae39bb3f9b",
    "byte": 507
   },
   {
@@ -3892,8 +3898,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "3d9ce0b4d22923450b4037c29f2305904c025d9b2777d9e6a00ad5d9dd0be9d7",
-   "byte": 140054
+   "sha256": "d9e0ad08a6a402fd55e8d3f9a686b89f0802b598c996081b9d4b21ea0341bbf7",
+   "byte": 140234
   },
   {
    "path": "dati/mappa.json",
@@ -3957,12 +3963,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "7f7788fd05f5",
-   "da": "d38b893caec6",
-   "data": "2026-11-27",
-   "byte": 674949
-  },
   {
    "versione": "fc6078417344",
    "da": "7f7788fd05f5",
@@ -4152,6 +4152,17 @@
    ],
    "foto_nuove": 3,
    "byte": 799767
+  },
+  {
+   "versione": "337594b428a9",
+   "da": "633a43b9fc70",
+   "data": "2026-11-29",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 1,
+   "byte": 253843
   }
  ]
 }
