@@ -3672,7 +3672,8 @@
       "luoghi": [
         "palazzo-pubblico-museo-civico",
         "piazza-del-campo",
-        "collegiata-di-santa-maria-in-provenzano"
+        "collegiata-di-santa-maria-in-provenzano",
+        "porta-camollia"
       ],
       "luoghiNote": {
         "palazzo-pubblico-museo-civico": {
@@ -3721,6 +3722,22 @@
             "fr": "Il était grand-duc de Toscane pendant la réalisation du sanctuaire.",
             "de": "Er war Großherzog der Toskana, als das Heiligtum errichtet wurde.",
             "es": "Era gran duque de Toscana durante la construcción del santuario."
+          }
+        },
+        "porta-camollia": {
+          "tipo": {
+            "it": "Legame storico – ricostruzione",
+            "en": "Historical link – rebuilding",
+            "fr": "Lien historique – reconstruction",
+            "de": "Historischer Bezug – Wiederaufbau",
+            "es": "Vínculo histórico – reconstrucción"
+          },
+          "testo": {
+            "it": "Granduca di Toscana durante la ricostruzione della porta, completata nel 1604.",
+            "en": "Grand Duke of Tuscany during the rebuilding of the gate, completed in 1604.",
+            "fr": "Grand-duc de Toscane pendant la reconstruction de la porte, achevée en 1604.",
+            "de": "Großherzog der Toskana während des Wiederaufbaus des Tores, vollendet 1604.",
+            "es": "Gran duque de Toscana durante la reconstrucción de la puerta, completada en 1604."
           }
         }
       },

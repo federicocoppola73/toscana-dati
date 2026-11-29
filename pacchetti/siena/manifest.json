@@ -1,5 +1,5 @@
 {
- "versione": "f57386073343",
+ "versione": "07d698cf6980",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3952,8 +3952,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "78a764385365533ed031d878c9b4d62986b09906b826660d0d66db108d7ddc59",
-   "byte": 335353
+   "sha256": "2de3696371c526b07643c799d3207b365e98de668ef71898943c1d432a26fb78",
+   "byte": 360183
   },
   {
    "path": "dati/mappa.json",
@@ -3976,8 +3976,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/personaggi.json",
-   "sha256": "45c6d8c922e7582acf5830b43cfa24ec9560bcbd8df59a313a383dc8136c0f24",
-   "byte": 578150
+   "sha256": "ce86d9c7c8881d5a56ae234b35e7f0405af7277b240673c63ba8cb04bb972fc4",
+   "byte": 579058
   },
   {
    "path": "dati/principali.json",
@@ -4017,16 +4017,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "67fe9e50895a",
-   "da": "c948459d2912",
-   "data": "2026-11-29",
-   "luoghi_nuovi": [
-    "Fonte Nuova d'Ovile"
-   ],
-   "curiosita_nuove": 1,
-   "byte": 126069
-  },
   {
    "versione": "c31a95f85599",
    "da": "67fe9e50895a",
@@ -4214,6 +4204,16 @@
     "Bottini di Siena"
    ],
    "byte": 335353
+  },
+  {
+   "versione": "07d698cf6980",
+   "da": "f57386073343",
+   "data": "2026-11-29",
+   "luoghi_nuovi": [
+    "Palazzo Sansedoni",
+    "Porta Camollia"
+   ],
+   "byte": 939241
   }
  ]
 }
