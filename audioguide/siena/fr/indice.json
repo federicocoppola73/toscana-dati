@@ -1,7 +1,22 @@
 {
- "versione": "4efaad66efd4",
+ "versione": "46e7d227d6d6",
  "voce": "fr-FR-Chirp3-HD-Kore",
  "luoghi": {
+  "basilica-di-san-clemente-in-santa-maria-dei-servi": {
+   "byte": 644156,
+   "secondi": 107,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "basilica-di-san-clemente-in-santa-maria-dei-servi.mp3",
+     "byte": 644156,
+     "secondi": 107,
+     "sha256": "ce88c57d28d1cce0bd2a50665bb9506751c7230d151ddec96d0f4f80c6a0b672",
+     "testo": "1c0eb8d3bb5f839a"
+    }
+   ]
+  },
   "basilica-di-san-domenico": {
    "byte": 849212,
    "secondi": 142,
@@ -89,6 +104,21 @@
     }
    ]
   },
+  "collegiata-di-santa-maria-in-provenzano": {
+   "byte": 624284,
+   "secondi": 104,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "collegiata-di-santa-maria-in-provenzano.mp3",
+     "byte": 624284,
+     "secondi": 104,
+     "sha256": "7093b8a5ac6f14f936faf11a3fff1cce71314e5b3eb0ae527825c26de2cf67c7",
+     "testo": "68eac357009e7b56"
+    }
+   ]
+  },
   "fonte-nuova-d-ovile": {
    "byte": 1420892,
    "secondi": 237,
@@ -149,6 +179,21 @@
     }
    ]
   },
+  "loggia-della-mercanzia": {
+   "byte": 738332,
+   "secondi": 123,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "loggia-della-mercanzia.mp3",
+     "byte": 738332,
+     "secondi": 123,
+     "sha256": "1f6366bb2dfbfb40ee32cab0d963e8f2181f2e98cbdf688dad3d71651fbea9e6",
+     "testo": "73e893f9981b2685"
+    }
+   ]
+  },
   "museo-di-storia-naturale-dei-fisiocritici": {
    "byte": 2156732,
    "secondi": 359,
@@ -194,6 +239,21 @@
     }
    ]
   },
+  "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne": {
+   "byte": 703196,
+   "secondi": 117,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne.mp3",
+     "byte": 703196,
+     "secondi": 117,
+     "sha256": "77f9191d780fcd225dd4717181ad05a10b5ff2553be3aec60b9068247efe0665",
+     "testo": "8aae436c9a84d145"
+    }
+   ]
+  },
   "palazzo-pubblico-museo-civico": {
    "byte": 950732,
    "secondi": 158,
@@ -221,6 +281,21 @@
      "secondi": 158,
      "sha256": "d40e373cb57db9448638ce99980cdf1920b5dfeb8fbd50e36182a8c0afce04cf",
      "testo": "7e80db2b205f70d7"
+    }
+   ]
+  },
+  "piazza-salimbeni-e-palazzo-salimbeni": {
+   "byte": 736028,
+   "secondi": 123,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "piazza-salimbeni-e-palazzo-salimbeni.mp3",
+     "byte": 736028,
+     "secondi": 123,
+     "sha256": "9856bbc7034914284ca57a4acae42dc9f30a377e36a70b76b8f2730accca8529",
+     "testo": "a3fd23cce5759593"
     }
    ]
   },
