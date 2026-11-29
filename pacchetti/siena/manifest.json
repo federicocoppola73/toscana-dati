@@ -1,5 +1,5 @@
 {
- "versione": "181be77fc146",
+ "versione": "c948459d2912",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3706,8 +3706,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/curiosita.json",
-   "sha256": "de1164f2b2e1a820568c4cb6fbfecf65ed8fb0da0c5de3b0aa2ce134c44e5d1d",
-   "byte": 56
+   "sha256": "e88b8e18f4d16b4ff098870d96aa474328b9c34c6e3be00b8fdf69ecf4439ff9",
+   "byte": 1184
   },
   {
    "path": "dati/eventi.json",
@@ -3730,8 +3730,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "b8969d2a14047a844ed4924765c6edfa77ef9a20a117cc28ba3a7280093dab94",
-   "byte": 107375
+   "sha256": "9eb8067ad4a3a2526ec69c424b375d28251d7f9583c7501ab5d6bf0bcbe6d70a",
+   "byte": 115832
   },
   {
    "path": "dati/mappa.json",
@@ -3795,12 +3795,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "8f4ee347ba88",
-   "da": "ccc6c8cc6465",
-   "data": "2026-11-27",
-   "byte": 204042
-  },
   {
    "versione": "8bc2e6770aaa",
    "da": "8f4ee347ba88",
@@ -3949,6 +3943,16 @@
    "da": "c3efc2413fd1",
    "data": "2026-11-27",
    "byte": 552334
+  },
+  {
+   "versione": "c948459d2912",
+   "da": "181be77fc146",
+   "data": "2026-11-29",
+   "luoghi_nuovi": [
+    "Orto de' Pecci"
+   ],
+   "curiosita_nuove": 1,
+   "byte": 117016
   }
  ]
 }

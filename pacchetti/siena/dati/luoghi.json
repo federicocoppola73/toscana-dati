@@ -1290,6 +1290,104 @@
         "de": "Heiligtum der heiligen Katharina",
         "es": "Santuario de santa Catalina"
       }
+    },
+    {
+      "id": "orto-de-pecci",
+      "nome": "Orto de' Pecci",
+      "categoria": "giardini",
+      "sestiere": "Centro",
+      "latitudine": 43.314206,
+      "longitudine": 11.335694,
+      "descrizione": {
+        "it": "Una valle verde che sembra appartenere a un'altra epoca, nascosta a pochi passi da Piazza del Campo. L'Orto de' Pecci conserva un paesaggio agricolo con orti, alberi da frutto, animali da cortile e percorsi immersi nella natura. La sua storia è legata anche al vicino ospedale psichiatrico: l'area fu utilizzata come spazio di lavoro e attività per i ricoverati. Oggi è gestita con una finalità sociale e inclusiva.",
+        "en": "A green valley that seems to belong to another era, hidden a few steps from Piazza del Campo. The Orto de' Pecci preserves an agricultural landscape of vegetable gardens, fruit trees, farmyard animals and paths set in nature. Its history is also tied to the nearby psychiatric hospital: the area was used as a place of work and activity for the patients. Today it is run with a social and inclusive purpose.",
+        "fr": "Une vallée verte qui semble appartenir à une autre époque, cachée à quelques pas de la Piazza del Campo. L'Orto de' Pecci conserve un paysage agricole avec des potagers, des arbres fruitiers, des animaux de basse-cour et des sentiers au cœur de la nature. Son histoire est aussi liée à l'hôpital psychiatrique voisin : la zone servait d'espace de travail et d'activités pour les patients hospitalisés. Aujourd'hui, elle est gérée dans une finalité sociale et inclusive.",
+        "de": "Ein grünes Tal, das einer anderen Epoche anzugehören scheint, versteckt nur wenige Schritte von der Piazza del Campo entfernt. Das Orto de' Pecci bewahrt eine Agrarlandschaft mit Gemüsegärten, Obstbäumen, Hoftieren und Wegen mitten in der Natur. Seine Geschichte ist auch mit der nahegelegenen psychiatrischen Klinik verbunden: Das Gelände diente den Patienten als Arbeits- und Betätigungsraum. Heute wird es mit sozialer und inklusiver Zielsetzung betrieben.",
+        "es": "Un valle verde que parece pertenecer a otra época, escondido a pocos pasos de la Piazza del Campo. El Orto de' Pecci conserva un paisaje agrícola con huertos, árboles frutales, animales de corral y senderos inmersos en la naturaleza. Su historia está ligada también al cercano hospital psiquiátrico: la zona se utilizaba como espacio de trabajo y actividad para los internados. Hoy se gestiona con una finalidad social e inclusiva."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Un orto medievale ricostruito",
+            "en": "A reconstructed medieval vegetable garden",
+            "fr": "Un potager médiéval reconstitué",
+            "de": "Ein rekonstruierter mittelalterlicher Gemüsegarten",
+            "es": "Un huerto medieval reconstruido"
+          },
+          "testo": {
+            "it": "Qui è stato ricostruito un orto medievale, con coltivazioni e piante che richiamano quelle utilizzate nel Trecento.",
+            "en": "A medieval vegetable garden has been reconstructed here, with crops and plants recalling those used in the fourteenth century.",
+            "fr": "Un potager médiéval a été reconstitué ici, avec des cultures et des plantes rappelant celles utilisées au XIVe siècle.",
+            "de": "Hier wurde ein mittelalterlicher Gemüsegarten rekonstruiert, mit Kulturen und Pflanzen, die an jene des 14. Jahrhunderts erinnern.",
+            "es": "Aquí se ha reconstruido un huerto medieval, con cultivos y plantas que recuerdan los utilizados en el siglo XIV."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Una Siena agricola",
+            "en": "An agricultural Siena",
+            "fr": "Une Sienne agricole",
+            "de": "Ein landwirtschaftliches Siena",
+            "es": "Una Siena agrícola"
+          },
+          "testo": {
+            "it": "È uno dei pochi luoghi da cui puoi percepire una Siena agricola, non soltanto monumentale.",
+            "en": "It is one of the few places where you can sense an agricultural Siena, not only a monumental one.",
+            "fr": "C'est l'un des rares endroits d'où l'on peut percevoir une Sienne agricole, et pas seulement monumentale.",
+            "de": "Es ist einer der wenigen Orte, an denen du ein landwirtschaftliches Siena spüren kannst, nicht nur ein monumentales.",
+            "es": "Es uno de los pocos lugares desde los que puedes percibir una Siena agrícola, no solo monumental."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Una finalità sociale",
+            "en": "A social purpose",
+            "fr": "Une finalité sociale",
+            "de": "Ein sozialer Zweck",
+            "es": "Una finalidad social"
+          },
+          "testo": {
+            "it": "La cooperativa che lo gestisce promuove opportunità di lavoro e inclusione sociale.",
+            "en": "The cooperative that runs it promotes job opportunities and social inclusion.",
+            "fr": "La coopérative qui le gère promeut des opportunités de travail et l'inclusion sociale.",
+            "de": "Die Genossenschaft, die es betreibt, fördert Arbeitsmöglichkeiten und soziale Inklusion.",
+            "es": "La cooperativa que lo gestiona promueve oportunidades de trabajo e inclusión social."
+          }
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Via Porta Giustizia 39. Non risulta un calendario ufficiale unico e aggiornato per l'accesso all'intera area verde: verifica gli orari con il gestore prima di andare. Ingresso gratuito per l'area verde; eventuali attività e servizi possono avere costi propri.",
+        "en": "Via Porta Giustizia 39. No single, up-to-date official calendar for access to the whole green area is available: check the opening times with the operator before you go. Free entry to the green area; any activities and services may have their own costs.",
+        "fr": "Via Porta Giustizia 39. Il n'existe pas de calendrier officiel unique et à jour pour l'accès à l'ensemble de l'espace vert : vérifie les horaires auprès du gestionnaire avant d'y aller. Entrée gratuite pour l'espace vert ; les éventuelles activités et services peuvent avoir leurs propres tarifs.",
+        "de": "Via Porta Giustizia 39. Es gibt keinen einheitlichen, aktuellen offiziellen Kalender für den Zugang zur gesamten Grünfläche: Erkundige dich vor dem Besuch beim Betreiber nach den Öffnungszeiten. Der Eintritt zur Grünfläche ist frei; für Aktivitäten und Dienstleistungen können eigene Kosten anfallen.",
+        "es": "Via Porta Giustizia 39. No consta un calendario oficial único y actualizado para el acceso a toda la zona verde: consulta los horarios con el gestor antes de ir. Entrada gratuita a la zona verde; las posibles actividades y servicios pueden tener sus propios costes."
+      },
+      "accessibilita": {
+        "fonte": "Visit Siena",
+        "verificato": "2026-11-29",
+        "voci": {
+          "motoria": {
+            "it": "Visit Siena include l'Orto de' Pecci tra i luoghi accessibili. I percorsi si trovano però in un'area valliva: per sapere come sono i singoli sentieri, chiedi conferma al gestore.",
+            "en": "Visit Siena lists the Orto de' Pecci among the accessible places. The paths are, however, in a valley area: for details on the individual paths, ask the operator to confirm.",
+            "fr": "Visit Siena inclut l'Orto de' Pecci parmi les lieux accessibles. Les sentiers se trouvent toutefois dans une zone de vallée : pour savoir comment sont les différents sentiers, demande confirmation au gestionnaire.",
+            "de": "Visit Siena führt das Orto de' Pecci unter den barrierefreien Orten auf. Die Wege liegen jedoch in einem Talgebiet: Für Einzelheiten zu den einzelnen Pfaden frag beim Betreiber nach.",
+            "es": "Visit Siena incluye el Orto de' Pecci entre los lugares accesibles. Los senderos están, sin embargo, en una zona de valle: para saber cómo son los distintos senderos, pide confirmación al gestor."
+          }
+        }
+      },
+      "nomi": {
+        "it": "Orto de' Pecci",
+        "en": "Orto de' Pecci",
+        "fr": "Orto de' Pecci",
+        "de": "Orto de' Pecci",
+        "es": "Orto de' Pecci"
+      },
+      "immagine": null,
+      "galleria": null,
+      "curiosita": true
     }
   ]
 }

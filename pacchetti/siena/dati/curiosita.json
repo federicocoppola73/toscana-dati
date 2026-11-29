@@ -1,4 +1,24 @@
 {
- "_nota": "Siena: luoghi curiosi",
- "curiosita": []
+  "_nota": "Siena: luoghi curiosi",
+  "curiosita": [
+    {
+      "id": "orto-de-pecci",
+      "titolo": {
+        "it": "Orto de' Pecci: una valle verde nel cuore di Siena",
+        "en": "Orto de' Pecci: a green valley in the heart of Siena",
+        "fr": "Orto de' Pecci : une vallée verte au cœur de Sienne",
+        "de": "Orto de' Pecci: ein grünes Tal im Herzen von Siena",
+        "es": "Orto de' Pecci: un valle verde en el corazón de Siena"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Una valle verde che sembra appartenere a un'altra epoca, nascosta a pochi passi da Piazza del Campo.",
+        "en": "A green valley that seems to belong to another era, hidden a few steps from Piazza del Campo.",
+        "fr": "Une vallée verte qui semble appartenir à une autre époque, cachée à quelques pas de la Piazza del Campo.",
+        "de": "Ein grünes Tal, das einer anderen Epoche anzugehören scheint, versteckt nur wenige Schritte von der Piazza del Campo entfernt.",
+        "es": "Un valle verde que parece pertenecer a otra época, escondido a pocos pasos de la Piazza del Campo."
+      },
+      "luogo_id": "orto-de-pecci"
+    }
+  ]
 }
