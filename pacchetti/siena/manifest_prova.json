@@ -1,5 +1,5 @@
 {
- "versione": "4080ac3b8519",
+ "versione": "1304cde2c69c",
  "tipo": "prova",
  "file": [
   {
@@ -145,6 +145,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/piazza-del-campo_4.webp",
    "sha256": "190fe22e9758b19814e0e977aa9d46899c96515067d8f74a390ded6562c4f02b",
    "byte": 134476
+  },
+  {
+   "path": "assets/luoghi/santa-maria-della-scala.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/santa-maria-della-scala.webp",
+   "sha256": "2fd4bbd474ad03541bf7d452c7b384ed34255ee34bb37b29ebc7204dd8ce66be",
+   "byte": 204248
+  },
+  {
+   "path": "assets/luoghi/santa-maria-della-scala_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/santa-maria-della-scala_2.webp",
+   "sha256": "c1a0546055c1b7c0a96d93c6ef2c3952df83f6b06fc2b1d0491aff9aed2c1929",
+   "byte": 378020
+  },
+  {
+   "path": "assets/luoghi/santa-maria-della-scala_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/santa-maria-della-scala_3.webp",
+   "sha256": "4c89e206cbbd5427014c6c1796eadfaebc3f5a25c942329899df474734cc6b8b",
+   "byte": 248954
+  },
+  {
+   "path": "assets/luoghi/santa-maria-della-scala_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/santa-maria-della-scala_4.webp",
+   "sha256": "8badc5b8ee1f962874bedea03c758f039ba1378948dbfa5f6139b37df4f539cd",
+   "byte": 247512
+  },
+  {
+   "path": "assets/luoghi/santa-maria-della-scala_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/santa-maria-della-scala_5.webp",
+   "sha256": "4b31c5d97fa9ad80fa9c8a3c08855f3502a41d0bb28d1b2f8c9cdb1b2dc24e7c",
+   "byte": 192434
   },
   {
    "path": "assets/luoghi/torre-del-mangia.webp",
@@ -3539,8 +3569,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/prova/dati/immagini.json",
-   "sha256": "993d1db5faa026923793b521df2e43cd07d69a19269ef602322dafc31397e13b",
-   "byte": 322
+   "sha256": "fbe3b7fd033faf0c264ae2cf71ed43e3fe0ef30d4bedaf1d758a7e9ed3614756",
+   "byte": 354
   },
   {
    "path": "dati/itinerari.json",
@@ -3551,8 +3581,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/prova/dati/luoghi.json",
-   "sha256": "84f3b52f091c5337e96df65605c549b3b6f8ee42447f6f1c5efc35bb2e0444c1",
-   "byte": 101447
+   "sha256": "e102b85826a30e0940d9164d9f1c1a881b7a439c1aaaf6d6a66e6831875347f5",
+   "byte": 102602
   },
   {
    "path": "dati/mappa.json",

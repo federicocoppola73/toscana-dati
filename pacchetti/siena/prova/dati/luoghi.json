@@ -1017,7 +1017,39 @@
     "fr": "Santa Maria della Scala",
     "de": "Santa Maria della Scala",
     "es": "Santa Maria della Scala"
-   }
+   },
+   "immagine": {
+    "autore": "Jastrow",
+    "licenza": "Pubblico dominio",
+    "fonte": "https://commons.wikimedia.org/wiki/File:Facade_Santa_Maria_della_Scala.jpg"
+   },
+   "galleria": [
+    {
+     "autore": "Jastrow",
+     "licenza": "Pubblico dominio",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Facade_Santa_Maria_della_Scala.jpg"
+    },
+    {
+     "autore": "Gennadii Saus i Segura",
+     "licenza": "CC BY-SA 4.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Santissima_Annunziata,_Siena,_Santa_Maria_della_Scala.jpg"
+    },
+    {
+     "autore": "Zairon",
+     "licenza": "CC BY 4.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Siena_Complesso_di_Santa_Maria_della_Scala_Interno_Pellegrinaio_2.jpg"
+    },
+    {
+     "autore": "Zairon",
+     "licenza": "CC BY 4.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Siena_Complesso_di_Santa_Maria_della_Scala_Interno_Pellegrinaio_Affresco_04.jpg"
+    },
+    {
+     "autore": "Zairon",
+     "licenza": "CC BY 4.0",
+     "fonte": "https://commons.wikimedia.org/wiki/File:Siena_Complesso_di_Santa_Maria_della_Scala_Interno_Sagrestia_Vecchia_1.jpg"
+    }
+   ]
   },
   {
    "id": "basilica-di-san-domenico",
