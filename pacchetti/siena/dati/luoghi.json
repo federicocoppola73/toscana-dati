@@ -3101,7 +3101,29 @@
         "fr": "Loggia della Mercanzia",
         "de": "Loggia della Mercanzia",
         "es": "Loggia della Mercanzia"
-      }
+      },
+      "immagine": {
+        "autore": "Jordiferrer",
+        "licenza": "CC BY-SA 4.0"
+      },
+      "galleria": [
+        {
+          "autore": "José Luiz",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0"
+        }
+      ]
     },
     {
       "id": "museo-dell-opera-del-duomo",
