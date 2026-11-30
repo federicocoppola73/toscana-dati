@@ -1,5 +1,5 @@
 {
- "versione": "d5539c37f441",
+ "versione": "38fb6082f353",
  "tipo": "prova",
  "file": [
   {
@@ -23,8 +23,8 @@
   {
    "path": "dati/autobus.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/autobus.json",
-   "sha256": "898ea69670056668d4df2fae7271515a162eccb36b85c839c7f1dfad4db42e4f",
-   "byte": 129
+   "sha256": "8cd338d615bf79b6f9c9d7886d6bbff4183543062efc6eea767e02625b13c9a9",
+   "byte": 154070
   },
   {
    "path": "dati/cibi.json",
@@ -71,8 +71,8 @@
   {
    "path": "dati/orari_autobus.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/orari_autobus.json",
-   "sha256": "fc712679b54451cfd079b1ebb057d16a6fb4f45222bc8947e2891082d30e028d",
-   "byte": 129
+   "sha256": "37b1eea5780d59cb7ba4800a863c28d9eecd879c37585ceb1dc7b39dd9e7e68e",
+   "byte": 252733
   },
   {
    "path": "dati/orari_vaporetti.json",

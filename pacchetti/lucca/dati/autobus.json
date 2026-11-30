@@ -1,7 +1,9489 @@
 {
- "_nota": "Lucca: linee e fermate dei mezzi da generare",
- "validita": [],
- "linee": [],
- "fermate": {},
- "fermataLinee": {}
+ "_nota": "Orari programmati Autolinee Toscane (open data Regione Toscana, feed GTFS), feriale, sabato e festivo, dal 30/11/2026 al 20/12/2026. Generato da strumenti/converti_autobus_at.py. Verificare sul sito Autolinee Toscane.",
+ "validita": [
+  "20261130",
+  "20261220"
+ ],
+ "linee": [
+  {
+   "id": "AUT-4",
+   "etichetta": "4",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "autobus-stazione-fs",
+      "autobus-giusti-1",
+      "autobus-giusti-3",
+      "autobus-giusti-5",
+      "autobus-pacini-1",
+      "autobus-cadorna-1",
+      "autobus-via-tiglio-ang-romana",
+      "gtfs-137704",
+      "gtfs-137684",
+      "gtfs-139378",
+      "gtfs-139374",
+      "gtfs-139366",
+      "gtfs-137645",
+      "autobus-ingrellini-1",
+      "autobus-via-squaglia-ang-bastia",
+      "autobus-via-nottolini-civ-1000",
+      "autobus-via-vitali",
+      "autobus-via-mugnano-poste",
+      "gtfs-137683",
+      "gtfs-137647"
+     ],
+     "richiesta": [],
+     "titolo": "Stazione FS Lucca → Via Mattei"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137647",
+      "autobus-ingrellini-2",
+      "gtfs-137475",
+      "gtfs-139376",
+      "gtfs-139377",
+      "gtfs-137832",
+      "autobus-via-tiglio-ang-romana",
+      "autobus-cadorna-2",
+      "autobus-san-gervasio",
+      "autobus-del-fosso-6",
+      "autobus-arrigoni-2",
+      "autobus-del-peso",
+      "autobus-passerella",
+      "autobus-stazione-fs"
+     ],
+     "richiesta": [],
+     "titolo": "Via Mattei → Stazione FS Lucca"
+    }
+   ]
+  },
+  {
+   "id": "AUT-5",
+   "etichetta": "5",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137259",
+      "gtfs-137453",
+      "gtfs-137483",
+      "gtfs-137263",
+      "gtfs-137267",
+      "gtfs-137726",
+      "gtfs-137310",
+      "gtfs-137490",
+      "autobus-verdi-3",
+      "gtfs-137316",
+      "gtfs-137221",
+      "autobus-del-peso",
+      "autobus-passerella",
+      "autobus-stazione-fs",
+      "autobus-regina-margherita-fs",
+      "autobus-carducci-1",
+      "autobus-carducci-3",
+      "gtfs-137214",
+      "gtfs-137315",
+      "gtfs-137220",
+      "gtfs-137362",
+      "gtfs-137218",
+      "gtfs-137679",
+      "gtfs-137493",
+      "gtfs-137270",
+      "gtfs-137492",
+      "gtfs-137489",
+      "gtfs-137355",
+      "gtfs-137311",
+      "gtfs-137271",
+      "gtfs-137496"
+     ],
+     "richiesta": [],
+     "titolo": "Via Don Sturzo → Pontetetto Chiesa"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137496",
+      "gtfs-137312",
+      "gtfs-137612",
+      "gtfs-137733",
+      "gtfs-137272",
+      "gtfs-137273",
+      "gtfs-137508",
+      "gtfs-137317",
+      "gtfs-137458",
+      "gtfs-137501",
+      "autobus-carducci-2",
+      "autobus-carducci-4",
+      "autobus-passerella",
+      "autobus-stazione-fs",
+      "autobus-regina-margherita-fs",
+      "autobus-del-peso",
+      "gtfs-137221",
+      "gtfs-137316",
+      "autobus-verdi-3",
+      "gtfs-137491",
+      "gtfs-137269",
+      "gtfs-137765",
+      "gtfs-137309",
+      "gtfs-137821",
+      "gtfs-137480",
+      "gtfs-137716",
+      "gtfs-137259"
+     ],
+     "richiesta": [],
+     "titolo": "Pontetetto Chiesa → Via Don Sturzo"
+    }
+   ]
+  },
+  {
+   "id": "AUT-6",
+   "etichetta": "6",
+   "mezzo": "autobus",
+   "colore": "#fdaa10",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "autobus-piazzale-verdi",
+      "autobus-carducci-2",
+      "autobus-carducci-4",
+      "autobus-passerella",
+      "gtfs-137742",
+      "autobus-giusti-1",
+      "autobus-giusti-3",
+      "autobus-giusti-5",
+      "autobus-pacini-1",
+      "autobus-castracani-fotografo",
+      "autobus-castracani-civ-436",
+      "gtfs-137648",
+      "gtfs-137834",
+      "gtfs-137476",
+      "gtfs-137656",
+      "gtfs-137566",
+      "gtfs-137567",
+      "gtfs-137827",
+      "gtfs-137794",
+      "gtfs-137588",
+      "gtfs-137677",
+      "gtfs-137589",
+      "gtfs-137602",
+      "gtfs-137603",
+      "gtfs-137604",
+      "gtfs-137605",
+      "gtfs-137854"
+     ],
+     "richiesta": [],
+     "titolo": "Lucca Piazzale Verdi → Capannori Comune"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137854",
+      "gtfs-137687",
+      "gtfs-137686",
+      "gtfs-137685",
+      "gtfs-137830",
+      "gtfs-137802",
+      "gtfs-137801",
+      "gtfs-137800",
+      "gtfs-137709",
+      "gtfs-137755",
+      "gtfs-137596",
+      "gtfs-137671",
+      "gtfs-137752",
+      "gtfs-137828",
+      "gtfs-137788",
+      "gtfs-137661",
+      "gtfs-137811",
+      "gtfs-137547",
+      "gtfs-137650",
+      "gtfs-137582",
+      "autobus-castracani-scuole-elementari",
+      "autobus-castracani-farmacia",
+      "autobus-pacini-2",
+      "autobus-giusti-4",
+      "autobus-giusti-6",
+      "autobus-regina-margherita-fs",
+      "autobus-carducci-1",
+      "autobus-carducci-3",
+      "autobus-piazzale-verdi"
+     ],
+     "richiesta": [],
+     "titolo": "Capannori Comune → Lucca Piazzale Verdi"
+    }
+   ]
+  },
+  {
+   "id": "AUT-1+",
+   "etichetta": "1+",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137841",
+      "gtfs-137653",
+      "gtfs-137584",
+      "gtfs-137747",
+      "gtfs-137645",
+      "autobus-cadorna-2",
+      "autobus-pacini-2",
+      "autobus-giusti-4",
+      "autobus-giusti-6",
+      "autobus-regina-margherita-fs",
+      "autobus-del-peso",
+      "gtfs-137221",
+      "gtfs-137316",
+      "autobus-verdi-3",
+      "gtfs-137491",
+      "gtfs-137265",
+      "gtfs-137610",
+      "gtfs-137344",
+      "gtfs-137449",
+      "gtfs-137303",
+      "gtfs-137625",
+      "gtfs-137452",
+      "gtfs-137337",
+      "gtfs-137183",
+      "gtfs-137291",
+      "gtfs-137392",
+      "gtfs-137431"
+     ],
+     "richiesta": [],
+     "titolo": "Ospedale San Luca → Sant'Angelo Chiesa"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137390",
+      "gtfs-137425",
+      "gtfs-137391",
+      "gtfs-137461",
+      "gtfs-137187",
+      "gtfs-137439",
+      "gtfs-137191",
+      "gtfs-137258",
+      "gtfs-137260",
+      "gtfs-137197",
+      "gtfs-137485",
+      "gtfs-137724",
+      "gtfs-137490",
+      "autobus-verdi-3",
+      "gtfs-137316",
+      "gtfs-137221",
+      "autobus-del-peso",
+      "autobus-passerella",
+      "autobus-stazione-fs",
+      "autobus-giusti-1",
+      "autobus-giusti-3",
+      "autobus-giusti-5",
+      "autobus-pacini-1",
+      "autobus-cadorna-1",
+      "gtfs-137475",
+      "gtfs-137706",
+      "gtfs-137855",
+      "gtfs-137836",
+      "gtfs-137841"
+     ],
+     "richiesta": [],
+     "titolo": "Nave → Ospedale San Luca"
+    }
+   ]
+  },
+  {
+   "id": "AUT-19",
+   "etichetta": "19",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "autobus-piazzale-verdi",
+      "gtfs-137491",
+      "gtfs-137265",
+      "gtfs-137610",
+      "gtfs-137344",
+      "gtfs-137449",
+      "gtfs-137303",
+      "gtfs-137625",
+      "gtfs-137452",
+      "gtfs-137297",
+      "gtfs-137429",
+      "gtfs-137424",
+      "gtfs-137175",
+      "gtfs-137157",
+      "gtfs-137156",
+      "gtfs-137420",
+      "gtfs-137419",
+      "gtfs-137242",
+      "gtfs-137241",
+      "gtfs-137695",
+      "gtfs-137693",
+      "gtfs-137146",
+      "gtfs-137327",
+      "gtfs-137145",
+      "gtfs-137144",
+      "gtfs-137397",
+      "gtfs-137394",
+      "gtfs-137140",
+      "gtfs-137141"
+     ],
+     "richiesta": [],
+     "titolo": "Lucca Piazzale Verdi → Piazzano"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137141",
+      "gtfs-137143",
+      "gtfs-137275",
+      "gtfs-137398",
+      "gtfs-137324",
+      "gtfs-137151",
+      "gtfs-137408",
+      "gtfs-137155",
+      "gtfs-137387",
+      "gtfs-137162",
+      "gtfs-137243",
+      "gtfs-137624",
+      "gtfs-137148",
+      "gtfs-137287",
+      "gtfs-137421",
+      "gtfs-137173",
+      "gtfs-137174",
+      "gtfs-137160",
+      "gtfs-137461",
+      "gtfs-137187",
+      "gtfs-137439",
+      "gtfs-137191",
+      "gtfs-137258",
+      "gtfs-137260",
+      "gtfs-137197",
+      "gtfs-137485",
+      "gtfs-137724",
+      "gtfs-137490",
+      "autobus-piazzale-verdi"
+     ],
+     "richiesta": [],
+     "titolo": "Piazzano → Lucca Piazzale Verdi"
+    }
+   ]
+  },
+  {
+   "id": "AUT-2+",
+   "etichetta": "2+",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137662",
+      "gtfs-137818",
+      "gtfs-137789",
+      "gtfs-137787",
+      "gtfs-137840",
+      "gtfs-137856",
+      "gtfs-137835",
+      "gtfs-137833",
+      "gtfs-137633",
+      "gtfs-137781",
+      "gtfs-137779",
+      "gtfs-137775",
+      "gtfs-137771",
+      "gtfs-137373",
+      "gtfs-137334",
+      "gtfs-137803",
+      "gtfs-137629",
+      "gtfs-137520",
+      "autobus-san-gervasio",
+      "autobus-del-fosso-6",
+      "autobus-arrigoni-2",
+      "autobus-del-peso",
+      "autobus-passerella",
+      "autobus-stazione-fs",
+      "autobus-regina-margherita-fs",
+      "autobus-carducci-1",
+      "autobus-carducci-3",
+      "gtfs-137354",
+      "gtfs-137205",
+      "gtfs-137721",
+      "gtfs-137627",
+      "gtfs-137451",
+      "gtfs-137450",
+      "gtfs-137715"
+     ],
+     "richiesta": [],
+     "titolo": "San Vito → Chiasso"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137218",
+      "gtfs-137273",
+      "gtfs-137470",
+      "gtfs-137366",
+      "gtfs-137367",
+      "gtfs-137808",
+      "gtfs-137317",
+      "gtfs-137458",
+      "gtfs-137501",
+      "autobus-carducci-2",
+      "autobus-carducci-4",
+      "autobus-passerella",
+      "autobus-stazione-fs",
+      "autobus-regina-margherita-fs",
+      "autobus-del-peso",
+      "autobus-arrigoni-2",
+      "gtfs-137514",
+      "gtfs-137515",
+      "gtfs-137770",
+      "gtfs-137823",
+      "gtfs-137518",
+      "gtfs-137226",
+      "gtfs-137231",
+      "gtfs-137374",
+      "gtfs-137809",
+      "gtfs-137773",
+      "gtfs-137778",
+      "gtfs-137782",
+      "gtfs-137824",
+      "gtfs-137649",
+      "gtfs-137651",
+      "gtfs-137558",
+      "gtfs-137662"
+     ],
+     "richiesta": [],
+     "titolo": "San Concordio → San Vito"
+    }
+   ]
+  },
+  {
+   "id": "AUT-3+",
+   "etichetta": "3+",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137495",
+      "gtfs-137364",
+      "gtfs-137510",
+      "gtfs-137370",
+      "gtfs-137740",
+      "gtfs-137738",
+      "gtfs-137737",
+      "gtfs-137316",
+      "gtfs-137221",
+      "autobus-del-peso",
+      "autobus-passerella",
+      "autobus-stazione-fs"
+     ],
+     "richiesta": [],
+     "titolo": "Pensilina Palatucci → Stazione FS Lucca"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "autobus-stazione-fs",
+      "autobus-regina-margherita-fs",
+      "autobus-del-peso",
+      "gtfs-137221",
+      "gtfs-137316",
+      "gtfs-137737",
+      "gtfs-137738",
+      "gtfs-137741",
+      "gtfs-137511",
+      "gtfs-137230",
+      "gtfs-137769",
+      "gtfs-137807",
+      "gtfs-137739",
+      "gtfs-137736",
+      "gtfs-137467",
+      "gtfs-137495"
+     ],
+     "richiesta": [],
+     "titolo": "Stazione FS Lucca → Pensilina Palatucci"
+    }
+   ]
+  },
+  {
+   "id": "AUT-51",
+   "etichetta": "51",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "autobus-piazzale-verdi",
+      "autobus-carducci-2",
+      "autobus-carducci-4",
+      "autobus-passerella",
+      "gtfs-137742",
+      "autobus-giusti-1",
+      "autobus-giusti-3",
+      "autobus-giusti-5",
+      "autobus-pacini-1",
+      "gtfs-137528",
+      "gtfs-137473",
+      "gtfs-137377",
+      "gtfs-137334",
+      "gtfs-137510",
+      "gtfs-137223",
+      "gtfs-137331",
+      "gtfs-137471",
+      "gtfs-137516",
+      "gtfs-137519",
+      "gtfs-137521",
+      "gtfs-137321",
+      "gtfs-137323",
+      "gtfs-137537",
+      "gtfs-146074",
+      "gtfs-137810",
+      "gtfs-137644",
+      "gtfs-137703",
+      "gtfs-137542",
+      "gtfs-137559",
+      "gtfs-137552",
+      "gtfs-137548",
+      "gtfs-137550",
+      "gtfs-137816",
+      "gtfs-137851",
+      "gtfs-137553"
+     ],
+     "richiesta": [],
+     "titolo": "Lucca Piazzale Verdi → Sesto di Moriano"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137553",
+      "gtfs-137555",
+      "gtfs-137477",
+      "gtfs-137652",
+      "gtfs-137549",
+      "gtfs-137583",
+      "gtfs-137551",
+      "gtfs-137570",
+      "gtfs-137844",
+      "gtfs-137663",
+      "gtfs-137839",
+      "gtfs-137838",
+      "gtfs-137565",
+      "gtfs-137846",
+      "gtfs-137636",
+      "gtfs-137825",
+      "gtfs-137812",
+      "gtfs-137853",
+      "gtfs-137670",
+      "gtfs-137675",
+      "gtfs-172539",
+      "gtfs-137760",
+      "gtfs-137599",
+      "gtfs-137597",
+      "gtfs-137595",
+      "gtfs-137591",
+      "gtfs-137586",
+      "gtfs-137793",
+      "gtfs-137585",
+      "gtfs-137572",
+      "gtfs-137665",
+      "gtfs-137664",
+      "gtfs-137785",
+      "gtfs-137817",
+      "gtfs-137837",
+      "gtfs-137850",
+      "gtfs-137545",
+      "gtfs-137632",
+      "gtfs-137541",
+      "gtfs-137538",
+      "gtfs-137534",
+      "gtfs-137525",
+      "gtfs-137523",
+      "gtfs-137773",
+      "gtfs-137615",
+      "gtfs-137334",
+      "gtfs-137510",
+      "gtfs-137223",
+      "gtfs-137467",
+      "gtfs-137494",
+      "autobus-piazzale-verdi"
+     ],
+     "richiesta": [],
+     "titolo": "Sesto di Moriano → Lucca Piazzale Verdi"
+    }
+   ]
+  },
+  {
+   "id": "AUT-53",
+   "etichetta": "53",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "autobus-piazzale-verdi",
+      "autobus-carducci-2",
+      "autobus-carducci-4",
+      "autobus-passerella",
+      "gtfs-137742",
+      "autobus-giusti-1",
+      "autobus-giusti-3",
+      "autobus-giusti-5",
+      "autobus-pacini-1",
+      "gtfs-137528",
+      "gtfs-137473",
+      "gtfs-137377",
+      "gtfs-137334",
+      "gtfs-137510",
+      "gtfs-137223",
+      "gtfs-137331",
+      "gtfs-137224",
+      "gtfs-137363",
+      "gtfs-137734",
+      "gtfs-137727",
+      "gtfs-137622",
+      "gtfs-137207",
+      "gtfs-137351",
+      "gtfs-137198",
+      "gtfs-137463",
+      "gtfs-137626",
+      "gtfs-137443",
+      "gtfs-137441",
+      "gtfs-137433",
+      "gtfs-137182",
+      "gtfs-137249",
+      "gtfs-137159"
+     ],
+     "richiesta": [],
+     "titolo": "Lucca Piazzale Verdi → Carignano Chiesa Capolinea"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137159",
+      "gtfs-137746",
+      "gtfs-137710",
+      "gtfs-137283",
+      "gtfs-137339",
+      "gtfs-137192",
+      "gtfs-137341",
+      "gtfs-137804",
+      "gtfs-137719",
+      "gtfs-137722",
+      "gtfs-137621",
+      "gtfs-137210",
+      "gtfs-137357",
+      "gtfs-137215",
+      "gtfs-137468",
+      "gtfs-137509",
+      "gtfs-137227",
+      "gtfs-137513",
+      "gtfs-137512",
+      "gtfs-137613",
+      "gtfs-137510",
+      "gtfs-137231",
+      "gtfs-137295",
+      "gtfs-137378",
+      "gtfs-137472",
+      "autobus-pacini-2",
+      "autobus-giusti-4",
+      "autobus-giusti-6",
+      "autobus-regina-margherita-fs",
+      "autobus-carducci-1",
+      "autobus-carducci-3",
+      "autobus-piazzale-verdi"
+     ],
+     "richiesta": [],
+     "titolo": "Carignano Chiesa Capolinea → Lucca Piazzale Verdi"
+    }
+   ]
+  },
+  {
+   "id": "AUT-54",
+   "etichetta": "54",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "autobus-piazzale-verdi",
+      "gtfs-137214",
+      "gtfs-137315",
+      "gtfs-137220",
+      "gtfs-137362",
+      "gtfs-137218",
+      "gtfs-137731",
+      "gtfs-137730",
+      "gtfs-137271",
+      "gtfs-137359",
+      "gtfs-137457",
+      "gtfs-137361",
+      "gtfs-137806",
+      "gtfs-137352",
+      "gtfs-137764",
+      "gtfs-137723",
+      "gtfs-137609",
+      "gtfs-137200",
+      "gtfs-137348",
+      "gtfs-137482",
+      "gtfs-137194",
+      "gtfs-137444",
+      "gtfs-137440",
+      "gtfs-137435",
+      "gtfs-137281",
+      "gtfs-137253",
+      "gtfs-137181",
+      "gtfs-137642",
+      "gtfs-137460",
+      "gtfs-137702",
+      "gtfs-137426",
+      "gtfs-137701"
+     ],
+     "richiesta": [],
+     "titolo": "Lucca Piazzale Verdi → S.Maria G. Capolinea"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137701",
+      "gtfs-137250",
+      "gtfs-137711",
+      "gtfs-137282",
+      "gtfs-137338",
+      "gtfs-137189",
+      "gtfs-137340",
+      "gtfs-137805",
+      "gtfs-137720",
+      "gtfs-137481",
+      "gtfs-137202",
+      "gtfs-137201",
+      "gtfs-137349",
+      "gtfs-137204",
+      "gtfs-137465",
+      "gtfs-137487",
+      "gtfs-137455",
+      "gtfs-137457",
+      "gtfs-137361",
+      "gtfs-137728",
+      "gtfs-137312",
+      "gtfs-137612",
+      "gtfs-137733",
+      "gtfs-137272",
+      "gtfs-137273",
+      "gtfs-137508",
+      "gtfs-137317",
+      "gtfs-137458",
+      "gtfs-137501",
+      "autobus-piazzale-verdi"
+     ],
+     "richiesta": [],
+     "titolo": "S.Maria G. Capolinea → Lucca Piazzale Verdi"
+    }
+   ]
+  },
+  {
+   "id": "AUT-55",
+   "etichetta": "55",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "autobus-piazzale-verdi",
+      "gtfs-137491",
+      "gtfs-137265",
+      "gtfs-137610",
+      "gtfs-137344",
+      "gtfs-137449",
+      "gtfs-137303",
+      "gtfs-137625",
+      "gtfs-137452",
+      "gtfs-137297",
+      "gtfs-137429",
+      "gtfs-137424",
+      "gtfs-137175",
+      "gtfs-137157",
+      "gtfs-137156",
+      "gtfs-137420",
+      "gtfs-137419",
+      "gtfs-137242",
+      "gtfs-137241",
+      "gtfs-137243",
+      "gtfs-137624",
+      "gtfs-137148",
+      "gtfs-137287",
+      "gtfs-137163",
+      "gtfs-137411",
+      "gtfs-137161",
+      "gtfs-137133",
+      "gtfs-137328",
+      "gtfs-137154",
+      "gtfs-137326",
+      "gtfs-137127",
+      "gtfs-137168",
+      "gtfs-137403",
+      "gtfs-137405",
+      "gtfs-137152",
+      "gtfs-137126",
+      "gtfs-137404",
+      "gtfs-137325"
+     ],
+     "richiesta": [],
+     "titolo": "Lucca Piazzale Verdi → Maggiano Chiesa"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137325",
+      "gtfs-137382",
+      "gtfs-137137",
+      "gtfs-137412",
+      "gtfs-137415",
+      "gtfs-137419",
+      "gtfs-137242",
+      "gtfs-137241",
+      "gtfs-137243",
+      "gtfs-137624",
+      "gtfs-137148",
+      "gtfs-137287",
+      "gtfs-137421",
+      "gtfs-137173",
+      "gtfs-137174",
+      "gtfs-137160",
+      "gtfs-137391",
+      "gtfs-137461",
+      "gtfs-137187",
+      "gtfs-137439",
+      "gtfs-137191",
+      "gtfs-137258",
+      "gtfs-137260",
+      "gtfs-137197",
+      "gtfs-137485",
+      "gtfs-137724",
+      "gtfs-137490",
+      "autobus-piazzale-verdi"
+     ],
+     "richiesta": [],
+     "titolo": "Maggiano Chiesa → Lucca Piazzale Verdi"
+    }
+   ]
+  },
+  {
+   "id": "AUT-57",
+   "etichetta": "57",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "autobus-piazzale-verdi",
+      "autobus-carducci-2",
+      "autobus-carducci-4",
+      "autobus-passerella",
+      "gtfs-137742",
+      "autobus-giusti-1",
+      "autobus-giusti-3",
+      "autobus-giusti-5",
+      "autobus-pacini-1",
+      "gtfs-137528",
+      "gtfs-137473",
+      "gtfs-137377",
+      "gtfs-137334",
+      "gtfs-137510",
+      "gtfs-137223",
+      "gtfs-137331",
+      "gtfs-137471",
+      "gtfs-137516",
+      "gtfs-137519",
+      "gtfs-137371",
+      "gtfs-137330",
+      "gtfs-137504",
+      "gtfs-137502",
+      "gtfs-137500",
+      "gtfs-137456",
+      "gtfs-137213",
+      "gtfs-137212",
+      "gtfs-137466",
+      "gtfs-137350",
+      "gtfs-137486",
+      "gtfs-137762",
+      "gtfs-137820",
+      "gtfs-137763",
+      "gtfs-137717",
+      "gtfs-137447",
+      "gtfs-137190",
+      "gtfs-137284",
+      "gtfs-137251"
+     ],
+     "richiesta": [],
+     "titolo": "Lucca Piazzale Verdi → P.Te Maddalena"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137251",
+      "gtfs-137186",
+      "gtfs-137713",
+      "gtfs-137618",
+      "gtfs-137446",
+      "gtfs-137718",
+      "gtfs-137345",
+      "gtfs-137203",
+      "gtfs-137208",
+      "gtfs-137611",
+      "gtfs-137358",
+      "gtfs-137360",
+      "gtfs-137499",
+      "gtfs-137766",
+      "gtfs-137735",
+      "gtfs-137365",
+      "gtfs-137319",
+      "gtfs-137228",
+      "gtfs-137320",
+      "gtfs-137229",
+      "gtfs-137369",
+      "gtfs-137227",
+      "gtfs-137513",
+      "gtfs-137512",
+      "gtfs-137613",
+      "gtfs-137510",
+      "gtfs-137231",
+      "gtfs-137295",
+      "gtfs-137378",
+      "gtfs-137472",
+      "autobus-pacini-2",
+      "autobus-giusti-4",
+      "autobus-giusti-6",
+      "autobus-regina-margherita-fs",
+      "autobus-carducci-1",
+      "autobus-carducci-3",
+      "autobus-piazzale-verdi"
+     ],
+     "richiesta": [],
+     "titolo": "P.Te Maddalena → Lucca Piazzale Verdi"
+    }
+   ]
+  },
+  {
+   "id": "AUT-58",
+   "etichetta": "58",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "autobus-piazzale-verdi",
+      "gtfs-137491",
+      "gtfs-137265",
+      "gtfs-137610",
+      "gtfs-137344",
+      "gtfs-137449",
+      "gtfs-137303",
+      "gtfs-137625",
+      "gtfs-137452",
+      "gtfs-137297",
+      "gtfs-137429",
+      "gtfs-137424",
+      "gtfs-137175",
+      "gtfs-137289",
+      "gtfs-137248",
+      "gtfs-137150",
+      "gtfs-137745",
+      "gtfs-137416",
+      "gtfs-137414",
+      "gtfs-137410",
+      "gtfs-137279",
+      "gtfs-137278",
+      "gtfs-137135",
+      "gtfs-137171",
+      "gtfs-137129",
+      "gtfs-137744",
+      "gtfs-137691",
+      "gtfs-137690",
+      "gtfs-137169",
+      "gtfs-137381",
+      "gtfs-137402",
+      "gtfs-137401",
+      "gtfs-137400",
+      "gtfs-137286",
+      "gtfs-137276",
+      "gtfs-137165",
+      "gtfs-137124",
+      "gtfs-137380"
+     ],
+     "richiesta": [],
+     "titolo": "Lucca Piazzale Verdi → Balbano Capolinea"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137380",
+      "gtfs-137164",
+      "gtfs-137395",
+      "gtfs-137396",
+      "gtfs-137167",
+      "gtfs-137399",
+      "gtfs-137277",
+      "gtfs-137640",
+      "gtfs-137688",
+      "gtfs-137689",
+      "gtfs-137607",
+      "gtfs-137692",
+      "gtfs-137385",
+      "gtfs-137170",
+      "gtfs-137130",
+      "gtfs-137236",
+      "gtfs-137329",
+      "gtfs-137136",
+      "gtfs-137238",
+      "gtfs-137413",
+      "gtfs-137641",
+      "gtfs-137698",
+      "gtfs-137699",
+      "gtfs-137700",
+      "gtfs-137160",
+      "gtfs-137391",
+      "gtfs-137461",
+      "gtfs-137187",
+      "gtfs-137439",
+      "gtfs-137191",
+      "gtfs-137258",
+      "gtfs-137260",
+      "gtfs-137197",
+      "gtfs-137485",
+      "gtfs-137724",
+      "gtfs-137490",
+      "autobus-piazzale-verdi"
+     ],
+     "richiesta": [],
+     "titolo": "Balbano Capolinea → Lucca Piazzale Verdi"
+    }
+   ]
+  },
+  {
+   "id": "AUT-59",
+   "etichetta": "59",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "autobus-piazzale-verdi",
+      "autobus-carducci-2",
+      "autobus-carducci-4",
+      "autobus-passerella",
+      "gtfs-137742",
+      "autobus-giusti-1",
+      "autobus-giusti-3",
+      "autobus-giusti-5",
+      "autobus-pacini-1",
+      "gtfs-137528",
+      "gtfs-137473",
+      "gtfs-137377",
+      "gtfs-137334",
+      "gtfs-137510",
+      "gtfs-137230",
+      "gtfs-137332",
+      "gtfs-137335",
+      "gtfs-137776",
+      "gtfs-137780",
+      "gtfs-137540",
+      "gtfs-137705",
+      "gtfs-137646",
+      "gtfs-137546",
+      "gtfs-137557",
+      "gtfs-137657",
+      "gtfs-137659",
+      "gtfs-137786",
+      "gtfs-137707",
+      "gtfs-137843",
+      "gtfs-137562",
+      "gtfs-137564",
+      "gtfs-137842",
+      "gtfs-137845",
+      "gtfs-137847",
+      "gtfs-137577",
+      "gtfs-137580",
+      "gtfs-137590",
+      "gtfs-137593",
+      "gtfs-137814",
+      "gtfs-137796",
+      "gtfs-137587",
+      "gtfs-137552",
+      "gtfs-137548",
+      "gtfs-137550",
+      "gtfs-137816",
+      "gtfs-137851",
+      "gtfs-137553"
+     ],
+     "richiesta": [],
+     "titolo": "Lucca Piazzale Verdi → Sesto di Moriano"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137798",
+      "gtfs-137753",
+      "gtfs-137674",
+      "gtfs-137673",
+      "gtfs-137591",
+      "gtfs-137586",
+      "gtfs-137793",
+      "gtfs-137585",
+      "gtfs-137813",
+      "gtfs-137666",
+      "gtfs-137852",
+      "gtfs-137563",
+      "gtfs-137634",
+      "gtfs-137665",
+      "gtfs-137664",
+      "gtfs-137785",
+      "gtfs-137817",
+      "gtfs-137837",
+      "gtfs-137850",
+      "gtfs-137545",
+      "gtfs-137632",
+      "gtfs-137541",
+      "gtfs-137538",
+      "gtfs-137682",
+      "gtfs-137774",
+      "gtfs-137630",
+      "gtfs-137232",
+      "gtfs-137517",
+      "gtfs-137510",
+      "gtfs-137231",
+      "gtfs-137295",
+      "gtfs-137378",
+      "gtfs-137472",
+      "autobus-pacini-2",
+      "autobus-giusti-4",
+      "autobus-giusti-6",
+      "autobus-regina-margherita-fs",
+      "autobus-carducci-1",
+      "autobus-carducci-3",
+      "autobus-piazzale-verdi"
+     ],
+     "richiesta": [],
+     "titolo": "Marlia Casa di Riposo → Lucca Piazzale Verdi"
+    }
+   ]
+  },
+  {
+   "id": "AUT-61",
+   "etichetta": "61",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "autobus-piazzale-verdi",
+      "gtfs-137497",
+      "gtfs-137364",
+      "gtfs-137510",
+      "gtfs-137231",
+      "gtfs-137772",
+      "gtfs-137775",
+      "gtfs-137293",
+      "gtfs-137524",
+      "gtfs-137336",
+      "gtfs-137474",
+      "gtfs-137540",
+      "gtfs-137543",
+      "gtfs-137556",
+      "gtfs-137561",
+      "gtfs-137660",
+      "gtfs-137569",
+      "gtfs-137573",
+      "gtfs-137791",
+      "gtfs-137668",
+      "gtfs-137667",
+      "gtfs-137576",
+      "gtfs-137758",
+      "gtfs-137635",
+      "gtfs-137790",
+      "gtfs-137669",
+      "gtfs-137579",
+      "gtfs-137672",
+      "gtfs-137754",
+      "gtfs-137797",
+      "gtfs-137815",
+      "gtfs-137848",
+      "gtfs-137600",
+      "gtfs-137601",
+      "gtfs-137678"
+     ],
+     "richiesta": [],
+     "titolo": "Lucca Piazzale Verdi → Lammari Liso"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137678",
+      "gtfs-137849",
+      "gtfs-137676",
+      "gtfs-137598",
+      "gtfs-137757",
+      "gtfs-137756",
+      "gtfs-137638",
+      "gtfs-137637",
+      "gtfs-137592",
+      "gtfs-137578",
+      "gtfs-137792",
+      "gtfs-137749",
+      "gtfs-137571",
+      "gtfs-137750",
+      "gtfs-137574",
+      "gtfs-137575",
+      "gtfs-137826",
+      "gtfs-137751",
+      "gtfs-137759",
+      "gtfs-137568",
+      "gtfs-137658",
+      "gtfs-137748",
+      "gtfs-137554",
+      "gtfs-137544",
+      "gtfs-137538",
+      "gtfs-137534",
+      "gtfs-137525",
+      "gtfs-137523",
+      "gtfs-137375",
+      "gtfs-137773",
+      "gtfs-137615",
+      "gtfs-137334",
+      "gtfs-137510",
+      "gtfs-137223",
+      "gtfs-137467",
+      "gtfs-137494",
+      "autobus-piazzale-verdi"
+     ],
+     "richiesta": [],
+     "titolo": "Lammari Liso → Lucca Piazzale Verdi"
+    }
+   ]
+  },
+  {
+   "id": "AUT-63",
+   "etichetta": "63",
+   "mezzo": "autobus",
+   "colore": "#15ac96",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "autobus-piazzale-verdi",
+      "gtfs-137491",
+      "gtfs-137356",
+      "gtfs-137354",
+      "gtfs-137209",
+      "gtfs-137307",
+      "gtfs-137264",
+      "gtfs-137484",
+      "gtfs-137479",
+      "gtfs-137343",
+      "gtfs-137193",
+      "gtfs-137302",
+      "gtfs-137300",
+      "gtfs-137462",
+      "gtfs-137438",
+      "gtfs-136611",
+      "gtfs-137188",
+      "gtfs-137292",
+      "gtfs-137301",
+      "gtfs-137254",
+      "gtfs-137298",
+      "gtfs-137434",
+      "gtfs-137430",
+      "gtfs-137290"
+     ],
+     "richiesta": [],
+     "titolo": "Lucca Piazzale Verdi → Meati Capolinea"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137290",
+      "gtfs-137252",
+      "gtfs-137184",
+      "gtfs-137299",
+      "gtfs-137255",
+      "gtfs-137300",
+      "gtfs-137462",
+      "gtfs-137438",
+      "gtfs-136611",
+      "gtfs-137188",
+      "gtfs-137292",
+      "gtfs-137301",
+      "gtfs-137257",
+      "gtfs-137445",
+      "gtfs-137448",
+      "gtfs-137454",
+      "gtfs-137346",
+      "gtfs-137206",
+      "gtfs-137308",
+      "gtfs-137268",
+      "gtfs-137205",
+      "gtfs-137721",
+      "gtfs-137627",
+      "gtfs-137451",
+      "gtfs-137450",
+      "gtfs-137715"
+     ],
+     "richiesta": [],
+     "titolo": "Meati Capolinea → Chiasso"
+    }
+   ]
+  },
+  {
+   "id": "AUT-67",
+   "etichetta": "67",
+   "mezzo": "autobus",
+   "colore": "#fdaa10",
+   "testo": "#FFFFFF",
+   "notturna": false,
+   "gestore": "Autolinee Toscane",
+   "pdf": "https://www.at-bus.it/it/viaggia/linee-e-orari/lucca",
+   "direzioni": [
+    {
+     "direzione": 0,
+     "circolare": false,
+     "fermate": [
+      "autobus-piazzale-verdi",
+      "gtfs-137491",
+      "gtfs-137628",
+      "gtfs-137306",
+      "gtfs-137261",
+      "gtfs-137304",
+      "gtfs-137619",
+      "gtfs-137256",
+      "gtfs-137185",
+      "gtfs-137247",
+      "gtfs-137427",
+      "gtfs-137179",
+      "gtfs-137178",
+      "gtfs-137176",
+      "gtfs-137459",
+      "gtfs-137423",
+      "gtfs-137389",
+      "gtfs-137172",
+      "gtfs-137244",
+      "gtfs-137147",
+      "gtfs-137240",
+      "gtfs-137409",
+      "gtfs-137132",
+      "gtfs-137153"
+     ],
+     "richiesta": [],
+     "titolo": "Lucca Piazzale Verdi → Ripafratta Stazione"
+    },
+    {
+     "direzione": 1,
+     "circolare": false,
+     "fermate": [
+      "gtfs-137153",
+      "gtfs-137131",
+      "gtfs-137138",
+      "gtfs-137418",
+      "gtfs-137422",
+      "gtfs-137245",
+      "gtfs-137288",
+      "gtfs-137158",
+      "gtfs-137177",
+      "gtfs-137280",
+      "gtfs-137180",
+      "gtfs-137428",
+      "gtfs-137432",
+      "gtfs-137436",
+      "gtfs-137617",
+      "gtfs-137714",
+      "gtfs-137305",
+      "gtfs-137199",
+      "gtfs-137262",
+      "gtfs-137266",
+      "gtfs-137356",
+      "autobus-piazzale-verdi"
+     ],
+     "richiesta": [],
+     "titolo": "Ripafratta Stazione → Lucca Piazzale Verdi"
+    }
+   ]
+  }
+ ],
+ "fermate": {
+  "autobus-stazione-fs": {
+   "nome": "Stazione FS Lucca",
+   "lat": 43.83756,
+   "lon": 10.505397,
+   "linee": [
+    "AUT-4",
+    "AUT-5",
+    "AUT-1+",
+    "AUT-2+",
+    "AUT-3+"
+   ]
+  },
+  "autobus-giusti-1": {
+   "nome": "Giusti 1",
+   "lat": 43.838625,
+   "lon": 10.50817,
+   "linee": [
+    "AUT-4",
+    "AUT-6",
+    "AUT-1+",
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "autobus-giusti-3": {
+   "nome": "Viale Giusti",
+   "lat": 43.839372,
+   "lon": 10.510798,
+   "linee": [
+    "AUT-4",
+    "AUT-6",
+    "AUT-1+",
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "autobus-giusti-5": {
+   "nome": "Giusti 5",
+   "lat": 43.840097,
+   "lon": 10.513423,
+   "linee": [
+    "AUT-4",
+    "AUT-6",
+    "AUT-1+",
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "autobus-pacini-1": {
+   "nome": "Pacini 1",
+   "lat": 43.842025,
+   "lon": 10.515468,
+   "linee": [
+    "AUT-4",
+    "AUT-6",
+    "AUT-1+",
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "autobus-cadorna-1": {
+   "nome": "Viale Cadorna",
+   "lat": 43.842418,
+   "lon": 10.517717,
+   "linee": [
+    "AUT-4",
+    "AUT-1+"
+   ]
+  },
+  "autobus-via-tiglio-ang-romana": {
+   "nome": "Via Tiglio Ang.Romana",
+   "lat": 43.843405,
+   "lon": 10.518673,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "gtfs-137704": {
+   "nome": "Via Romana Pass.Livello",
+   "lat": 43.844203,
+   "lon": 10.521192,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "gtfs-137684": {
+   "nome": "Via Romana Ang.Bongi",
+   "lat": 43.844457,
+   "lon": 10.523162,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "gtfs-139378": {
+   "nome": "Bongi",
+   "lat": 43.844242,
+   "lon": 10.523817,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "gtfs-139374": {
+   "nome": "Lazzareschi",
+   "lat": 43.843305,
+   "lon": 10.523287,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "gtfs-139366": {
+   "nome": "Sandei 1",
+   "lat": 43.841695,
+   "lon": 10.521957,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "gtfs-137645": {
+   "nome": "Via di Tiglio",
+   "lat": 43.841362,
+   "lon": 10.52097,
+   "linee": [
+    "AUT-4",
+    "AUT-1+"
+   ]
+  },
+  "autobus-ingrellini-1": {
+   "nome": "Ingrillini 1",
+   "lat": 43.837935,
+   "lon": 10.517982,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "autobus-via-squaglia-ang-bastia": {
+   "nome": "Via Squaglia Ang.Bastia",
+   "lat": 43.834577,
+   "lon": 10.514895,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "autobus-via-nottolini-civ-1000": {
+   "nome": "Via Nottolini Civ.1000",
+   "lat": 43.833907,
+   "lon": 10.514518,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "autobus-via-vitali": {
+   "nome": "Via Vitali Ang.Nottolini",
+   "lat": 43.832368,
+   "lon": 10.517202,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "autobus-via-mugnano-poste": {
+   "nome": "Via Mugnano Poste",
+   "lat": 43.831993,
+   "lon": 10.519942,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "gtfs-137683": {
+   "nome": "Via Mugnano Civ.914",
+   "lat": 43.831583,
+   "lon": 10.52278,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "gtfs-137647": {
+   "nome": "Via Mattei",
+   "lat": 43.83435,
+   "lon": 10.521913,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "autobus-ingrellini-2": {
+   "nome": "Ingrillini 2",
+   "lat": 43.83776,
+   "lon": 10.518087,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "gtfs-137475": {
+   "nome": "Via di Tiglio",
+   "lat": 43.841225,
+   "lon": 10.520808,
+   "linee": [
+    "AUT-4",
+    "AUT-1+"
+   ]
+  },
+  "gtfs-139376": {
+   "nome": "Barsocchini",
+   "lat": 43.84215,
+   "lon": 10.522832,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "gtfs-139377": {
+   "nome": "Sandei 2",
+   "lat": 43.843702,
+   "lon": 10.522708,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "gtfs-137832": {
+   "nome": "Via Romana Civ.2699",
+   "lat": 43.844328,
+   "lon": 10.521337,
+   "linee": [
+    "AUT-4"
+   ]
+  },
+  "autobus-cadorna-2": {
+   "nome": "Viale Cadorna",
+   "lat": 43.842523,
+   "lon": 10.517735,
+   "linee": [
+    "AUT-4",
+    "AUT-1+"
+   ]
+  },
+  "autobus-san-gervasio": {
+   "nome": "Porta San Gervasio",
+   "lat": 43.842587,
+   "lon": 10.509683,
+   "linee": [
+    "AUT-4",
+    "AUT-2+"
+   ]
+  },
+  "autobus-del-fosso-6": {
+   "nome": "Del Fosso 6",
+   "lat": 43.840322,
+   "lon": 10.508428,
+   "linee": [
+    "AUT-4",
+    "AUT-2+"
+   ]
+  },
+  "autobus-arrigoni-2": {
+   "nome": "Arrigoni 2",
+   "lat": 43.839955,
+   "lon": 10.506263,
+   "linee": [
+    "AUT-4",
+    "AUT-2+"
+   ]
+  },
+  "autobus-del-peso": {
+   "nome": "Via del Peso",
+   "lat": 43.83946,
+   "lon": 10.503127,
+   "linee": [
+    "AUT-4",
+    "AUT-5",
+    "AUT-1+",
+    "AUT-2+",
+    "AUT-3+"
+   ]
+  },
+  "autobus-passerella": {
+   "nome": "Passerella",
+   "lat": 43.83766,
+   "lon": 10.503208,
+   "linee": [
+    "AUT-4",
+    "AUT-5",
+    "AUT-6",
+    "AUT-1+",
+    "AUT-2+",
+    "AUT-3+",
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137259": {
+   "nome": "Via Don Sturzo",
+   "lat": 43.847032,
+   "lon": 10.477775,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137453": {
+   "nome": "Via Vecchi Pardini",
+   "lat": 43.846848,
+   "lon": 10.480995,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137483": {
+   "nome": "Via Vecchi Pardini Civ. 254",
+   "lat": 43.847263,
+   "lon": 10.483973,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137263": {
+   "nome": "Via Cavalletti Bar",
+   "lat": 43.847723,
+   "lon": 10.486355,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137267": {
+   "nome": "Via Cavalletti Fr. Via Meassino",
+   "lat": 43.847223,
+   "lon": 10.489198,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137726": {
+   "nome": "Via Cavalletti Ang.Rose",
+   "lat": 43.846672,
+   "lon": 10.491025,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137310": {
+   "nome": "Via delle Rose",
+   "lat": 43.844525,
+   "lon": 10.490693,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137490": {
+   "nome": "Sant'Anna Chiesa",
+   "lat": 43.84285,
+   "lon": 10.49183,
+   "linee": [
+    "AUT-5",
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "autobus-verdi-3": {
+   "nome": "Via Vittorio Emanuele",
+   "lat": 43.842242,
+   "lon": 10.497367,
+   "linee": [
+    "AUT-5",
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137316": {
+   "nome": "Piazza Napoleone",
+   "lat": 43.84181,
+   "lon": 10.502228,
+   "linee": [
+    "AUT-5",
+    "AUT-1+",
+    "AUT-3+"
+   ]
+  },
+  "gtfs-137221": {
+   "nome": "S.Girolamo",
+   "lat": 43.84063,
+   "lon": 10.50276,
+   "linee": [
+    "AUT-5",
+    "AUT-1+",
+    "AUT-3+"
+   ]
+  },
+  "autobus-regina-margherita-fs": {
+   "nome": "Regina Margherita FS",
+   "lat": 43.838457,
+   "lon": 10.505053,
+   "linee": [
+    "AUT-5",
+    "AUT-6",
+    "AUT-1+",
+    "AUT-2+",
+    "AUT-3+",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "autobus-carducci-1": {
+   "nome": "Viale Carducci",
+   "lat": 43.838215,
+   "lon": 10.499992,
+   "linee": [
+    "AUT-5",
+    "AUT-6",
+    "AUT-2+",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "autobus-carducci-3": {
+   "nome": "Viale Carducci",
+   "lat": 43.839207,
+   "lon": 10.496982,
+   "linee": [
+    "AUT-5",
+    "AUT-6",
+    "AUT-2+",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137214": {
+   "nome": "Via Bandettini",
+   "lat": 43.83636,
+   "lon": 10.495785,
+   "linee": [
+    "AUT-5",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137315": {
+   "nome": "Via Bandettini",
+   "lat": 43.836455,
+   "lon": 10.497948,
+   "linee": [
+    "AUT-5",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137220": {
+   "nome": "San Concordio Chiesa",
+   "lat": 43.835557,
+   "lon": 10.499697,
+   "linee": [
+    "AUT-5",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137362": {
+   "nome": "San Concordio 3",
+   "lat": 43.834355,
+   "lon": 10.499115,
+   "linee": [
+    "AUT-5",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137218": {
+   "nome": "San Concordio",
+   "lat": 43.832115,
+   "lon": 10.498072,
+   "linee": [
+    "AUT-5",
+    "AUT-2+",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137679": {
+   "nome": "Via Ronco Bar",
+   "lat": 43.82946,
+   "lon": 10.496103,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137493": {
+   "nome": "Via Ronco",
+   "lat": 43.82956,
+   "lon": 10.493898,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137270": {
+   "nome": "Via Gardenie",
+   "lat": 43.82871,
+   "lon": 10.49285,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137492": {
+   "nome": "Via Gardenie",
+   "lat": 43.828087,
+   "lon": 10.492258,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137489": {
+   "nome": "Via Gardenie",
+   "lat": 43.827068,
+   "lon": 10.490627,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137355": {
+   "nome": "Via del Giardino",
+   "lat": 43.825935,
+   "lon": 10.490863,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137311": {
+   "nome": "Via del Giardino",
+   "lat": 43.825802,
+   "lon": 10.493102,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137271": {
+   "nome": "V.Le San Concordio Ang.Giardino",
+   "lat": 43.825333,
+   "lon": 10.494865,
+   "linee": [
+    "AUT-5",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137496": {
+   "nome": "Pontetetto Chiesa",
+   "lat": 43.82336,
+   "lon": 10.494565,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137312": {
+   "nome": "V.Le San Concordio Ang.Giardino",
+   "lat": 43.82516,
+   "lon": 10.494932,
+   "linee": [
+    "AUT-5",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137612": {
+   "nome": "V.Le San Concordio Distributore Esso",
+   "lat": 43.827377,
+   "lon": 10.496,
+   "linee": [
+    "AUT-5",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137733": {
+   "nome": "San Lazzaro",
+   "lat": 43.82913,
+   "lon": 10.49676,
+   "linee": [
+    "AUT-5",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137272": {
+   "nome": "V.Le San Concordio Ang.Europa",
+   "lat": 43.830972,
+   "lon": 10.497667,
+   "linee": [
+    "AUT-5",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137273": {
+   "nome": "Via Savonarola",
+   "lat": 43.831227,
+   "lon": 10.498973,
+   "linee": [
+    "AUT-5",
+    "AUT-2+",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137508": {
+   "nome": "Via della Formica Ang.Tofanelli",
+   "lat": 43.833502,
+   "lon": 10.503578,
+   "linee": [
+    "AUT-5",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137317": {
+   "nome": "Via Guidiccioni",
+   "lat": 43.836277,
+   "lon": 10.502787,
+   "linee": [
+    "AUT-5",
+    "AUT-2+",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137458": {
+   "nome": "Via Bandettini",
+   "lat": 43.836567,
+   "lon": 10.497298,
+   "linee": [
+    "AUT-5",
+    "AUT-2+",
+    "AUT-54"
+   ]
+  },
+  "gtfs-137501": {
+   "nome": "Via Bandettini",
+   "lat": 43.836347,
+   "lon": 10.49556,
+   "linee": [
+    "AUT-5",
+    "AUT-2+",
+    "AUT-54"
+   ]
+  },
+  "autobus-carducci-2": {
+   "nome": "Viale Carducci",
+   "lat": 43.838747,
+   "lon": 10.49802,
+   "linee": [
+    "AUT-5",
+    "AUT-6",
+    "AUT-2+",
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "autobus-carducci-4": {
+   "nome": "Viale Carducci",
+   "lat": 43.83802,
+   "lon": 10.500288,
+   "linee": [
+    "AUT-5",
+    "AUT-6",
+    "AUT-2+",
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137491": {
+   "nome": "Sant'Anna Chiesa",
+   "lat": 43.842947,
+   "lon": 10.49201,
+   "linee": [
+    "AUT-5",
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58",
+    "AUT-63",
+    "AUT-67"
+   ]
+  },
+  "gtfs-137269": {
+   "nome": "Via delle Rose",
+   "lat": 43.844397,
+   "lon": 10.49092,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137765": {
+   "nome": "Via delle Rose Ang.Cavalletti",
+   "lat": 43.846428,
+   "lon": 10.491165,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137309": {
+   "nome": "Via Cavalletti Ang.Via Meassino",
+   "lat": 43.847373,
+   "lon": 10.489068,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137821": {
+   "nome": "Via Cavalletti Ang.Tirassegno",
+   "lat": 43.847865,
+   "lon": 10.48621,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137480": {
+   "nome": "Via Vecchi Pardini Traversa II",
+   "lat": 43.847357,
+   "lon": 10.483735,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "gtfs-137716": {
+   "nome": "Via Vecchi Pardini",
+   "lat": 43.846928,
+   "lon": 10.480617,
+   "linee": [
+    "AUT-5"
+   ]
+  },
+  "autobus-piazzale-verdi": {
+   "nome": "Lucca Piazzale Verdi",
+   "lat": 43.842635,
+   "lon": 10.49622,
+   "linee": [
+    "AUT-6",
+    "AUT-19",
+    "AUT-51",
+    "AUT-53",
+    "AUT-54",
+    "AUT-55",
+    "AUT-57",
+    "AUT-58",
+    "AUT-59",
+    "AUT-61",
+    "AUT-63",
+    "AUT-67"
+   ]
+  },
+  "gtfs-137742": {
+   "nome": "Stazione FS Lucca",
+   "lat": 43.838205,
+   "lon": 10.50645,
+   "linee": [
+    "AUT-6",
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "autobus-castracani-fotografo": {
+   "nome": "Viale Castracani",
+   "lat": 43.84448,
+   "lon": 10.51774,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "autobus-castracani-civ-436": {
+   "nome": "Viale Castracani",
+   "lat": 43.845578,
+   "lon": 10.519457,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137648": {
+   "nome": "V.Le Castracani Civ.812",
+   "lat": 43.848145,
+   "lon": 10.523588,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137834": {
+   "nome": "Via Dante Alighieri",
+   "lat": 43.847588,
+   "lon": 10.525097,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137476": {
+   "nome": "Via Romana Ang. Alighieri",
+   "lat": 43.844782,
+   "lon": 10.525665,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137656": {
+   "nome": "Via Romana Ang. Piaggia",
+   "lat": 43.844852,
+   "lon": 10.529783,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137566": {
+   "nome": "Romana Ospedale San Luca",
+   "lat": 43.844525,
+   "lon": 10.534358,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137567": {
+   "nome": "Via Romana Ang.Paladini",
+   "lat": 43.84446,
+   "lon": 10.535893,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137827": {
+   "nome": "Via Romana Civ.1986",
+   "lat": 43.843953,
+   "lon": 10.542818,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137794": {
+   "nome": "Antraccoli",
+   "lat": 43.843067,
+   "lon": 10.547622,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137588": {
+   "nome": "Via Romana Chiesa",
+   "lat": 43.841607,
+   "lon": 10.555522,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137677": {
+   "nome": "Via Romana 8",
+   "lat": 43.841395,
+   "lon": 10.560855,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137589": {
+   "nome": "Via Romana Civ.46",
+   "lat": 43.842513,
+   "lon": 10.567708,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137602": {
+   "nome": "P.Za Adua",
+   "lat": 43.842107,
+   "lon": 10.571562,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137603": {
+   "nome": "Capannori Farmacia",
+   "lat": 43.843122,
+   "lon": 10.57355,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137604": {
+   "nome": "Via della Posta Supermarket",
+   "lat": 43.844605,
+   "lon": 10.573582,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137605": {
+   "nome": "Via A.Mei Civ.90",
+   "lat": 43.847372,
+   "lon": 10.574607,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137854": {
+   "nome": "Capannori Comune",
+   "lat": 43.849762,
+   "lon": 10.574413,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137687": {
+   "nome": "Via Martiri Lunatesi",
+   "lat": 43.851005,
+   "lon": 10.573182,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137686": {
+   "nome": "Via del Popolo Civ.176",
+   "lat": 43.850195,
+   "lon": 10.57138,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137685": {
+   "nome": "Via del Popolo Fronte Civ.64",
+   "lat": 43.848007,
+   "lon": 10.571168,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137830": {
+   "nome": "Via Madonna Civ.1",
+   "lat": 43.846343,
+   "lon": 10.570747,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137802": {
+   "nome": "Via Madonna Civ.23",
+   "lat": 43.847065,
+   "lon": 10.569057,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137801": {
+   "nome": "Via Madonna Civ.35",
+   "lat": 43.848012,
+   "lon": 10.568512,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137800": {
+   "nome": "Madonnina",
+   "lat": 43.849812,
+   "lon": 10.56545,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137709": {
+   "nome": "Madonnina",
+   "lat": 43.85013,
+   "lon": 10.562065,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137755": {
+   "nome": "Madonnina",
+   "lat": 43.850062,
+   "lon": 10.559517,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137596": {
+   "nome": "Via della Madonnina",
+   "lat": 43.843333,
+   "lon": 10.558495,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137671": {
+   "nome": "Via Romana Civ.120",
+   "lat": 43.842232,
+   "lon": 10.55288,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137752": {
+   "nome": "Antraccoli",
+   "lat": 43.843163,
+   "lon": 10.54781,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137828": {
+   "nome": "Via Romana Civ.1977",
+   "lat": 43.844068,
+   "lon": 10.542852,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137788": {
+   "nome": "Romana Ospedale San Luca",
+   "lat": 43.844545,
+   "lon": 10.535915,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137661": {
+   "nome": "Romana Ospedale San Luca",
+   "lat": 43.844713,
+   "lon": 10.533463,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137811": {
+   "nome": "Via Romana Ang. Piaggia",
+   "lat": 43.844955,
+   "lon": 10.529645,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137547": {
+   "nome": "Via Romana Ang. Alighieri",
+   "lat": 43.844867,
+   "lon": 10.525623,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137650": {
+   "nome": "Via Dante Alighieri",
+   "lat": 43.847212,
+   "lon": 10.525213,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "gtfs-137582": {
+   "nome": "Castracani 2",
+   "lat": 43.848208,
+   "lon": 10.523493,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "autobus-castracani-scuole-elementari": {
+   "nome": "Viale Castracani",
+   "lat": 43.845628,
+   "lon": 10.519317,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "autobus-castracani-farmacia": {
+   "nome": "Viale Castracani",
+   "lat": 43.84419,
+   "lon": 10.517005,
+   "linee": [
+    "AUT-6"
+   ]
+  },
+  "autobus-pacini-2": {
+   "nome": "Pacini 2",
+   "lat": 43.841737,
+   "lon": 10.515153,
+   "linee": [
+    "AUT-6",
+    "AUT-1+",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "autobus-giusti-4": {
+   "nome": "Viale Giusti",
+   "lat": 43.839957,
+   "lon": 10.512342,
+   "linee": [
+    "AUT-6",
+    "AUT-1+",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "autobus-giusti-6": {
+   "nome": "Giusti 6",
+   "lat": 43.838957,
+   "lon": 10.508815,
+   "linee": [
+    "AUT-6",
+    "AUT-1+",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137841": {
+   "nome": "Ospedale San Luca",
+   "lat": 43.842022,
+   "lon": 10.533743,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137653": {
+   "nome": "Via Piaggia Rotonda Itis",
+   "lat": 43.841567,
+   "lon": 10.528423,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137584": {
+   "nome": "Via di Tiglio",
+   "lat": 43.840343,
+   "lon": 10.527257,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137747": {
+   "nome": "Via di Tiglio",
+   "lat": 43.84089,
+   "lon": 10.523625,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137265": {
+   "nome": "Puccini 1",
+   "lat": 43.843943,
+   "lon": 10.487622,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137610": {
+   "nome": "Puccini 3",
+   "lat": 43.844657,
+   "lon": 10.484375,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137344": {
+   "nome": "Puccini 5",
+   "lat": 43.845348,
+   "lon": 10.4813,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137449": {
+   "nome": "Puccini 7",
+   "lat": 43.845637,
+   "lon": 10.47996,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137303": {
+   "nome": "Puccini 9",
+   "lat": 43.846292,
+   "lon": 10.477065,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137625": {
+   "nome": "Puccini 11",
+   "lat": 43.846708,
+   "lon": 10.475407,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137452": {
+   "nome": "Sarzanese 1",
+   "lat": 43.847587,
+   "lon": 10.471528,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137337": {
+   "nome": "S. Angelo 1",
+   "lat": 43.847793,
+   "lon": 10.468018,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137183": {
+   "nome": "Sant'Angelo",
+   "lat": 43.847057,
+   "lon": 10.46616,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137291": {
+   "nome": "S. Angelo 5",
+   "lat": 43.847273,
+   "lon": 10.464413,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137392": {
+   "nome": "S. Angelo 7",
+   "lat": 43.846083,
+   "lon": 10.46349,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137431": {
+   "nome": "Sant'Angelo Chiesa",
+   "lat": 43.84566,
+   "lon": 10.464852,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137390": {
+   "nome": "Nave",
+   "lat": 43.85247,
+   "lon": 10.45693,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137425": {
+   "nome": "Nave C. Bimbo",
+   "lat": 43.851578,
+   "lon": 10.458333,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137391": {
+   "nome": "Sarzanese 2",
+   "lat": 43.85022,
+   "lon": 10.458953,
+   "linee": [
+    "AUT-1+",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137461": {
+   "nome": "Sarzanese 4",
+   "lat": 43.84906,
+   "lon": 10.46404,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137187": {
+   "nome": "Sarzanese 6",
+   "lat": 43.847922,
+   "lon": 10.468895,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137439": {
+   "nome": "Sarzanese 8",
+   "lat": 43.847433,
+   "lon": 10.471225,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137191": {
+   "nome": "Puccini 2",
+   "lat": 43.84677,
+   "lon": 10.474185,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137258": {
+   "nome": "Puccini 4",
+   "lat": 43.846055,
+   "lon": 10.477183,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137260": {
+   "nome": "Puccini 6",
+   "lat": 43.845505,
+   "lon": 10.480053,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137197": {
+   "nome": "Puccini 8",
+   "lat": 43.844882,
+   "lon": 10.482257,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137485": {
+   "nome": "Puccini 10",
+   "lat": 43.844557,
+   "lon": 10.48409,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137724": {
+   "nome": "Puccini 12",
+   "lat": 43.844063,
+   "lon": 10.48633,
+   "linee": [
+    "AUT-1+",
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137706": {
+   "nome": "Via di Tiglio",
+   "lat": 43.840713,
+   "lon": 10.523338,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137855": {
+   "nome": "Via di Tiglio",
+   "lat": 43.84023,
+   "lon": 10.527685,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137836": {
+   "nome": "Via Piaggia Rotonda Itis",
+   "lat": 43.842155,
+   "lon": 10.529253,
+   "linee": [
+    "AUT-1+"
+   ]
+  },
+  "gtfs-137297": {
+   "nome": "Sarzanese 3",
+   "lat": 43.848493,
+   "lon": 10.467542,
+   "linee": [
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137429": {
+   "nome": "Sarzanese 5",
+   "lat": 43.849467,
+   "lon": 10.463215,
+   "linee": [
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137424": {
+   "nome": "Sarzanese 7",
+   "lat": 43.8507,
+   "lon": 10.457673,
+   "linee": [
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137175": {
+   "nome": "Nave",
+   "lat": 43.851605,
+   "lon": 10.453727,
+   "linee": [
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137157": {
+   "nome": "Ponte San Pietro",
+   "lat": 43.854057,
+   "lon": 10.44637,
+   "linee": [
+    "AUT-19",
+    "AUT-55"
+   ]
+  },
+  "gtfs-137156": {
+   "nome": "Via Sarzanese Ang.Carignano",
+   "lat": 43.856443,
+   "lon": 10.443897,
+   "linee": [
+    "AUT-19",
+    "AUT-55"
+   ]
+  },
+  "gtfs-137420": {
+   "nome": "Vignola",
+   "lat": 43.856778,
+   "lon": 10.439068,
+   "linee": [
+    "AUT-19",
+    "AUT-55"
+   ]
+  },
+  "gtfs-137419": {
+   "nome": "Via Gavine Ang.Sarzanese",
+   "lat": 43.857705,
+   "lon": 10.43654,
+   "linee": [
+    "AUT-19",
+    "AUT-55"
+   ]
+  },
+  "gtfs-137242": {
+   "nome": "Via Gavine Chiesa",
+   "lat": 43.85993,
+   "lon": 10.43613,
+   "linee": [
+    "AUT-19",
+    "AUT-55"
+   ]
+  },
+  "gtfs-137241": {
+   "nome": "Solferino",
+   "lat": 43.863252,
+   "lon": 10.43415,
+   "linee": [
+    "AUT-19",
+    "AUT-55"
+   ]
+  },
+  "gtfs-137695": {
+   "nome": "Via Gavine Ristorante Solferino",
+   "lat": 43.866422,
+   "lon": 10.434082,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137693": {
+   "nome": "Via Gavine Civ.1582",
+   "lat": 43.874148,
+   "lon": 10.423813,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137146": {
+   "nome": "Via Gavine Civ.2235",
+   "lat": 43.875405,
+   "lon": 10.419452,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137327": {
+   "nome": "Via Gavine Civ.2924",
+   "lat": 43.876863,
+   "lon": 10.416108,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137145": {
+   "nome": "Via Gavine Civ.3104",
+   "lat": 43.878002,
+   "lon": 10.413612,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137144": {
+   "nome": "Via Gavine Civ.3580",
+   "lat": 43.88202,
+   "lon": 10.405717,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137397": {
+   "nome": "Via Gavine Civ.4314",
+   "lat": 43.884672,
+   "lon": 10.398105,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137394": {
+   "nome": "Via Gavine Ang.Fibbialla",
+   "lat": 43.88548,
+   "lon": 10.395228,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137140": {
+   "nome": "Passo Gavine",
+   "lat": 43.891373,
+   "lon": 10.392947,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137141": {
+   "nome": "Piazzano",
+   "lat": 43.892625,
+   "lon": 10.397817,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137143": {
+   "nome": "Passo Gavine",
+   "lat": 43.891443,
+   "lon": 10.392838,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137275": {
+   "nome": "Via Gavine Ang.Fibbialla",
+   "lat": 43.88548,
+   "lon": 10.394943,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137398": {
+   "nome": "Via Gavine Civ.4314",
+   "lat": 43.884552,
+   "lon": 10.398237,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137324": {
+   "nome": "Via Gavine Civ.3580",
+   "lat": 43.881955,
+   "lon": 10.405503,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137151": {
+   "nome": "Via Gavine Civ.3104",
+   "lat": 43.878037,
+   "lon": 10.41341,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137408": {
+   "nome": "Via Gavine Civ.2924",
+   "lat": 43.876827,
+   "lon": 10.415913,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137155": {
+   "nome": "Via Gavine Civ.2235",
+   "lat": 43.875388,
+   "lon": 10.419362,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137387": {
+   "nome": "Via Gavine Civ.1582",
+   "lat": 43.874067,
+   "lon": 10.423537,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137162": {
+   "nome": "Solferino",
+   "lat": 43.866067,
+   "lon": 10.433955,
+   "linee": [
+    "AUT-19"
+   ]
+  },
+  "gtfs-137243": {
+   "nome": "Via Gavine Ang.Via per Corte Pò",
+   "lat": 43.864935,
+   "lon": 10.43376,
+   "linee": [
+    "AUT-19",
+    "AUT-55"
+   ]
+  },
+  "gtfs-137624": {
+   "nome": "Solferino",
+   "lat": 43.863167,
+   "lon": 10.434047,
+   "linee": [
+    "AUT-19",
+    "AUT-55"
+   ]
+  },
+  "gtfs-137148": {
+   "nome": "Via Gavine",
+   "lat": 43.859847,
+   "lon": 10.436048,
+   "linee": [
+    "AUT-19",
+    "AUT-55"
+   ]
+  },
+  "gtfs-137287": {
+   "nome": "Via Gavine Ang.Sarzanese",
+   "lat": 43.857997,
+   "lon": 10.436398,
+   "linee": [
+    "AUT-19",
+    "AUT-55"
+   ]
+  },
+  "gtfs-137421": {
+   "nome": "Via Sarzanese Ang.Gavine",
+   "lat": 43.85659,
+   "lon": 10.439453,
+   "linee": [
+    "AUT-19",
+    "AUT-55"
+   ]
+  },
+  "gtfs-137173": {
+   "nome": "Ponte San Pietro",
+   "lat": 43.85635,
+   "lon": 10.44347,
+   "linee": [
+    "AUT-19",
+    "AUT-55"
+   ]
+  },
+  "gtfs-137174": {
+   "nome": "Ponte San Pietro",
+   "lat": 43.85304,
+   "lon": 10.446772,
+   "linee": [
+    "AUT-19",
+    "AUT-55"
+   ]
+  },
+  "gtfs-137160": {
+   "nome": "Nave",
+   "lat": 43.851182,
+   "lon": 10.454518,
+   "linee": [
+    "AUT-19",
+    "AUT-55",
+    "AUT-58"
+   ]
+  },
+  "gtfs-137662": {
+   "nome": "San Vito",
+   "lat": 43.855023,
+   "lon": 10.533605,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137818": {
+   "nome": "Petri",
+   "lat": 43.85493,
+   "lon": 10.536322,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137789": {
+   "nome": "Pierone",
+   "lat": 43.853085,
+   "lon": 10.536722,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137787": {
+   "nome": "Pesciatina 2",
+   "lat": 43.852592,
+   "lon": 10.534765,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137840": {
+   "nome": "Pesciatina 4",
+   "lat": 43.85275,
+   "lon": 10.532553,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137856": {
+   "nome": "Pesciatina 6",
+   "lat": 43.852332,
+   "lon": 10.530177,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137835": {
+   "nome": "Pesciatina 8",
+   "lat": 43.851622,
+   "lon": 10.528303,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137833": {
+   "nome": "Pesciatina 10",
+   "lat": 43.85154,
+   "lon": 10.524962,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137633": {
+   "nome": "Pesciatina 12",
+   "lat": 43.851232,
+   "lon": 10.523162,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137781": {
+   "nome": "Via Gianni Ex Ospedale",
+   "lat": 43.849462,
+   "lon": 10.519383,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137779": {
+   "nome": "Pelliccia Ex Ospedale",
+   "lat": 43.849672,
+   "lon": 10.517328,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137775": {
+   "nome": "Via Bianchini - Campo di Marte",
+   "lat": 43.850658,
+   "lon": 10.515717,
+   "linee": [
+    "AUT-2+",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137771": {
+   "nome": "Roosevelt 2",
+   "lat": 43.850508,
+   "lon": 10.513795,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137373": {
+   "nome": "Quercia 2",
+   "lat": 43.850142,
+   "lon": 10.512763,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137334": {
+   "nome": "Viale Marti Fr. Ex Casina Rossa",
+   "lat": 43.84971,
+   "lon": 10.511992,
+   "linee": [
+    "AUT-2+",
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137803": {
+   "nome": "Piazza Santa Maria",
+   "lat": 43.84733,
+   "lon": 10.5073,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137629": {
+   "nome": "Del Biscione",
+   "lat": 43.845892,
+   "lon": 10.508512,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137520": {
+   "nome": "Del Fosso 2",
+   "lat": 43.844943,
+   "lon": 10.509502,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137354": {
+   "nome": "Luporini 1",
+   "lat": 43.840937,
+   "lon": 10.490292,
+   "linee": [
+    "AUT-2+",
+    "AUT-63"
+   ]
+  },
+  "gtfs-137205": {
+   "nome": "Viale Luporini Park",
+   "lat": 43.840128,
+   "lon": 10.487522,
+   "linee": [
+    "AUT-2+",
+    "AUT-63"
+   ]
+  },
+  "gtfs-137721": {
+   "nome": "Parri",
+   "lat": 43.840582,
+   "lon": 10.483117,
+   "linee": [
+    "AUT-2+",
+    "AUT-63"
+   ]
+  },
+  "gtfs-137627": {
+   "nome": "Rosselli",
+   "lat": 43.842448,
+   "lon": 10.482967,
+   "linee": [
+    "AUT-2+",
+    "AUT-63"
+   ]
+  },
+  "gtfs-137451": {
+   "nome": "Togliatti",
+   "lat": 43.842915,
+   "lon": 10.480902,
+   "linee": [
+    "AUT-2+",
+    "AUT-63"
+   ]
+  },
+  "gtfs-137450": {
+   "nome": "Cervi",
+   "lat": 43.843807,
+   "lon": 10.480672,
+   "linee": [
+    "AUT-2+",
+    "AUT-63"
+   ]
+  },
+  "gtfs-137715": {
+   "nome": "Chiasso",
+   "lat": 43.84416,
+   "lon": 10.479882,
+   "linee": [
+    "AUT-2+",
+    "AUT-63"
+   ]
+  },
+  "gtfs-137470": {
+   "nome": "Tofanelli",
+   "lat": 43.832225,
+   "lon": 10.504533,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137366": {
+   "nome": "Urbiciani",
+   "lat": 43.833107,
+   "lon": 10.505587,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137367": {
+   "nome": "Trav. Passamonti",
+   "lat": 43.83372,
+   "lon": 10.506062,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137808": {
+   "nome": "Passamonti",
+   "lat": 43.83443,
+   "lon": 10.507938,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137514": {
+   "nome": "Della Rosa",
+   "lat": 43.841332,
+   "lon": 10.507537,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137515": {
+   "nome": "Santa Maria Bianca",
+   "lat": 43.842485,
+   "lon": 10.507897,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137770": {
+   "nome": "S.Nicolao",
+   "lat": 43.843978,
+   "lon": 10.509358,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137823": {
+   "nome": "San Francesco",
+   "lat": 43.845057,
+   "lon": 10.50963,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137518": {
+   "nome": "Della Zecca",
+   "lat": 43.846115,
+   "lon": 10.508942,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137226": {
+   "nome": "S.Maria 3",
+   "lat": 43.847582,
+   "lon": 10.507457,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137231": {
+   "nome": "Marti 1",
+   "lat": 43.849697,
+   "lon": 10.509807,
+   "linee": [
+    "AUT-2+",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137374": {
+   "nome": "Quercia 1",
+   "lat": 43.85025,
+   "lon": 10.512935,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137809": {
+   "nome": "Roosevelt 1",
+   "lat": 43.85041,
+   "lon": 10.513805,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137773": {
+   "nome": "Via Bianchini - Campo di Marte",
+   "lat": 43.85069,
+   "lon": 10.51546,
+   "linee": [
+    "AUT-2+",
+    "AUT-51",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137778": {
+   "nome": "Pelliccia Ex Ospedale",
+   "lat": 43.849597,
+   "lon": 10.517323,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137782": {
+   "nome": "Via Gianni Ex Ospedale",
+   "lat": 43.849542,
+   "lon": 10.519805,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137824": {
+   "nome": "Pesciatina 1",
+   "lat": 43.851202,
+   "lon": 10.5233,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137649": {
+   "nome": "Pesciatina 3",
+   "lat": 43.851452,
+   "lon": 10.525013,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137651": {
+   "nome": "Martiri delle Foibe",
+   "lat": 43.854295,
+   "lon": 10.52611,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137558": {
+   "nome": "Delle Cornacchie",
+   "lat": 43.855313,
+   "lon": 10.528878,
+   "linee": [
+    "AUT-2+"
+   ]
+  },
+  "gtfs-137495": {
+   "nome": "Pensilina Palatucci",
+   "lat": 43.845915,
+   "lon": 10.49426,
+   "linee": [
+    "AUT-3+"
+   ]
+  },
+  "gtfs-137364": {
+   "nome": "C. del Prete 2",
+   "lat": 43.848208,
+   "lon": 10.499568,
+   "linee": [
+    "AUT-3+",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137510": {
+   "nome": "Carlo del Prete",
+   "lat": 43.848305,
+   "lon": 10.50588,
+   "linee": [
+    "AUT-3+",
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137370": {
+   "nome": "Piazza Santa Maria",
+   "lat": 43.84756,
+   "lon": 10.506752,
+   "linee": [
+    "AUT-3+"
+   ]
+  },
+  "gtfs-137740": {
+   "nome": "San Frediano 2",
+   "lat": 43.846317,
+   "lon": 10.505077,
+   "linee": [
+    "AUT-3+"
+   ]
+  },
+  "gtfs-137738": {
+   "nome": "Battisti",
+   "lat": 43.845013,
+   "lon": 10.503218,
+   "linee": [
+    "AUT-3+"
+   ]
+  },
+  "gtfs-137737": {
+   "nome": "Piazza San Salvatore",
+   "lat": 43.844127,
+   "lon": 10.502513,
+   "linee": [
+    "AUT-3+"
+   ]
+  },
+  "gtfs-137741": {
+   "nome": "San Frediano 1",
+   "lat": 43.846248,
+   "lon": 10.505237,
+   "linee": [
+    "AUT-3+"
+   ]
+  },
+  "gtfs-137511": {
+   "nome": "S.Maria 1",
+   "lat": 43.847398,
+   "lon": 10.506765,
+   "linee": [
+    "AUT-3+"
+   ]
+  },
+  "gtfs-137230": {
+   "nome": "Civitali",
+   "lat": 43.851495,
+   "lon": 10.509103,
+   "linee": [
+    "AUT-3+",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137769": {
+   "nome": "Del Brennero",
+   "lat": 43.854183,
+   "lon": 10.508763,
+   "linee": [
+    "AUT-3+"
+   ]
+  },
+  "gtfs-137807": {
+   "nome": "Borgo Giannotti Croce",
+   "lat": 43.851528,
+   "lon": 10.506798,
+   "linee": [
+    "AUT-3+"
+   ]
+  },
+  "gtfs-137739": {
+   "nome": "Via delle Tagliate di S.Marco",
+   "lat": 43.850705,
+   "lon": 10.504045,
+   "linee": [
+    "AUT-3+"
+   ]
+  },
+  "gtfs-137736": {
+   "nome": "Tagliate Parcheggio",
+   "lat": 43.85017,
+   "lon": 10.500238,
+   "linee": [
+    "AUT-3+"
+   ]
+  },
+  "gtfs-137467": {
+   "nome": "Tagliate Cimitero",
+   "lat": 43.848883,
+   "lon": 10.496123,
+   "linee": [
+    "AUT-3+",
+    "AUT-51",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137528": {
+   "nome": "V.Le Marconi Ang.Castracani",
+   "lat": 43.84408,
+   "lon": 10.516167,
+   "linee": [
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137473": {
+   "nome": "V.Le Marconi Ang.Stadio",
+   "lat": 43.846458,
+   "lon": 10.516193,
+   "linee": [
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137377": {
+   "nome": "Viale Marconi Itc",
+   "lat": 43.848758,
+   "lon": 10.515515,
+   "linee": [
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137223": {
+   "nome": "Via Barsanti e Matteucci",
+   "lat": 43.849418,
+   "lon": 10.504738,
+   "linee": [
+    "AUT-51",
+    "AUT-53",
+    "AUT-57",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137331": {
+   "nome": "Monte San Quirico",
+   "lat": 43.85595,
+   "lon": 10.507888,
+   "linee": [
+    "AUT-51",
+    "AUT-53",
+    "AUT-57"
+   ]
+  },
+  "gtfs-137471": {
+   "nome": "Via Camaiore",
+   "lat": 43.859172,
+   "lon": 10.506612,
+   "linee": [
+    "AUT-51",
+    "AUT-57"
+   ]
+  },
+  "gtfs-137516": {
+   "nome": "Via Camaiore",
+   "lat": 43.861208,
+   "lon": 10.50852,
+   "linee": [
+    "AUT-51",
+    "AUT-57"
+   ]
+  },
+  "gtfs-137519": {
+   "nome": "Ponte Freddana",
+   "lat": 43.863923,
+   "lon": 10.509183,
+   "linee": [
+    "AUT-51",
+    "AUT-57"
+   ]
+  },
+  "gtfs-137521": {
+   "nome": "Ponte Freddana",
+   "lat": 43.865595,
+   "lon": 10.51008,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137321": {
+   "nome": "Via Ludovica Civ.399",
+   "lat": 43.867318,
+   "lon": 10.51153,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137323": {
+   "nome": "Via Ludovica Poggio del Sole",
+   "lat": 43.868268,
+   "lon": 10.512512,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137537": {
+   "nome": "Via Ludovica Loc.Montebelletti",
+   "lat": 43.87065,
+   "lon": 10.519308,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-146074": {
+   "nome": "Via di Moriano Fr Civ. 1625",
+   "lat": 43.873782,
+   "lon": 10.520738,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137810": {
+   "nome": "Via Morianese Villa Gemignani",
+   "lat": 43.880083,
+   "lon": 10.521147,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137644": {
+   "nome": "San Quirico di Moriano",
+   "lat": 43.886905,
+   "lon": 10.520063,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137703": {
+   "nome": "Via Morianese",
+   "lat": 43.891913,
+   "lon": 10.520892,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137542": {
+   "nome": "Via Morianese Bivio Mammoli",
+   "lat": 43.895937,
+   "lon": 10.523915,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137559": {
+   "nome": "Via Morianese",
+   "lat": 43.896408,
+   "lon": 10.529392,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137552": {
+   "nome": "Via Ludovica Civ.56",
+   "lat": 43.910352,
+   "lon": 10.526578,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137548": {
+   "nome": "Sant'Ansano",
+   "lat": 43.911517,
+   "lon": 10.526035,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137550": {
+   "nome": "Via Ludovica Cond.Clarissa",
+   "lat": 43.913955,
+   "lon": 10.526473,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137816": {
+   "nome": "Via Ludovica Distributore Agip",
+   "lat": 43.916498,
+   "lon": 10.527098,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137851": {
+   "nome": "Sesto di Moriano",
+   "lat": 43.920308,
+   "lon": 10.52766,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137553": {
+   "nome": "Sesto di Moriano",
+   "lat": 43.922827,
+   "lon": 10.527227,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137555": {
+   "nome": "Sesto di Moriano",
+   "lat": 43.920382,
+   "lon": 10.52742,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137477": {
+   "nome": "Via Ludovica Civ.1166",
+   "lat": 43.91847,
+   "lon": 10.52734,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137652": {
+   "nome": "Via Ludovica Scuole Elem",
+   "lat": 43.915888,
+   "lon": 10.526698,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137549": {
+   "nome": "Via Ludovica Cond.Clarissa",
+   "lat": 43.914317,
+   "lon": 10.526303,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137583": {
+   "nome": "Sant'Ansano",
+   "lat": 43.912002,
+   "lon": 10.525748,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137551": {
+   "nome": "Via Ludovica Civ.7",
+   "lat": 43.910205,
+   "lon": 10.52653,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137570": {
+   "nome": "Centro Commerc. Marlia",
+   "lat": 43.898262,
+   "lon": 10.53765,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137844": {
+   "nome": "Strada Statale 12 Bivio Saltocchio",
+   "lat": 43.902633,
+   "lon": 10.535182,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137663": {
+   "nome": "Ss.12 Torrette",
+   "lat": 43.904917,
+   "lon": 10.53408,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137839": {
+   "nome": "Ss.12 Loc.Rebecca",
+   "lat": 43.906527,
+   "lon": 10.532255,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137838": {
+   "nome": "Via Giovanni Volpi",
+   "lat": 43.909632,
+   "lon": 10.53162,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137565": {
+   "nome": "Via S.Gemignano Pass.Livello",
+   "lat": 43.9102,
+   "lon": 10.534242,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137846": {
+   "nome": "Via S.Pancrazio Civ.402",
+   "lat": 43.90956,
+   "lon": 10.53669,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137636": {
+   "nome": "Via S.Pancrazio Civ.580",
+   "lat": 43.907815,
+   "lon": 10.539922,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137825": {
+   "nome": "Saltocchio Immagine Civ.243",
+   "lat": 43.904047,
+   "lon": 10.539515,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137812": {
+   "nome": "Saltocchio",
+   "lat": 43.901562,
+   "lon": 10.537892,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137853": {
+   "nome": "Via Bassi Civ.1",
+   "lat": 43.895818,
+   "lon": 10.539493,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137670": {
+   "nome": "Marlia",
+   "lat": 43.896355,
+   "lon": 10.551488,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137675": {
+   "nome": "Marlia Monumento",
+   "lat": 43.894745,
+   "lon": 10.554268,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-172539": {
+   "nome": "Via del Monumento Civ. 22",
+   "lat": 43.893252,
+   "lon": 10.557535,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137760": {
+   "nome": "V.Le Europa Fronte Civ.241",
+   "lat": 43.890478,
+   "lon": 10.55956,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137599": {
+   "nome": "Marlia Stadio",
+   "lat": 43.886722,
+   "lon": 10.562595,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137597": {
+   "nome": "Via San Donnino Fronte Civ.43",
+   "lat": 43.886557,
+   "lon": 10.55953,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137595": {
+   "nome": "Via San Donnino",
+   "lat": 43.887253,
+   "lon": 10.55463,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137591": {
+   "nome": "Via Paolinelli Ang. Via S.Caterina",
+   "lat": 43.883885,
+   "lon": 10.553142,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137586": {
+   "nome": "Via Lombarda C.Te Ceccarelli",
+   "lat": 43.883127,
+   "lon": 10.551502,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137793": {
+   "nome": "Via Lombarda Civ.4",
+   "lat": 43.884515,
+   "lon": 10.547188,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137585": {
+   "nome": "Loc. Spadoni",
+   "lat": 43.882793,
+   "lon": 10.54246,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137572": {
+   "nome": "Via Marlia Ang.Piagge",
+   "lat": 43.880305,
+   "lon": 10.53961,
+   "linee": [
+    "AUT-51"
+   ]
+  },
+  "gtfs-137665": {
+   "nome": "Via Acquacalda Scuole Elem",
+   "lat": 43.874935,
+   "lon": 10.534848,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137664": {
+   "nome": "Via Acquacalda Civ.1579",
+   "lat": 43.872257,
+   "lon": 10.534823,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137785": {
+   "nome": "San Pietro a Vico",
+   "lat": 43.870405,
+   "lon": 10.534317,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137817": {
+   "nome": "Via Acquacalda Civ.1608",
+   "lat": 43.867808,
+   "lon": 10.532173,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137837": {
+   "nome": "Via Acquacalda Civ.1310",
+   "lat": 43.866878,
+   "lon": 10.530002,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137850": {
+   "nome": "Via Acquacalda Pass.Livello",
+   "lat": 43.865632,
+   "lon": 10.526947,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137545": {
+   "nome": "Via Acquacalda Ang.Pasquinelli",
+   "lat": 43.864508,
+   "lon": 10.524822,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137632": {
+   "nome": "Via Acquacalda Canovetta",
+   "lat": 43.86114,
+   "lon": 10.52149,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137541": {
+   "nome": "Cantoni",
+   "lat": 43.860037,
+   "lon": 10.521197,
+   "linee": [
+    "AUT-51",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137538": {
+   "nome": "Bellaria",
+   "lat": 43.85693,
+   "lon": 10.51982,
+   "linee": [
+    "AUT-51",
+    "AUT-59",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137534": {
+   "nome": "Bellaria",
+   "lat": 43.855985,
+   "lon": 10.518835,
+   "linee": [
+    "AUT-51",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137525": {
+   "nome": "Via delle Ville Chiesa",
+   "lat": 43.853253,
+   "lon": 10.51404,
+   "linee": [
+    "AUT-51",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137523": {
+   "nome": "Via Jacopo della Quercia",
+   "lat": 43.852593,
+   "lon": 10.512882,
+   "linee": [
+    "AUT-51",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137615": {
+   "nome": "Via Ospedale Ang.Marti",
+   "lat": 43.84976,
+   "lon": 10.515057,
+   "linee": [
+    "AUT-51",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137494": {
+   "nome": "Viale Papi",
+   "lat": 43.843815,
+   "lon": 10.49406,
+   "linee": [
+    "AUT-51",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137224": {
+   "nome": "Via S.Alessio Civ.42",
+   "lat": 43.8577,
+   "lon": 10.50484,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137363": {
+   "nome": "Via S.Alessio Immaginetta",
+   "lat": 43.85923,
+   "lon": 10.499505,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137734": {
+   "nome": "Via S.Alessio Bivio C.Anziani",
+   "lat": 43.859925,
+   "lon": 10.496955,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137727": {
+   "nome": "Via S.Alessio Civ.1183",
+   "lat": 43.860322,
+   "lon": 10.492082,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137622": {
+   "nome": "Via S.Alessio Loc.Borelli",
+   "lat": 43.860915,
+   "lon": 10.489767,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137207": {
+   "nome": "Via S.Alessio Civ.1630",
+   "lat": 43.861608,
+   "lon": 10.488005,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137351": {
+   "nome": "Via S.Alessio Civ.1844",
+   "lat": 43.861573,
+   "lon": 10.484765,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137198": {
+   "nome": "Via S.Alessio Circoscrizione",
+   "lat": 43.861642,
+   "lon": 10.482632,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137463": {
+   "nome": "Via S.Alessio Chiesa",
+   "lat": 43.862963,
+   "lon": 10.478917,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137626": {
+   "nome": "Via S.Alessio Ang.Piana",
+   "lat": 43.862665,
+   "lon": 10.477327,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137443": {
+   "nome": "Via S.Alessio Civ.2769",
+   "lat": 43.862637,
+   "lon": 10.474973,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137441": {
+   "nome": "Via S.Alessio Civ.140",
+   "lat": 43.862628,
+   "lon": 10.472198,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137433": {
+   "nome": "Via S.Alessio Civ.3428",
+   "lat": 43.862227,
+   "lon": 10.466668,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137182": {
+   "nome": "Carignano Cantina",
+   "lat": 43.861815,
+   "lon": 10.46395,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137249": {
+   "nome": "Via Carignano Ex Ospedale",
+   "lat": 43.86582,
+   "lon": 10.455228,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137159": {
+   "nome": "Carignano Chiesa Capolinea",
+   "lat": 43.867885,
+   "lon": 10.452138,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137746": {
+   "nome": "Via Carignano Ex Ospedale",
+   "lat": 43.865633,
+   "lon": 10.455068,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137710": {
+   "nome": "Carignano Cantina",
+   "lat": 43.861765,
+   "lon": 10.463858,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137283": {
+   "nome": "Via S. Alessio Campo Sportivo",
+   "lat": 43.862008,
+   "lon": 10.466852,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137339": {
+   "nome": "Via S.Alessio Bar Tambellini",
+   "lat": 43.862492,
+   "lon": 10.471897,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137192": {
+   "nome": "Via S.Alessio Civ.2759",
+   "lat": 43.862375,
+   "lon": 10.475312,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137341": {
+   "nome": "Via S.Alessio Civ.2557",
+   "lat": 43.8624,
+   "lon": 10.476912,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137804": {
+   "nome": "Via S.Alessio Chiesa",
+   "lat": 43.862615,
+   "lon": 10.478735,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137719": {
+   "nome": "Via S.Alessio Circoscrizione",
+   "lat": 43.861618,
+   "lon": 10.482038,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137722": {
+   "nome": "Via S.Alessio Circolo Arci",
+   "lat": 43.861297,
+   "lon": 10.484977,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137621": {
+   "nome": "Via S.Alessio Trav.Iii",
+   "lat": 43.861297,
+   "lon": 10.48844,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137210": {
+   "nome": "Via S.Alessio Civ.1381",
+   "lat": 43.860678,
+   "lon": 10.489523,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137357": {
+   "nome": "Via S.Alessio Civ.915",
+   "lat": 43.860043,
+   "lon": 10.492367,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137215": {
+   "nome": "Via S.Alessio Trav. 1",
+   "lat": 43.859697,
+   "lon": 10.496795,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137468": {
+   "nome": "Via S.Alessio Civ.499",
+   "lat": 43.858872,
+   "lon": 10.499607,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137509": {
+   "nome": "Via S.Alessio Civ.99",
+   "lat": 43.857393,
+   "lon": 10.504568,
+   "linee": [
+    "AUT-53"
+   ]
+  },
+  "gtfs-137227": {
+   "nome": "Monte San Quirico",
+   "lat": 43.855967,
+   "lon": 10.507595,
+   "linee": [
+    "AUT-53",
+    "AUT-57"
+   ]
+  },
+  "gtfs-137513": {
+   "nome": "Via B.Go Giannotti Ristorante Pergola",
+   "lat": 43.85394,
+   "lon": 10.507478,
+   "linee": [
+    "AUT-53",
+    "AUT-57"
+   ]
+  },
+  "gtfs-137512": {
+   "nome": "Via B.Go Giannotti Croce",
+   "lat": 43.851632,
+   "lon": 10.50717,
+   "linee": [
+    "AUT-53",
+    "AUT-57"
+   ]
+  },
+  "gtfs-137613": {
+   "nome": "Via Barsanti e Matteucci",
+   "lat": 43.849333,
+   "lon": 10.506722,
+   "linee": [
+    "AUT-53",
+    "AUT-57"
+   ]
+  },
+  "gtfs-137295": {
+   "nome": "Viale Marconi Itc",
+   "lat": 43.848818,
+   "lon": 10.515105,
+   "linee": [
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137378": {
+   "nome": "V.Le Marconi Ang.Stadio",
+   "lat": 43.846522,
+   "lon": 10.515795,
+   "linee": [
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137472": {
+   "nome": "V.Le Marconi Ang.Don A.Mei",
+   "lat": 43.844447,
+   "lon": 10.516132,
+   "linee": [
+    "AUT-53",
+    "AUT-57",
+    "AUT-59"
+   ]
+  },
+  "gtfs-137731": {
+   "nome": "San Lazzaro",
+   "lat": 43.82919,
+   "lon": 10.496575,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137730": {
+   "nome": "V.Le San Concordio Civ.270",
+   "lat": 43.82724,
+   "lon": 10.495667,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137359": {
+   "nome": "Pontetetto",
+   "lat": 43.822585,
+   "lon": 10.493327,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137457": {
+   "nome": "Guamo",
+   "lat": 43.815692,
+   "lon": 10.496468,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137361": {
+   "nome": "Guamo",
+   "lat": 43.815917,
+   "lon": 10.49656,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137806": {
+   "nome": "Via del Brennero Distributore Agip",
+   "lat": 43.81892,
+   "lon": 10.490608,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137352": {
+   "nome": "Via del Brennero Ang.S.Michele E",
+   "lat": 43.814217,
+   "lon": 10.48713,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137764": {
+   "nome": "Massa Pisana",
+   "lat": 43.811127,
+   "lon": 10.485823,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137723": {
+   "nome": "Via del Brennero Villa Principessa",
+   "lat": 43.809662,
+   "lon": 10.485345,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137609": {
+   "nome": "Villa Pastore",
+   "lat": 43.805685,
+   "lon": 10.48434,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137200": {
+   "nome": "Via del Brennero Poste",
+   "lat": 43.80363,
+   "lon": 10.484375,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137348": {
+   "nome": "San Lorenzo Vaccoli",
+   "lat": 43.801425,
+   "lon": 10.484453,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137482": {
+   "nome": "Via del Brennero Circoscrizione",
+   "lat": 43.799007,
+   "lon": 10.483885,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137194": {
+   "nome": "Via del Brennero Civ.3252",
+   "lat": 43.794568,
+   "lon": 10.478957,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137444": {
+   "nome": "Via del Brennero Immaginetta",
+   "lat": 43.790878,
+   "lon": 10.475038,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137440": {
+   "nome": "Immaginetta",
+   "lat": 43.788048,
+   "lon": 10.471448,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137435": {
+   "nome": "Via del Brennero Loc.Berti",
+   "lat": 43.785425,
+   "lon": 10.468115,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137281": {
+   "nome": "Via del Brennero Bar lo Spagnolo",
+   "lat": 43.784098,
+   "lon": 10.466305,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137253": {
+   "nome": "Via del Brennero Distributore Agip",
+   "lat": 43.782207,
+   "lon": 10.464213,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137181": {
+   "nome": "Via del Brennero Loc.Bigongia",
+   "lat": 43.779463,
+   "lon": 10.460568,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137642": {
+   "nome": "Via del Brennero Civ.5962",
+   "lat": 43.77585,
+   "lon": 10.458965,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137460": {
+   "nome": "Acquarella",
+   "lat": 43.773345,
+   "lon": 10.45966,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137702": {
+   "nome": "Via del Brennero Ristorante Carlos",
+   "lat": 43.775603,
+   "lon": 10.45926,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137426": {
+   "nome": "Via Pacchini Civ.179",
+   "lat": 43.777918,
+   "lon": 10.458517,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137701": {
+   "nome": "S.Maria G. Capolinea",
+   "lat": 43.779383,
+   "lon": 10.457185,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137250": {
+   "nome": "Via del Brennero Ristorante Quercia",
+   "lat": 43.779103,
+   "lon": 10.460548,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137711": {
+   "nome": "Via del Brennero Distributore Agip",
+   "lat": 43.782422,
+   "lon": 10.464725,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137282": {
+   "nome": "Via del Brennero lo Spagnolo",
+   "lat": 43.783908,
+   "lon": 10.466435,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137338": {
+   "nome": "Via del Brennero Loc.Berti",
+   "lat": 43.78546,
+   "lon": 10.468565,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137189": {
+   "nome": "Immaginetta",
+   "lat": 43.788257,
+   "lon": 10.472352,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137340": {
+   "nome": "Via del Brennero Ang.Stefani",
+   "lat": 43.790842,
+   "lon": 10.475423,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137805": {
+   "nome": "Via del Brennero Officina",
+   "lat": 43.794622,
+   "lon": 10.47939,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137720": {
+   "nome": "San Lorenzo Vaccoli",
+   "lat": 43.7969,
+   "lon": 10.482108,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137481": {
+   "nome": "Via del Brennero Circoscrizione",
+   "lat": 43.798698,
+   "lon": 10.483793,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137202": {
+   "nome": "Via del Brennero Anas",
+   "lat": 43.801587,
+   "lon": 10.484813,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137201": {
+   "nome": "Via del Brennero Ang.S.Lorenzo",
+   "lat": 43.803743,
+   "lon": 10.484472,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137349": {
+   "nome": "Villa Pastore",
+   "lat": 43.805928,
+   "lon": 10.484677,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137204": {
+   "nome": "Via del Brennero Trav.Ii",
+   "lat": 43.809253,
+   "lon": 10.485585,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137465": {
+   "nome": "Massa Pisana",
+   "lat": 43.81062,
+   "lon": 10.486077,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137487": {
+   "nome": "Via del Brennero Bar Jolly",
+   "lat": 43.813495,
+   "lon": 10.487183,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137455": {
+   "nome": "Via del Brennero Ang.Sottomonte",
+   "lat": 43.818498,
+   "lon": 10.490552,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137728": {
+   "nome": "Pontetetto",
+   "lat": 43.822387,
+   "lon": 10.493692,
+   "linee": [
+    "AUT-54"
+   ]
+  },
+  "gtfs-137163": {
+   "nome": "Vignola",
+   "lat": 43.857302,
+   "lon": 10.434662,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137411": {
+   "nome": "Farneta Sarzanese",
+   "lat": 43.857132,
+   "lon": 10.429203,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137161": {
+   "nome": "Via Sarzanese C.Te Casetta",
+   "lat": 43.857423,
+   "lon": 10.424945,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137133": {
+   "nome": "Via Casenuove Ang.Sarzanese",
+   "lat": 43.856603,
+   "lon": 10.419243,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137328": {
+   "nome": "Via Casenuove C.Te Casanuova",
+   "lat": 43.852703,
+   "lon": 10.41684,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137154": {
+   "nome": "Via Casenuove C.Te Bedini",
+   "lat": 43.849492,
+   "lon": 10.4174,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137326": {
+   "nome": "Via Casenuove Ang.Nozzano",
+   "lat": 43.847025,
+   "lon": 10.415527,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137127": {
+   "nome": "Arliano",
+   "lat": 43.846047,
+   "lon": 10.412327,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137168": {
+   "nome": "Via Arliano Chiesa",
+   "lat": 43.847997,
+   "lon": 10.410888,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137403": {
+   "nome": "Via Arliano Loc.Borghetto",
+   "lat": 43.850002,
+   "lon": 10.410675,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137405": {
+   "nome": "Via Arliano Loc.Cancellieri",
+   "lat": 43.851208,
+   "lon": 10.413522,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137152": {
+   "nome": "Via Arliano Civ.419",
+   "lat": 43.85233,
+   "lon": 10.414265,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137126": {
+   "nome": "Via Arliano Traversa 213",
+   "lat": 43.854632,
+   "lon": 10.412305,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137404": {
+   "nome": "Via Arliano Ang.Sarzanese",
+   "lat": 43.856083,
+   "lon": 10.412535,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137325": {
+   "nome": "Maggiano Chiesa",
+   "lat": 43.856668,
+   "lon": 10.414428,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137382": {
+   "nome": "Via Sarzanese Bar Micheli",
+   "lat": 43.85684,
+   "lon": 10.419008,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137137": {
+   "nome": "Via Sarzanese C.Te Casetta",
+   "lat": 43.857295,
+   "lon": 10.425462,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137412": {
+   "nome": "Farneta Sarzanese",
+   "lat": 43.857015,
+   "lon": 10.429533,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137415": {
+   "nome": "Vignola",
+   "lat": 43.857173,
+   "lon": 10.434908,
+   "linee": [
+    "AUT-55"
+   ]
+  },
+  "gtfs-137371": {
+   "nome": "Via Camaiore",
+   "lat": 43.867747,
+   "lon": 10.50805,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137330": {
+   "nome": "Tre Cancelli",
+   "lat": 43.870083,
+   "lon": 10.506927,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137504": {
+   "nome": "Via Camaiore Officina Elletre",
+   "lat": 43.871222,
+   "lon": 10.499488,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137502": {
+   "nome": "Via Camaiore Villa",
+   "lat": 43.872338,
+   "lon": 10.496758,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137500": {
+   "nome": "Via Querce Ang.Camaiore",
+   "lat": 43.873627,
+   "lon": 10.49528,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137456": {
+   "nome": "Via Querce Civ.246",
+   "lat": 43.875525,
+   "lon": 10.495423,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137213": {
+   "nome": "Via Querce Civ.570",
+   "lat": 43.877658,
+   "lon": 10.493385,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137212": {
+   "nome": "Via Querce Civ.905",
+   "lat": 43.880313,
+   "lon": 10.491027,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137466": {
+   "nome": "Via Querce Civ.1895",
+   "lat": 43.881915,
+   "lon": 10.488658,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137350": {
+   "nome": "Via Querce Ang.Camaiore",
+   "lat": 43.882115,
+   "lon": 10.484708,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137486": {
+   "nome": "Via Mutigliano",
+   "lat": 43.881805,
+   "lon": 10.4841,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137762": {
+   "nome": "Mutigliano Croce",
+   "lat": 43.882,
+   "lon": 10.477363,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137820": {
+   "nome": "Via Mutigliano",
+   "lat": 43.881748,
+   "lon": 10.4841,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137763": {
+   "nome": "Via Camaiore Civ.4525",
+   "lat": 43.884113,
+   "lon": 10.483365,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137717": {
+   "nome": "Via Camaiore Bivio Cappella",
+   "lat": 43.887067,
+   "lon": 10.480985,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137447": {
+   "nome": "Via Camaiore Carrozzeria",
+   "lat": 43.889527,
+   "lon": 10.477708,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137190": {
+   "nome": "Via Camaiore Trav. IV",
+   "lat": 43.895395,
+   "lon": 10.473657,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137284": {
+   "nome": "Via Provinciale 6602",
+   "lat": 43.898115,
+   "lon": 10.468947,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137251": {
+   "nome": "P.Te Maddalena",
+   "lat": 43.901453,
+   "lon": 10.461608,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137186": {
+   "nome": "Via Provinciale",
+   "lat": 43.897682,
+   "lon": 10.469577,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137713": {
+   "nome": "Via Camaiore Loc.Murelle",
+   "lat": 43.895443,
+   "lon": 10.473363,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137618": {
+   "nome": "Via Camaiore Civ.5844",
+   "lat": 43.89393,
+   "lon": 10.47523,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137446": {
+   "nome": "Via Camaiore Carrozzeria",
+   "lat": 43.889293,
+   "lon": 10.477595,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137718": {
+   "nome": "Via Camaiore Loc.Bao",
+   "lat": 43.886502,
+   "lon": 10.481132,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137345": {
+   "nome": "Via Camaiore Civ.4525",
+   "lat": 43.884213,
+   "lon": 10.482982,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137203": {
+   "nome": "Via Querce Ang.Camaiore",
+   "lat": 43.882067,
+   "lon": 10.485062,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137208": {
+   "nome": "Via Querce Civ.1895",
+   "lat": 43.881662,
+   "lon": 10.488772,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137611": {
+   "nome": "Via delle Querce",
+   "lat": 43.880128,
+   "lon": 10.491048,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137358": {
+   "nome": "Via Querce Civ.570",
+   "lat": 43.877643,
+   "lon": 10.493203,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137360": {
+   "nome": "Via Querce Civ.246",
+   "lat": 43.875523,
+   "lon": 10.495257,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137499": {
+   "nome": "Via Querce Ang.Camaiore",
+   "lat": 43.873607,
+   "lon": 10.49509,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137766": {
+   "nome": "Via Camaiore Villa Lato Freddana",
+   "lat": 43.872217,
+   "lon": 10.49672,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137735": {
+   "nome": "Via Camaiore Officina Elletre",
+   "lat": 43.871093,
+   "lon": 10.49905,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137365": {
+   "nome": "Via della Billona",
+   "lat": 43.8732,
+   "lon": 10.502105,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137319": {
+   "nome": "Tre Cancelli",
+   "lat": 43.869328,
+   "lon": 10.507043,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137228": {
+   "nome": "Via Camaiore",
+   "lat": 43.86795,
+   "lon": 10.507698,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137320": {
+   "nome": "Ponte Freddana",
+   "lat": 43.86469,
+   "lon": 10.508708,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137229": {
+   "nome": "Via Camaiore",
+   "lat": 43.86133,
+   "lon": 10.508215,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137369": {
+   "nome": "Via Camaiore Parcheggio",
+   "lat": 43.859435,
+   "lon": 10.506462,
+   "linee": [
+    "AUT-57"
+   ]
+  },
+  "gtfs-137289": {
+   "nome": "Via Poggio Ang.Sarzanese",
+   "lat": 43.852355,
+   "lon": 10.447502,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137248": {
+   "nome": "Via della Chiesa Civ.52",
+   "lat": 43.849867,
+   "lon": 10.445588,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137150": {
+   "nome": "Via della Chiesa Civ.421",
+   "lat": 43.850307,
+   "lon": 10.440437,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137745": {
+   "nome": "Via della Chiesa Cimitero",
+   "lat": 43.849905,
+   "lon": 10.436915,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137416": {
+   "nome": "Via Chiesa Ang.Bollori",
+   "lat": 43.849295,
+   "lon": 10.435282,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137414": {
+   "nome": "Via Chiesa Ang.Trav.Ii",
+   "lat": 43.848895,
+   "lon": 10.433082,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137410": {
+   "nome": "Località Falaschi",
+   "lat": 43.849893,
+   "lon": 10.428823,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137279": {
+   "nome": "Via Fregionaia C.Te Ghigna",
+   "lat": 43.84686,
+   "lon": 10.424823,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137278": {
+   "nome": "Ville di Nozzano",
+   "lat": 43.842468,
+   "lon": 10.422085,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137135": {
+   "nome": "Via Bordogna C.Te Cosci",
+   "lat": 43.84271,
+   "lon": 10.420083,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137171": {
+   "nome": "Nozzano Bivio Arliano",
+   "lat": 43.843555,
+   "lon": 10.416922,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137129": {
+   "nome": "Via Bordogna Circoscrizione",
+   "lat": 43.842132,
+   "lon": 10.416195,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137744": {
+   "nome": "Via Bordogna Carabinieri",
+   "lat": 43.840847,
+   "lon": 10.415252,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137691": {
+   "nome": "Via Bordogna Chiesa San Pierino",
+   "lat": 43.838947,
+   "lon": 10.414607,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137690": {
+   "nome": "Bivio Balbano",
+   "lat": 43.83683,
+   "lon": 10.413983,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137169": {
+   "nome": "Via Balbano Loc.Frascone",
+   "lat": 43.83621,
+   "lon": 10.410953,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137381": {
+   "nome": "Via Balbano Civ.700",
+   "lat": 43.83626,
+   "lon": 10.40691,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137402": {
+   "nome": "Via Balbano Civ.988",
+   "lat": 43.835012,
+   "lon": 10.405192,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137401": {
+   "nome": "Via Balbano Loc.Le Corti",
+   "lat": 43.834162,
+   "lon": 10.403272,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137400": {
+   "nome": "Via Balbano Civ.1356",
+   "lat": 43.833213,
+   "lon": 10.40131,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137286": {
+   "nome": "Via Balbano Civ.1514",
+   "lat": 43.83236,
+   "lon": 10.399645,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137276": {
+   "nome": "Via Balbano Civ.1680",
+   "lat": 43.831843,
+   "lon": 10.398122,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137165": {
+   "nome": "Via Balbano Civ.1866",
+   "lat": 43.831405,
+   "lon": 10.396052,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137124": {
+   "nome": "Via Balbano Civ.2118",
+   "lat": 43.831963,
+   "lon": 10.39276,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137380": {
+   "nome": "Balbano Capolinea",
+   "lat": 43.831373,
+   "lon": 10.390903,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137164": {
+   "nome": "Via Balbano Civ.2121",
+   "lat": 43.83192,
+   "lon": 10.392515,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137395": {
+   "nome": "Via Balbano Civ.1849",
+   "lat": 43.8313,
+   "lon": 10.395827,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137396": {
+   "nome": "Via Balbano Ang.Castiglioncello",
+   "lat": 43.831705,
+   "lon": 10.397975,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137167": {
+   "nome": "Via Balbano Civ.1500",
+   "lat": 43.832215,
+   "lon": 10.399753,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137399": {
+   "nome": "Via Balbano Civ.1351",
+   "lat": 43.833033,
+   "lon": 10.40128,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137277": {
+   "nome": "Via Balbano Civ.1187",
+   "lat": 43.834123,
+   "lon": 10.403475,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137640": {
+   "nome": "Via Balbano Civ.953",
+   "lat": 43.834842,
+   "lon": 10.405052,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137688": {
+   "nome": "Via Balbano Civ.787",
+   "lat": 43.836382,
+   "lon": 10.407188,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137689": {
+   "nome": "Via Balbano Civ.531",
+   "lat": 43.836102,
+   "lon": 10.410638,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137607": {
+   "nome": "Bivio Balbano",
+   "lat": 43.836265,
+   "lon": 10.413457,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137692": {
+   "nome": "Via Bordogna Chiesa San Pierino",
+   "lat": 43.838935,
+   "lon": 10.414843,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137385": {
+   "nome": "Via Bordogna Carabinieri",
+   "lat": 43.840862,
+   "lon": 10.415525,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137170": {
+   "nome": "Via Bordogna Carrozzeria",
+   "lat": 43.841892,
+   "lon": 10.416343,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137130": {
+   "nome": "Nozzano Bivio Arliano",
+   "lat": 43.843597,
+   "lon": 10.417145,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137236": {
+   "nome": "Via Bordogna Civ.327",
+   "lat": 43.842688,
+   "lon": 10.419925,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137329": {
+   "nome": "Ville di Nozzano",
+   "lat": 43.84235,
+   "lon": 10.422575,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137136": {
+   "nome": "Via Fregionaia Civ.1273",
+   "lat": 43.847047,
+   "lon": 10.42536,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137238": {
+   "nome": "Località Falaschi",
+   "lat": 43.849657,
+   "lon": 10.429015,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137413": {
+   "nome": "Via Chiesa Civ.1041",
+   "lat": 43.84874,
+   "lon": 10.432882,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137641": {
+   "nome": "Via della Chiesa",
+   "lat": 43.849808,
+   "lon": 10.43708,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137698": {
+   "nome": "Via della Chiesa P.Te Autostrada",
+   "lat": 43.85016,
+   "lon": 10.440888,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137699": {
+   "nome": "Via della Chiesa Ang.Poggio",
+   "lat": 43.849838,
+   "lon": 10.445313,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137700": {
+   "nome": "Via Poggio Casina Rossa",
+   "lat": 43.85244,
+   "lon": 10.447922,
+   "linee": [
+    "AUT-58"
+   ]
+  },
+  "gtfs-137332": {
+   "nome": "Via Brennero Ang.Salicchi",
+   "lat": 43.85517,
+   "lon": 10.510375,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137335": {
+   "nome": "Brennero - Salicchi",
+   "lat": 43.857583,
+   "lon": 10.513362,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137776": {
+   "nome": "Via Salicchi Safil",
+   "lat": 43.857278,
+   "lon": 10.516655,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137780": {
+   "nome": "Via Salicchi Ang.Ville",
+   "lat": 43.856488,
+   "lon": 10.518527,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137540": {
+   "nome": "Bellaria",
+   "lat": 43.857388,
+   "lon": 10.520328,
+   "linee": [
+    "AUT-59",
+    "AUT-61"
+   ]
+  },
+  "gtfs-137705": {
+   "nome": "Cantoni",
+   "lat": 43.859715,
+   "lon": 10.521398,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137646": {
+   "nome": "Via Acquacalda Canovetta",
+   "lat": 43.861302,
+   "lon": 10.521825,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137546": {
+   "nome": "Via Acquacalda Ang.Pasquinelli",
+   "lat": 43.8646,
+   "lon": 10.52529,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137557": {
+   "nome": "Via Acquacalda Pass.Livello",
+   "lat": 43.865722,
+   "lon": 10.527707,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137657": {
+   "nome": "Via Acquacalda Civ.1310",
+   "lat": 43.86666,
+   "lon": 10.529842,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137659": {
+   "nome": "Via Acquacalda Civ.1608",
+   "lat": 43.867908,
+   "lon": 10.532418,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137786": {
+   "nome": "San Pietro a Vico",
+   "lat": 43.87053,
+   "lon": 10.534613,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137707": {
+   "nome": "Via Acquacalda Civ.2226",
+   "lat": 43.872527,
+   "lon": 10.535123,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137843": {
+   "nome": "Via Acquacalda Scuole Elem",
+   "lat": 43.874995,
+   "lon": 10.53502,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137562": {
+   "nome": "Via della Chiesa Bar",
+   "lat": 43.876623,
+   "lon": 10.531708,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137564": {
+   "nome": "Corte Ramacciotti",
+   "lat": 43.879662,
+   "lon": 10.53285,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137842": {
+   "nome": "Via Piagge Pass.Livello",
+   "lat": 43.881637,
+   "lon": 10.534225,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137845": {
+   "nome": "Via Piagge C.Te Quilici",
+   "lat": 43.881113,
+   "lon": 10.536322,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137847": {
+   "nome": "Via Piagge Ang.Via Marlia",
+   "lat": 43.880838,
+   "lon": 10.539058,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137577": {
+   "nome": "Loc. Spadoni",
+   "lat": 43.883075,
+   "lon": 10.543158,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137580": {
+   "nome": "Loc. Spadoni",
+   "lat": 43.884378,
+   "lon": 10.54732,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137590": {
+   "nome": "Via Lombarda C.Te Ceccarelli",
+   "lat": 43.882883,
+   "lon": 10.551342,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137593": {
+   "nome": "Via Paolinelli Ang. Via S.Caterina",
+   "lat": 43.884082,
+   "lon": 10.55349,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137814": {
+   "nome": "Marlia Mercato",
+   "lat": 43.887565,
+   "lon": 10.553893,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137796": {
+   "nome": "Via Paolinelli Banca Toscana",
+   "lat": 43.890165,
+   "lon": 10.554108,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137587": {
+   "nome": "S.P.29 di Marlia",
+   "lat": 43.892897,
+   "lon": 10.553498,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137798": {
+   "nome": "Marlia Casa di Riposo",
+   "lat": 43.895077,
+   "lon": 10.559825,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137753": {
+   "nome": "Via Rimembranza Civ.4",
+   "lat": 43.89429,
+   "lon": 10.55567,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137674": {
+   "nome": "Via Paolinelli Orificeria",
+   "lat": 43.890535,
+   "lon": 10.553992,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137673": {
+   "nome": "Marlia Mercato",
+   "lat": 43.887263,
+   "lon": 10.553613,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137813": {
+   "nome": "Via Marlia Ang.Piagge",
+   "lat": 43.880912,
+   "lon": 10.539313,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137666": {
+   "nome": "Via Piagge C.Te Quilici",
+   "lat": 43.881157,
+   "lon": 10.536537,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137852": {
+   "nome": "Via Piagge Pass.Livello",
+   "lat": 43.8816,
+   "lon": 10.533488,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137563": {
+   "nome": "Corte Ramacciotti",
+   "lat": 43.879783,
+   "lon": 10.532823,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137634": {
+   "nome": "Via Chiesa Bar",
+   "lat": 43.876675,
+   "lon": 10.531632,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137682": {
+   "nome": "Via Salicchi Ang.Ville",
+   "lat": 43.856602,
+   "lon": 10.518458,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137774": {
+   "nome": "Via Salicchi Safil",
+   "lat": 43.857845,
+   "lon": 10.515567,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137630": {
+   "nome": "Brennero - Salicchi",
+   "lat": 43.857522,
+   "lon": 10.512925,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137232": {
+   "nome": "Via Brennero Catasto",
+   "lat": 43.85506,
+   "lon": 10.509823,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137517": {
+   "nome": "Via Matteo Civitali",
+   "lat": 43.851142,
+   "lon": 10.508647,
+   "linee": [
+    "AUT-59"
+   ]
+  },
+  "gtfs-137497": {
+   "nome": "P.Le Boccherini",
+   "lat": 43.842333,
+   "lon": 10.494717,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137772": {
+   "nome": "Via Ospedale Itc",
+   "lat": 43.849702,
+   "lon": 10.51536,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137293": {
+   "nome": "V.Le Farnesi Ang.J.Quercia",
+   "lat": 43.851615,
+   "lon": 10.513248,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137524": {
+   "nome": "Via Jacopo Quercia",
+   "lat": 43.852708,
+   "lon": 10.513352,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137336": {
+   "nome": "Via delle Ville Chiesa",
+   "lat": 43.853292,
+   "lon": 10.514458,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137474": {
+   "nome": "Bellaria",
+   "lat": 43.855907,
+   "lon": 10.519252,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137543": {
+   "nome": "Via Ss.Annunziata Pass.Livello",
+   "lat": 43.858225,
+   "lon": 10.524002,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137556": {
+   "nome": "Via Ss.Annunziata Civ.472",
+   "lat": 43.85888,
+   "lon": 10.527637,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137561": {
+   "nome": "Via Ss.Annunziata Civ.695",
+   "lat": 43.859077,
+   "lon": 10.530053,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137660": {
+   "nome": "Ss.Annunziata",
+   "lat": 43.859002,
+   "lon": 10.532677,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137569": {
+   "nome": "Via Ss.Anunziata Civ.1260",
+   "lat": 43.858615,
+   "lon": 10.537212,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137573": {
+   "nome": "Via Ss.Annunziata Ang.Pierone",
+   "lat": 43.85839,
+   "lon": 10.539933,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137791": {
+   "nome": "Via Capannoresi Civ.357",
+   "lat": 43.86171,
+   "lon": 10.542083,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137668": {
+   "nome": "Via Capannoresi Ang.Marzi",
+   "lat": 43.864298,
+   "lon": 10.54245,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137667": {
+   "nome": "Via Capannoresi",
+   "lat": 43.865473,
+   "lon": 10.542435,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137576": {
+   "nome": "Via Capannoresi C.Te Bernardesco",
+   "lat": 43.86658,
+   "lon": 10.542188,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137758": {
+   "nome": "Via Capannoresi Civ.1196",
+   "lat": 43.868113,
+   "lon": 10.539965,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137635": {
+   "nome": "Via Capannoresi Ang.Ville",
+   "lat": 43.868802,
+   "lon": 10.5386,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137790": {
+   "nome": "San Cassiano Chiesa",
+   "lat": 43.86979,
+   "lon": 10.540163,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137669": {
+   "nome": "Via Ville Grillo",
+   "lat": 43.86996,
+   "lon": 10.543847,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137579": {
+   "nome": "Via Ville Civ.3658",
+   "lat": 43.871282,
+   "lon": 10.547038,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137672": {
+   "nome": "Via Ville Civ.18",
+   "lat": 43.872552,
+   "lon": 10.553308,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137754": {
+   "nome": "Lammari Osteria",
+   "lat": 43.873102,
+   "lon": 10.556828,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137797": {
+   "nome": "Via Lombarda Cimitero",
+   "lat": 43.870623,
+   "lon": 10.559017,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137815": {
+   "nome": "Lammari Chiesa",
+   "lat": 43.869507,
+   "lon": 10.562067,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137848": {
+   "nome": "Via Lombarda Scuole",
+   "lat": 43.867692,
+   "lon": 10.56205,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137600": {
+   "nome": "Via Lombarda Cartiera",
+   "lat": 43.865772,
+   "lon": 10.563855,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137601": {
+   "nome": "Via Liso Ang.Lombarda",
+   "lat": 43.86346,
+   "lon": 10.564738,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137678": {
+   "nome": "Lammari Liso",
+   "lat": 43.862298,
+   "lon": 10.565375,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137849": {
+   "nome": "Via Liso Civ.11",
+   "lat": 43.861897,
+   "lon": 10.562502,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137676": {
+   "nome": "Via A.Maria Bivio Coselli",
+   "lat": 43.864102,
+   "lon": 10.56029,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137598": {
+   "nome": "Via Lombarda Cantinaccia",
+   "lat": 43.866807,
+   "lon": 10.56225,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137757": {
+   "nome": "Via Lombarda Scuole Elem",
+   "lat": 43.867803,
+   "lon": 10.56245,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137756": {
+   "nome": "Lammari Chiesa",
+   "lat": 43.869582,
+   "lon": 10.562085,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137638": {
+   "nome": "Via Lombarda Cimitero",
+   "lat": 43.87082,
+   "lon": 10.559102,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137637": {
+   "nome": "Lammari Osteria",
+   "lat": 43.873375,
+   "lon": 10.556915,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137592": {
+   "nome": "Via Ville Civ.21",
+   "lat": 43.872847,
+   "lon": 10.553457,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137578": {
+   "nome": "Via Ville Civ.3657",
+   "lat": 43.871355,
+   "lon": 10.54666,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137792": {
+   "nome": "Via Ville Grillo",
+   "lat": 43.870237,
+   "lon": 10.543742,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137749": {
+   "nome": "San Cassiano Chiesa",
+   "lat": 43.869965,
+   "lon": 10.539838,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137571": {
+   "nome": "Via Capannoresi Ang.Ville",
+   "lat": 43.86857,
+   "lon": 10.538535,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137750": {
+   "nome": "Via Capannoresi",
+   "lat": 43.86785,
+   "lon": 10.540118,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137574": {
+   "nome": "Via Capannoresi Bar Lazzari",
+   "lat": 43.866743,
+   "lon": 10.541712,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137575": {
+   "nome": "Via Capannoresi",
+   "lat": 43.865418,
+   "lon": 10.54218,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137826": {
+   "nome": "Via Capannoresi Ang.Marzi",
+   "lat": 43.864205,
+   "lon": 10.542008,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137751": {
+   "nome": "Via Capannoresi Civ.640",
+   "lat": 43.861638,
+   "lon": 10.54177,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137759": {
+   "nome": "Via Ss.Annunziata Ang.Capannoresi",
+   "lat": 43.858585,
+   "lon": 10.5402,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137568": {
+   "nome": "Via Ss.Annunziata Civ.1260",
+   "lat": 43.858853,
+   "lon": 10.537013,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137658": {
+   "nome": "Ss.Annunziata",
+   "lat": 43.859082,
+   "lon": 10.5324,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137748": {
+   "nome": "Via Ss.Annunziata Civ.700",
+   "lat": 43.859252,
+   "lon": 10.529778,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137554": {
+   "nome": "Via Ss.Annunziata Civ.472",
+   "lat": 43.858978,
+   "lon": 10.527268,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137544": {
+   "nome": "Via Ss.Annunziata Pass.Livello",
+   "lat": 43.858333,
+   "lon": 10.52407,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137375": {
+   "nome": "Via Farnesi Ang.J.Quercia",
+   "lat": 43.851475,
+   "lon": 10.513363,
+   "linee": [
+    "AUT-61"
+   ]
+  },
+  "gtfs-137356": {
+   "nome": "Via Carignani Telecom",
+   "lat": 43.841785,
+   "lon": 10.490992,
+   "linee": [
+    "AUT-63",
+    "AUT-67"
+   ]
+  },
+  "gtfs-137209": {
+   "nome": "Via S.Donato Bar Palmiro",
+   "lat": 43.840112,
+   "lon": 10.489383,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137307": {
+   "nome": "Via S.Donato Ang.C.Te Pucetto",
+   "lat": 43.838972,
+   "lon": 10.488763,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137264": {
+   "nome": "Via S.Donato Pass.Livello",
+   "lat": 43.837852,
+   "lon": 10.487382,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137484": {
+   "nome": "San Donato Chiesa",
+   "lat": 43.83758,
+   "lon": 10.483995,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137479": {
+   "nome": "Via S.Donato Civ.1036",
+   "lat": 43.837235,
+   "lon": 10.48178,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137343": {
+   "nome": "Via S.Donato Trav.V",
+   "lat": 43.837053,
+   "lon": 10.479473,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137193": {
+   "nome": "Via S.Donato Civ.1378",
+   "lat": 43.836783,
+   "lon": 10.477617,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137302": {
+   "nome": "Via S.Donato Ang.C.Te Belli",
+   "lat": 43.836475,
+   "lon": 10.474818,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137300": {
+   "nome": "Via Gattaiola P.Te Autostrada",
+   "lat": 43.834548,
+   "lon": 10.473017,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137462": {
+   "nome": "Via Gattaiola Civ.23",
+   "lat": 43.832195,
+   "lon": 10.471908,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137438": {
+   "nome": "Via Gattaiola C.Te Bocci",
+   "lat": 43.830355,
+   "lon": 10.470472,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-136611": {
+   "nome": "Via Gattaiola Capolinea",
+   "lat": 43.828283,
+   "lon": 10.469348,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137188": {
+   "nome": "Via Gattaiola Civ.583",
+   "lat": 43.830195,
+   "lon": 10.470657,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137292": {
+   "nome": "Via Gattaiola Civ.303",
+   "lat": 43.832117,
+   "lon": 10.472045,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137301": {
+   "nome": "Via Gattaiola Civ.9",
+   "lat": 43.83448,
+   "lon": 10.47312,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137254": {
+   "nome": "Via Meati Ang.Gattaiola",
+   "lat": 43.834805,
+   "lon": 10.471702,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137298": {
+   "nome": "Via Meati Civ.2224",
+   "lat": 43.834493,
+   "lon": 10.47032,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137434": {
+   "nome": "Via Meati Civ.2480",
+   "lat": 43.835,
+   "lon": 10.467015,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137430": {
+   "nome": "Via Meati P.Te Autostrada",
+   "lat": 43.833902,
+   "lon": 10.463447,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137290": {
+   "nome": "Meati Capolinea",
+   "lat": 43.832382,
+   "lon": 10.456628,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137252": {
+   "nome": "Via Meati Traversa 11",
+   "lat": 43.83373,
+   "lon": 10.463917,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137184": {
+   "nome": "Via Meati Civ.2491",
+   "lat": 43.834907,
+   "lon": 10.467033,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137299": {
+   "nome": "Via Meati Civ.2181",
+   "lat": 43.834427,
+   "lon": 10.470645,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137255": {
+   "nome": "Via Meati Civ.2089",
+   "lat": 43.83461,
+   "lon": 10.471798,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137257": {
+   "nome": "Via S.Donato Civ.1575",
+   "lat": 43.836347,
+   "lon": 10.475278,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137445": {
+   "nome": "Via S.Donato Civ.1383",
+   "lat": 43.836638,
+   "lon": 10.477517,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137448": {
+   "nome": "Via S.Donato Civ.1319",
+   "lat": 43.836918,
+   "lon": 10.479135,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137454": {
+   "nome": "Via S.Donato Ang.V.Altieri",
+   "lat": 43.836965,
+   "lon": 10.481773,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137346": {
+   "nome": "Via S.Donato Chiesa",
+   "lat": 43.837347,
+   "lon": 10.484305,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137206": {
+   "nome": "Via S.Donato Civ.551",
+   "lat": 43.837623,
+   "lon": 10.487578,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137308": {
+   "nome": "Via S.Donato Civ.325",
+   "lat": 43.839127,
+   "lon": 10.489003,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137268": {
+   "nome": "Via S.Donato Ang.Luporini",
+   "lat": 43.840045,
+   "lon": 10.489725,
+   "linee": [
+    "AUT-63"
+   ]
+  },
+  "gtfs-137628": {
+   "nome": "Via Pisana Distributore",
+   "lat": 43.842028,
+   "lon": 10.489143,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137306": {
+   "nome": "Via Pisana",
+   "lat": 43.841735,
+   "lon": 10.485788,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137261": {
+   "nome": "Via Pisana Ang.Muston",
+   "lat": 43.841615,
+   "lon": 10.484302,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137304": {
+   "nome": "Via Pisana Ang.Tonelli",
+   "lat": 43.841328,
+   "lon": 10.48136,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137619": {
+   "nome": "Via Pisana Ang.Einaudi",
+   "lat": 43.841605,
+   "lon": 10.477787,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137256": {
+   "nome": "Via Pisana Civ.1588",
+   "lat": 43.84177,
+   "lon": 10.472643,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137185": {
+   "nome": "Via Pisana Civ.218",
+   "lat": 43.841557,
+   "lon": 10.468713,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137247": {
+   "nome": "Via Pisana Ang.S.Angelo",
+   "lat": 43.841093,
+   "lon": 10.46402,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137427": {
+   "nome": "Via Pisana Ristorante Giorgia",
+   "lat": 43.841095,
+   "lon": 10.462068,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137179": {
+   "nome": "Via Pisana Ponte Autostrada",
+   "lat": 43.840572,
+   "lon": 10.45932,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137178": {
+   "nome": "Via Pisana Poste",
+   "lat": 43.840632,
+   "lon": 10.456432,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137176": {
+   "nome": "Fagnano",
+   "lat": 43.840365,
+   "lon": 10.454013,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137459": {
+   "nome": "Montuolo",
+   "lat": 43.840628,
+   "lon": 10.451002,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137423": {
+   "nome": "Montuolo",
+   "lat": 43.839612,
+   "lon": 10.445957,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137389": {
+   "nome": "Via Pisana Civ.4062",
+   "lat": 43.839112,
+   "lon": 10.444248,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137172": {
+   "nome": "Via Pisana Stazione",
+   "lat": 43.837788,
+   "lon": 10.442042,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137244": {
+   "nome": "Via Pisana Civ.4877",
+   "lat": 43.83528,
+   "lon": 10.43578,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137147": {
+   "nome": "Via Cerasomma Civ.330",
+   "lat": 43.831455,
+   "lon": 10.43305,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137240": {
+   "nome": "Via Cerasomma Capolinea",
+   "lat": 43.829128,
+   "lon": 10.432612,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137409": {
+   "nome": "Via Cerasomma Cava",
+   "lat": 43.829888,
+   "lon": 10.428798,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137132": {
+   "nome": "Via Pisana Inc.Via Fattori",
+   "lat": 43.826693,
+   "lon": 10.41898,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137153": {
+   "nome": "Ripafratta Stazione",
+   "lat": 43.821747,
+   "lon": 10.416183,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137131": {
+   "nome": "Via Pisana Inc.Fattori",
+   "lat": 43.826517,
+   "lon": 10.418975,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137138": {
+   "nome": "Via Pisana Civ.5559",
+   "lat": 43.832173,
+   "lon": 10.428973,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137418": {
+   "nome": "Via Pisana Civ.4877",
+   "lat": 43.835073,
+   "lon": 10.435642,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137422": {
+   "nome": "Via Pisana Stazione",
+   "lat": 43.837527,
+   "lon": 10.441475,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137245": {
+   "nome": "Via Pisana Chiesa",
+   "lat": 43.838887,
+   "lon": 10.44417,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137288": {
+   "nome": "Montuolo",
+   "lat": 43.839372,
+   "lon": 10.446433,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137158": {
+   "nome": "Fagnano",
+   "lat": 43.840432,
+   "lon": 10.450888,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137177": {
+   "nome": "Fagnano",
+   "lat": 43.840198,
+   "lon": 10.454448,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137280": {
+   "nome": "Via Pisana Poste",
+   "lat": 43.840592,
+   "lon": 10.456758,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137180": {
+   "nome": "Via Pisana Ponte Autostrada",
+   "lat": 43.840487,
+   "lon": 10.459615,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137428": {
+   "nome": "Via Pisana Ristorante Giorgia",
+   "lat": 43.840923,
+   "lon": 10.462528,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137432": {
+   "nome": "Via Pisana Ang.Bocci",
+   "lat": 43.841012,
+   "lon": 10.465023,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137436": {
+   "nome": "Via Pisana Farmacia",
+   "lat": 43.841405,
+   "lon": 10.468148,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137617": {
+   "nome": "Via Pisana Ang.Bozzo",
+   "lat": 43.841705,
+   "lon": 10.472487,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137714": {
+   "nome": "Via Pisana Ang. Città Gemelle",
+   "lat": 43.841468,
+   "lon": 10.477907,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137305": {
+   "nome": "Pisana",
+   "lat": 43.841212,
+   "lon": 10.481615,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137199": {
+   "nome": "Via Pisana Ang.Mouston",
+   "lat": 43.841483,
+   "lon": 10.484025,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137262": {
+   "nome": "Via Pisana Ang.Ferri",
+   "lat": 43.841545,
+   "lon": 10.485813,
+   "linee": [
+    "AUT-67"
+   ]
+  },
+  "gtfs-137266": {
+   "nome": "Via Pisana Pastic.Stella",
+   "lat": 43.841827,
+   "lon": 10.488702,
+   "linee": [
+    "AUT-67"
+   ]
+  }
+ },
+ "fermataLinee": {
+  "autobus-stazione-fs": [
+   "AUT-4",
+   "AUT-5",
+   "AUT-1+",
+   "AUT-2+",
+   "AUT-3+"
+  ],
+  "autobus-giusti-1": [
+   "AUT-4",
+   "AUT-6",
+   "AUT-1+",
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "autobus-giusti-3": [
+   "AUT-4",
+   "AUT-6",
+   "AUT-1+",
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "autobus-giusti-5": [
+   "AUT-4",
+   "AUT-6",
+   "AUT-1+",
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "autobus-pacini-1": [
+   "AUT-4",
+   "AUT-6",
+   "AUT-1+",
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "autobus-cadorna-1": [
+   "AUT-4",
+   "AUT-1+"
+  ],
+  "autobus-via-tiglio-ang-romana": [
+   "AUT-4"
+  ],
+  "gtfs-137704": [
+   "AUT-4"
+  ],
+  "gtfs-137684": [
+   "AUT-4"
+  ],
+  "gtfs-139378": [
+   "AUT-4"
+  ],
+  "gtfs-139374": [
+   "AUT-4"
+  ],
+  "gtfs-139366": [
+   "AUT-4"
+  ],
+  "gtfs-137645": [
+   "AUT-4",
+   "AUT-1+"
+  ],
+  "autobus-ingrellini-1": [
+   "AUT-4"
+  ],
+  "autobus-via-squaglia-ang-bastia": [
+   "AUT-4"
+  ],
+  "autobus-via-nottolini-civ-1000": [
+   "AUT-4"
+  ],
+  "autobus-via-vitali": [
+   "AUT-4"
+  ],
+  "autobus-via-mugnano-poste": [
+   "AUT-4"
+  ],
+  "gtfs-137683": [
+   "AUT-4"
+  ],
+  "gtfs-137647": [
+   "AUT-4"
+  ],
+  "autobus-ingrellini-2": [
+   "AUT-4"
+  ],
+  "gtfs-137475": [
+   "AUT-4",
+   "AUT-1+"
+  ],
+  "gtfs-139376": [
+   "AUT-4"
+  ],
+  "gtfs-139377": [
+   "AUT-4"
+  ],
+  "gtfs-137832": [
+   "AUT-4"
+  ],
+  "autobus-cadorna-2": [
+   "AUT-4",
+   "AUT-1+"
+  ],
+  "autobus-san-gervasio": [
+   "AUT-4",
+   "AUT-2+"
+  ],
+  "autobus-del-fosso-6": [
+   "AUT-4",
+   "AUT-2+"
+  ],
+  "autobus-arrigoni-2": [
+   "AUT-4",
+   "AUT-2+"
+  ],
+  "autobus-del-peso": [
+   "AUT-4",
+   "AUT-5",
+   "AUT-1+",
+   "AUT-2+",
+   "AUT-3+"
+  ],
+  "autobus-passerella": [
+   "AUT-4",
+   "AUT-5",
+   "AUT-6",
+   "AUT-1+",
+   "AUT-2+",
+   "AUT-3+",
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "gtfs-137259": [
+   "AUT-5"
+  ],
+  "gtfs-137453": [
+   "AUT-5"
+  ],
+  "gtfs-137483": [
+   "AUT-5"
+  ],
+  "gtfs-137263": [
+   "AUT-5"
+  ],
+  "gtfs-137267": [
+   "AUT-5"
+  ],
+  "gtfs-137726": [
+   "AUT-5"
+  ],
+  "gtfs-137310": [
+   "AUT-5"
+  ],
+  "gtfs-137490": [
+   "AUT-5",
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "autobus-verdi-3": [
+   "AUT-5",
+   "AUT-1+"
+  ],
+  "gtfs-137316": [
+   "AUT-5",
+   "AUT-1+",
+   "AUT-3+"
+  ],
+  "gtfs-137221": [
+   "AUT-5",
+   "AUT-1+",
+   "AUT-3+"
+  ],
+  "autobus-regina-margherita-fs": [
+   "AUT-5",
+   "AUT-6",
+   "AUT-1+",
+   "AUT-2+",
+   "AUT-3+",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "autobus-carducci-1": [
+   "AUT-5",
+   "AUT-6",
+   "AUT-2+",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "autobus-carducci-3": [
+   "AUT-5",
+   "AUT-6",
+   "AUT-2+",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "gtfs-137214": [
+   "AUT-5",
+   "AUT-54"
+  ],
+  "gtfs-137315": [
+   "AUT-5",
+   "AUT-54"
+  ],
+  "gtfs-137220": [
+   "AUT-5",
+   "AUT-54"
+  ],
+  "gtfs-137362": [
+   "AUT-5",
+   "AUT-54"
+  ],
+  "gtfs-137218": [
+   "AUT-5",
+   "AUT-2+",
+   "AUT-54"
+  ],
+  "gtfs-137679": [
+   "AUT-5"
+  ],
+  "gtfs-137493": [
+   "AUT-5"
+  ],
+  "gtfs-137270": [
+   "AUT-5"
+  ],
+  "gtfs-137492": [
+   "AUT-5"
+  ],
+  "gtfs-137489": [
+   "AUT-5"
+  ],
+  "gtfs-137355": [
+   "AUT-5"
+  ],
+  "gtfs-137311": [
+   "AUT-5"
+  ],
+  "gtfs-137271": [
+   "AUT-5",
+   "AUT-54"
+  ],
+  "gtfs-137496": [
+   "AUT-5"
+  ],
+  "gtfs-137312": [
+   "AUT-5",
+   "AUT-54"
+  ],
+  "gtfs-137612": [
+   "AUT-5",
+   "AUT-54"
+  ],
+  "gtfs-137733": [
+   "AUT-5",
+   "AUT-54"
+  ],
+  "gtfs-137272": [
+   "AUT-5",
+   "AUT-54"
+  ],
+  "gtfs-137273": [
+   "AUT-5",
+   "AUT-2+",
+   "AUT-54"
+  ],
+  "gtfs-137508": [
+   "AUT-5",
+   "AUT-54"
+  ],
+  "gtfs-137317": [
+   "AUT-5",
+   "AUT-2+",
+   "AUT-54"
+  ],
+  "gtfs-137458": [
+   "AUT-5",
+   "AUT-2+",
+   "AUT-54"
+  ],
+  "gtfs-137501": [
+   "AUT-5",
+   "AUT-2+",
+   "AUT-54"
+  ],
+  "autobus-carducci-2": [
+   "AUT-5",
+   "AUT-6",
+   "AUT-2+",
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "autobus-carducci-4": [
+   "AUT-5",
+   "AUT-6",
+   "AUT-2+",
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "gtfs-137491": [
+   "AUT-5",
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58",
+   "AUT-63",
+   "AUT-67"
+  ],
+  "gtfs-137269": [
+   "AUT-5"
+  ],
+  "gtfs-137765": [
+   "AUT-5"
+  ],
+  "gtfs-137309": [
+   "AUT-5"
+  ],
+  "gtfs-137821": [
+   "AUT-5"
+  ],
+  "gtfs-137480": [
+   "AUT-5"
+  ],
+  "gtfs-137716": [
+   "AUT-5"
+  ],
+  "autobus-piazzale-verdi": [
+   "AUT-6",
+   "AUT-19",
+   "AUT-51",
+   "AUT-53",
+   "AUT-54",
+   "AUT-55",
+   "AUT-57",
+   "AUT-58",
+   "AUT-59",
+   "AUT-61",
+   "AUT-63",
+   "AUT-67"
+  ],
+  "gtfs-137742": [
+   "AUT-6",
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "autobus-castracani-fotografo": [
+   "AUT-6"
+  ],
+  "autobus-castracani-civ-436": [
+   "AUT-6"
+  ],
+  "gtfs-137648": [
+   "AUT-6"
+  ],
+  "gtfs-137834": [
+   "AUT-6"
+  ],
+  "gtfs-137476": [
+   "AUT-6"
+  ],
+  "gtfs-137656": [
+   "AUT-6"
+  ],
+  "gtfs-137566": [
+   "AUT-6"
+  ],
+  "gtfs-137567": [
+   "AUT-6"
+  ],
+  "gtfs-137827": [
+   "AUT-6"
+  ],
+  "gtfs-137794": [
+   "AUT-6"
+  ],
+  "gtfs-137588": [
+   "AUT-6"
+  ],
+  "gtfs-137677": [
+   "AUT-6"
+  ],
+  "gtfs-137589": [
+   "AUT-6"
+  ],
+  "gtfs-137602": [
+   "AUT-6"
+  ],
+  "gtfs-137603": [
+   "AUT-6"
+  ],
+  "gtfs-137604": [
+   "AUT-6"
+  ],
+  "gtfs-137605": [
+   "AUT-6"
+  ],
+  "gtfs-137854": [
+   "AUT-6"
+  ],
+  "gtfs-137687": [
+   "AUT-6"
+  ],
+  "gtfs-137686": [
+   "AUT-6"
+  ],
+  "gtfs-137685": [
+   "AUT-6"
+  ],
+  "gtfs-137830": [
+   "AUT-6"
+  ],
+  "gtfs-137802": [
+   "AUT-6"
+  ],
+  "gtfs-137801": [
+   "AUT-6"
+  ],
+  "gtfs-137800": [
+   "AUT-6"
+  ],
+  "gtfs-137709": [
+   "AUT-6"
+  ],
+  "gtfs-137755": [
+   "AUT-6"
+  ],
+  "gtfs-137596": [
+   "AUT-6"
+  ],
+  "gtfs-137671": [
+   "AUT-6"
+  ],
+  "gtfs-137752": [
+   "AUT-6"
+  ],
+  "gtfs-137828": [
+   "AUT-6"
+  ],
+  "gtfs-137788": [
+   "AUT-6"
+  ],
+  "gtfs-137661": [
+   "AUT-6"
+  ],
+  "gtfs-137811": [
+   "AUT-6"
+  ],
+  "gtfs-137547": [
+   "AUT-6"
+  ],
+  "gtfs-137650": [
+   "AUT-6"
+  ],
+  "gtfs-137582": [
+   "AUT-6"
+  ],
+  "autobus-castracani-scuole-elementari": [
+   "AUT-6"
+  ],
+  "autobus-castracani-farmacia": [
+   "AUT-6"
+  ],
+  "autobus-pacini-2": [
+   "AUT-6",
+   "AUT-1+",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "autobus-giusti-4": [
+   "AUT-6",
+   "AUT-1+",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "autobus-giusti-6": [
+   "AUT-6",
+   "AUT-1+",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "gtfs-137841": [
+   "AUT-1+"
+  ],
+  "gtfs-137653": [
+   "AUT-1+"
+  ],
+  "gtfs-137584": [
+   "AUT-1+"
+  ],
+  "gtfs-137747": [
+   "AUT-1+"
+  ],
+  "gtfs-137265": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137610": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137344": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137449": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137303": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137625": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137452": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137337": [
+   "AUT-1+"
+  ],
+  "gtfs-137183": [
+   "AUT-1+"
+  ],
+  "gtfs-137291": [
+   "AUT-1+"
+  ],
+  "gtfs-137392": [
+   "AUT-1+"
+  ],
+  "gtfs-137431": [
+   "AUT-1+"
+  ],
+  "gtfs-137390": [
+   "AUT-1+"
+  ],
+  "gtfs-137425": [
+   "AUT-1+"
+  ],
+  "gtfs-137391": [
+   "AUT-1+",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137461": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137187": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137439": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137191": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137258": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137260": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137197": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137485": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137724": [
+   "AUT-1+",
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137706": [
+   "AUT-1+"
+  ],
+  "gtfs-137855": [
+   "AUT-1+"
+  ],
+  "gtfs-137836": [
+   "AUT-1+"
+  ],
+  "gtfs-137297": [
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137429": [
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137424": [
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137175": [
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137157": [
+   "AUT-19",
+   "AUT-55"
+  ],
+  "gtfs-137156": [
+   "AUT-19",
+   "AUT-55"
+  ],
+  "gtfs-137420": [
+   "AUT-19",
+   "AUT-55"
+  ],
+  "gtfs-137419": [
+   "AUT-19",
+   "AUT-55"
+  ],
+  "gtfs-137242": [
+   "AUT-19",
+   "AUT-55"
+  ],
+  "gtfs-137241": [
+   "AUT-19",
+   "AUT-55"
+  ],
+  "gtfs-137695": [
+   "AUT-19"
+  ],
+  "gtfs-137693": [
+   "AUT-19"
+  ],
+  "gtfs-137146": [
+   "AUT-19"
+  ],
+  "gtfs-137327": [
+   "AUT-19"
+  ],
+  "gtfs-137145": [
+   "AUT-19"
+  ],
+  "gtfs-137144": [
+   "AUT-19"
+  ],
+  "gtfs-137397": [
+   "AUT-19"
+  ],
+  "gtfs-137394": [
+   "AUT-19"
+  ],
+  "gtfs-137140": [
+   "AUT-19"
+  ],
+  "gtfs-137141": [
+   "AUT-19"
+  ],
+  "gtfs-137143": [
+   "AUT-19"
+  ],
+  "gtfs-137275": [
+   "AUT-19"
+  ],
+  "gtfs-137398": [
+   "AUT-19"
+  ],
+  "gtfs-137324": [
+   "AUT-19"
+  ],
+  "gtfs-137151": [
+   "AUT-19"
+  ],
+  "gtfs-137408": [
+   "AUT-19"
+  ],
+  "gtfs-137155": [
+   "AUT-19"
+  ],
+  "gtfs-137387": [
+   "AUT-19"
+  ],
+  "gtfs-137162": [
+   "AUT-19"
+  ],
+  "gtfs-137243": [
+   "AUT-19",
+   "AUT-55"
+  ],
+  "gtfs-137624": [
+   "AUT-19",
+   "AUT-55"
+  ],
+  "gtfs-137148": [
+   "AUT-19",
+   "AUT-55"
+  ],
+  "gtfs-137287": [
+   "AUT-19",
+   "AUT-55"
+  ],
+  "gtfs-137421": [
+   "AUT-19",
+   "AUT-55"
+  ],
+  "gtfs-137173": [
+   "AUT-19",
+   "AUT-55"
+  ],
+  "gtfs-137174": [
+   "AUT-19",
+   "AUT-55"
+  ],
+  "gtfs-137160": [
+   "AUT-19",
+   "AUT-55",
+   "AUT-58"
+  ],
+  "gtfs-137662": [
+   "AUT-2+"
+  ],
+  "gtfs-137818": [
+   "AUT-2+"
+  ],
+  "gtfs-137789": [
+   "AUT-2+"
+  ],
+  "gtfs-137787": [
+   "AUT-2+"
+  ],
+  "gtfs-137840": [
+   "AUT-2+"
+  ],
+  "gtfs-137856": [
+   "AUT-2+"
+  ],
+  "gtfs-137835": [
+   "AUT-2+"
+  ],
+  "gtfs-137833": [
+   "AUT-2+"
+  ],
+  "gtfs-137633": [
+   "AUT-2+"
+  ],
+  "gtfs-137781": [
+   "AUT-2+"
+  ],
+  "gtfs-137779": [
+   "AUT-2+"
+  ],
+  "gtfs-137775": [
+   "AUT-2+",
+   "AUT-61"
+  ],
+  "gtfs-137771": [
+   "AUT-2+"
+  ],
+  "gtfs-137373": [
+   "AUT-2+"
+  ],
+  "gtfs-137334": [
+   "AUT-2+",
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59",
+   "AUT-61"
+  ],
+  "gtfs-137803": [
+   "AUT-2+"
+  ],
+  "gtfs-137629": [
+   "AUT-2+"
+  ],
+  "gtfs-137520": [
+   "AUT-2+"
+  ],
+  "gtfs-137354": [
+   "AUT-2+",
+   "AUT-63"
+  ],
+  "gtfs-137205": [
+   "AUT-2+",
+   "AUT-63"
+  ],
+  "gtfs-137721": [
+   "AUT-2+",
+   "AUT-63"
+  ],
+  "gtfs-137627": [
+   "AUT-2+",
+   "AUT-63"
+  ],
+  "gtfs-137451": [
+   "AUT-2+",
+   "AUT-63"
+  ],
+  "gtfs-137450": [
+   "AUT-2+",
+   "AUT-63"
+  ],
+  "gtfs-137715": [
+   "AUT-2+",
+   "AUT-63"
+  ],
+  "gtfs-137470": [
+   "AUT-2+"
+  ],
+  "gtfs-137366": [
+   "AUT-2+"
+  ],
+  "gtfs-137367": [
+   "AUT-2+"
+  ],
+  "gtfs-137808": [
+   "AUT-2+"
+  ],
+  "gtfs-137514": [
+   "AUT-2+"
+  ],
+  "gtfs-137515": [
+   "AUT-2+"
+  ],
+  "gtfs-137770": [
+   "AUT-2+"
+  ],
+  "gtfs-137823": [
+   "AUT-2+"
+  ],
+  "gtfs-137518": [
+   "AUT-2+"
+  ],
+  "gtfs-137226": [
+   "AUT-2+"
+  ],
+  "gtfs-137231": [
+   "AUT-2+",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59",
+   "AUT-61"
+  ],
+  "gtfs-137374": [
+   "AUT-2+"
+  ],
+  "gtfs-137809": [
+   "AUT-2+"
+  ],
+  "gtfs-137773": [
+   "AUT-2+",
+   "AUT-51",
+   "AUT-61"
+  ],
+  "gtfs-137778": [
+   "AUT-2+"
+  ],
+  "gtfs-137782": [
+   "AUT-2+"
+  ],
+  "gtfs-137824": [
+   "AUT-2+"
+  ],
+  "gtfs-137649": [
+   "AUT-2+"
+  ],
+  "gtfs-137651": [
+   "AUT-2+"
+  ],
+  "gtfs-137558": [
+   "AUT-2+"
+  ],
+  "gtfs-137495": [
+   "AUT-3+"
+  ],
+  "gtfs-137364": [
+   "AUT-3+",
+   "AUT-61"
+  ],
+  "gtfs-137510": [
+   "AUT-3+",
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59",
+   "AUT-61"
+  ],
+  "gtfs-137370": [
+   "AUT-3+"
+  ],
+  "gtfs-137740": [
+   "AUT-3+"
+  ],
+  "gtfs-137738": [
+   "AUT-3+"
+  ],
+  "gtfs-137737": [
+   "AUT-3+"
+  ],
+  "gtfs-137741": [
+   "AUT-3+"
+  ],
+  "gtfs-137511": [
+   "AUT-3+"
+  ],
+  "gtfs-137230": [
+   "AUT-3+",
+   "AUT-59"
+  ],
+  "gtfs-137769": [
+   "AUT-3+"
+  ],
+  "gtfs-137807": [
+   "AUT-3+"
+  ],
+  "gtfs-137739": [
+   "AUT-3+"
+  ],
+  "gtfs-137736": [
+   "AUT-3+"
+  ],
+  "gtfs-137467": [
+   "AUT-3+",
+   "AUT-51",
+   "AUT-61"
+  ],
+  "gtfs-137528": [
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "gtfs-137473": [
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "gtfs-137377": [
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "gtfs-137223": [
+   "AUT-51",
+   "AUT-53",
+   "AUT-57",
+   "AUT-61"
+  ],
+  "gtfs-137331": [
+   "AUT-51",
+   "AUT-53",
+   "AUT-57"
+  ],
+  "gtfs-137471": [
+   "AUT-51",
+   "AUT-57"
+  ],
+  "gtfs-137516": [
+   "AUT-51",
+   "AUT-57"
+  ],
+  "gtfs-137519": [
+   "AUT-51",
+   "AUT-57"
+  ],
+  "gtfs-137521": [
+   "AUT-51"
+  ],
+  "gtfs-137321": [
+   "AUT-51"
+  ],
+  "gtfs-137323": [
+   "AUT-51"
+  ],
+  "gtfs-137537": [
+   "AUT-51"
+  ],
+  "gtfs-146074": [
+   "AUT-51"
+  ],
+  "gtfs-137810": [
+   "AUT-51"
+  ],
+  "gtfs-137644": [
+   "AUT-51"
+  ],
+  "gtfs-137703": [
+   "AUT-51"
+  ],
+  "gtfs-137542": [
+   "AUT-51"
+  ],
+  "gtfs-137559": [
+   "AUT-51"
+  ],
+  "gtfs-137552": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137548": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137550": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137816": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137851": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137553": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137555": [
+   "AUT-51"
+  ],
+  "gtfs-137477": [
+   "AUT-51"
+  ],
+  "gtfs-137652": [
+   "AUT-51"
+  ],
+  "gtfs-137549": [
+   "AUT-51"
+  ],
+  "gtfs-137583": [
+   "AUT-51"
+  ],
+  "gtfs-137551": [
+   "AUT-51"
+  ],
+  "gtfs-137570": [
+   "AUT-51"
+  ],
+  "gtfs-137844": [
+   "AUT-51"
+  ],
+  "gtfs-137663": [
+   "AUT-51"
+  ],
+  "gtfs-137839": [
+   "AUT-51"
+  ],
+  "gtfs-137838": [
+   "AUT-51"
+  ],
+  "gtfs-137565": [
+   "AUT-51"
+  ],
+  "gtfs-137846": [
+   "AUT-51"
+  ],
+  "gtfs-137636": [
+   "AUT-51"
+  ],
+  "gtfs-137825": [
+   "AUT-51"
+  ],
+  "gtfs-137812": [
+   "AUT-51"
+  ],
+  "gtfs-137853": [
+   "AUT-51"
+  ],
+  "gtfs-137670": [
+   "AUT-51"
+  ],
+  "gtfs-137675": [
+   "AUT-51"
+  ],
+  "gtfs-172539": [
+   "AUT-51"
+  ],
+  "gtfs-137760": [
+   "AUT-51"
+  ],
+  "gtfs-137599": [
+   "AUT-51"
+  ],
+  "gtfs-137597": [
+   "AUT-51"
+  ],
+  "gtfs-137595": [
+   "AUT-51"
+  ],
+  "gtfs-137591": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137586": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137793": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137585": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137572": [
+   "AUT-51"
+  ],
+  "gtfs-137665": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137664": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137785": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137817": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137837": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137850": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137545": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137632": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137541": [
+   "AUT-51",
+   "AUT-59"
+  ],
+  "gtfs-137538": [
+   "AUT-51",
+   "AUT-59",
+   "AUT-61"
+  ],
+  "gtfs-137534": [
+   "AUT-51",
+   "AUT-61"
+  ],
+  "gtfs-137525": [
+   "AUT-51",
+   "AUT-61"
+  ],
+  "gtfs-137523": [
+   "AUT-51",
+   "AUT-61"
+  ],
+  "gtfs-137615": [
+   "AUT-51",
+   "AUT-61"
+  ],
+  "gtfs-137494": [
+   "AUT-51",
+   "AUT-61"
+  ],
+  "gtfs-137224": [
+   "AUT-53"
+  ],
+  "gtfs-137363": [
+   "AUT-53"
+  ],
+  "gtfs-137734": [
+   "AUT-53"
+  ],
+  "gtfs-137727": [
+   "AUT-53"
+  ],
+  "gtfs-137622": [
+   "AUT-53"
+  ],
+  "gtfs-137207": [
+   "AUT-53"
+  ],
+  "gtfs-137351": [
+   "AUT-53"
+  ],
+  "gtfs-137198": [
+   "AUT-53"
+  ],
+  "gtfs-137463": [
+   "AUT-53"
+  ],
+  "gtfs-137626": [
+   "AUT-53"
+  ],
+  "gtfs-137443": [
+   "AUT-53"
+  ],
+  "gtfs-137441": [
+   "AUT-53"
+  ],
+  "gtfs-137433": [
+   "AUT-53"
+  ],
+  "gtfs-137182": [
+   "AUT-53"
+  ],
+  "gtfs-137249": [
+   "AUT-53"
+  ],
+  "gtfs-137159": [
+   "AUT-53"
+  ],
+  "gtfs-137746": [
+   "AUT-53"
+  ],
+  "gtfs-137710": [
+   "AUT-53"
+  ],
+  "gtfs-137283": [
+   "AUT-53"
+  ],
+  "gtfs-137339": [
+   "AUT-53"
+  ],
+  "gtfs-137192": [
+   "AUT-53"
+  ],
+  "gtfs-137341": [
+   "AUT-53"
+  ],
+  "gtfs-137804": [
+   "AUT-53"
+  ],
+  "gtfs-137719": [
+   "AUT-53"
+  ],
+  "gtfs-137722": [
+   "AUT-53"
+  ],
+  "gtfs-137621": [
+   "AUT-53"
+  ],
+  "gtfs-137210": [
+   "AUT-53"
+  ],
+  "gtfs-137357": [
+   "AUT-53"
+  ],
+  "gtfs-137215": [
+   "AUT-53"
+  ],
+  "gtfs-137468": [
+   "AUT-53"
+  ],
+  "gtfs-137509": [
+   "AUT-53"
+  ],
+  "gtfs-137227": [
+   "AUT-53",
+   "AUT-57"
+  ],
+  "gtfs-137513": [
+   "AUT-53",
+   "AUT-57"
+  ],
+  "gtfs-137512": [
+   "AUT-53",
+   "AUT-57"
+  ],
+  "gtfs-137613": [
+   "AUT-53",
+   "AUT-57"
+  ],
+  "gtfs-137295": [
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "gtfs-137378": [
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "gtfs-137472": [
+   "AUT-53",
+   "AUT-57",
+   "AUT-59"
+  ],
+  "gtfs-137731": [
+   "AUT-54"
+  ],
+  "gtfs-137730": [
+   "AUT-54"
+  ],
+  "gtfs-137359": [
+   "AUT-54"
+  ],
+  "gtfs-137457": [
+   "AUT-54"
+  ],
+  "gtfs-137361": [
+   "AUT-54"
+  ],
+  "gtfs-137806": [
+   "AUT-54"
+  ],
+  "gtfs-137352": [
+   "AUT-54"
+  ],
+  "gtfs-137764": [
+   "AUT-54"
+  ],
+  "gtfs-137723": [
+   "AUT-54"
+  ],
+  "gtfs-137609": [
+   "AUT-54"
+  ],
+  "gtfs-137200": [
+   "AUT-54"
+  ],
+  "gtfs-137348": [
+   "AUT-54"
+  ],
+  "gtfs-137482": [
+   "AUT-54"
+  ],
+  "gtfs-137194": [
+   "AUT-54"
+  ],
+  "gtfs-137444": [
+   "AUT-54"
+  ],
+  "gtfs-137440": [
+   "AUT-54"
+  ],
+  "gtfs-137435": [
+   "AUT-54"
+  ],
+  "gtfs-137281": [
+   "AUT-54"
+  ],
+  "gtfs-137253": [
+   "AUT-54"
+  ],
+  "gtfs-137181": [
+   "AUT-54"
+  ],
+  "gtfs-137642": [
+   "AUT-54"
+  ],
+  "gtfs-137460": [
+   "AUT-54"
+  ],
+  "gtfs-137702": [
+   "AUT-54"
+  ],
+  "gtfs-137426": [
+   "AUT-54"
+  ],
+  "gtfs-137701": [
+   "AUT-54"
+  ],
+  "gtfs-137250": [
+   "AUT-54"
+  ],
+  "gtfs-137711": [
+   "AUT-54"
+  ],
+  "gtfs-137282": [
+   "AUT-54"
+  ],
+  "gtfs-137338": [
+   "AUT-54"
+  ],
+  "gtfs-137189": [
+   "AUT-54"
+  ],
+  "gtfs-137340": [
+   "AUT-54"
+  ],
+  "gtfs-137805": [
+   "AUT-54"
+  ],
+  "gtfs-137720": [
+   "AUT-54"
+  ],
+  "gtfs-137481": [
+   "AUT-54"
+  ],
+  "gtfs-137202": [
+   "AUT-54"
+  ],
+  "gtfs-137201": [
+   "AUT-54"
+  ],
+  "gtfs-137349": [
+   "AUT-54"
+  ],
+  "gtfs-137204": [
+   "AUT-54"
+  ],
+  "gtfs-137465": [
+   "AUT-54"
+  ],
+  "gtfs-137487": [
+   "AUT-54"
+  ],
+  "gtfs-137455": [
+   "AUT-54"
+  ],
+  "gtfs-137728": [
+   "AUT-54"
+  ],
+  "gtfs-137163": [
+   "AUT-55"
+  ],
+  "gtfs-137411": [
+   "AUT-55"
+  ],
+  "gtfs-137161": [
+   "AUT-55"
+  ],
+  "gtfs-137133": [
+   "AUT-55"
+  ],
+  "gtfs-137328": [
+   "AUT-55"
+  ],
+  "gtfs-137154": [
+   "AUT-55"
+  ],
+  "gtfs-137326": [
+   "AUT-55"
+  ],
+  "gtfs-137127": [
+   "AUT-55"
+  ],
+  "gtfs-137168": [
+   "AUT-55"
+  ],
+  "gtfs-137403": [
+   "AUT-55"
+  ],
+  "gtfs-137405": [
+   "AUT-55"
+  ],
+  "gtfs-137152": [
+   "AUT-55"
+  ],
+  "gtfs-137126": [
+   "AUT-55"
+  ],
+  "gtfs-137404": [
+   "AUT-55"
+  ],
+  "gtfs-137325": [
+   "AUT-55"
+  ],
+  "gtfs-137382": [
+   "AUT-55"
+  ],
+  "gtfs-137137": [
+   "AUT-55"
+  ],
+  "gtfs-137412": [
+   "AUT-55"
+  ],
+  "gtfs-137415": [
+   "AUT-55"
+  ],
+  "gtfs-137371": [
+   "AUT-57"
+  ],
+  "gtfs-137330": [
+   "AUT-57"
+  ],
+  "gtfs-137504": [
+   "AUT-57"
+  ],
+  "gtfs-137502": [
+   "AUT-57"
+  ],
+  "gtfs-137500": [
+   "AUT-57"
+  ],
+  "gtfs-137456": [
+   "AUT-57"
+  ],
+  "gtfs-137213": [
+   "AUT-57"
+  ],
+  "gtfs-137212": [
+   "AUT-57"
+  ],
+  "gtfs-137466": [
+   "AUT-57"
+  ],
+  "gtfs-137350": [
+   "AUT-57"
+  ],
+  "gtfs-137486": [
+   "AUT-57"
+  ],
+  "gtfs-137762": [
+   "AUT-57"
+  ],
+  "gtfs-137820": [
+   "AUT-57"
+  ],
+  "gtfs-137763": [
+   "AUT-57"
+  ],
+  "gtfs-137717": [
+   "AUT-57"
+  ],
+  "gtfs-137447": [
+   "AUT-57"
+  ],
+  "gtfs-137190": [
+   "AUT-57"
+  ],
+  "gtfs-137284": [
+   "AUT-57"
+  ],
+  "gtfs-137251": [
+   "AUT-57"
+  ],
+  "gtfs-137186": [
+   "AUT-57"
+  ],
+  "gtfs-137713": [
+   "AUT-57"
+  ],
+  "gtfs-137618": [
+   "AUT-57"
+  ],
+  "gtfs-137446": [
+   "AUT-57"
+  ],
+  "gtfs-137718": [
+   "AUT-57"
+  ],
+  "gtfs-137345": [
+   "AUT-57"
+  ],
+  "gtfs-137203": [
+   "AUT-57"
+  ],
+  "gtfs-137208": [
+   "AUT-57"
+  ],
+  "gtfs-137611": [
+   "AUT-57"
+  ],
+  "gtfs-137358": [
+   "AUT-57"
+  ],
+  "gtfs-137360": [
+   "AUT-57"
+  ],
+  "gtfs-137499": [
+   "AUT-57"
+  ],
+  "gtfs-137766": [
+   "AUT-57"
+  ],
+  "gtfs-137735": [
+   "AUT-57"
+  ],
+  "gtfs-137365": [
+   "AUT-57"
+  ],
+  "gtfs-137319": [
+   "AUT-57"
+  ],
+  "gtfs-137228": [
+   "AUT-57"
+  ],
+  "gtfs-137320": [
+   "AUT-57"
+  ],
+  "gtfs-137229": [
+   "AUT-57"
+  ],
+  "gtfs-137369": [
+   "AUT-57"
+  ],
+  "gtfs-137289": [
+   "AUT-58"
+  ],
+  "gtfs-137248": [
+   "AUT-58"
+  ],
+  "gtfs-137150": [
+   "AUT-58"
+  ],
+  "gtfs-137745": [
+   "AUT-58"
+  ],
+  "gtfs-137416": [
+   "AUT-58"
+  ],
+  "gtfs-137414": [
+   "AUT-58"
+  ],
+  "gtfs-137410": [
+   "AUT-58"
+  ],
+  "gtfs-137279": [
+   "AUT-58"
+  ],
+  "gtfs-137278": [
+   "AUT-58"
+  ],
+  "gtfs-137135": [
+   "AUT-58"
+  ],
+  "gtfs-137171": [
+   "AUT-58"
+  ],
+  "gtfs-137129": [
+   "AUT-58"
+  ],
+  "gtfs-137744": [
+   "AUT-58"
+  ],
+  "gtfs-137691": [
+   "AUT-58"
+  ],
+  "gtfs-137690": [
+   "AUT-58"
+  ],
+  "gtfs-137169": [
+   "AUT-58"
+  ],
+  "gtfs-137381": [
+   "AUT-58"
+  ],
+  "gtfs-137402": [
+   "AUT-58"
+  ],
+  "gtfs-137401": [
+   "AUT-58"
+  ],
+  "gtfs-137400": [
+   "AUT-58"
+  ],
+  "gtfs-137286": [
+   "AUT-58"
+  ],
+  "gtfs-137276": [
+   "AUT-58"
+  ],
+  "gtfs-137165": [
+   "AUT-58"
+  ],
+  "gtfs-137124": [
+   "AUT-58"
+  ],
+  "gtfs-137380": [
+   "AUT-58"
+  ],
+  "gtfs-137164": [
+   "AUT-58"
+  ],
+  "gtfs-137395": [
+   "AUT-58"
+  ],
+  "gtfs-137396": [
+   "AUT-58"
+  ],
+  "gtfs-137167": [
+   "AUT-58"
+  ],
+  "gtfs-137399": [
+   "AUT-58"
+  ],
+  "gtfs-137277": [
+   "AUT-58"
+  ],
+  "gtfs-137640": [
+   "AUT-58"
+  ],
+  "gtfs-137688": [
+   "AUT-58"
+  ],
+  "gtfs-137689": [
+   "AUT-58"
+  ],
+  "gtfs-137607": [
+   "AUT-58"
+  ],
+  "gtfs-137692": [
+   "AUT-58"
+  ],
+  "gtfs-137385": [
+   "AUT-58"
+  ],
+  "gtfs-137170": [
+   "AUT-58"
+  ],
+  "gtfs-137130": [
+   "AUT-58"
+  ],
+  "gtfs-137236": [
+   "AUT-58"
+  ],
+  "gtfs-137329": [
+   "AUT-58"
+  ],
+  "gtfs-137136": [
+   "AUT-58"
+  ],
+  "gtfs-137238": [
+   "AUT-58"
+  ],
+  "gtfs-137413": [
+   "AUT-58"
+  ],
+  "gtfs-137641": [
+   "AUT-58"
+  ],
+  "gtfs-137698": [
+   "AUT-58"
+  ],
+  "gtfs-137699": [
+   "AUT-58"
+  ],
+  "gtfs-137700": [
+   "AUT-58"
+  ],
+  "gtfs-137332": [
+   "AUT-59"
+  ],
+  "gtfs-137335": [
+   "AUT-59"
+  ],
+  "gtfs-137776": [
+   "AUT-59"
+  ],
+  "gtfs-137780": [
+   "AUT-59"
+  ],
+  "gtfs-137540": [
+   "AUT-59",
+   "AUT-61"
+  ],
+  "gtfs-137705": [
+   "AUT-59"
+  ],
+  "gtfs-137646": [
+   "AUT-59"
+  ],
+  "gtfs-137546": [
+   "AUT-59"
+  ],
+  "gtfs-137557": [
+   "AUT-59"
+  ],
+  "gtfs-137657": [
+   "AUT-59"
+  ],
+  "gtfs-137659": [
+   "AUT-59"
+  ],
+  "gtfs-137786": [
+   "AUT-59"
+  ],
+  "gtfs-137707": [
+   "AUT-59"
+  ],
+  "gtfs-137843": [
+   "AUT-59"
+  ],
+  "gtfs-137562": [
+   "AUT-59"
+  ],
+  "gtfs-137564": [
+   "AUT-59"
+  ],
+  "gtfs-137842": [
+   "AUT-59"
+  ],
+  "gtfs-137845": [
+   "AUT-59"
+  ],
+  "gtfs-137847": [
+   "AUT-59"
+  ],
+  "gtfs-137577": [
+   "AUT-59"
+  ],
+  "gtfs-137580": [
+   "AUT-59"
+  ],
+  "gtfs-137590": [
+   "AUT-59"
+  ],
+  "gtfs-137593": [
+   "AUT-59"
+  ],
+  "gtfs-137814": [
+   "AUT-59"
+  ],
+  "gtfs-137796": [
+   "AUT-59"
+  ],
+  "gtfs-137587": [
+   "AUT-59"
+  ],
+  "gtfs-137798": [
+   "AUT-59"
+  ],
+  "gtfs-137753": [
+   "AUT-59"
+  ],
+  "gtfs-137674": [
+   "AUT-59"
+  ],
+  "gtfs-137673": [
+   "AUT-59"
+  ],
+  "gtfs-137813": [
+   "AUT-59"
+  ],
+  "gtfs-137666": [
+   "AUT-59"
+  ],
+  "gtfs-137852": [
+   "AUT-59"
+  ],
+  "gtfs-137563": [
+   "AUT-59"
+  ],
+  "gtfs-137634": [
+   "AUT-59"
+  ],
+  "gtfs-137682": [
+   "AUT-59"
+  ],
+  "gtfs-137774": [
+   "AUT-59"
+  ],
+  "gtfs-137630": [
+   "AUT-59"
+  ],
+  "gtfs-137232": [
+   "AUT-59"
+  ],
+  "gtfs-137517": [
+   "AUT-59"
+  ],
+  "gtfs-137497": [
+   "AUT-61"
+  ],
+  "gtfs-137772": [
+   "AUT-61"
+  ],
+  "gtfs-137293": [
+   "AUT-61"
+  ],
+  "gtfs-137524": [
+   "AUT-61"
+  ],
+  "gtfs-137336": [
+   "AUT-61"
+  ],
+  "gtfs-137474": [
+   "AUT-61"
+  ],
+  "gtfs-137543": [
+   "AUT-61"
+  ],
+  "gtfs-137556": [
+   "AUT-61"
+  ],
+  "gtfs-137561": [
+   "AUT-61"
+  ],
+  "gtfs-137660": [
+   "AUT-61"
+  ],
+  "gtfs-137569": [
+   "AUT-61"
+  ],
+  "gtfs-137573": [
+   "AUT-61"
+  ],
+  "gtfs-137791": [
+   "AUT-61"
+  ],
+  "gtfs-137668": [
+   "AUT-61"
+  ],
+  "gtfs-137667": [
+   "AUT-61"
+  ],
+  "gtfs-137576": [
+   "AUT-61"
+  ],
+  "gtfs-137758": [
+   "AUT-61"
+  ],
+  "gtfs-137635": [
+   "AUT-61"
+  ],
+  "gtfs-137790": [
+   "AUT-61"
+  ],
+  "gtfs-137669": [
+   "AUT-61"
+  ],
+  "gtfs-137579": [
+   "AUT-61"
+  ],
+  "gtfs-137672": [
+   "AUT-61"
+  ],
+  "gtfs-137754": [
+   "AUT-61"
+  ],
+  "gtfs-137797": [
+   "AUT-61"
+  ],
+  "gtfs-137815": [
+   "AUT-61"
+  ],
+  "gtfs-137848": [
+   "AUT-61"
+  ],
+  "gtfs-137600": [
+   "AUT-61"
+  ],
+  "gtfs-137601": [
+   "AUT-61"
+  ],
+  "gtfs-137678": [
+   "AUT-61"
+  ],
+  "gtfs-137849": [
+   "AUT-61"
+  ],
+  "gtfs-137676": [
+   "AUT-61"
+  ],
+  "gtfs-137598": [
+   "AUT-61"
+  ],
+  "gtfs-137757": [
+   "AUT-61"
+  ],
+  "gtfs-137756": [
+   "AUT-61"
+  ],
+  "gtfs-137638": [
+   "AUT-61"
+  ],
+  "gtfs-137637": [
+   "AUT-61"
+  ],
+  "gtfs-137592": [
+   "AUT-61"
+  ],
+  "gtfs-137578": [
+   "AUT-61"
+  ],
+  "gtfs-137792": [
+   "AUT-61"
+  ],
+  "gtfs-137749": [
+   "AUT-61"
+  ],
+  "gtfs-137571": [
+   "AUT-61"
+  ],
+  "gtfs-137750": [
+   "AUT-61"
+  ],
+  "gtfs-137574": [
+   "AUT-61"
+  ],
+  "gtfs-137575": [
+   "AUT-61"
+  ],
+  "gtfs-137826": [
+   "AUT-61"
+  ],
+  "gtfs-137751": [
+   "AUT-61"
+  ],
+  "gtfs-137759": [
+   "AUT-61"
+  ],
+  "gtfs-137568": [
+   "AUT-61"
+  ],
+  "gtfs-137658": [
+   "AUT-61"
+  ],
+  "gtfs-137748": [
+   "AUT-61"
+  ],
+  "gtfs-137554": [
+   "AUT-61"
+  ],
+  "gtfs-137544": [
+   "AUT-61"
+  ],
+  "gtfs-137375": [
+   "AUT-61"
+  ],
+  "gtfs-137356": [
+   "AUT-63",
+   "AUT-67"
+  ],
+  "gtfs-137209": [
+   "AUT-63"
+  ],
+  "gtfs-137307": [
+   "AUT-63"
+  ],
+  "gtfs-137264": [
+   "AUT-63"
+  ],
+  "gtfs-137484": [
+   "AUT-63"
+  ],
+  "gtfs-137479": [
+   "AUT-63"
+  ],
+  "gtfs-137343": [
+   "AUT-63"
+  ],
+  "gtfs-137193": [
+   "AUT-63"
+  ],
+  "gtfs-137302": [
+   "AUT-63"
+  ],
+  "gtfs-137300": [
+   "AUT-63"
+  ],
+  "gtfs-137462": [
+   "AUT-63"
+  ],
+  "gtfs-137438": [
+   "AUT-63"
+  ],
+  "gtfs-136611": [
+   "AUT-63"
+  ],
+  "gtfs-137188": [
+   "AUT-63"
+  ],
+  "gtfs-137292": [
+   "AUT-63"
+  ],
+  "gtfs-137301": [
+   "AUT-63"
+  ],
+  "gtfs-137254": [
+   "AUT-63"
+  ],
+  "gtfs-137298": [
+   "AUT-63"
+  ],
+  "gtfs-137434": [
+   "AUT-63"
+  ],
+  "gtfs-137430": [
+   "AUT-63"
+  ],
+  "gtfs-137290": [
+   "AUT-63"
+  ],
+  "gtfs-137252": [
+   "AUT-63"
+  ],
+  "gtfs-137184": [
+   "AUT-63"
+  ],
+  "gtfs-137299": [
+   "AUT-63"
+  ],
+  "gtfs-137255": [
+   "AUT-63"
+  ],
+  "gtfs-137257": [
+   "AUT-63"
+  ],
+  "gtfs-137445": [
+   "AUT-63"
+  ],
+  "gtfs-137448": [
+   "AUT-63"
+  ],
+  "gtfs-137454": [
+   "AUT-63"
+  ],
+  "gtfs-137346": [
+   "AUT-63"
+  ],
+  "gtfs-137206": [
+   "AUT-63"
+  ],
+  "gtfs-137308": [
+   "AUT-63"
+  ],
+  "gtfs-137268": [
+   "AUT-63"
+  ],
+  "gtfs-137628": [
+   "AUT-67"
+  ],
+  "gtfs-137306": [
+   "AUT-67"
+  ],
+  "gtfs-137261": [
+   "AUT-67"
+  ],
+  "gtfs-137304": [
+   "AUT-67"
+  ],
+  "gtfs-137619": [
+   "AUT-67"
+  ],
+  "gtfs-137256": [
+   "AUT-67"
+  ],
+  "gtfs-137185": [
+   "AUT-67"
+  ],
+  "gtfs-137247": [
+   "AUT-67"
+  ],
+  "gtfs-137427": [
+   "AUT-67"
+  ],
+  "gtfs-137179": [
+   "AUT-67"
+  ],
+  "gtfs-137178": [
+   "AUT-67"
+  ],
+  "gtfs-137176": [
+   "AUT-67"
+  ],
+  "gtfs-137459": [
+   "AUT-67"
+  ],
+  "gtfs-137423": [
+   "AUT-67"
+  ],
+  "gtfs-137389": [
+   "AUT-67"
+  ],
+  "gtfs-137172": [
+   "AUT-67"
+  ],
+  "gtfs-137244": [
+   "AUT-67"
+  ],
+  "gtfs-137147": [
+   "AUT-67"
+  ],
+  "gtfs-137240": [
+   "AUT-67"
+  ],
+  "gtfs-137409": [
+   "AUT-67"
+  ],
+  "gtfs-137132": [
+   "AUT-67"
+  ],
+  "gtfs-137153": [
+   "AUT-67"
+  ],
+  "gtfs-137131": [
+   "AUT-67"
+  ],
+  "gtfs-137138": [
+   "AUT-67"
+  ],
+  "gtfs-137418": [
+   "AUT-67"
+  ],
+  "gtfs-137422": [
+   "AUT-67"
+  ],
+  "gtfs-137245": [
+   "AUT-67"
+  ],
+  "gtfs-137288": [
+   "AUT-67"
+  ],
+  "gtfs-137158": [
+   "AUT-67"
+  ],
+  "gtfs-137177": [
+   "AUT-67"
+  ],
+  "gtfs-137280": [
+   "AUT-67"
+  ],
+  "gtfs-137180": [
+   "AUT-67"
+  ],
+  "gtfs-137428": [
+   "AUT-67"
+  ],
+  "gtfs-137432": [
+   "AUT-67"
+  ],
+  "gtfs-137436": [
+   "AUT-67"
+  ],
+  "gtfs-137617": [
+   "AUT-67"
+  ],
+  "gtfs-137714": [
+   "AUT-67"
+  ],
+  "gtfs-137305": [
+   "AUT-67"
+  ],
+  "gtfs-137199": [
+   "AUT-67"
+  ],
+  "gtfs-137262": [
+   "AUT-67"
+  ],
+  "gtfs-137266": [
+   "AUT-67"
+  ]
+ }
 }
