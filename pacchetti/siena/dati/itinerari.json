@@ -50,6 +50,32 @@
         "de": "Vier Stationen, um das religiöse Gesicht Sienas anhand seiner großen Kirchen zu entdecken: die Basilika San Domenico, verbunden mit der heiligen Katharina, die Basilika San Francesco, die Collegiata Santa Maria in Provenzano, nach deren Fest einer der beiden Palii des Jahres benannt ist, und die Basilika San Clemente in Santa Maria dei Servi, die den Weg auf dem südöstlichen Hügel abschließt. Etwa 1,95 km, 26 Minuten reine Gehzeit, Besichtigungen nicht eingerechnet. Die Öffnungszeiten der Kirchen können sich ändern: Prüfe sie vor dem Aufbruch.",
         "es": "Cuatro paradas para descubrir el rostro religioso de Siena a través de sus grandes iglesias: la Basílica de San Domenico, ligada a Santa Catalina, la Basílica de San Francesco, la Colegiata de Santa Maria in Provenzano, cuya fiesta da nombre a uno de los dos Palios del año, y la Basílica de San Clemente in Santa Maria dei Servi, que cierra el recorrido en la colina del sureste. Unos 1,95 km, 26 minutos de camino sin contar las visitas. Los horarios de apertura de las iglesias pueden cambiar: compruébalos antes de salir."
       }
+    },
+    {
+      "id": "siena-sacra",
+      "titolo": {
+        "it": "Siena sacra",
+        "en": "Sacred Siena",
+        "fr": "Sienne sacrée",
+        "de": "Das heilige Siena",
+        "es": "Siena sagrada"
+      },
+      "tappe": [
+        "cattedrale-di-santa-maria-assunta",
+        "libreria-piccolomini",
+        "battistero-di-san-giovanni",
+        "cripta-del-duomo-di-siena",
+        "museo-dell-opera-del-duomo",
+        "santa-maria-della-scala"
+      ],
+      "metri": 337,
+      "descrizione": {
+        "it": "Sei tappe nel complesso del Duomo, il cuore religioso e artistico di Siena: la Cattedrale, la Libreria Piccolomini con i suoi affreschi, il Battistero di San Giovanni, la Cripta, il Museo dell'Opera del Duomo e l'antico ospedale di Santa Maria della Scala. Tutto si trova nello spazio di pochi passi intorno alla piazza: circa 340 metri e 4 minuti di sola camminata, senza contare le visite, che richiedono molto più tempo. Biglietti e orari cambiano da luogo a luogo: controlla le schede prima di entrare.",
+        "en": "Six stops in the Duomo complex, the religious and artistic heart of Siena: the Cathedral, the Piccolomini Library with its frescoes, the Baptistery of San Giovanni, the Crypt, the Museo dell'Opera del Duomo and the old hospital of Santa Maria della Scala. Everything lies within a few steps around the square: about 340 metres and 4 minutes of walking alone, not counting the visits, which take much longer. Tickets and opening hours differ from place to place: check each place's page before going in.",
+        "fr": "Six étapes dans le complexe du Duomo, cœur religieux et artistique de Sienne : la Cathédrale, la Bibliothèque Piccolomini et ses fresques, le Baptistère de San Giovanni, la Crypte, le Museo dell'Opera del Duomo et l'ancien hôpital de Santa Maria della Scala. Tout se trouve à quelques pas autour de la place : environ 340 mètres et 4 minutes de marche seulement, visites non comprises, qui demandent beaucoup plus de temps. Billets et horaires changent d'un lieu à l'autre : consulte chaque fiche avant d'entrer.",
+        "de": "Sechs Stationen im Dombezirk, dem religiösen und künstlerischen Herzen Sienas: die Kathedrale, die Libreria Piccolomini mit ihren Fresken, das Baptisterium San Giovanni, die Krypta, das Museo dell'Opera del Duomo und das alte Hospital Santa Maria della Scala. Alles liegt nur wenige Schritte rund um den Platz: etwa 340 Meter und 4 Minuten reine Gehzeit, Besichtigungen nicht eingerechnet, die deutlich länger dauern. Tickets und Öffnungszeiten unterscheiden sich von Ort zu Ort: Sieh dir vor dem Eintreten die jeweilige Seite an.",
+        "es": "Seis paradas en el complejo del Duomo, el corazón religioso y artístico de Siena: la Catedral, la Biblioteca Piccolomini con sus frescos, el Baptisterio de San Giovanni, la Cripta, el Museo dell'Opera del Duomo y el antiguo hospital de Santa Maria della Scala. Todo está a pocos pasos alrededor de la plaza: unos 340 metros y 4 minutos de camino sin contar las visitas, que requieren mucho más tiempo. Entradas y horarios cambian de un lugar a otro: consulta cada ficha antes de entrar."
+      }
     }
   ]
 }
