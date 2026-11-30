@@ -3411,7 +3411,29 @@
             "es": "La catedral es accesible mediante una rampa específica en el lado izquierdo del edificio. El Museo, la Cripta y el Baptisterio no disponen actualmente de medios que permitan el acceso a personas con discapacidad motriz."
           }
         }
-      }
+      },
+      "immagine": {
+        "autore": "José Luiz",
+        "licenza": "CC BY-SA 4.0"
+      },
+      "galleria": [
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "Joanbanjo",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "C messier",
+          "licenza": "CC BY-SA 4.0"
+        }
+      ]
     },
     {
       "id": "oratorio-di-san-bernardino-e-museo-diocesano",

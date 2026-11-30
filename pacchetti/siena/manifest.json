@@ -1,5 +1,5 @@
 {
- "versione": "4683ebc1eb94",
+ "versione": "d16aaf2323b6",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -198,6 +198,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/collegiata-di-santa-maria-in-provenzano_4.webp",
    "sha256": "b781e69c263c52d77d0f5a7a91362d56c9ac0234bd29f50749956267feff3ad0",
    "byte": 128124
+  },
+  {
+   "path": "assets/luoghi/cripta-del-duomo-di-siena.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/cripta-del-duomo-di-siena.webp",
+   "sha256": "59fa5ea3afb8272ed9ab56024150195200a6be6af8afa37200c0ccf47c267a8e",
+   "byte": 121124
+  },
+  {
+   "path": "assets/luoghi/cripta-del-duomo-di-siena_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/cripta-del-duomo-di-siena_2.webp",
+   "sha256": "ee0586c82bbca6057d3648cad6418a5b54d142fbbbee45c7823531902d65a0a8",
+   "byte": 117184
+  },
+  {
+   "path": "assets/luoghi/cripta-del-duomo-di-siena_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/cripta-del-duomo-di-siena_3.webp",
+   "sha256": "adc7c574dd031157382d1889e2b3d383334ac2726d1246679de3e92f66fb7762",
+   "byte": 147944
+  },
+  {
+   "path": "assets/luoghi/cripta-del-duomo-di-siena_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/cripta-del-duomo-di-siena_4.webp",
+   "sha256": "17f406e76d9b92c78a23db46d9e909d8e064de2628259087e03180589b5b661e",
+   "byte": 172800
+  },
+  {
+   "path": "assets/luoghi/cripta-del-duomo-di-siena_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/cripta-del-duomo-di-siena_5.webp",
+   "sha256": "b01aeb384ff91e2399a64a775be0e748a52710f65ca217dd96d82f85fb754aac",
+   "byte": 163130
   },
   {
    "path": "assets/luoghi/fonte-nuova-d-ovile.webp",
@@ -4264,8 +4294,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "71f0848abb015e08cea8ffee415e754b465758a1b88978736b58764b173d29c5",
-   "byte": 1026
+   "sha256": "9a70f322d1edbfbca52f4e6d6ab9c63cfc6910c69b0a34e2d1efd7c645883bad",
+   "byte": 1060
   },
   {
    "path": "dati/itinerari.json",
@@ -4276,8 +4306,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "62a2ce938540b6beb8d56c7d3c92c37c1a6d6f82576586435da5b921c3ad6c5d",
-   "byte": 366143
+   "sha256": "2f56c8fb4c4a3f9c522e129bf9ae26b643d36222bfcede2b20f9efd76520add9",
+   "byte": 366620
   },
   {
    "path": "dati/mappa.json",
@@ -4341,16 +4371,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "86763d2aa527",
-   "da": "657be57626e6",
-   "data": "2026-11-29",
-   "luoghi_nuovi": [
-    "Fortezza Medicea",
-    "Fontebranda"
-   ],
-   "byte": 718394
-  },
   {
    "versione": "659d6c4b5ad3",
    "da": "86763d2aa527",
@@ -4550,6 +4570,17 @@
    ],
    "foto_nuove": 5,
    "byte": 1200713
+  },
+  {
+   "versione": "d16aaf2323b6",
+   "da": "4683ebc1eb94",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 1089862
   }
  ]
 }
