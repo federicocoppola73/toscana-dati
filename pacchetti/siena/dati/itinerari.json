@@ -1,4 +1,31 @@
 {
- "_nota": "Siena: nessun itinerario per ora",
- "itinerari": []
+  "_nota": "Siena: itinerari consigliati. Percorsi e lunghezze si calcolano sul telefono, sulla rete pedonale (rete.json).",
+  "itinerari": [
+    {
+      "id": "siena-medioevale",
+      "titolo": {
+        "it": "La Siena medioevale",
+        "en": "Medieval Siena",
+        "fr": "La Sienne médiévale",
+        "de": "Das mittelalterliche Siena",
+        "es": "La Siena medieval"
+      },
+      "tappe": [
+        "piazza-del-campo",
+        "palazzo-pubblico-museo-civico",
+        "torre-del-mangia",
+        "palazzo-sansedoni",
+        "loggia-della-mercanzia",
+        "piazza-salimbeni-e-palazzo-salimbeni"
+      ],
+      "metri": 636,
+      "descrizione": {
+        "it": "Sei tappe nel cuore della Siena dei Nove: dalla Piazza del Campo, centro della vita pubblica e commerciale, al Palazzo Pubblico con il Buon Governo di Ambrogio Lorenzetti e alla Torre del Mangia, simbolo del potere civico. Poi le grandi famiglie nobiliari di Palazzo Sansedoni, il mondo dei mercanti e delle corporazioni alla Loggia della Mercanzia e, infine, il credito e la finanza della Repubblica a Piazza e Palazzo Salimbeni. Un percorso di circa 640 metri, nove minuti di sola camminata, senza contare le visite.",
+        "en": "Six stops in the heart of the Siena of the Nine: from Piazza del Campo, the centre of public and commercial life, to the Palazzo Pubblico with Ambrogio Lorenzetti's Good Government and the Torre del Mangia, symbol of civic power. Then the great noble families of Palazzo Sansedoni, the world of merchants and guilds at the Loggia della Mercanzia and, finally, the credit and finance of the Republic at Piazza and Palazzo Salimbeni. A route of about 640 metres, nine minutes of walking alone, not counting visits.",
+        "fr": "Six étapes au cœur de la Sienne des Neuf : de la Piazza del Campo, centre de la vie publique et commerciale, au Palazzo Pubblico avec le Bon Gouvernement d'Ambrogio Lorenzetti et à la Torre del Mangia, symbole du pouvoir civique. Puis les grandes familles nobles du Palazzo Sansedoni, le monde des marchands et des corporations à la Loggia della Mercanzia et, enfin, le crédit et la finance de la République à la Piazza et au Palazzo Salimbeni. Un parcours d'environ 640 mètres, neuf minutes de marche seulement, visites non comprises.",
+        "de": "Sechs Stationen im Herzen des Siena der Neun: von der Piazza del Campo, dem Zentrum des öffentlichen und kommerziellen Lebens, zum Palazzo Pubblico mit Ambrogio Lorenzettis Guter Regierung und zum Torre del Mangia, Symbol der bürgerlichen Macht. Dann die großen Adelsfamilien im Palazzo Sansedoni, die Welt der Kaufleute und Zünfte in der Loggia della Mercanzia und schließlich Kredit und Finanzwesen der Republik an der Piazza und im Palazzo Salimbeni. Ein Rundgang von etwa 640 Metern, neun Minuten reine Gehzeit, Besichtigungen nicht eingerechnet.",
+        "es": "Seis paradas en el corazón de la Siena de los Nueve: desde la Piazza del Campo, centro de la vida pública y comercial, hasta el Palazzo Pubblico con el Buen Gobierno de Ambrogio Lorenzetti y la Torre del Mangia, símbolo del poder cívico. Después las grandes familias nobles del Palazzo Sansedoni, el mundo de los mercaderes y los gremios en la Loggia della Mercanzia y, por último, el crédito y las finanzas de la República en la Piazza y el Palazzo Salimbeni. Un recorrido de unos 640 metros, nueve minutos de camino sin contar las visitas."
+      }
+    }
+  ]
 }
