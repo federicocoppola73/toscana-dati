@@ -1,5 +1,5 @@
 {
- "versione": "5b9c3ed1a5b3",
+ "versione": "6514846d1999",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -564,6 +564,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-chigi-saracini_5.webp",
    "sha256": "971c1b6ba1108ac8c6b05b989e148a8f3528c5e8f7d9efdba7bf8bb0713bd4b5",
    "byte": 186448
+  },
+  {
+   "path": "assets/luoghi/palazzo-delle-papesse.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-delle-papesse.webp",
+   "sha256": "dc5dfb517dea37c8292467fac0e4ba5ad9639b557ede90baddb1a1a38660f86e",
+   "byte": 342944
+  },
+  {
+   "path": "assets/luoghi/palazzo-delle-papesse_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-delle-papesse_2.webp",
+   "sha256": "8f2421320a41efa68aefbbe53cf563cff06f9eca04ef3793c1a985201cf9747f",
+   "byte": 105360
+  },
+  {
+   "path": "assets/luoghi/palazzo-delle-papesse_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-delle-papesse_3.webp",
+   "sha256": "3cedc50c1a85c3bebc6333c1153811c6684fde198771ccac2615427724ec0a0e",
+   "byte": 431780
   },
   {
    "path": "assets/luoghi/palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne.webp",
@@ -4402,8 +4420,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "cc145e2f875f5f8f469940fb62adb277e671e437b8291b315a5dc929bbe57780",
-   "byte": 1203
+   "sha256": "af40c48fa935014e05ec6b3e16a267973f8dbb9522e8474a247e7548c96c1773",
+   "byte": 1233
   },
   {
    "path": "dati/itinerari.json",
@@ -4414,8 +4432,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "faab7d5f7ccf1609723314806761b5037f914a7bac1ca52b2fab52ac160fd5b9",
-   "byte": 390587
+   "sha256": "2ef29e710cfc302c84ba51e344a4e0bc0ebae8ba6e4a81629ae02298ca8ca769",
+   "byte": 390883
   },
   {
    "path": "dati/mappa.json",
@@ -4479,15 +4497,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "f57386073343",
-   "da": "33f50caf8d02",
-   "data": "2026-11-29",
-   "luoghi_nuovi": [
-    "Bottini di Siena"
-   ],
-   "byte": 335353
-  },
   {
    "versione": "07d698cf6980",
    "da": "f57386073343",
@@ -4695,6 +4704,17 @@
     "Orti dei Tolomei"
    ],
    "byte": 972220
+  },
+  {
+   "versione": "6514846d1999",
+   "da": "5b9c3ed1a5b3",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 3,
+   "byte": 1272200
   }
  ]
 }

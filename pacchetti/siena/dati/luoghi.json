@@ -4229,7 +4229,21 @@
         "fr": "Palazzo delle Papesse",
         "de": "Palazzo delle Papesse",
         "es": "Palazzo delle Papesse"
-      }
+      },
+      "immagine": {
+        "autore": "LigaDue",
+        "licenza": "CC BY-SA 4.0"
+      },
+      "galleria": [
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0"
+        }
+      ]
     },
     {
       "id": "chiesa-di-sant-agostino",
