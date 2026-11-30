@@ -2194,7 +2194,29 @@
         "fr": "Piazza Salimbeni et Palazzo Salimbeni",
         "de": "Piazza Salimbeni und Palazzo Salimbeni",
         "es": "Piazza Salimbeni y Palazzo Salimbeni"
-      }
+      },
+      "immagine": {
+        "autore": "Superchilum",
+        "licenza": "CC BY-SA 4.0"
+      },
+      "galleria": [
+        {
+          "autore": "Nikolai Karaneschev",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "Monica_Rondoni",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 4.0"
+        }
+      ]
     },
     {
       "id": "palazzo-chigi-saracini",

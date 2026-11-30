@@ -1,5 +1,5 @@
 {
- "versione": "37557349354b",
+ "versione": "95509c3163d1",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -372,6 +372,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/piazza-del-campo_5.webp",
    "sha256": "ac4fb893daccd829fbab4cdc5831b3f8a36d66e1bcd8555fd09a5163aed0651d",
    "byte": 139392
+  },
+  {
+   "path": "assets/luoghi/piazza-salimbeni-e-palazzo-salimbeni.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/piazza-salimbeni-e-palazzo-salimbeni.webp",
+   "sha256": "fac88df91443810d9a3c20864a7615fdf74e4f9198a30238e2887582bfc17f9b",
+   "byte": 251068
+  },
+  {
+   "path": "assets/luoghi/piazza-salimbeni-e-palazzo-salimbeni_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/piazza-salimbeni-e-palazzo-salimbeni_2.webp",
+   "sha256": "f403c3b1b2c6f69a81fd69e93361e8d8e22cb9b42ffeb101a37e7f6ef2bf0ce3",
+   "byte": 223612
+  },
+  {
+   "path": "assets/luoghi/piazza-salimbeni-e-palazzo-salimbeni_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/piazza-salimbeni-e-palazzo-salimbeni_3.webp",
+   "sha256": "8d609578d5119a06eacbc55f4899a96feaaa4eff82c98b0d5d1758bd86da7083",
+   "byte": 347332
+  },
+  {
+   "path": "assets/luoghi/piazza-salimbeni-e-palazzo-salimbeni_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/piazza-salimbeni-e-palazzo-salimbeni_4.webp",
+   "sha256": "fa29b45ac4f302847ae9d95675a3c6bbf1be044b6814c5c1284b44b558398e46",
+   "byte": 259050
+  },
+  {
+   "path": "assets/luoghi/piazza-salimbeni-e-palazzo-salimbeni_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/piazza-salimbeni-e-palazzo-salimbeni_5.webp",
+   "sha256": "e3ccda43fb8b8702278306e073e2cb2a91f46676520bdd117aea28eab1e31e4b",
+   "byte": 302038
   },
   {
    "path": "assets/luoghi/santa-maria-della-scala.webp",
@@ -4000,8 +4030,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "50ca6b42a47065daa82a075aa730bda9db0b10267551ffe517f3c9c45ed2f6b8",
-   "byte": 602
+   "sha256": "f6fd7c53aea5de820cc358401e099f469e56fba26e0c4b67f97de88a1a7ce2d8",
+   "byte": 647
   },
   {
    "path": "dati/itinerari.json",
@@ -4012,8 +4042,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "303f81e88316f1711d3802ca2c5d13265320fe9ba2c256ff55e1daf35cf4712f",
-   "byte": 361104
+   "sha256": "f2f9da8353bfa3ff9cbf53f10fd8029f1bc0689c183299513c349433292c3456",
+   "byte": 361597
   },
   {
    "path": "dati/mappa.json",
@@ -4077,17 +4107,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "458f1985f1d8",
-   "da": "34f2917786f4",
-   "data": "2026-11-29",
-   "luoghi_aggiornati": 2,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 9,
-   "byte": 1426022
-  },
   {
    "versione": "f0a537388716",
    "da": "458f1985f1d8",
@@ -4275,6 +4294,17 @@
    ],
    "foto_nuove": 5,
    "byte": 1409670
+  },
+  {
+   "versione": "95509c3163d1",
+   "da": "37557349354b",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 1745344
   }
  ]
 }
