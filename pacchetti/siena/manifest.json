@@ -1,5 +1,5 @@
 {
- "versione": "475dae5be876",
+ "versione": "eb3a0babd7a7",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -714,6 +714,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/pinacoteca-nazionale-di-siena_5.webp",
    "sha256": "d44de2a7dfb9792cc68fd04c586d5042825c2db82b9bb3d32a4013f134b0743b",
    "byte": 276224
+  },
+  {
+   "path": "assets/luoghi/porta-camollia.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/porta-camollia.webp",
+   "sha256": "ffc49f7b42c74b63be006971eac50a746108e08fde36e9db0402107c7e710637",
+   "byte": 138724
+  },
+  {
+   "path": "assets/luoghi/porta-camollia_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/porta-camollia_2.webp",
+   "sha256": "dd8f1d857153cdedf2e77195d4960be8bdf2da54b3cf34fda6741376c2954d4b",
+   "byte": 113128
+  },
+  {
+   "path": "assets/luoghi/porta-camollia_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/porta-camollia_3.webp",
+   "sha256": "f94b691773f2102c07652fec62993ce570a21c200bfeddab530ab440755dce99",
+   "byte": 265472
   },
   {
    "path": "assets/luoghi/santa-maria-della-scala.webp",
@@ -4372,8 +4390,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "e99076b4891ee292b1ade9939f0010cd385f11da88210417544057c8490afdc6",
-   "byte": 1180
+   "sha256": "749d75b882a0bc09eacb0de0f7d1d8b4d3f826caf184fc1c4d3ae77cd33fe9e0",
+   "byte": 1203
   },
   {
    "path": "dati/itinerari.json",
@@ -4384,8 +4402,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "a25aa3a9df74a92b9725d82f3df0ca57b695640ac6270dbd7fbfab99a32416dd",
-   "byte": 368209
+   "sha256": "d70222a7366a978eeb54e9f62369d71c59e1304e385e13a79d05237bdacc5132",
+   "byte": 368502
   },
   {
    "path": "dati/mappa.json",
@@ -4449,15 +4467,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "5672d5755fed",
-   "da": "fbb2a52b7512",
-   "data": "2026-11-29",
-   "luoghi_nuovi": [
-    "Museo dell'Opera del Duomo"
-   ],
-   "byte": 853409
-  },
   {
    "versione": "6a79e8c7b533",
    "da": "5672d5755fed",
@@ -4660,6 +4669,17 @@
    ],
    "foto_nuove": 4,
    "byte": 1252905
+  },
+  {
+   "versione": "eb3a0babd7a7",
+   "da": "475dae5be876",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 3,
+   "byte": 887029
   }
  ]
 }

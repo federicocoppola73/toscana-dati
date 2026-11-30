@@ -4120,7 +4120,21 @@
         "fr": "Porta Camollia",
         "de": "Porta Camollia",
         "es": "Porta Camollia"
-      }
+      },
+      "immagine": {
+        "autore": "Sailko",
+        "licenza": "CC BY-SA 4.0"
+      },
+      "galleria": [
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 4.0"
+        }
+      ]
     }
   ]
 }
