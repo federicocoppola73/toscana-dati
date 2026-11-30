@@ -2574,7 +2574,25 @@
         "fr": "Collégiale de Santa Maria in Provenzano",
         "de": "Stiftskirche Santa Maria in Provenzano",
         "es": "Colegiata de Santa Maria in Provenzano"
-      }
+      },
+      "immagine": {
+        "autore": "Sailko",
+        "licenza": "CC BY 3.0"
+      },
+      "galleria": [
+        {
+          "autore": "Donenricograssini",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "Fabior04",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0"
+        }
+      ]
     },
     {
       "id": "pinacoteca-nazionale-di-siena",
