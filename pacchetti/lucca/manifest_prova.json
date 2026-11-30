@@ -1,0 +1,120 @@
+{
+ "versione": "42ed1acd37ab",
+ "tipo": "prova",
+ "file": [
+  {
+   "path": "assets/mappa/.gitkeep",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/.gitkeep",
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "byte": 0
+  },
+  {
+   "path": "dati/aguzza.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/aguzza.json",
+   "sha256": "299baa0df5501f51221f3fdf73ff5f224a67bd68b2f156f52d572fc5462afda1",
+   "byte": 129
+  },
+  {
+   "path": "dati/app.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/app.json",
+   "sha256": "6277c0fbb07943771a294b4ab346fcefed2a227aaaf9d89be85be6f2a1ed6137",
+   "byte": 58
+  },
+  {
+   "path": "dati/autobus.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/autobus.json",
+   "sha256": "898ea69670056668d4df2fae7271515a162eccb36b85c839c7f1dfad4db42e4f",
+   "byte": 129
+  },
+  {
+   "path": "dati/cibi.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/cibi.json",
+   "sha256": "f476b7751cf157e8403ab6da29e6a31398e33fcdba8fbbf615964e2fd7674b5c",
+   "byte": 108
+  },
+  {
+   "path": "dati/citta.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/citta.json",
+   "sha256": "ce5f1f79faa0f8dacd9748538192db34d46a9fc7908a632a0557e5b0e5fd22e0",
+   "byte": 288
+  },
+  {
+   "path": "dati/curiosita.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/curiosita.json",
+   "sha256": "b04c71d72a950a2530ee9a8b6ba6183bb6b4051a10d37013276122a10119fcfd",
+   "byte": 113
+  },
+  {
+   "path": "dati/eventi.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/eventi.json",
+   "sha256": "80ffe19000ff6fa982415c3d91e76a3972a0ee3daaf80aa36a6acf99a519c85a",
+   "byte": 72
+  },
+  {
+   "path": "dati/immagini.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/immagini.json",
+   "sha256": "6d3b3fb0f741623249ab28058056f567e6ddc83d31262ff035e9953e420654bd",
+   "byte": 127
+  },
+  {
+   "path": "dati/itinerari.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/itinerari.json",
+   "sha256": "cbd05404c6f7b2413e2da77e12074ce90321e6f08345599d7f642c1326050d8a",
+   "byte": 113
+  },
+  {
+   "path": "dati/luoghi.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/luoghi.json",
+   "sha256": "0697b1a349de8b6b5a4d6ccc23452b5f5a1b43d9df018b062643e3032db78d39",
+   "byte": 3371
+  },
+  {
+   "path": "dati/orari_autobus.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/orari_autobus.json",
+   "sha256": "fc712679b54451cfd079b1ebb057d16a6fb4f45222bc8947e2891082d30e028d",
+   "byte": 129
+  },
+  {
+   "path": "dati/orari_vaporetti.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/orari_vaporetti.json",
+   "sha256": "69f846c79407d53a1cd7219f34c6c9ca0db6137891bda677b49deca00cb7b4eb",
+   "byte": 125
+  },
+  {
+   "path": "dati/personaggi.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/personaggi.json",
+   "sha256": "33f39925897febf41239c94e9ed468789e79dcbac27d939f1d0ca84b751ca306",
+   "byte": 114
+  },
+  {
+   "path": "dati/principali.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/principali.json",
+   "sha256": "a0b5dc58c1b851202695d839989658ab3073044e0ad8845ebe75fb07744596e2",
+   "byte": 123
+  },
+  {
+   "path": "dati/rete.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/rete.json",
+   "sha256": "27868d7d6ce25d465ed742188eace14f068aa8d39fc8b9a459118d85800d9e11",
+   "byte": 90
+  },
+  {
+   "path": "dati/servizi.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/servizi.json",
+   "sha256": "920dbba4e430988cc54963d8357866c3d09583f6c20afb744065cdc42b240fc4",
+   "byte": 55
+  },
+  {
+   "path": "dati/storia.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/storia.json",
+   "sha256": "1157a1f365ac9b5caad213110f4f47224110fc74763c1d9a004b32a9b55dc837",
+   "byte": 19
+  },
+  {
+   "path": "dati/vaporetti.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/vaporetti.json",
+   "sha256": "b37bd347c0c2d4936a2080dbb141ba192d736a93a423bc49c347e02ed8488b81",
+   "byte": 101
+  }
+ ]
+}

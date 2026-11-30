@@ -1,0 +1,145 @@
+{
+ "versione": 1,
+ "luoghi": [
+  {
+   "id": "mura-urbane-di-lucca",
+   "nome": "Mura Urbane di Lucca",
+   "categoria": "altri",
+   "sestiere": "Centro",
+   "latitudine": 43.84622,
+   "longitudine": 10.50011,
+   "nomi": {
+    "en": "Walls of Lucca",
+    "fr": "Remparts de Lucques",
+    "de": "Stadtmauer von Lucca",
+    "es": "Murallas de Lucca"
+   }
+  },
+  {
+   "id": "piazza-dell-anfiteatro",
+   "nome": "Piazza dell'Anfiteatro",
+   "categoria": "piazze",
+   "sestiere": "Centro",
+   "latitudine": 43.84535,
+   "longitudine": 10.50612,
+   "nomi": {
+    "en": "Piazza dell'Anfiteatro",
+    "fr": "Piazza dell'Anfiteatro",
+    "de": "Piazza dell'Anfiteatro",
+    "es": "Piazza dell'Anfiteatro"
+   }
+  },
+  {
+   "id": "cattedrale-di-san-martino",
+   "nome": "Cattedrale di San Martino",
+   "categoria": "chiese",
+   "sestiere": "Centro",
+   "latitudine": 43.84056,
+   "longitudine": 10.50639,
+   "nomi": {
+    "en": "Lucca Cathedral",
+    "fr": "Cathédrale Saint-Martin",
+    "de": "Kathedrale San Martino",
+    "es": "Catedral de San Martín"
+   }
+  },
+  {
+   "id": "piazza-e-chiesa-di-san-michele-in-foro",
+   "nome": "Piazza e Chiesa di San Michele in Foro",
+   "categoria": "chiese",
+   "sestiere": "Centro",
+   "latitudine": 43.84317,
+   "longitudine": 10.50267,
+   "nomi": {
+    "en": "San Michele in Foro",
+    "fr": "San Michele in Foro",
+    "de": "San Michele in Foro",
+    "es": "San Michele in Foro"
+   }
+  },
+  {
+   "id": "basilica-di-san-frediano",
+   "nome": "Basilica di San Frediano",
+   "categoria": "chiese",
+   "sestiere": "Centro",
+   "latitudine": 43.84611,
+   "longitudine": 10.50472,
+   "nomi": {
+    "en": "Basilica of San Frediano",
+    "fr": "Basilique San Frediano",
+    "de": "Basilika San Frediano",
+    "es": "Basílica de San Frediano"
+   }
+  },
+  {
+   "id": "torre-guinigi",
+   "nome": "Torre Guinigi",
+   "categoria": "altri",
+   "sestiere": "Centro",
+   "latitudine": 43.84371,
+   "longitudine": 10.50701,
+   "nomi": {
+    "en": "Guinigi Tower",
+    "fr": "Tour Guinigi",
+    "de": "Guinigi-Turm",
+    "es": "Torre Guinigi"
+   }
+  },
+  {
+   "id": "torre-delle-ore",
+   "nome": "Torre delle Ore",
+   "categoria": "altri",
+   "sestiere": "Centro",
+   "latitudine": 43.8434,
+   "longitudine": 10.5041,
+   "nomi": {
+    "en": "Clock Tower",
+    "fr": "Tour de l'Horloge",
+    "de": "Uhrturm",
+    "es": "Torre del Reloj"
+   }
+  },
+  {
+   "id": "puccini-museum-casa-natale",
+   "nome": "Puccini Museum – Casa Natale",
+   "categoria": "musei",
+   "sestiere": "Centro",
+   "latitudine": 43.8433,
+   "longitudine": 10.5015,
+   "nomi": {
+    "en": "Puccini Museum – Birthplace",
+    "fr": "Musée Puccini – Maison natale",
+    "de": "Puccini-Museum – Geburtshaus",
+    "es": "Museo Puccini – Casa natal"
+   }
+  },
+  {
+   "id": "palazzo-pfanner",
+   "nome": "Palazzo Pfanner",
+   "categoria": "palazzi",
+   "sestiere": "Centro",
+   "latitudine": 43.84615,
+   "longitudine": 10.5033,
+   "nomi": {
+    "en": "Palazzo Pfanner",
+    "fr": "Palazzo Pfanner",
+    "de": "Palazzo Pfanner",
+    "es": "Palazzo Pfanner"
+   }
+  },
+  {
+   "id": "piazza-napoleone",
+   "nome": "Piazza Napoleone",
+   "categoria": "piazze",
+   "sestiere": "Centro",
+   "latitudine": 43.84128,
+   "longitudine": 10.50247,
+   "nomi": {
+    "en": "Piazza Napoleone",
+    "fr": "Piazza Napoleone",
+    "de": "Piazza Napoleone",
+    "es": "Piazza Napoleone"
+   }
+  }
+ ]
+}

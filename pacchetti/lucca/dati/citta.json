@@ -1,0 +1,16 @@
+{
+ "_nota": "Dati generali della città: nome nei testi e funzioni",
+ "id": "lucca",
+ "nome": "Lucca",
+ "marea": false,
+ "centro": {
+  "latitudine": 43.843,
+  "longitudine": 10.5027,
+  "zoom": 3
+ },
+ "riferimento": {
+  "latitudine": 43.843,
+  "longitudine": 10.5027
+ },
+ "partenze": {}
+}

@@ -161,19 +161,27 @@
         "es": "Murallas, torres y plazas"
       },
       "stato": "in_preparazione",
-      "anteprima": [],
+      "anteprima": [
+        "mura-urbane-di-lucca",
+        "piazza-dell-anfiteatro",
+        "cattedrale-di-san-martino",
+        "piazza-e-chiesa-di-san-michele-in-foro",
+        "basilica-di-san-frediano",
+        "torre-guinigi",
+        "torre-delle-ore",
+        "puccini-museum-casa-natale",
+        "palazzo-pfanner",
+        "piazza-napoleone"
+      ],
       "pacchetto": null,
       "sku": null,
-      "localita": [
-        {
-          "id": "lucca",
-          "nome": "Lucca",
-          "coordinate": {
-            "latitudine": 43.843,
-            "longitudine": 10.5027
-          }
-        }
-      ]
+      "coordinate": {
+        "latitudine": 43.843,
+        "longitudine": 10.5027
+      },
+      "dimensione_mb": 0.0,
+      "dimensione_prova_mb": 0.0,
+      "pacchetto_prova": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/manifest_prova.json"
     },
     {
       "id": "pisa",
