@@ -1,5 +1,5 @@
 {
- "versione": "07d698cf6980",
+ "versione": "ad25a3cb81ef",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -168,6 +168,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fonte-nuova-d-ovile_4.webp",
    "sha256": "15a3e829ec41dcf3b8fa2be202e73f42f1deca47703888919eac05beecbe444b",
    "byte": 113102
+  },
+  {
+   "path": "assets/luoghi/fortezza-medicea.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fortezza-medicea.webp",
+   "sha256": "812fb5c8f5b0a4a37c47e59c9d65cdc2ed9ace446ff7c9beff289e99b43dd9c5",
+   "byte": 351254
+  },
+  {
+   "path": "assets/luoghi/fortezza-medicea_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fortezza-medicea_2.webp",
+   "sha256": "bd3611c6cd1962aeef1e9a1efa5da57ee3259d674a10ad2bf20e29dec9be2b79",
+   "byte": 296708
+  },
+  {
+   "path": "assets/luoghi/fortezza-medicea_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fortezza-medicea_3.webp",
+   "sha256": "f560fac91bc38d82b1fdc882c6f1f5ef76d11efa42f5bc53a505f6406b2851d4",
+   "byte": 276696
+  },
+  {
+   "path": "assets/luoghi/fortezza-medicea_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fortezza-medicea_4.webp",
+   "sha256": "6e86d32bacffdc85c56ffc27b34b7213b9bc98ff5d4d8a02306b632bd957ff96",
+   "byte": 462034
+  },
+  {
+   "path": "assets/luoghi/fortezza-medicea_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fortezza-medicea_5.webp",
+   "sha256": "1776a5ba069714f7eda5075929cfecacfc90a31418588742d4d030fc92450ee5",
+   "byte": 366760
   },
   {
    "path": "assets/luoghi/libreria-piccolomini.webp",
@@ -3940,8 +3970,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "99405e9cc6eab9d89234c0951eabf9a750aa93f7ac138924cf3622dd2fa8d59a",
-   "byte": 557
+   "sha256": "b999034f93cb71d5fca1fc8452f3aea2303fe725d4f808d43b771ad28b01e7e4",
+   "byte": 582
   },
   {
    "path": "dati/itinerari.json",
@@ -3952,8 +3982,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "2de3696371c526b07643c799d3207b365e98de668ef71898943c1d432a26fb78",
-   "byte": 360183
+   "sha256": "02e136403f635f7a13962577bb647439d390237615fdab9f8239d8bc30b6ba54",
+   "byte": 360635
   },
   {
    "path": "dati/mappa.json",
@@ -4017,16 +4047,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "c31a95f85599",
-   "da": "67fe9e50895a",
-   "data": "2026-11-29",
-   "luoghi_nuovi": [
-    "Museo di Storia Naturale dell'Accademia dei Fisiocritici"
-   ],
-   "curiosita_nuove": 1,
-   "byte": 137200
-  },
   {
    "versione": "34f2917786f4",
    "da": "c31a95f85599",
@@ -4214,6 +4234,17 @@
     "Porta Camollia"
    ],
    "byte": 939241
+  },
+  {
+   "versione": "ad25a3cb81ef",
+   "da": "07d698cf6980",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 2114669
   }
  ]
 }

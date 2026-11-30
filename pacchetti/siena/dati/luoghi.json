@@ -1917,7 +1917,29 @@
         "fr": "Forteresse des Médicis",
         "de": "Medici-Festung",
         "es": "Fortaleza Medicea"
-      }
+      },
+      "immagine": {
+        "autore": "Sailko",
+        "licenza": "CC BY 3.0"
+      },
+      "galleria": [
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0"
+        }
+      ]
     },
     {
       "id": "fontebranda",
