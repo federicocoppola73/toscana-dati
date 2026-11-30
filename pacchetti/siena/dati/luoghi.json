@@ -2314,7 +2314,29 @@
         "fr": "Palazzo Chigi Saracini",
         "de": "Palazzo Chigi Saracini",
         "es": "Palazzo Chigi Saracini"
-      }
+      },
+      "immagine": {
+        "autore": "Rabe!",
+        "licenza": "CC BY-SA 4.0"
+      },
+      "galleria": [
+        {
+          "autore": "Joanbanjo",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "C_messier",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "C_messier",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "Gryffindor",
+          "licenza": "CC BY-SA 4.0"
+        }
+      ]
     },
     {
       "id": "basilica-di-san-clemente-in-santa-maria-dei-servi",

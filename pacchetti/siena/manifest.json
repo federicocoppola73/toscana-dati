@@ -1,5 +1,5 @@
 {
- "versione": "95509c3163d1",
+ "versione": "480ebb3b06e6",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -312,6 +312,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/orto-de-pecci_4.webp",
    "sha256": "7ff470051ee3487970c785e52e5b899f7ce5077d966ec55b47d959baaae8dbcc",
    "byte": 310610
+  },
+  {
+   "path": "assets/luoghi/palazzo-chigi-saracini.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-chigi-saracini.webp",
+   "sha256": "1f14e32f8fea990ec62046c58fa8aa22962965f9e28d404ab3fa5c6ff63463e8",
+   "byte": 395580
+  },
+  {
+   "path": "assets/luoghi/palazzo-chigi-saracini_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-chigi-saracini_2.webp",
+   "sha256": "61ab8cd779ce6de82792201834ed093966d318f427c66aa8a9dd4b4ece5dc321",
+   "byte": 260590
+  },
+  {
+   "path": "assets/luoghi/palazzo-chigi-saracini_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-chigi-saracini_3.webp",
+   "sha256": "096395c68a234250f4d6033672c1425492cc60b7d64214962c50ec9f1d430154",
+   "byte": 327942
+  },
+  {
+   "path": "assets/luoghi/palazzo-chigi-saracini_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-chigi-saracini_4.webp",
+   "sha256": "85966f7e51828ae9e3b8f1e96b5acb5ccad785a5ad7f81e097dcd88ff29b8e27",
+   "byte": 255866
+  },
+  {
+   "path": "assets/luoghi/palazzo-chigi-saracini_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-chigi-saracini_5.webp",
+   "sha256": "971c1b6ba1108ac8c6b05b989e148a8f3528c5e8f7d9efdba7bf8bb0713bd4b5",
+   "byte": 186448
   },
   {
    "path": "assets/luoghi/palazzo-pubblico-museo-civico.webp",
@@ -4030,8 +4060,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "f6fd7c53aea5de820cc358401e099f469e56fba26e0c4b67f97de88a1a7ce2d8",
-   "byte": 647
+   "sha256": "576a19bfe23ccb177a9837278e79872db011ecb706272b4f22c7c3891e48e407",
+   "byte": 678
   },
   {
    "path": "dati/itinerari.json",
@@ -4042,8 +4072,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "f2f9da8353bfa3ff9cbf53f10fd8029f1bc0689c183299513c349433292c3456",
-   "byte": 361597
+   "sha256": "0a023fc6693c1df59fb56af0443f40664ca47398d4f5d8489ef46c2389712fb7",
+   "byte": 362076
   },
   {
    "path": "dati/mappa.json",
@@ -4107,17 +4137,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "f0a537388716",
-   "da": "458f1985f1d8",
-   "data": "2026-11-29",
-   "luoghi_aggiornati": 2,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 6,
-   "byte": 1154340
-  },
   {
    "versione": "3bdf5574a3df",
    "da": "f0a537388716",
@@ -4305,6 +4324,17 @@
    ],
    "foto_nuove": 5,
    "byte": 1745344
+  },
+  {
+   "versione": "480ebb3b06e6",
+   "da": "95509c3163d1",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 1789180
   }
  ]
 }
