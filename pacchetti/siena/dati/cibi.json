@@ -635,6 +635,672 @@
      ]
     }
    }
+  },
+  {
+   "id": "zuppa-di-ceci-alla-senese",
+   "nome": "Zuppa di ceci alla senese",
+   "portata": "primo",
+   "testo": {
+    "it": "La zuppa di ceci appartiene alla cucina povera delle campagne senesi, dove i legumi rappresentavano una risorsa alimentare importante, economica e nutriente. I ceci, conservabili a lungo e facilmente disponibili, venivano cucinati in zuppe semplici, arricchite con verdure, erbe aromatiche e pane raffermo.\n\nNella tradizione gastronomica senese le zuppe di legumi assumono un carattere particolare grazie all'impiego di erbe profumate come timo e nepitella. Il piatto è una testimonianza della cucina quotidiana contadina, basata sul recupero degli ingredienti e sulla valorizzazione dei prodotti dell'orto.\n\nCuriosità: i legumi erano fondamentali nell'alimentazione contadina perché fornivano proteine vegetali e potevano essere conservati a lungo. Le erbe aromatiche spontanee contribuivano a dare carattere anche alle preparazioni più semplici. La zuppa di ceci si presta a numerose varianti familiari, con l'aggiunta di bietole, cavolo nero o altre verdure di stagione.",
+    "en": "Chickpea soup belongs to the humble cooking of the Sienese countryside, where legumes were an important, cheap and nourishing food resource. Chickpeas, which keep for a long time and were easy to get, were cooked in simple soups enriched with vegetables, aromatic herbs and stale bread.\n\nIn Sienese cooking, legume soups take on a special character thanks to fragrant herbs such as thyme and nepitella (calamint). The dish bears witness to everyday peasant cooking, based on making use of ingredients and on the produce of the vegetable garden.\n\nDid you know? Legumes were essential to peasant diets because they provided plant protein and could be stored for a long time. Wild aromatic herbs gave character even to the simplest dishes. Chickpea soup lends itself to many family variations, with the addition of chard, black cabbage or other seasonal vegetables.",
+    "fr": "La soupe de pois chiches appartient à la cuisine pauvre des campagnes siennoises, où les légumineuses étaient une ressource alimentaire importante, économique et nourrissante. Les pois chiches, qui se conservent longtemps et étaient faciles à trouver, étaient cuisinés en soupes simples, enrichies de légumes, d'herbes aromatiques et de pain rassis.\n\nDans la tradition gastronomique siennoise, les soupes de légumineuses prennent un caractère particulier grâce aux herbes parfumées comme le thym et la nepitella (calament). Le plat témoigne de la cuisine quotidienne paysanne, fondée sur la récupération des ingrédients et la valorisation des produits du potager.\n\nLe saviez-vous ? Les légumineuses étaient essentielles dans l'alimentation paysanne car elles fournissaient des protéines végétales et pouvaient se conserver longtemps. Les herbes aromatiques sauvages donnaient du caractère même aux préparations les plus simples. La soupe de pois chiches se prête à de nombreuses variantes familiales, avec des blettes, du chou noir ou d'autres légumes de saison.",
+    "de": "Die Kichererbsensuppe gehört zur einfachen Küche des sienesischen Landes, wo Hülsenfrüchte eine wichtige, günstige und nahrhafte Nahrungsquelle waren. Kichererbsen, lange haltbar und leicht verfügbar, wurden in schlichten Suppen gekocht, angereichert mit Gemüse, aromatischen Kräutern und altbackenem Brot.\n\nIn der sienesischen Tradition erhalten Hülsenfruchtsuppen einen besonderen Charakter durch duftende Kräuter wie Thymian und Nepitella (Bergminze). Das Gericht zeugt von der alltäglichen bäuerlichen Küche, die auf der Verwertung von Zutaten und den Erzeugnissen des Gemüsegartens beruht.\n\nWusstest du? Hülsenfrüchte waren in der bäuerlichen Ernährung unverzichtbar, weil sie pflanzliches Eiweiß lieferten und lange gelagert werden konnten. Wilde aromatische Kräuter gaben selbst den einfachsten Gerichten Charakter. Die Kichererbsensuppe lässt viele Familienvarianten zu, etwa mit Mangold, Schwarzkohl oder anderem Saisongemüse.",
+    "es": "La sopa de garbanzos pertenece a la cocina humilde del campo de Siena, donde las legumbres eran un recurso alimentario importante, económico y nutritivo. Los garbanzos, que se conservan mucho tiempo y eran fáciles de conseguir, se cocinaban en sopas sencillas, enriquecidas con verduras, hierbas aromáticas y pan duro.\n\nEn la tradición gastronómica sienesa las sopas de legumbres adquieren un carácter particular gracias al uso de hierbas aromáticas como el tomillo y la nepitella (calaminta). El plato es un testimonio de la cocina cotidiana campesina, basada en el aprovechamiento de los ingredientes y en los productos de la huerta.\n\nCuriosidad: las legumbres eran fundamentales en la alimentación campesina porque aportaban proteína vegetal y podían conservarse mucho tiempo. Las hierbas aromáticas silvestres daban carácter incluso a las preparaciones más sencillas. La sopa de garbanzos admite numerosas variantes familiares, con acelgas, col negra u otras verduras de temporada."
+   },
+   "ricetta": {
+    "porzioni": 4,
+    "preparazione": {
+     "it": "ammollo di 12 ore + cottura dei ceci fino a quando sono morbidi + 25-30 min di cottura",
+     "en": "12 hours soaking + cooking the chickpeas until soft + 25-30 min cooking",
+     "fr": "trempage de 12 heures + cuisson des pois chiches jusqu'à ce qu'ils soient tendres + 25-30 min de cuisson",
+     "de": "12 Std. Einweichen + Kichererbsen weich kochen + 25-30 Min. Garzeit",
+     "es": "remojo de 12 horas + cocción de los garbanzos hasta que estén tiernos + 25-30 min de cocción"
+    },
+    "ingredienti": {
+     "it": [
+      "300 g di ceci secchi",
+      "1 cipolla",
+      "1 carota",
+      "1 costa di sedano",
+      "2 spicchi d'aglio",
+      "200 g di pomodori pelati",
+      "4 fette di pane toscano raffermo",
+      "1 rametto di rosmarino",
+      "Nepitella o timo",
+      "Olio extravergine d'oliva",
+      "Sale e pepe",
+      "Acqua o brodo vegetale"
+     ],
+     "en": [
+      "300 g dried chickpeas",
+      "1 onion",
+      "1 carrot",
+      "1 celery stalk",
+      "2 garlic cloves",
+      "200 g peeled tomatoes",
+      "4 slices of stale Tuscan bread",
+      "1 sprig of rosemary",
+      "Nepitella (calamint) or thyme",
+      "Extra virgin olive oil",
+      "Salt and pepper",
+      "Water or vegetable stock"
+     ],
+     "fr": [
+      "300 g de pois chiches secs",
+      "1 oignon",
+      "1 carotte",
+      "1 branche de céleri",
+      "2 gousses d'ail",
+      "200 g de tomates pelées",
+      "4 tranches de pain toscan rassis",
+      "1 brin de romarin",
+      "Nepitella (calament) ou thym",
+      "Huile d'olive extra vierge",
+      "Sel et poivre",
+      "Eau ou bouillon de légumes"
+     ],
+     "de": [
+      "300 g getrocknete Kichererbsen",
+      "1 Zwiebel",
+      "1 Karotte",
+      "1 Stange Sellerie",
+      "2 Knoblauchzehen",
+      "200 g geschälte Tomaten",
+      "4 Scheiben altbackenes toskanisches Brot",
+      "1 Zweig Rosmarin",
+      "Nepitella (Bergminze) oder Thymian",
+      "Natives Olivenöl extra",
+      "Salz und Pfeffer",
+      "Wasser oder Gemüsebrühe"
+     ],
+     "es": [
+      "300 g de garbanzos secos",
+      "1 cebolla",
+      "1 zanahoria",
+      "1 rama de apio",
+      "2 dientes de ajo",
+      "200 g de tomates pelados",
+      "4 rebanadas de pan toscano duro",
+      "1 ramita de romero",
+      "Nepitella (calaminta) o tomillo",
+      "Aceite de oliva virgen extra",
+      "Sal y pimienta",
+      "Agua o caldo vegetal"
+     ]
+    },
+    "passaggi": {
+     "it": [
+      "Cuoci i ceci. Metti i ceci in ammollo in acqua fredda per circa 12 ore. Scolali e lessali in una pentola con acqua, uno spicchio d'aglio e un rametto di rosmarino, fino a quando saranno morbidi.",
+      "Prepara il soffritto. In una casseruola prepara un soffritto con cipolla, carota, sedano e l'altro spicchio d'aglio, tritati finemente. Aggiungi i pomodori pelati e cuoci per alcuni minuti.",
+      "Unisci i ceci. Aggiungi i ceci lessati, conservando parte della loro acqua di cottura. Aggiungi il liquido necessario per ottenere una zuppa densa e cuoci lentamente per circa 25-30 minuti. Insaporisci con nepitella o timo, sale e pepe.",
+      "Rendila cremosa. Per rendere la zuppa più cremosa, schiaccia una parte dei ceci con una forchetta oppure frullane una piccola quantità e rimettila nella pentola.",
+      "Servi. Servi ben calda con fette di pane toscano tostato, un filo d'olio extravergine d'oliva e una macinata di pepe."
+     ],
+     "en": [
+      "Cook the chickpeas. Soak the chickpeas in cold water for about 12 hours. Drain them and boil them in a pot with water, one garlic clove and a sprig of rosemary until soft.",
+      "Make the soffritto. In a casserole make a soffritto with finely chopped onion, carrot, celery and the other garlic clove. Add the peeled tomatoes and cook for a few minutes.",
+      "Add the chickpeas. Add the boiled chickpeas, keeping some of their cooking water. Add the liquid needed to make a thick soup and cook slowly for about 25-30 minutes. Season with nepitella or thyme, salt and pepper.",
+      "Make it creamy. To make the soup creamier, mash some of the chickpeas with a fork, or blend a small amount and put it back in the pot.",
+      "Serve. Serve piping hot with slices of toasted Tuscan bread, a drizzle of extra virgin olive oil and a grind of pepper."
+     ],
+     "fr": [
+      "Cuis les pois chiches. Mets les pois chiches à tremper dans de l'eau froide pendant environ 12 heures. Égoutte-les et fais-les cuire dans une casserole d'eau avec une gousse d'ail et un brin de romarin, jusqu'à ce qu'ils soient tendres.",
+      "Prépare le soffritto. Dans une cocotte, prépare un soffritto avec l'oignon, la carotte, le céleri et l'autre gousse d'ail, finement hachés. Ajoute les tomates pelées et cuis quelques minutes.",
+      "Ajoute les pois chiches. Ajoute les pois chiches cuits en gardant une partie de leur eau de cuisson. Ajoute le liquide nécessaire pour obtenir une soupe épaisse et cuis lentement pendant environ 25-30 minutes. Assaisonne de nepitella ou de thym, de sel et de poivre.",
+      "Rends-la crémeuse. Pour une soupe plus crémeuse, écrase une partie des pois chiches à la fourchette, ou mixe-en une petite quantité et remets-la dans la casserole.",
+      "Sers. Sers bien chaud avec des tranches de pain toscan grillé, un filet d'huile d'olive extra vierge et un tour de moulin de poivre."
+     ],
+     "de": [
+      "Koche die Kichererbsen. Lege die Kichererbsen etwa 12 Stunden in kaltes Wasser. Gieße sie ab und koche sie in einem Topf mit Wasser, einer Knoblauchzehe und einem Zweig Rosmarin weich.",
+      "Bereite das Soffritto zu. Bereite in einem Topf ein Soffritto aus fein gehackter Zwiebel, Karotte, Sellerie und der anderen Knoblauchzehe zu. Gib die geschälten Tomaten dazu und koche sie einige Minuten.",
+      "Gib die Kichererbsen dazu. Füge die gekochten Kichererbsen hinzu und bewahre einen Teil ihres Kochwassers auf. Gib so viel Flüssigkeit dazu, dass eine dicke Suppe entsteht, und koche sie langsam etwa 25-30 Minuten. Würze mit Nepitella oder Thymian, Salz und Pfeffer.",
+      "Mach sie cremig. Für eine cremigere Suppe zerdrücke einen Teil der Kichererbsen mit einer Gabel oder püriere eine kleine Menge und gib sie zurück in den Topf.",
+      "Serviere. Serviere sie sehr heiß mit Scheiben geröstetem toskanischem Brot, einem Schuss natives Olivenöl extra und etwas gemahlenem Pfeffer."
+     ],
+     "es": [
+      "Cuece los garbanzos. Pon los garbanzos en remojo en agua fría unas 12 horas. Escúrrelos y hiérvelos en una olla con agua, un diente de ajo y una ramita de romero hasta que estén tiernos.",
+      "Prepara el sofrito. En una cazuela prepara un sofrito con cebolla, zanahoria, apio y el otro diente de ajo, finamente picados. Añade los tomates pelados y cuece unos minutos.",
+      "Añade los garbanzos. Incorpora los garbanzos cocidos, conservando parte de su agua de cocción. Añade el líquido necesario para obtener una sopa espesa y cuece lentamente unos 25-30 minutos. Sazona con nepitella o tomillo, sal y pimienta.",
+      "Hazla cremosa. Para que la sopa quede más cremosa, machaca una parte de los garbanzos con un tenedor o tritura una pequeña cantidad y devuélvela a la olla.",
+      "Sirve. Sirve muy caliente con rebanadas de pan toscano tostado, un chorrito de aceite de oliva virgen extra y un poco de pimienta molida."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ginestrata-senese",
+   "nome": "Ginestrata senese",
+   "portata": "primo",
+   "testo": {
+    "it": "La ginestrata è un'antica preparazione della cucina contadina toscana, oggi poco conosciuta e raramente presente sulle tavole. Si tratta di una minestra dalla consistenza particolare, preparata con tuorli d'uovo, brodo caldo, vino e spezie. Il nome viene tradizionalmente collegato alla ginestra, pianta dai fiori gialli che ricordano il colore intenso della preparazione.\n\nEra considerata un alimento corroborante e ricostituente. Secondo la tradizione popolare, veniva offerta agli sposi la mattina successiva alle nozze, per aiutarli a recuperare le energie dopo i festeggiamenti. Nel Chianti senese esiste una variante più densa e speziata, che richiama nei profumi la tradizione del panforte.\n\nCuriosità: le varianti del territorio possono essere più liquide oppure più dense, quasi simili a una crema o a una stracciatella. L'uso di cannella, noce moscata e chiodi di garofano richiama il repertorio aromatico della pasticceria senese.",
+    "en": "Ginestrata is an ancient dish of Tuscan peasant cooking, little known today and rarely seen on tables. It is a soup with a particular consistency, made with egg yolks, hot stock, wine and spices. The name is traditionally linked to the ginestra (broom), a plant with yellow flowers that recall the intense colour of the dish.\n\nIt was considered a fortifying, restorative food. According to popular tradition, it was offered to newlyweds the morning after the wedding, to help them regain their strength after the celebrations. In the Chianti area near Siena there is a thicker, spicier variant, whose aromas recall the tradition of panforte.\n\nDid you know? Local variants can be thinner or thicker, almost like a cream or a stracciatella. The use of cinnamon, nutmeg and cloves recalls the aromatic repertoire of Sienese pastry-making.",
+    "fr": "La ginestrata est une ancienne préparation de la cuisine paysanne toscane, aujourd'hui peu connue et rarement présente sur les tables. C'est une soupe à la consistance particulière, préparée avec des jaunes d'œufs, du bouillon chaud, du vin et des épices. Le nom est traditionnellement lié au genêt (ginestra), plante aux fleurs jaunes qui rappellent la couleur intense du plat.\n\nElle était considérée comme un aliment fortifiant et reconstituant. Selon la tradition populaire, on l'offrait aux jeunes mariés le lendemain des noces, pour les aider à reprendre des forces après les festivités. Dans le Chianti siennois existe une variante plus épaisse et plus épicée, dont les parfums rappellent la tradition du panforte.\n\nLe saviez-vous ? Les variantes locales peuvent être plus liquides ou plus épaisses, presque comme une crème ou une stracciatella. L'usage de cannelle, de noix de muscade et de clous de girofle rappelle le répertoire aromatique de la pâtisserie siennoise.",
+    "de": "Die Ginestrata ist eine alte Zubereitung der toskanischen Bauernküche, heute wenig bekannt und selten auf den Tischen zu finden. Es ist eine Suppe mit besonderer Konsistenz aus Eigelb, heißer Brühe, Wein und Gewürzen. Der Name wird traditionell mit dem Ginster (ginestra) verbunden, einer Pflanze mit gelben Blüten, die an die intensive Farbe des Gerichts erinnern.\n\nSie galt als stärkende und kräftigende Speise. Nach der Volkstradition wurde sie dem Brautpaar am Morgen nach der Hochzeit gereicht, um ihm nach den Feierlichkeiten neue Kraft zu geben. Im sienesischen Chianti gibt es eine dickere, würzigere Variante, deren Aromen an die Tradition des Panforte erinnern.\n\nWusstest du? Die regionalen Varianten können dünnflüssiger oder dicker sein, fast wie eine Creme oder eine Stracciatella. Die Verwendung von Zimt, Muskat und Nelken erinnert an das Aromenrepertoire der sienesischen Konditorei.",
+    "es": "La ginestrata es una antigua preparación de la cocina campesina toscana, hoy poco conocida y raramente presente en las mesas. Es una sopa de consistencia particular, preparada con yemas de huevo, caldo caliente, vino y especias. El nombre se vincula tradicionalmente con la retama (ginestra), planta de flores amarillas que recuerdan el color intenso del plato.\n\nSe consideraba un alimento reconstituyente. Según la tradición popular, se ofrecía a los recién casados la mañana siguiente a la boda, para ayudarlos a recuperar fuerzas tras la celebración. En el Chianti sienés existe una variante más espesa y especiada, cuyos aromas recuerdan la tradición del panforte.\n\nCuriosidad: las variantes locales pueden ser más líquidas o más espesas, casi como una crema o una stracciatella. El uso de canela, nuez moscada y clavo recuerda el repertorio aromático de la pastelería sienesa."
+   },
+   "ricetta": {
+    "porzioni": 4,
+    "ingredienti": {
+     "it": [
+      "4 tuorli d'uovo",
+      "800 ml di brodo di pollo",
+      "100 ml di Vin Santo secco",
+      "40 g di burro",
+      "2 cucchiai di parmigiano grattugiato",
+      "Un pizzico di cannella",
+      "Un pizzico di noce moscata",
+      "Un pizzico di chiodi di garofano macinati",
+      "Sale e pepe"
+     ],
+     "en": [
+      "4 egg yolks",
+      "800 ml chicken stock",
+      "100 ml dry Vin Santo",
+      "40 g butter",
+      "2 tablespoons grated Parmesan",
+      "A pinch of cinnamon",
+      "A pinch of nutmeg",
+      "A pinch of ground cloves",
+      "Salt and pepper"
+     ],
+     "fr": [
+      "4 jaunes d'œufs",
+      "800 ml de bouillon de poulet",
+      "100 ml de Vin Santo sec",
+      "40 g de beurre",
+      "2 cuillères à soupe de parmesan râpé",
+      "Une pincée de cannelle",
+      "Une pincée de noix de muscade",
+      "Une pincée de clous de girofle moulus",
+      "Sel et poivre"
+     ],
+     "de": [
+      "4 Eigelb",
+      "800 ml Hühnerbrühe",
+      "100 ml trockener Vin Santo",
+      "40 g Butter",
+      "2 Esslöffel geriebener Parmesan",
+      "Eine Prise Zimt",
+      "Eine Prise Muskat",
+      "Eine Prise gemahlene Nelken",
+      "Salz und Pfeffer"
+     ],
+     "es": [
+      "4 yemas de huevo",
+      "800 ml de caldo de pollo",
+      "100 ml de Vin Santo seco",
+      "40 g de mantequilla",
+      "2 cucharadas de parmesano rallado",
+      "Una pizca de canela",
+      "Una pizca de nuez moscada",
+      "Una pizca de clavo molido",
+      "Sal y pimienta"
+     ]
+    },
+    "passaggi": {
+     "it": [
+      "Prepara il brodo. Prepara un buon brodo di pollo e mantienilo caldo.",
+      "Prepara il composto. In una ciotola sbatti i tuorli con il Vin Santo, il parmigiano grattugiato, il burro ammorbidito e le spezie. Mescola fino a ottenere un composto omogeneo.",
+      "Unisci il brodo. Versa lentamente il brodo caldo sul composto, continuando a mescolare per evitare che le uova si rapprendano improvvisamente.",
+      "Scalda. Trasferisci il tutto in una casseruola e scalda a fuoco dolcissimo, mescolando continuamente, fino a ottenere una consistenza leggermente cremosa. Non portare la preparazione a ebollizione, per evitare che l'uovo coaguli formando grumi.",
+      "Servi. Servi subito, ben calda, in tazze o fondine."
+     ],
+     "en": [
+      "Make the stock. Make a good chicken stock and keep it hot.",
+      "Make the mixture. In a bowl beat the yolks with the Vin Santo, the grated Parmesan, the softened butter and the spices. Mix until smooth.",
+      "Add the stock. Slowly pour the hot stock over the mixture, stirring constantly so the eggs do not set suddenly.",
+      "Heat. Transfer everything to a saucepan and heat over a very low flame, stirring constantly, until slightly creamy. Do not let it boil, so the egg does not curdle into lumps.",
+      "Serve. Serve immediately, piping hot, in cups or soup plates."
+     ],
+     "fr": [
+      "Prépare le bouillon. Prépare un bon bouillon de poulet et garde-le chaud.",
+      "Prépare le mélange. Dans un saladier, bats les jaunes avec le Vin Santo, le parmesan râpé, le beurre ramolli et les épices. Mélange jusqu'à obtenir un appareil homogène.",
+      "Ajoute le bouillon. Verse lentement le bouillon chaud sur le mélange en remuant sans cesse pour éviter que les œufs ne prennent d'un coup.",
+      "Chauffe. Transfère le tout dans une casserole et chauffe à feu très doux en remuant continuellement, jusqu'à obtenir une consistance légèrement crémeuse. Ne porte pas à ébullition, pour que l'œuf ne coagule pas en grumeaux.",
+      "Sers. Sers immédiatement, bien chaud, dans des tasses ou des assiettes creuses."
+     ],
+     "de": [
+      "Bereite die Brühe zu. Koche eine gute Hühnerbrühe und halte sie heiß.",
+      "Bereite die Mischung zu. Verquirle in einer Schüssel das Eigelb mit dem Vin Santo, dem geriebenen Parmesan, der weichen Butter und den Gewürzen. Rühre, bis eine gleichmäßige Masse entsteht.",
+      "Gib die Brühe dazu. Gieße die heiße Brühe langsam über die Mischung und rühre dabei ständig, damit das Ei nicht plötzlich stockt.",
+      "Erhitze sie. Gib alles in einen Topf und erhitze es bei sehr schwacher Hitze unter ständigem Rühren, bis eine leicht cremige Konsistenz entsteht. Bringe sie nicht zum Kochen, damit das Ei nicht zu Klümpchen gerinnt.",
+      "Serviere. Serviere sofort und sehr heiß in Tassen oder tiefen Tellern."
+     ],
+     "es": [
+      "Prepara el caldo. Prepara un buen caldo de pollo y mantenlo caliente.",
+      "Prepara la mezcla. En un bol bate las yemas con el Vin Santo, el parmesano rallado, la mantequilla blanda y las especias. Mezcla hasta obtener una mezcla homogénea.",
+      "Añade el caldo. Vierte lentamente el caldo caliente sobre la mezcla, removiendo continuamente para que los huevos no cuajen de golpe.",
+      "Calienta. Pasa todo a una cazuela y calienta a fuego muy suave, removiendo continuamente, hasta obtener una consistencia ligeramente cremosa. No lo lleves a ebullición, para que el huevo no se corte formando grumos.",
+      "Sirve. Sirve de inmediato, muy caliente, en tazas o platos hondos."
+     ]
+    }
+   }
+  },
+  {
+   "id": "scottiglia-toscana-delle-terre-di-siena",
+   "nome": "Scottiglia toscana delle Terre di Siena",
+   "portata": "secondo",
+   "testo": {
+    "it": "La scottiglia è un'antica preparazione contadina toscana, particolarmente diffusa nella Maremma e nell'area del Monte Amiata. È conosciuta anche come «cacciucco di carne» per la presenza di diverse varietà di carne cotte insieme in un sugo ricco e saporito.\n\nNasce dalla necessità di recuperare i tagli meno pregiati e le diverse carni disponibili nelle campagne. Pollo, coniglio, maiale e manzo venivano riuniti in un'unica preparazione, rosolati e poi lasciati cuocere lentamente con vino rosso, pomodoro e aromi. Il risultato è una via di mezzo tra uno stufato e una zuppa di carne, tradizionalmente preparata in un tegame di terracotta.\n\nCuriosità: è una ricetta tipica della cucina del recupero, nella quale nulla veniva sprecato. La cottura lenta permette alle diverse carni di amalgamare i propri sapori.",
+    "en": "Scottiglia is an ancient Tuscan peasant dish, especially common in the Maremma and the Monte Amiata area. It is also known as “meat cacciucco” because several kinds of meat are cooked together in a rich, flavourful sauce.\n\nIt began from the need to use the less prized cuts and the different meats available in the countryside. Chicken, rabbit, pork and beef were brought together in a single dish, browned and then left to cook slowly with red wine, tomato and herbs. The result is halfway between a stew and a meat soup, traditionally made in an earthenware pot.\n\nDid you know? It is typical of the cooking of recovery, in which nothing was wasted. Slow cooking lets the different meats blend their flavours.",
+    "fr": "La scottiglia est une ancienne préparation paysanne toscane, particulièrement répandue dans la Maremme et la région du Monte Amiata. Elle est aussi appelée « cacciucco de viande » car plusieurs sortes de viande cuisent ensemble dans une sauce riche et savoureuse.\n\nElle est née du besoin d'utiliser les morceaux les moins nobles et les différentes viandes disponibles dans les campagnes. Poulet, lapin, porc et bœuf étaient réunis dans une seule préparation, saisis puis laissés mijoter lentement avec du vin rouge, de la tomate et des aromates. Le résultat est à mi-chemin entre un ragoût et une soupe de viande, traditionnellement préparé dans un plat en terre cuite.\n\nLe saviez-vous ? C'est une recette typique de la cuisine de récupération, où rien n'était gaspillé. La cuisson lente permet aux différentes viandes de mêler leurs saveurs.",
+    "de": "Die Scottiglia ist eine alte toskanische Bauernspeise, besonders verbreitet in der Maremma und im Gebiet des Monte Amiata. Sie wird auch „Fleisch-Cacciucco“ genannt, weil mehrere Fleischsorten zusammen in einer reichhaltigen, würzigen Sauce garen.\n\nSie entstand aus der Notwendigkeit, die weniger edlen Stücke und die verschiedenen auf dem Land verfügbaren Fleischsorten zu verwerten. Huhn, Kaninchen, Schwein und Rind wurden in einem Gericht vereint, angebraten und dann langsam mit Rotwein, Tomaten und Kräutern gegart. Das Ergebnis liegt zwischen Eintopf und Fleischsuppe und wird traditionell in einem Tontopf zubereitet.\n\nWusstest du? Es ist ein typisches Rezept der Resteküche, in der nichts verschwendet wurde. Das langsame Garen lässt die verschiedenen Fleischsorten ihre Aromen verbinden.",
+    "es": "La scottiglia es una antigua preparación campesina toscana, especialmente extendida en la Maremma y en la zona del Monte Amiata. Se conoce también como «cacciucco de carne» porque varias clases de carne se cocinan juntas en una salsa rica y sabrosa.\n\nNace de la necesidad de aprovechar los cortes menos apreciados y las distintas carnes disponibles en el campo. Pollo, conejo, cerdo y ternera se reunían en una única preparación, se doraban y después se dejaban cocer lentamente con vino tinto, tomate y aromáticas. El resultado es algo intermedio entre un estofado y una sopa de carne, tradicionalmente preparado en una cazuela de barro.\n\nCuriosidad: es una receta típica de la cocina de aprovechamiento, en la que no se desperdiciaba nada. La cocción lenta permite que las distintas carnes mezclen sus sabores."
+   },
+   "ricetta": {
+    "porzioni": 4,
+    "preparazione": {
+     "it": "circa 2 ore di cottura",
+     "en": "about 2 hours cooking",
+     "fr": "environ 2 heures de cuisson",
+     "de": "etwa 2 Std. Garzeit",
+     "es": "unas 2 horas de cocción"
+    },
+    "ingredienti": {
+     "it": [
+      "1,2 kg di carni miste, ad esempio pollo, coniglio, maiale e manzo",
+      "1 cipolla",
+      "1 carota",
+      "1 costa di sedano",
+      "2 spicchi d'aglio",
+      "400 g di pomodori pelati",
+      "250 ml di vino rosso",
+      "1 foglia di alloro",
+      "Rosmarino e salvia",
+      "Olio extravergine d'oliva",
+      "Sale e pepe",
+      "Peperoncino a piacere",
+      "Brodo o acqua calda, se necessario",
+      "Pane toscano per accompagnare"
+     ],
+     "en": [
+      "1.2 kg mixed meats, for example chicken, rabbit, pork and beef",
+      "1 onion",
+      "1 carrot",
+      "1 celery stalk",
+      "2 garlic cloves",
+      "400 g peeled tomatoes",
+      "250 ml red wine",
+      "1 bay leaf",
+      "Rosemary and sage",
+      "Extra virgin olive oil",
+      "Salt and pepper",
+      "Chilli to taste",
+      "Stock or hot water, if needed",
+      "Tuscan bread to serve"
+     ],
+     "fr": [
+      "1,2 kg de viandes mélangées, par exemple poulet, lapin, porc et bœuf",
+      "1 oignon",
+      "1 carotte",
+      "1 branche de céleri",
+      "2 gousses d'ail",
+      "400 g de tomates pelées",
+      "250 ml de vin rouge",
+      "1 feuille de laurier",
+      "Romarin et sauge",
+      "Huile d'olive extra vierge",
+      "Sel et poivre",
+      "Piment au goût",
+      "Bouillon ou eau chaude, si nécessaire",
+      "Pain toscan pour accompagner"
+     ],
+     "de": [
+      "1,2 kg gemischtes Fleisch, zum Beispiel Huhn, Kaninchen, Schwein und Rind",
+      "1 Zwiebel",
+      "1 Karotte",
+      "1 Stange Sellerie",
+      "2 Knoblauchzehen",
+      "400 g geschälte Tomaten",
+      "250 ml Rotwein",
+      "1 Lorbeerblatt",
+      "Rosmarin und Salbei",
+      "Natives Olivenöl extra",
+      "Salz und Pfeffer",
+      "Chili nach Belieben",
+      "Brühe oder heißes Wasser, falls nötig",
+      "Toskanisches Brot zum Servieren"
+     ],
+     "es": [
+      "1,2 kg de carnes variadas, por ejemplo pollo, conejo, cerdo y ternera",
+      "1 cebolla",
+      "1 zanahoria",
+      "1 rama de apio",
+      "2 dientes de ajo",
+      "400 g de tomates pelados",
+      "250 ml de vino tinto",
+      "1 hoja de laurel",
+      "Romero y salvia",
+      "Aceite de oliva virgen extra",
+      "Sal y pimienta",
+      "Guindilla al gusto",
+      "Caldo o agua caliente, si es necesario",
+      "Pan toscano para acompañar"
+     ]
+    },
+    "passaggi": {
+     "it": [
+      "Prepara le carni e il trito. Taglia le carni in pezzi non troppo piccoli, lasciando quelli con l'osso più grandi. Prepara un trito di cipolla, carota, sedano e aglio.",
+      "Prepara il fondo. In un tegame capiente, preferibilmente di terracotta, scalda l'olio e fai appassire il trito insieme all'alloro, al rosmarino e alla salvia.",
+      "Rosola. Aggiungi le carni e rosolale a fiamma vivace, girandole per farle dorare su tutti i lati. Sfuma con il vino rosso e lascialo evaporare.",
+      "Aggiungi il pomodoro. Unisci i pomodori pelati, aggiusta di sale e pepe e aggiungi, se gradito, un pizzico di peperoncino.",
+      "Cuoci. Copri e cuoci a fuoco basso per circa due ore, mescolando ogni tanto. Se il sugo si asciuga troppo, aggiungi poco brodo o acqua calda. La scottiglia sarà pronta quando le carni saranno molto morbide e il fondo di cottura denso e saporito.",
+      "Servi. Servi ben calda, accompagnata da fette di pane toscano tostato, eventualmente strofinate con aglio."
+     ],
+     "en": [
+      "Prepare the meats and the base. Cut the meats into not-too-small pieces, leaving the bone-in ones larger. Chop onion, carrot, celery and garlic.",
+      "Make the base. In a large pan, preferably earthenware, heat the oil and soften the chopped vegetables with the bay leaf, rosemary and sage.",
+      "Brown. Add the meats and brown them over a lively flame, turning them to colour on all sides. Deglaze with the red wine and let it evaporate.",
+      "Add the tomato. Add the peeled tomatoes, adjust salt and pepper and, if you like, add a pinch of chilli.",
+      "Cook. Cover and cook over low heat for about two hours, stirring now and then. If the sauce dries out too much, add a little stock or hot water. The scottiglia is ready when the meats are very tender and the cooking juices thick and flavourful.",
+      "Serve. Serve piping hot, with slices of toasted Tuscan bread, rubbed with garlic if you like."
+     ],
+     "fr": [
+      "Prépare les viandes et le hachis. Coupe les viandes en morceaux pas trop petits, en laissant plus gros ceux avec l'os. Hache l'oignon, la carotte, le céleri et l'ail.",
+      "Prépare le fond. Dans un grand plat, de préférence en terre cuite, chauffe l'huile et fais fondre le hachis avec le laurier, le romarin et la sauge.",
+      "Fais dorer. Ajoute les viandes et fais-les saisir à feu vif en les retournant pour les dorer de tous les côtés. Déglace avec le vin rouge et laisse-le évaporer.",
+      "Ajoute la tomate. Ajoute les tomates pelées, rectifie le sel et le poivre et ajoute, si tu le souhaites, une pincée de piment.",
+      "Cuis. Couvre et cuis à feu doux pendant environ deux heures en remuant de temps en temps. Si la sauce dessèche trop, ajoute un peu de bouillon ou d'eau chaude. La scottiglia est prête quand les viandes sont très tendres et le jus de cuisson épais et savoureux.",
+      "Sers. Sers bien chaud, avec des tranches de pain toscan grillé, éventuellement frottées à l'ail."
+     ],
+     "de": [
+      "Bereite das Fleisch und das Soffritto vor. Schneide das Fleisch in nicht zu kleine Stücke, die mit Knochen größer. Hacke Zwiebel, Karotte, Sellerie und Knoblauch.",
+      "Bereite die Basis zu. Erhitze in einem großen Topf, am besten aus Ton, das Öl und dünste das Gehackte mit Lorbeer, Rosmarin und Salbei an.",
+      "Brate an. Gib das Fleisch dazu und brate es bei starker Hitze an, wende es, damit es von allen Seiten Farbe bekommt. Lösche mit dem Rotwein ab und lass ihn verdampfen.",
+      "Gib die Tomaten dazu. Füge die geschälten Tomaten hinzu, schmecke mit Salz und Pfeffer ab und gib nach Belieben eine Prise Chili dazu.",
+      "Koche es. Decke es ab und koche es bei niedriger Hitze etwa zwei Stunden, gelegentlich umrühren. Wenn die Sauce zu stark eintrocknet, gib etwas Brühe oder heißes Wasser dazu. Die Scottiglia ist fertig, wenn das Fleisch sehr zart und der Fond dick und würzig ist.",
+      "Serviere. Serviere sie sehr heiß mit Scheiben geröstetem toskanischem Brot, nach Wunsch mit Knoblauch eingerieben."
+     ],
+     "es": [
+      "Prepara las carnes y el picado. Corta las carnes en trozos no demasiado pequeños, dejando más grandes los que llevan hueso. Pica cebolla, zanahoria, apio y ajo.",
+      "Prepara la base. En una cazuela amplia, preferiblemente de barro, calienta el aceite y pocha el picado junto con el laurel, el romero y la salvia.",
+      "Dora. Añade las carnes y dóralas a fuego vivo, dándoles la vuelta para que se doren por todos los lados. Desglasa con el vino tinto y déjalo evaporar.",
+      "Añade el tomate. Incorpora los tomates pelados, rectifica de sal y pimienta y añade, si te gusta, una pizca de guindilla.",
+      "Cuece. Tapa y cuece a fuego bajo unas dos horas, removiendo de vez en cuando. Si la salsa se seca demasiado, añade un poco de caldo o agua caliente. La scottiglia está lista cuando las carnes están muy tiernas y el fondo de cocción espeso y sabroso.",
+      "Sirve. Sirve muy caliente, acompañada de rebanadas de pan toscano tostado, si quieres frotadas con ajo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cavallucci-senesi",
+   "nome": "Cavallucci senesi",
+   "portata": "dolce",
+   "testo": {
+    "it": "I cavallucci sono tra i dolci più antichi e caratteristici della tradizione senese. Si tratta di biscotti rustici, morbidi e profumati, preparati con farina, zucchero, noci, canditi e spezie. Le loro origini vengono generalmente ricondotte alla tradizione medievale e rinascimentale, quando le spezie erano ingredienti preziosi e molto apprezzati nella cucina senese.\n\nUna delle spiegazioni più diffuse del nome li collega ai viaggiatori e ai frequentatori delle antiche locande e stazioni di posta, dove questi biscotti venivano consumati insieme al vino. La loro consistenza e la possibilità di conservarli a lungo li rendevano adatti anche a chi era in viaggio. Il nome, tuttavia, non ha un'origine documentata in modo definitivo. Già Pellegrino Artusi, nel suo celebre ricettario ottocentesco, ricordava i cavallucci tra i dolci speciali di Siena.\n\nCuriosità: i cavallucci fanno parte della tradizionale pasticceria senese insieme a panforte e ricciarelli. Le spezie sono uno degli elementi che li caratterizzano maggiormente e richiamano l'antica importanza commerciale di Siena. Tradizionalmente vengono consumati durante il periodo natalizio, ma sono apprezzati durante tutto l'anno, e si accompagnano bene al Vin Santo o a un vino dolce da dessert.",
+    "en": "Cavallucci are among the oldest and most characteristic sweets of Sienese tradition. They are rustic, soft, fragrant biscuits made with flour, sugar, walnuts, candied fruit and spices. Their origins are generally traced back to the medieval and Renaissance tradition, when spices were precious ingredients, highly valued in Sienese cooking.\n\nOne of the most widespread explanations of the name links them to travellers and to the patrons of old inns and post stations, where these biscuits were eaten with wine. Their texture and the fact that they keep for a long time made them suitable for people on the road too. The name, however, has no definitively documented origin. Pellegrino Artusi, in his famous nineteenth-century cookbook, already recalled cavallucci among the special sweets of Siena.\n\nDid you know? Cavallucci are part of traditional Sienese pastry alongside panforte and ricciarelli. Spices are one of their most characteristic elements and recall Siena's ancient commercial importance. They are traditionally eaten at Christmas but enjoyed all year round, and go well with Vin Santo or a sweet dessert wine.",
+    "fr": "Les cavallucci comptent parmi les douceurs les plus anciennes et les plus caractéristiques de la tradition siennoise. Ce sont des biscuits rustiques, moelleux et parfumés, préparés avec de la farine, du sucre, des noix, des fruits confits et des épices. Leurs origines sont généralement rattachées à la tradition médiévale et de la Renaissance, quand les épices étaient des ingrédients précieux et très appréciés dans la cuisine siennoise.\n\nL'une des explications les plus répandues du nom les relie aux voyageurs et aux clients des anciennes auberges et relais de poste, où l'on mangeait ces biscuits avec du vin. Leur consistance et leur longue conservation les rendaient adaptés aussi à ceux qui étaient en voyage. Le nom n'a toutefois pas d'origine documentée de façon définitive. Pellegrino Artusi, dans son célèbre livre de recettes du XIXe siècle, rappelait déjà les cavallucci parmi les douceurs spéciales de Sienne.\n\nLe saviez-vous ? Les cavallucci font partie de la pâtisserie traditionnelle siennoise avec le panforte et les ricciarelli. Les épices sont l'un de leurs éléments les plus caractéristiques et rappellent l'ancienne importance commerciale de Sienne. Ils se mangent traditionnellement à Noël mais sont appréciés toute l'année, et vont bien avec le Vin Santo ou un vin doux de dessert.",
+    "de": "Cavallucci gehören zu den ältesten und charakteristischsten Süßigkeiten der sienesischen Tradition. Es sind rustikale, weiche, duftende Kekse aus Mehl, Zucker, Walnüssen, kandierten Früchten und Gewürzen. Ihre Ursprünge werden meist auf die mittelalterliche und Renaissance-Tradition zurückgeführt, als Gewürze kostbare und in der sienesischen Küche hoch geschätzte Zutaten waren.\n\nEine der verbreitetsten Erklärungen des Namens verbindet sie mit Reisenden und Gästen der alten Gasthäuser und Poststationen, wo diese Kekse zusammen mit Wein gegessen wurden. Ihre Konsistenz und ihre lange Haltbarkeit machten sie auch für Reisende geeignet. Der Name hat jedoch keinen endgültig belegten Ursprung. Schon Pellegrino Artusi erwähnte in seinem berühmten Kochbuch des 19. Jahrhunderts die Cavallucci unter den besonderen Süßspeisen Sienas.\n\nWusstest du? Cavallucci gehören zur traditionellen sienesischen Konditorei, zusammen mit Panforte und Ricciarelli. Die Gewürze sind eines ihrer charakteristischsten Elemente und erinnern an die alte Handelsbedeutung Sienas. Traditionell werden sie zu Weihnachten gegessen, aber das ganze Jahr geschätzt, und passen gut zu Vin Santo oder einem süßen Dessertwein.",
+    "es": "Los cavallucci están entre los dulces más antiguos y característicos de la tradición sienesa. Son galletas rústicas, blandas y aromáticas, preparadas con harina, azúcar, nueces, frutas confitadas y especias. Sus orígenes se suelen remontar a la tradición medieval y renacentista, cuando las especias eran ingredientes preciosos y muy apreciados en la cocina sienesa.\n\nUna de las explicaciones más difundidas del nombre los vincula con los viajeros y los clientes de las antiguas posadas y postas, donde estas galletas se tomaban con vino. Su consistencia y su larga conservación los hacían adecuados también para quien estaba de viaje. El nombre, sin embargo, no tiene un origen documentado de forma definitiva. Ya Pellegrino Artusi, en su célebre recetario decimonónico, recordaba los cavallucci entre los dulces especiales de Siena.\n\nCuriosidad: los cavallucci forman parte de la pastelería tradicional sienesa junto con el panforte y los ricciarelli. Las especias son uno de sus elementos más característicos y recuerdan la antigua importancia comercial de Siena. Tradicionalmente se toman en Navidad, pero se disfrutan todo el año, y combinan bien con Vin Santo o un vino dulce de postre."
+   },
+   "ricetta": {
+    "resa": {
+     "it": "circa 20 biscotti",
+     "en": "about 20 biscuits",
+     "fr": "environ 20 biscuits",
+     "de": "etwa 20 Kekse",
+     "es": "unas 20 galletas"
+    },
+    "preparazione": {
+     "it": "15-20 min di cottura a 180 °C",
+     "en": "15-20 min baking at 180 °C",
+     "fr": "15-20 min de cuisson à 180 °C",
+     "de": "15-20 Min. Backen bei 180 °C",
+     "es": "15-20 min de horno a 180 °C"
+    },
+    "ingredienti": {
+     "it": [
+      "500 g di farina",
+      "250 g di zucchero",
+      "150 g di noci sgusciate",
+      "100 g di arancia candita",
+      "100 ml di acqua",
+      "50 g di miele",
+      "1 cucchiaino di semi di anice",
+      "1 cucchiaino di coriandolo macinato",
+      "1 cucchiaino di cannella",
+      "Un pizzico di noce moscata",
+      "8 g di ammoniaca per dolci",
+      "Zucchero a velo per la superficie"
+     ],
+     "en": [
+      "500 g flour",
+      "250 g sugar",
+      "150 g shelled walnuts",
+      "100 g candied orange",
+      "100 ml water",
+      "50 g honey",
+      "1 teaspoon aniseed",
+      "1 teaspoon ground coriander",
+      "1 teaspoon cinnamon",
+      "A pinch of nutmeg",
+      "8 g baker's ammonia (ammonium carbonate)",
+      "Icing sugar for the surface"
+     ],
+     "fr": [
+      "500 g de farine",
+      "250 g de sucre",
+      "150 g de noix décortiquées",
+      "100 g d'orange confite",
+      "100 ml d'eau",
+      "50 g de miel",
+      "1 cuillère à café de graines d'anis",
+      "1 cuillère à café de coriandre moulue",
+      "1 cuillère à café de cannelle",
+      "Une pincée de noix de muscade",
+      "8 g d'ammoniaque pour pâtisserie",
+      "Sucre glace pour la surface"
+     ],
+     "de": [
+      "500 g Mehl",
+      "250 g Zucker",
+      "150 g geschälte Walnüsse",
+      "100 g kandierte Orange",
+      "100 ml Wasser",
+      "50 g Honig",
+      "1 Teelöffel Anissamen",
+      "1 Teelöffel gemahlener Koriander",
+      "1 Teelöffel Zimt",
+      "Eine Prise Muskat",
+      "8 g Hirschhornsalz",
+      "Puderzucker für die Oberfläche"
+     ],
+     "es": [
+      "500 g de harina",
+      "250 g de azúcar",
+      "150 g de nueces peladas",
+      "100 g de naranja confitada",
+      "100 ml de agua",
+      "50 g de miel",
+      "1 cucharadita de semillas de anís",
+      "1 cucharadita de cilantro molido",
+      "1 cucharadita de canela",
+      "Una pizca de nuez moscada",
+      "8 g de amoníaco para repostería",
+      "Azúcar glas para la superficie"
+     ]
+    },
+    "passaggi": {
+     "it": [
+      "Prepara noci e canditi. Trita grossolanamente le noci e taglia l'arancia candita a piccoli cubetti.",
+      "Prepara lo sciroppo. In un pentolino versa l'acqua, lo zucchero e il miele. Scalda a fuoco moderato, mescolando fino a quando lo zucchero sarà completamente sciolto. Lascia intiepidire.",
+      "Mescola gli ingredienti secchi. In una ciotola capiente mescola la farina con le noci, i canditi, l'anice, il coriandolo, la cannella e la noce moscata.",
+      "Impasta. Sciogli l'ammoniaca per dolci nello sciroppo tiepido e versa il liquido sugli ingredienti secchi. Impasta fino a ottenere un composto consistente e omogeneo.",
+      "Forma i biscotti. Forma dei biscotti ovali e leggermente schiacciati, disponili su una teglia rivestita di carta forno e spolverizzali con zucchero a velo.",
+      "Cuoci. Cuoci in forno preriscaldato a 180 °C per circa 15-20 minuti: devono rimanere chiari e morbidi all'interno. Lasciali raffreddare completamente prima di servirli."
+     ],
+     "en": [
+      "Prepare walnuts and candied fruit. Coarsely chop the walnuts and cut the candied orange into small cubes.",
+      "Make the syrup. In a small pan pour the water, sugar and honey. Heat over moderate heat, stirring until the sugar is completely dissolved. Let it cool until lukewarm.",
+      "Mix the dry ingredients. In a large bowl mix the flour with the walnuts, candied fruit, aniseed, coriander, cinnamon and nutmeg.",
+      "Knead. Dissolve the baker's ammonia in the lukewarm syrup and pour the liquid over the dry ingredients. Knead until the mixture is firm and even.",
+      "Shape the biscuits. Shape oval, slightly flattened biscuits, place them on a tray lined with baking paper and dust with icing sugar.",
+      "Bake. Bake in a preheated oven at 180 °C for about 15-20 minutes: they should stay pale and soft inside. Let them cool completely before serving."
+     ],
+     "fr": [
+      "Prépare les noix et les fruits confits. Hache grossièrement les noix et coupe l'orange confite en petits cubes.",
+      "Prépare le sirop. Dans une petite casserole, verse l'eau, le sucre et le miel. Chauffe à feu moyen en remuant jusqu'à ce que le sucre soit complètement dissous. Laisse tiédir.",
+      "Mélange les ingrédients secs. Dans un grand saladier, mélange la farine avec les noix, les fruits confits, l'anis, la coriandre, la cannelle et la noix de muscade.",
+      "Pétris. Dissous l'ammoniaque pour pâtisserie dans le sirop tiède et verse le liquide sur les ingrédients secs. Pétris jusqu'à obtenir une pâte ferme et homogène.",
+      "Façonne les biscuits. Façonne des biscuits ovales, légèrement aplatis, dispose-les sur une plaque recouverte de papier sulfurisé et saupoudre-les de sucre glace.",
+      "Cuis. Cuis dans un four préchauffé à 180 °C pendant environ 15-20 minutes : ils doivent rester clairs et moelleux à l'intérieur. Laisse-les refroidir complètement avant de les servir."
+     ],
+     "de": [
+      "Bereite Walnüsse und Kandiertes vor. Hacke die Walnüsse grob und schneide die kandierte Orange in kleine Würfel.",
+      "Koche den Sirup. Gib Wasser, Zucker und Honig in einen kleinen Topf. Erhitze bei mittlerer Hitze und rühre, bis sich der Zucker vollständig aufgelöst hat. Lass ihn lauwarm werden.",
+      "Mische die trockenen Zutaten. Vermische in einer großen Schüssel das Mehl mit Walnüssen, kandierten Früchten, Anis, Koriander, Zimt und Muskat.",
+      "Knete. Löse das Hirschhornsalz im lauwarmen Sirup auf und gieße die Flüssigkeit über die trockenen Zutaten. Knete, bis eine feste, gleichmäßige Masse entsteht.",
+      "Forme die Kekse. Forme ovale, leicht flache Kekse, lege sie auf ein mit Backpapier belegtes Blech und bestäube sie mit Puderzucker.",
+      "Backe sie. Backe sie im vorgeheizten Ofen bei 180 °C etwa 15-20 Minuten: Sie sollen hell und innen weich bleiben. Lass sie vor dem Servieren vollständig abkühlen."
+     ],
+     "es": [
+      "Prepara nueces y confitados. Pica las nueces en trozos grandes y corta la naranja confitada en cubitos.",
+      "Prepara el almíbar. En un cazo vierte el agua, el azúcar y la miel. Calienta a fuego moderado, removiendo hasta que el azúcar se disuelva por completo. Déjalo templar.",
+      "Mezcla los ingredientes secos. En un bol grande mezcla la harina con las nueces, los confitados, el anís, el cilantro, la canela y la nuez moscada.",
+      "Amasa. Disuelve el amoníaco para repostería en el almíbar tibio y vierte el líquido sobre los ingredientes secos. Amasa hasta obtener una mezcla consistente y homogénea.",
+      "Forma las galletas. Forma galletas ovaladas y ligeramente aplastadas, colócalas en una bandeja forrada con papel de horno y espolvoréalas con azúcar glas.",
+      "Hornea. Hornea en horno precalentado a 180 °C unos 15-20 minutos: deben quedar claras y blandas por dentro. Déjalas enfriar por completo antes de servirlas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "panforte-di-siena",
+   "nome": "Panforte di Siena",
+   "portata": "dolce",
+   "certificazione": "IGP",
+   "testo": {
+    "it": "Il Panforte è uno dei simboli più importanti della gastronomia senese. Le sue origini risalgono al Medioevo e sono legate alla tradizione dei pani arricchiti con miele, frutta e spezie. Una delle prime testimonianze documentarie risale al 7 febbraio 1205: una cronaca dell'epoca ricorda pani ricchi di pepe e miele dovuti alle monache dell'Abbazia di Montecelso. Il nome antico «panpepato» richiama la presenza delle spezie, in particolare del pepe, nelle prime versioni del dolce.\n\nLa diffusione del Panforte fu favorita anche dalla Via Francigena, che attraversava Siena e metteva in comunicazione la città con importanti centri commerciali e religiosi europei. Le spezie, allora costose e preziose, contribuirono a rendere questo dolce una preparazione particolarmente ricercata. Era un prodotto prezioso, preparato anche nelle spezierie e destinato alle occasioni importanti.\n\nNel 1879, in occasione della visita a Siena della regina Margherita di Savoia per il Palio d'agosto, venne realizzata una nuova versione del dolce, con una copertura bianca di zucchero a velo e un gusto più delicato: nacque così il Panforte Margherita, oggi conosciuto come Panforte bianco. Esistono due versioni tradizionali: il Panforte bianco e il Panforte nero, di colore scuro.\n\nIl Panforte di Siena ha ottenuto il riconoscimento IGP nel 2013. La denominazione tutela un prodotto realizzato secondo un disciplinare preciso, che stabilisce ingredienti, proporzioni e area di produzione.",
+    "en": "Panforte is one of the most important symbols of Sienese gastronomy. Its origins go back to the Middle Ages and are linked to the tradition of breads enriched with honey, fruit and spices. One of the earliest documentary records dates to 7 February 1205: a chronicle of the time mentions loaves rich in pepper and honey owed to the nuns of the Abbey of Montecelso. The old name “panpepato” recalls the presence of spices, especially pepper, in the first versions of the cake.\n\nThe spread of Panforte was also helped by the Via Francigena, which crossed Siena and connected the city with important commercial and religious centres of Europe. Spices, then costly and precious, helped make this sweet a particularly sought-after preparation. It was a precious product, also made in apothecaries and meant for important occasions.\n\nIn 1879, on the occasion of Queen Margherita of Savoy's visit to Siena for the August Palio, a new version of the cake was made, with a white coating of icing sugar and a more delicate taste: this is how Panforte Margherita, today known as white Panforte, was born. There are two traditional versions: white Panforte and black Panforte, dark in colour.\n\nPanforte di Siena obtained PGI recognition in 2013. The designation protects a product made according to a precise specification that sets ingredients, proportions and area of production.",
+    "fr": "Le Panforte est l'un des symboles les plus importants de la gastronomie siennoise. Ses origines remontent au Moyen Âge et sont liées à la tradition des pains enrichis de miel, de fruits et d'épices. L'un des premiers témoignages documentaires date du 7 février 1205 : une chronique de l'époque mentionne des pains riches en poivre et en miel dus aux moniales de l'abbaye de Montecelso. L'ancien nom « panpepato » rappelle la présence d'épices, en particulier de poivre, dans les premières versions du gâteau.\n\nLa diffusion du Panforte fut aussi favorisée par la Via Francigena, qui traversait Sienne et reliait la ville à d'importants centres commerciaux et religieux d'Europe. Les épices, alors chères et précieuses, contribuèrent à faire de cette douceur une préparation particulièrement recherchée. C'était un produit précieux, préparé aussi dans les apothicaireries et destiné aux grandes occasions.\n\nEn 1879, à l'occasion de la visite à Sienne de la reine Marguerite de Savoie pour le Palio d'août, une nouvelle version du gâteau fut réalisée, avec un glaçage blanc de sucre glace et un goût plus délicat : naquit ainsi le Panforte Margherita, aujourd'hui connu comme Panforte blanc. Il existe deux versions traditionnelles : le Panforte blanc et le Panforte noir, de couleur foncée.\n\nLe Panforte di Siena a obtenu la reconnaissance IGP en 2013. L'appellation protège un produit réalisé selon un cahier des charges précis, qui fixe ingrédients, proportions et zone de production.",
+    "de": "Der Panforte ist eines der wichtigsten Symbole der sienesischen Gastronomie. Seine Ursprünge reichen ins Mittelalter zurück und sind mit der Tradition von Broten verbunden, die mit Honig, Früchten und Gewürzen angereichert wurden. Eines der frühesten schriftlichen Zeugnisse stammt vom 7. Februar 1205: Eine Chronik der Zeit erwähnt Brote voller Pfeffer und Honig, die den Nonnen der Abtei Montecelso geschuldet waren. Der alte Name „Panpepato“ erinnert an die Gewürze, besonders den Pfeffer, in den ersten Fassungen des Gebäcks.\n\nDie Verbreitung des Panforte wurde auch durch die Via Francigena begünstigt, die Siena durchquerte und die Stadt mit wichtigen Handels- und Religionszentren Europas verband. Die damals teuren und kostbaren Gewürze trugen dazu bei, dass diese Süßigkeit besonders begehrt war. Es war ein kostbares Erzeugnis, das auch in den Apotheken zubereitet und für wichtige Anlässe bestimmt wurde.\n\n1879 wurde anlässlich des Besuchs der Königin Margherita von Savoyen beim Palio im August in Siena eine neue Version des Gebäcks hergestellt, mit weißem Puderzuckerüberzug und feinerem Geschmack: So entstand der Panforte Margherita, heute als weißer Panforte bekannt. Es gibt zwei traditionelle Versionen: den weißen und den schwarzen Panforte, dunkel in der Farbe.\n\nDer Panforte di Siena erhielt 2013 die IGP-Anerkennung. Die Bezeichnung schützt ein Erzeugnis, das nach einem genauen Pflichtenheft hergestellt wird, das Zutaten, Mengenverhältnisse und Erzeugungsgebiet festlegt.",
+    "es": "El Panforte es uno de los símbolos más importantes de la gastronomía sienesa. Sus orígenes se remontan a la Edad Media y están ligados a la tradición de los panes enriquecidos con miel, fruta y especias. Uno de los primeros testimonios documentales data del 7 de febrero de 1205: una crónica de la época menciona panes ricos en pimienta y miel debidos a las monjas de la Abadía de Montecelso. El antiguo nombre «panpepato» recuerda la presencia de especias, en particular de pimienta, en las primeras versiones del dulce.\n\nLa difusión del Panforte se vio favorecida también por la Via Francigena, que atravesaba Siena y ponía en comunicación la ciudad con importantes centros comerciales y religiosos de Europa. Las especias, entonces costosas y preciadas, contribuyeron a que este dulce fuera una preparación especialmente buscada. Era un producto valioso, preparado también en las boticas y destinado a las ocasiones importantes.\n\nEn 1879, con motivo de la visita a Siena de la reina Margarita de Saboya para el Palio de agosto, se elaboró una nueva versión del dulce, con una cobertura blanca de azúcar glas y un sabor más delicado: nació así el Panforte Margherita, hoy conocido como Panforte blanco. Existen dos versiones tradicionales: el Panforte blanco y el Panforte negro, de color oscuro.\n\nEl Panforte di Siena obtuvo el reconocimiento IGP en 2013. La denominación protege un producto elaborado según un pliego de condiciones preciso, que establece ingredientes, proporciones y zona de producción."
+   },
+   "ricetta": {
+    "resa": {
+     "it": "1 panforte da circa 800 g",
+     "en": "1 panforte of about 800 g",
+     "fr": "1 panforte d'environ 800 g",
+     "de": "1 Panforte von etwa 800 g",
+     "es": "1 panforte de unos 800 g"
+    },
+    "preparazione": {
+     "it": "25-30 min di cottura a 170 °C",
+     "en": "25-30 min baking at 170 °C",
+     "fr": "25-30 min de cuisson à 170 °C",
+     "de": "25-30 Min. Backen bei 170 °C",
+     "es": "25-30 min de horno a 170 °C"
+    },
+    "ingredienti": {
+     "it": [
+      "250 g di mandorle intere non pelate",
+      "150 g di cedro candito",
+      "150 g di arancia candita",
+      "100 g di farina",
+      "150 g di zucchero",
+      "60 g di miele millefiori",
+      "1 cucchiaino di cannella",
+      "Un pizzico di noce moscata",
+      "Ostia alimentare per la base",
+      "Zucchero a velo per la copertura"
+     ],
+     "en": [
+      "250 g whole unpeeled almonds",
+      "150 g candied citron",
+      "150 g candied orange",
+      "100 g flour",
+      "150 g sugar",
+      "60 g wildflower honey",
+      "1 teaspoon cinnamon",
+      "A pinch of nutmeg",
+      "Edible wafer paper for the base",
+      "Icing sugar for the coating"
+     ],
+     "fr": [
+      "250 g d'amandes entières non pelées",
+      "150 g de cédrat confit",
+      "150 g d'orange confite",
+      "100 g de farine",
+      "150 g de sucre",
+      "60 g de miel toutes fleurs",
+      "1 cuillère à café de cannelle",
+      "Une pincée de noix de muscade",
+      "Feuille d'ostie alimentaire pour la base",
+      "Sucre glace pour le glaçage"
+     ],
+     "de": [
+      "250 g ganze ungeschälte Mandeln",
+      "150 g kandierte Zedrat-Zitrone",
+      "150 g kandierte Orange",
+      "100 g Mehl",
+      "150 g Zucker",
+      "60 g Wiesenblütenhonig",
+      "1 Teelöffel Zimt",
+      "Eine Prise Muskat",
+      "Esspapier (Oblate) für den Boden",
+      "Puderzucker zum Bestäuben"
+     ],
+     "es": [
+      "250 g de almendras enteras sin pelar",
+      "150 g de cidra confitada",
+      "150 g de naranja confitada",
+      "100 g de harina",
+      "150 g de azúcar",
+      "60 g de miel de mil flores",
+      "1 cucharadita de canela",
+      "Una pizca de nuez moscada",
+      "Oblea comestible para la base",
+      "Azúcar glas para la cobertura"
+     ]
+    },
+    "passaggi": {
+     "it": [
+      "Tosta le mandorle. Tosta leggermente le mandorle in forno o in una padella, facendo attenzione a non scurirle troppo.",
+      "Mescola. Taglia il cedro e l'arancia canditi a piccoli cubetti e raccoglili in una ciotola insieme alle mandorle e alla farina. Aggiungi la cannella e la noce moscata e mescola.",
+      "Prepara lo sciroppo. In un pentolino sciogli lo zucchero con il miele a fuoco basso, mescolando fino a ottenere uno sciroppo denso e omogeneo.",
+      "Unisci. Versa lo sciroppo ancora caldo sul composto di mandorle, canditi e farina. Mescola rapidamente fino a distribuire uniformemente tutti gli ingredienti.",
+      "Riempi lo stampo. Fodera uno stampo rotondo con carta forno e sistema sul fondo un disco di ostia alimentare. Versa il composto, distribuiscilo e compattalo con una spatola leggermente inumidita.",
+      "Cuoci. Cuoci in forno preriscaldato a 170 °C per circa 25-30 minuti: il panforte deve rimanere compatto e morbido, senza diventare eccessivamente duro.",
+      "Completa. Lascia raffreddare completamente, togli dallo stampo e spolverizza abbondantemente con zucchero a velo."
+     ],
+     "en": [
+      "Toast the almonds. Lightly toast the almonds in the oven or in a pan, taking care not to darken them too much.",
+      "Mix. Cut the candied citron and orange into small cubes and put them in a bowl with the almonds and flour. Add the cinnamon and nutmeg and mix.",
+      "Make the syrup. In a small pan melt the sugar with the honey over low heat, stirring until you have a thick, even syrup.",
+      "Combine. Pour the still-hot syrup over the almond, candied fruit and flour mixture. Mix quickly until all the ingredients are evenly distributed.",
+      "Fill the tin. Line a round tin with baking paper and place a disc of edible wafer paper on the bottom. Pour in the mixture, spread it and press it down with a slightly dampened spatula.",
+      "Bake. Bake in a preheated oven at 170 °C for about 25-30 minutes: the panforte should stay compact and soft, without becoming too hard.",
+      "Finish. Let it cool completely, remove from the tin and dust generously with icing sugar."
+     ],
+     "fr": [
+      "Fais griller les amandes. Fais griller légèrement les amandes au four ou à la poêle, en veillant à ne pas trop les foncer.",
+      "Mélange. Coupe le cédrat et l'orange confits en petits cubes et mets-les dans un saladier avec les amandes et la farine. Ajoute la cannelle et la noix de muscade et mélange.",
+      "Prépare le sirop. Dans une petite casserole, fais fondre le sucre avec le miel à feu doux en remuant jusqu'à obtenir un sirop épais et homogène.",
+      "Réunis. Verse le sirop encore chaud sur le mélange d'amandes, de fruits confits et de farine. Mélange rapidement pour répartir uniformément tous les ingrédients.",
+      "Remplis le moule. Garnis un moule rond de papier sulfurisé et place au fond un disque d'ostie alimentaire. Verse l'appareil, répartis-le et tasse-le avec une spatule légèrement humidifiée.",
+      "Cuis. Cuis dans un four préchauffé à 170 °C pendant environ 25-30 minutes : le panforte doit rester compact et moelleux, sans devenir trop dur.",
+      "Termine. Laisse refroidir complètement, démoule et saupoudre abondamment de sucre glace."
+     ],
+     "de": [
+      "Röste die Mandeln. Röste die Mandeln leicht im Ofen oder in einer Pfanne und achte darauf, dass sie nicht zu dunkel werden.",
+      "Vermische. Schneide die kandierte Zedrat-Zitrone und die Orange in kleine Würfel und gib sie mit den Mandeln und dem Mehl in eine Schüssel. Füge Zimt und Muskat hinzu und vermische alles.",
+      "Koche den Sirup. Löse in einem kleinen Topf den Zucker mit dem Honig bei niedriger Hitze auf und rühre, bis ein dicker, gleichmäßiger Sirup entsteht.",
+      "Verbinde alles. Gieße den noch heißen Sirup über die Mischung aus Mandeln, Kandiertem und Mehl. Rühre schnell, bis alle Zutaten gleichmäßig verteilt sind.",
+      "Fülle die Form. Lege eine runde Form mit Backpapier aus und gib auf den Boden eine Scheibe Esspapier. Gib die Masse hinein, verteile sie und drücke sie mit einem leicht angefeuchteten Spatel fest.",
+      "Backe ihn. Backe ihn im vorgeheizten Ofen bei 170 °C etwa 25-30 Minuten: Der Panforte soll kompakt und weich bleiben, ohne zu hart zu werden.",
+      "Vollende ihn. Lass ihn vollständig abkühlen, nimm ihn aus der Form und bestäube ihn reichlich mit Puderzucker."
+     ],
+     "es": [
+      "Tuesta las almendras. Tuesta ligeramente las almendras en el horno o en una sartén, con cuidado de no oscurecerlas demasiado.",
+      "Mezcla. Corta la cidra y la naranja confitadas en cubitos y ponlos en un bol con las almendras y la harina. Añade la canela y la nuez moscada y mezcla.",
+      "Prepara el almíbar. En un cazo derrite el azúcar con la miel a fuego bajo, removiendo hasta obtener un almíbar espeso y homogéneo.",
+      "Une. Vierte el almíbar aún caliente sobre la mezcla de almendras, confitados y harina. Mezcla rápidamente hasta distribuir uniformemente todos los ingredientes.",
+      "Llena el molde. Forra un molde redondo con papel de horno y coloca en el fondo un disco de oblea comestible. Vierte la mezcla, extiéndela y compáctala con una espátula ligeramente humedecida.",
+      "Hornea. Hornea en horno precalentado a 170 °C unos 25-30 minutos: el panforte debe quedar compacto y blando, sin volverse demasiado duro.",
+      "Termina. Deja enfriar por completo, desmolda y espolvorea abundantemente con azúcar glas."
+     ]
+    }
+   }
   }
  ]
 }

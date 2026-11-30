@@ -1,5 +1,5 @@
 {
- "versione": "4aea62e714aa",
+ "versione": "f61eb6876950",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -4444,8 +4444,8 @@
   {
    "path": "dati/cibi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/cibi.json",
-   "sha256": "70c2cd99403a1213edf7b5adbdc44a20f5e1e404cc1d19328edcba7fd6de0bae",
-   "byte": 42809
+   "sha256": "20901d37a4c0a43d47a8cad1dfd88e7fa56f0cd21f0d6e956b95a4ef53ab8499",
+   "byte": 106850
   },
   {
    "path": "dati/citta.json",
@@ -4545,17 +4545,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "b1a2b53413ea",
-   "da": "c15de925b0be",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 2,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1533828
-  },
   {
    "versione": "c3c6f95d315b",
    "da": "b1a2b53413ea",
@@ -4748,6 +4737,13 @@
    "data": "2026-11-30",
    "cibi_nuovi": 6,
    "byte": 42809
+  },
+  {
+   "versione": "f61eb6876950",
+   "da": "4aea62e714aa",
+   "data": "2026-11-30",
+   "cibi_nuovi": 5,
+   "byte": 106850
   }
  ]
 }
