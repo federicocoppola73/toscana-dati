@@ -1,5 +1,5 @@
 {
- "versione": "5a10571fd692",
+ "versione": "0fbd12bd8cda",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -744,6 +744,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/santuario-di-santa-caterina_4.webp",
    "sha256": "d20ef8a17b29edf6e5d4b19de91c3f7e5bf542b9ea806958251a5dcc6b9b5eac",
    "byte": 99662
+  },
+  {
+   "path": "assets/luoghi/sinagoga-e-museo-ebraico-di-siena.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/sinagoga-e-museo-ebraico-di-siena.webp",
+   "sha256": "f069f8613cead1820baa4c8cb83f39710e4da1519d7d97e801a3ef5b105342e2",
+   "byte": 241852
+  },
+  {
+   "path": "assets/luoghi/sinagoga-e-museo-ebraico-di-siena_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/sinagoga-e-museo-ebraico-di-siena_2.webp",
+   "sha256": "cf116c376166a9aa53580af1729c1637dfeae385df4489a3063ce9227ffcc629",
+   "byte": 150932
+  },
+  {
+   "path": "assets/luoghi/sinagoga-e-museo-ebraico-di-siena_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/sinagoga-e-museo-ebraico-di-siena_3.webp",
+   "sha256": "191280ce10fef55d862a4c7e2c7b4d657cc987a0deb67ff2346850d186dbf4f7",
+   "byte": 140048
+  },
+  {
+   "path": "assets/luoghi/sinagoga-e-museo-ebraico-di-siena_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/sinagoga-e-museo-ebraico-di-siena_4.webp",
+   "sha256": "58b9a952b68cdcd489e3a08d8fa276e03c2d9c779cf86af316c65f40a1dd4aa0",
+   "byte": 78824
+  },
+  {
+   "path": "assets/luoghi/sinagoga-e-museo-ebraico-di-siena_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/sinagoga-e-museo-ebraico-di-siena_5.webp",
+   "sha256": "439b692cda386df1bdc80e2cfd32418e4fb31de030294932ca767e15666bce80",
+   "byte": 149918
   },
   {
    "path": "assets/luoghi/torre-del-mangia.webp",
@@ -4318,8 +4348,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "165bbbc58aded6433ee911ef705177da069ec234f9f027f4c2f536e3e59dcd1b",
-   "byte": 1113
+   "sha256": "7f66d33b44686cbdce6dfbf9817ec2dad7e3eb13f4cd4d00d89bba9245b73ae9",
+   "byte": 1155
   },
   {
    "path": "dati/itinerari.json",
@@ -4330,8 +4360,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "1091f16c7b304b7a372667ef68403e65fbc3f5da9a861bd429904f37d92e3c03",
-   "byte": 367373
+   "sha256": "97e778d476baf7b01aa3f44d395230f4541b6a358d35a395fa1305b5f76e7c9c",
+   "byte": 367825
   },
   {
    "path": "dati/mappa.json",
@@ -4395,15 +4425,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "5a79a1516b90",
-   "da": "659d6c4b5ad3",
-   "data": "2026-11-29",
-   "luoghi_nuovi": [
-    "Pinacoteca Nazionale di Siena"
-   ],
-   "byte": 789975
-  },
   {
    "versione": "fbb2a52b7512",
    "da": "5a79a1516b90",
@@ -4604,6 +4625,17 @@
    ],
    "foto_nuove": 4,
    "byte": 1097364
+  },
+  {
+   "versione": "0fbd12bd8cda",
+   "da": "5a10571fd692",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 1130554
   }
  ]
 }
