@@ -1,5 +1,5 @@
 {
- "versione": "fa1d2409d944",
+ "versione": "bcc0ecdb3638",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -4474,8 +4474,8 @@
   {
    "path": "dati/itinerari.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/itinerari.json",
-   "sha256": "b42ae18c588bea66fda33d28fb3e4c13f765274f717bccb89da5ce2c17a8b5c0",
-   "byte": 3456
+   "sha256": "ae8dbedc656ccc8068d87172141bad2f22d7902f1f0db5693bec679913138bd9",
+   "byte": 6744
   },
   {
    "path": "dati/luoghi.json",
@@ -4545,17 +4545,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "718f33ba7185",
-   "da": "480ebb3b06e6",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1246072
-  },
   {
    "versione": "1a411655eb37",
    "da": "718f33ba7185",
@@ -4761,6 +4750,13 @@
    "itinerari_nuovi": 1,
    "mappa": true,
    "byte": 380857
+  },
+  {
+   "versione": "bcc0ecdb3638",
+   "da": "fa1d2409d944",
+   "data": "2026-11-30",
+   "itinerari_nuovi": 1,
+   "byte": 6744
   }
  ]
 }

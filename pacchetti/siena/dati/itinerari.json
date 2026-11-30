@@ -26,6 +26,30 @@
         "de": "Sechs Stationen im Herzen des Siena der Neun: von der Piazza del Campo, dem Zentrum des öffentlichen und kommerziellen Lebens, zum Palazzo Pubblico mit Ambrogio Lorenzettis Guter Regierung und zum Torre del Mangia, Symbol der bürgerlichen Macht. Dann die großen Adelsfamilien im Palazzo Sansedoni, die Welt der Kaufleute und Zünfte in der Loggia della Mercanzia und schließlich Kredit und Finanzwesen der Republik an der Piazza und im Palazzo Salimbeni. Ein Rundgang von etwa 640 Metern, neun Minuten reine Gehzeit, Besichtigungen nicht eingerechnet.",
         "es": "Seis paradas en el corazón de la Siena de los Nueve: desde la Piazza del Campo, centro de la vida pública y comercial, hasta el Palazzo Pubblico con el Buen Gobierno de Ambrogio Lorenzetti y la Torre del Mangia, símbolo del poder cívico. Después las grandes familias nobles del Palazzo Sansedoni, el mundo de los mercaderes y los gremios en la Loggia della Mercanzia y, por último, el crédito y las finanzas de la República en la Piazza y el Palazzo Salimbeni. Un recorrido de unos 640 metros, nueve minutos de camino sin contar las visitas."
       }
+    },
+    {
+      "id": "siena-basiliche",
+      "titolo": {
+        "it": "Siena e le sue basiliche",
+        "en": "Siena and its basilicas",
+        "fr": "Sienne et ses basiliques",
+        "de": "Siena und seine Basiliken",
+        "es": "Siena y sus basílicas"
+      },
+      "tappe": [
+        "basilica-di-san-domenico",
+        "basilica-di-san-francesco",
+        "collegiata-di-santa-maria-in-provenzano",
+        "basilica-di-san-clemente-in-santa-maria-dei-servi"
+      ],
+      "metri": 1951,
+      "descrizione": {
+        "it": "Quattro tappe per scoprire il volto religioso di Siena attraverso le sue grandi chiese: la Basilica di San Domenico, legata a Santa Caterina, la Basilica di San Francesco, la Collegiata di Santa Maria in Provenzano, la cui festa dà il nome a uno dei due Palii dell'anno, e la Basilica di San Clemente in Santa Maria dei Servi, che chiude il percorso sulla collina a sud-est. Circa 1,95 km, 26 minuti di sola camminata, senza contare le visite. Gli orari di apertura delle chiese possono cambiare: verifica prima di partire.",
+        "en": "Four stops to discover Siena's religious side through its great churches: the Basilica of San Domenico, linked to Saint Catherine, the Basilica of San Francesco, the Collegiata of Santa Maria in Provenzano, whose feast gives its name to one of the two Palios of the year, and the Basilica of San Clemente in Santa Maria dei Servi, which ends the route on the south-eastern hill. About 1.95 km, 26 minutes of walking alone, not counting visits. Opening hours of the churches may change: check before you go.",
+        "fr": "Quatre étapes pour découvrir le visage religieux de Sienne à travers ses grandes églises : la basilique San Domenico, liée à sainte Catherine, la basilique San Francesco, la Collegiata Santa Maria in Provenzano, dont la fête donne son nom à l'un des deux Palio de l'année, et la basilique San Clemente in Santa Maria dei Servi, qui clôt le parcours sur la colline au sud-est. Environ 1,95 km, 26 minutes de marche seulement, visites non comprises. Les horaires d'ouverture des églises peuvent changer : vérifie avant de partir.",
+        "de": "Vier Stationen, um das religiöse Gesicht Sienas anhand seiner großen Kirchen zu entdecken: die Basilika San Domenico, verbunden mit der heiligen Katharina, die Basilika San Francesco, die Collegiata Santa Maria in Provenzano, nach deren Fest einer der beiden Palii des Jahres benannt ist, und die Basilika San Clemente in Santa Maria dei Servi, die den Weg auf dem südöstlichen Hügel abschließt. Etwa 1,95 km, 26 Minuten reine Gehzeit, Besichtigungen nicht eingerechnet. Die Öffnungszeiten der Kirchen können sich ändern: Prüfe sie vor dem Aufbruch.",
+        "es": "Cuatro paradas para descubrir el rostro religioso de Siena a través de sus grandes iglesias: la Basílica de San Domenico, ligada a Santa Catalina, la Basílica de San Francesco, la Colegiata de Santa Maria in Provenzano, cuya fiesta da nombre a uno de los dos Palios del año, y la Basílica de San Clemente in Santa Maria dei Servi, que cierra el recorrido en la colina del sureste. Unos 1,95 km, 26 minutos de camino sin contar las visitas. Los horarios de apertura de las iglesias pueden cambiar: compruébalos antes de salir."
+      }
     }
   ]
 }
