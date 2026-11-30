@@ -2436,7 +2436,29 @@
         "fr": "Basilique de San Clemente in Santa Maria dei Servi",
         "de": "Basilika San Clemente in Santa Maria dei Servi",
         "es": "Basílica de San Clemente in Santa Maria dei Servi"
-      }
+      },
+      "immagine": {
+        "autore": "Myrabella",
+        "licenza": "CC BY-SA 3.0"
+      },
+      "galleria": [
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 3.0"
+        },
+        {
+          "autore": "Zairon",
+          "licenza": "CC BY-SA 3.0"
+        },
+        {
+          "autore": "Zairon",
+          "licenza": "CC BY-SA 3.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 3.0"
+        }
+      ]
     },
     {
       "id": "collegiata-di-santa-maria-in-provenzano",

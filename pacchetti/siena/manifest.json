@@ -1,5 +1,5 @@
 {
- "versione": "480ebb3b06e6",
+ "versione": "718f33ba7185",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -18,6 +18,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/.gitkeep",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "byte": 0
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-clemente-in-santa-maria-dei-servi.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-clemente-in-santa-maria-dei-servi.webp",
+   "sha256": "21a944e4b9115e90123cd96129e4123784b4b9488a1bb658a6e1940881983b73",
+   "byte": 258204
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-clemente-in-santa-maria-dei-servi_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-clemente-in-santa-maria-dei-servi_2.webp",
+   "sha256": "5e34d4a28fd1c1571b086c5737a5339b0cf05a021b5692e3bdc4386f9068787e",
+   "byte": 47752
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-clemente-in-santa-maria-dei-servi_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-clemente-in-santa-maria-dei-servi_3.webp",
+   "sha256": "0b60b51d145109d68199531587131e78d7893467caacdfd34082a46633b754ed",
+   "byte": 170280
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-clemente-in-santa-maria-dei-servi_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-clemente-in-santa-maria-dei-servi_4.webp",
+   "sha256": "12e56095d869061afb024b10dfc672258c333dd31a9a68777bad0c14f8d605f4",
+   "byte": 307302
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-clemente-in-santa-maria-dei-servi_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/basilica-di-san-clemente-in-santa-maria-dei-servi_5.webp",
+   "sha256": "9f904b3bbef536640a9f5ebb43f342aa9daa9a4844ae48538c63651fb2c94e63",
+   "byte": 99252
   },
   {
    "path": "assets/luoghi/basilica-di-san-domenico.webp",
@@ -4060,8 +4090,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "576a19bfe23ccb177a9837278e79872db011ecb706272b4f22c7c3891e48e407",
-   "byte": 678
+   "sha256": "05f4719d791e8d8abdcf60310e2f8a65b3dbc250c6f87ad1c2632a3f89e6d7e6",
+   "byte": 736
   },
   {
    "path": "dati/itinerari.json",
@@ -4072,8 +4102,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "0a023fc6693c1df59fb56af0443f40664ca47398d4f5d8489ef46c2389712fb7",
-   "byte": 362076
+   "sha256": "bcede3853cbcd048e5f089ad1ec57e17d4eacfe93ff682b599de46a35d00d17c",
+   "byte": 362546
   },
   {
    "path": "dati/mappa.json",
@@ -4137,12 +4167,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "3bdf5574a3df",
-   "da": "f0a537388716",
-   "data": "2026-11-29",
-   "byte": 354570
-  },
   {
    "versione": "23db637c33a9",
    "da": "3bdf5574a3df",
@@ -4335,6 +4359,17 @@
    ],
    "foto_nuove": 5,
    "byte": 1789180
+  },
+  {
+   "versione": "718f33ba7185",
+   "da": "480ebb3b06e6",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 1246072
   }
  ]
 }
