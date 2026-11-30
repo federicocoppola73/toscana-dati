@@ -2056,7 +2056,29 @@
         "fr": "Fontebranda",
         "de": "Fontebranda",
         "es": "Fontebranda"
-      }
+      },
+      "immagine": {
+        "autore": "LigaDue",
+        "licenza": "CC BY-SA 4.0"
+      },
+      "galleria": [
+        {
+          "autore": "H2k4",
+          "licenza": "CC BY-SA 3.0"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0"
+        }
+      ]
     },
     {
       "id": "piazza-salimbeni-e-palazzo-salimbeni",

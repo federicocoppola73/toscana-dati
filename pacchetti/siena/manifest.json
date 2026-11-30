@@ -1,5 +1,5 @@
 {
- "versione": "ad25a3cb81ef",
+ "versione": "37557349354b",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -168,6 +168,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fonte-nuova-d-ovile_4.webp",
    "sha256": "15a3e829ec41dcf3b8fa2be202e73f42f1deca47703888919eac05beecbe444b",
    "byte": 113102
+  },
+  {
+   "path": "assets/luoghi/fontebranda.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fontebranda.webp",
+   "sha256": "db7de7401c8dc5c8985f2f1ce695f6d0c8c3f5c7be2eb77bc7475069b9bd9011",
+   "byte": 197372
+  },
+  {
+   "path": "assets/luoghi/fontebranda_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fontebranda_2.webp",
+   "sha256": "42819a2b3e0e6b892d29833734d6ef88ddd13d58ba7bd5e8c20aba074ed96dc5",
+   "byte": 198000
+  },
+  {
+   "path": "assets/luoghi/fontebranda_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fontebranda_3.webp",
+   "sha256": "c211196a98fd3526a2aab29b54fb1b8bf15f5c0752916983b2d42d0cbad82bfa",
+   "byte": 276600
+  },
+  {
+   "path": "assets/luoghi/fontebranda_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fontebranda_4.webp",
+   "sha256": "a412fd6a0a657dbd34d7c1606ca1485e60edd4b1f4471e87b16a1fd5e8d7666a",
+   "byte": 163676
+  },
+  {
+   "path": "assets/luoghi/fontebranda_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fontebranda_5.webp",
+   "sha256": "fef862f9fec2ecfc2a5cc7a763f1b656b82e128467e504eccc4a76028dba7677",
+   "byte": 212316
   },
   {
    "path": "assets/luoghi/fortezza-medicea.webp",
@@ -3970,8 +4000,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "b999034f93cb71d5fca1fc8452f3aea2303fe725d4f808d43b771ad28b01e7e4",
-   "byte": 582
+   "sha256": "50ca6b42a47065daa82a075aa730bda9db0b10267551ffe517f3c9c45ed2f6b8",
+   "byte": 602
   },
   {
    "path": "dati/itinerari.json",
@@ -3982,8 +4012,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "02e136403f635f7a13962577bb647439d390237615fdab9f8239d8bc30b6ba54",
-   "byte": 360635
+   "sha256": "303f81e88316f1711d3802ca2c5d13265320fe9ba2c256ff55e1daf35cf4712f",
+   "byte": 361104
   },
   {
    "path": "dati/mappa.json",
@@ -4047,17 +4077,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "34f2917786f4",
-   "da": "c31a95f85599",
-   "data": "2026-11-29",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1406223
-  },
   {
    "versione": "458f1985f1d8",
    "da": "34f2917786f4",
@@ -4245,6 +4264,17 @@
    ],
    "foto_nuove": 5,
    "byte": 2114669
+  },
+  {
+   "versione": "37557349354b",
+   "da": "ad25a3cb81ef",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 1409670
   }
  ]
 }
