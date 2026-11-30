@@ -1,5 +1,5 @@
 {
- "versione": "c3c6f95d315b",
+ "versione": "4683ebc1eb94",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -342,6 +342,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/loggia-della-mercanzia_5.webp",
    "sha256": "d9b669448ecccbde8adddf98418809780bc2b5021b91d7cc6a0ad69a61fbd647",
    "byte": 151546
+  },
+  {
+   "path": "assets/luoghi/museo-dell-opera-del-duomo.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-dell-opera-del-duomo.webp",
+   "sha256": "d78662f6543c541952a14c5f8fdfe00934bd9ca2167d63a6e6351e10edb56199",
+   "byte": 97042
+  },
+  {
+   "path": "assets/luoghi/museo-dell-opera-del-duomo_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-dell-opera-del-duomo_2.webp",
+   "sha256": "8d934fc22932bcbfd0c12d2c15dad01d1e9a2247289334f6ccae1f43f51b53d4",
+   "byte": 154612
+  },
+  {
+   "path": "assets/luoghi/museo-dell-opera-del-duomo_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-dell-opera-del-duomo_3.webp",
+   "sha256": "8226599b4d980c85c716b2ee1cb60186dc89d991dc172f8ea19bf445de71d127",
+   "byte": 241466
+  },
+  {
+   "path": "assets/luoghi/museo-dell-opera-del-duomo_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-dell-opera-del-duomo_4.webp",
+   "sha256": "a3c86ab422cdf00f2f6c3b0f16f061edf8eb2c2db9e892327ff62beaed8be4ba",
+   "byte": 139120
+  },
+  {
+   "path": "assets/luoghi/museo-dell-opera-del-duomo_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-dell-opera-del-duomo_5.webp",
+   "sha256": "198f1770a219d32bd7552d3af10004f96042f5f497b8624beaa759ae687ab49a",
+   "byte": 201304
   },
   {
    "path": "assets/luoghi/museo-di-storia-naturale-dei-fisiocritici.webp",
@@ -4234,8 +4264,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "07324bc8ac5a1b6a734e9210338b7b6a89ddabb0c942499e78059631279eef94",
-   "byte": 991
+   "sha256": "71f0848abb015e08cea8ffee415e754b465758a1b88978736b58764b173d29c5",
+   "byte": 1026
   },
   {
    "path": "dati/itinerari.json",
@@ -4246,8 +4276,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "ba8366fed5a69cde77c4584c3ab923da9ee6692ed17c576162ae913cfeb89c79",
-   "byte": 365299
+   "sha256": "62a2ce938540b6beb8d56c7d3c92c37c1a6d6f82576586435da5b921c3ad6c5d",
+   "byte": 366143
   },
   {
    "path": "dati/mappa.json",
@@ -4311,12 +4341,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "657be57626e6",
-   "da": "da43c92b6488",
-   "data": "2026-11-29",
-   "byte": 737351
-  },
   {
    "versione": "86763d2aa527",
    "da": "657be57626e6",
@@ -4515,6 +4539,17 @@
    ],
    "foto_nuove": 5,
    "byte": 1187854
+  },
+  {
+   "versione": "4683ebc1eb94",
+   "da": "c3c6f95d315b",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 1200713
   }
  ]
 }

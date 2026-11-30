@@ -3254,7 +3254,33 @@
             "es": "La catedral es accesible mediante una rampa específica en el lado izquierdo del edificio. El Museo, la Cripta y el Baptisterio no disponen actualmente de medios que permitan el acceso a personas con discapacidad motriz."
           }
         }
-      }
+      },
+      "immagine": {
+        "autore": "MarkusMark",
+        "licenza": "Pubblico dominio",
+        "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/7123994"
+      },
+      "galleria": [
+        {
+          "autore": "Joanbanjo",
+          "licenza": "CC BY-SA 3.0",
+          "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/20053529"
+        },
+        {
+          "autore": "Pietro Lorenzetti",
+          "licenza": "Pubblico dominio",
+          "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/3944381"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 2.5",
+          "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/829745"
+        },
+        {
+          "autore": "Miguel Hermoso",
+          "licenza": "CC BY-SA 4.0"
+        }
+      ]
     },
     {
       "id": "cripta-del-duomo-di-siena",
