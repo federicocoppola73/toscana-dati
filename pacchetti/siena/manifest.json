@@ -1,5 +1,5 @@
 {
- "versione": "eb3a0babd7a7",
+ "versione": "5c307cfe689e",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -624,6 +624,18 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-sansedoni.webp",
    "sha256": "c7bd21a35cd5c3d2b0c5da2c9a771ed914c613e4d76dcfdd381d0af70eb54ae7",
    "byte": 257360
+  },
+  {
+   "path": "assets/luoghi/palazzo-sansedoni_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-sansedoni_2.webp",
+   "sha256": "076c0a0d7bc4709a94885587c7e2ae4a01233d5214536812c3df1d41a45535f8",
+   "byte": 264054
+  },
+  {
+   "path": "assets/luoghi/palazzo-sansedoni_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-sansedoni_3.webp",
+   "sha256": "68ddce44f8c443d7285c8705f9f175de5d30e8050031df895dbdbbea9122761f",
+   "byte": 177364
   },
   {
    "path": "assets/luoghi/piazza-del-campo.webp",
@@ -4390,7 +4402,7 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "749d75b882a0bc09eacb0de0f7d1d8b4d3f826caf184fc1c4d3ae77cd33fe9e0",
+   "sha256": "cc145e2f875f5f8f469940fb62adb277e671e437b8291b315a5dc929bbe57780",
    "byte": 1203
   },
   {
@@ -4402,8 +4414,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "d70222a7366a978eeb54e9f62369d71c59e1304e385e13a79d05237bdacc5132",
-   "byte": 368502
+   "sha256": "c73b148b049dfdf723390a96e18a3c3d5b24ab292c9042e0ad26b8b1404d8504",
+   "byte": 368887
   },
   {
    "path": "dati/mappa.json",
@@ -4467,16 +4479,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "6a79e8c7b533",
-   "da": "5672d5755fed",
-   "data": "2026-11-29",
-   "luoghi_nuovi": [
-    "Cripta del Duomo di Siena",
-    "Oratorio di San Bernardino e Museo Diocesano d'Arte Sacra"
-   ],
-   "byte": 887032
-  },
   {
    "versione": "33f50caf8d02",
    "da": "6a79e8c7b533",
@@ -4680,6 +4682,17 @@
    ],
    "foto_nuove": 3,
    "byte": 887029
+  },
+  {
+   "versione": "5c307cfe689e",
+   "da": "eb3a0babd7a7",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 2,
+   "byte": 811508
   }
  ]
 }

@@ -4004,7 +4004,19 @@
       "immagine": {
         "autore": "Sailko",
         "licenza": "CC BY-SA 3.0"
-      }
+      },
+      "galleria": [
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/77675905"
+        },
+        {
+          "autore": "Fotoperhobby",
+          "licenza": "CC BY-SA 2.0",
+          "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/31371128"
+        }
+      ]
     },
     {
       "id": "porta-camollia",
