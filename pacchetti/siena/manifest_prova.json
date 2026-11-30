@@ -1,5 +1,5 @@
 {
- "versione": "cd3de75da54c",
+ "versione": "023ab54c638a",
  "tipo": "prova",
  "file": [
   {
@@ -3677,8 +3677,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/prova/dati/luoghi.json",
-   "sha256": "9e94332151d53a756c9b251ee550ccddddec83f15a9e7d94de2eb3e1cfbeadb4",
-   "byte": 105333
+   "sha256": "7108414423db27f1df5b7c1dcf8f4bedd9c877b29b28b4fab6d01fe8cd3f642d",
+   "byte": 107022
   },
   {
    "path": "dati/mappa.json",

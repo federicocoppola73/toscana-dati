@@ -178,6 +178,26 @@
           "autore": "Zairon",
           "licenza": "CC BY 4.0"
         }
+      ],
+      "personaggio": [
+        "sant-ansano",
+        "mauro-vescovo-di-siena",
+        "duccio-di-buoninsegna",
+        "simone-martini",
+        "nicola-pisano",
+        "giovanni-pisano",
+        "pio-ii",
+        "jacopo-della-quercia",
+        "francesco-di-giorgio-martini",
+        "matteo-di-giovanni",
+        "pinturicchio",
+        "domenico-beccafumi",
+        "lorenzo-di-pietro-il-vecchietta",
+        "baldassarre-peruzzi",
+        "pandolfo-petrucci",
+        "sallustio-bandini",
+        "cesare-brandi",
+        "ettore-bastianini"
       ]
     },
     {
@@ -357,6 +377,10 @@
           "autore": "Saliko",
           "licenza": "CC BY-SA 3.0"
         }
+      ],
+      "personaggio": [
+        "pio-ii",
+        "pinturicchio"
       ]
     },
     {
@@ -484,6 +508,10 @@
           "autore": "Zairon",
           "licenza": "CC BY 4.0"
         }
+      ],
+      "personaggio": [
+        "jacopo-della-quercia",
+        "lorenzo-di-pietro-il-vecchietta"
       ]
     },
     {
@@ -614,6 +642,23 @@
           "licenza": "CC0",
           "fonte": "https://commons.wikimedia.org/wiki/File:Piazza_del_Campo_2014_01.jpg"
         }
+      ],
+      "personaggio": [
+        "senio",
+        "sant-ansano",
+        "duccio-di-buoninsegna",
+        "ambrogio-lorenzetti",
+        "provenzano-salvani",
+        "cecco-angiolieri",
+        "caterina-da-siena",
+        "bernardino-da-siena",
+        "jacopo-della-quercia",
+        "pandolfo-petrucci",
+        "cosimo-i-de-medici",
+        "ferdinando-i-de-medici",
+        "ettore-bastianini",
+        "guido-chigi-saracini",
+        "alessandro-falassi"
       ]
     },
     {
@@ -760,6 +805,19 @@
           "licenza": "Pubblico dominio",
           "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/7855434"
         }
+      ],
+      "personaggio": [
+        "senio",
+        "duccio-di-buoninsegna",
+        "simone-martini",
+        "ambrogio-lorenzetti",
+        "provenzano-salvani",
+        "cecco-angiolieri",
+        "francesco-di-giorgio-martini",
+        "domenico-beccafumi",
+        "pandolfo-petrucci",
+        "cosimo-i-de-medici",
+        "ferdinando-i-de-medici"
       ]
     },
     {
@@ -1049,6 +1107,13 @@
           "licenza": "CC BY 4.0",
           "fonte": "https://commons.wikimedia.org/wiki/File:Siena_Complesso_di_Santa_Maria_della_Scala_Interno_Sagrestia_Vecchia_1.jpg"
         }
+      ],
+      "personaggio": [
+        "ambrogio-lorenzetti",
+        "pietro-lorenzetti",
+        "bernardino-da-siena",
+        "jacopo-della-quercia",
+        "lorenzo-di-pietro-il-vecchietta"
       ]
     },
     {
@@ -1146,6 +1211,9 @@
           "licenza": "CC BY 3.0",
           "fonte": "https://commons.wikimedia.org/wiki/File:San_domenico_di_siena,_chiostro,_02.jpg"
         }
+      ],
+      "personaggio": [
+        "caterina-da-siena"
       ]
     },
     {
@@ -1283,6 +1351,10 @@
           "licenza": "Pubblico dominio",
           "fonte": "https://commons.wikimedia.org/wiki/File:Lorenzetti_Ambrogio_martyrdom-of-the-franciscans-.jpg"
         }
+      ],
+      "personaggio": [
+        "simone-martini",
+        "bernardino-da-siena"
       ]
     },
     {
@@ -1402,6 +1474,9 @@
           "licenza": "Pubblico dominio",
           "fonte": "https://commons.wikimedia.org/wiki/File:Francesco_Vanni_01.jpg"
         }
+      ],
+      "personaggio": [
+        "caterina-da-siena"
       ]
     },
     {
@@ -1939,6 +2014,9 @@
           "autore": "Sailko",
           "licenza": "CC BY 3.0"
         }
+      ],
+      "personaggio": [
+        "cosimo-i-de-medici"
       ]
     },
     {
@@ -2078,6 +2156,9 @@
           "autore": "LigaDue",
           "licenza": "CC BY-SA 4.0"
         }
+      ],
+      "personaggio": [
+        "caterina-da-siena"
       ]
     },
     {
@@ -2216,6 +2297,9 @@
           "autore": "Sailko",
           "licenza": "CC BY-SA 4.0"
         }
+      ],
+      "personaggio": [
+        "sallustio-bandini"
       ]
     },
     {
@@ -2336,6 +2420,9 @@
           "autore": "Gryffindor",
           "licenza": "CC BY-SA 4.0"
         }
+      ],
+      "personaggio": [
+        "guido-chigi-saracini"
       ]
     },
     {
@@ -2592,6 +2679,11 @@
           "autore": "Sailko",
           "licenza": "CC BY 3.0"
         }
+      ],
+      "personaggio": [
+        "provenzano-salvani",
+        "caterina-da-siena",
+        "ferdinando-i-de-medici"
       ]
     },
     {
@@ -2717,6 +2809,14 @@
           "licenza": "Pubblico dominio",
           "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/48881956"
         }
+      ],
+      "personaggio": [
+        "duccio-di-buoninsegna",
+        "simone-martini",
+        "ambrogio-lorenzetti",
+        "pietro-lorenzetti",
+        "matteo-di-giovanni",
+        "domenico-beccafumi"
       ]
     },
     {
@@ -2853,6 +2953,9 @@
           "autore": "LigaDue",
           "licenza": "CC BY-SA 4.0"
         }
+      ],
+      "personaggio": [
+        "pietro-leopoldo-d-asburgo-lorena"
       ]
     },
     {
@@ -2985,6 +3088,10 @@
           "autore": "Sailko",
           "licenza": "CC BY-SA 3.0"
         }
+      ],
+      "personaggio": [
+        "ambrogio-lorenzetti",
+        "pio-ii"
       ]
     },
     {
@@ -3123,6 +3230,10 @@
           "autore": "LigaDue",
           "licenza": "CC BY-SA 4.0"
         }
+      ],
+      "personaggio": [
+        "jacopo-della-quercia",
+        "lorenzo-di-pietro-il-vecchietta"
       ]
     },
     {
@@ -3280,6 +3391,11 @@
           "autore": "Miguel Hermoso",
           "licenza": "CC BY-SA 4.0"
         }
+      ],
+      "personaggio": [
+        "duccio-di-buoninsegna",
+        "nicola-pisano",
+        "giovanni-pisano"
       ]
     },
     {
@@ -3433,6 +3549,12 @@
           "autore": "C messier",
           "licenza": "CC BY-SA 4.0"
         }
+      ],
+      "personaggio": [
+        "duccio-di-buoninsegna",
+        "simone-martini",
+        "ambrogio-lorenzetti",
+        "pietro-lorenzetti"
       ]
     },
     {
@@ -3573,6 +3695,11 @@
           "licenza": "CC BY-SA 3.0",
           "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/29212670"
         }
+      ],
+      "personaggio": [
+        "duccio-di-buoninsegna",
+        "bernardino-da-siena",
+        "lorenzo-di-pietro-il-vecchietta"
       ]
     },
     {
@@ -4146,6 +4273,9 @@
           "autore": "Sailko",
           "licenza": "CC BY-SA 4.0"
         }
+      ],
+      "personaggio": [
+        "ferdinando-i-de-medici"
       ]
     },
     {
@@ -4247,6 +4377,9 @@
           "autore": "LigaDue",
           "licenza": "CC BY-SA 4.0"
         }
+      ],
+      "personaggio": [
+        "pio-ii"
       ]
     },
     {
@@ -4363,6 +4496,10 @@
           "autore": "Sailko",
           "licenza": "CC BY 3.0"
         }
+      ],
+      "personaggio": [
+        "ambrogio-lorenzetti",
+        "francesco-di-giorgio-martini"
       ]
     },
     {
