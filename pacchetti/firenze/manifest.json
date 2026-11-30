@@ -1,5 +1,5 @@
 {
- "versione": "f28068b6552b",
+ "versione": "705a5b5fd67b",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -6280,8 +6280,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/luoghi.json",
-   "sha256": "67e1fcfd2844be9cbea56dafe27174437d28adea9def768b47ce7d88fceb76df",
-   "byte": 1838696
+   "sha256": "c812a1234f21626fd69b7835a222070fb2606cd3f2179aa9c4773d36940ed844",
+   "byte": 1898916
   },
   {
    "path": "dati/mappa.json",
@@ -6345,17 +6345,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "5c47d4ec8ea9",
-   "da": "e079d3fe0615",
-   "data": "2026-11-26",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 2921061
-  },
   {
    "versione": "ff86bb622aec",
    "da": "5c47d4ec8ea9",
@@ -6526,6 +6515,16 @@
    "da": "75af86ed265b",
    "data": "2026-11-26",
    "byte": 325846
+  },
+  {
+   "versione": "705a5b5fd67b",
+   "da": "f28068b6552b",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 29,
+   "aspetti": [
+    "altro"
+   ],
+   "byte": 1898916
   }
  ]
 }

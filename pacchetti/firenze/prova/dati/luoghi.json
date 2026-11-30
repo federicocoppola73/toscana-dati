@@ -101,7 +101,22 @@
     "fr": "Cathédrale Santa Maria del Fiore",
     "de": "Florentiner Dom",
     "es": "Catedral de Santa María del Fiore"
-   }
+   },
+   "personaggio": [
+    "san-zanobi",
+    "flavio-stilicone",
+    "giotto",
+    "arnolfo-di-cambio",
+    "farinata-degli-uberti",
+    "lorenzo-il-magnifico",
+    "filippo-brunelleschi",
+    "leonardo-da-vinci",
+    "marsilio-ficino",
+    "lorenzo-ghiberti",
+    "angelo-poliziano",
+    "andrea-del-verrocchio",
+    "don-lorenzo-milani"
+   ]
   },
   {
    "id": "battistero-di-san-giovanni",
@@ -201,7 +216,12 @@
     "fr": "Baptistère Saint-Jean",
     "de": "Baptisterium San Giovanni",
     "es": "Baptisterio de San Giovanni"
-   }
+   },
+   "personaggio": [
+    "san-zanobi",
+    "dante-alighieri",
+    "lorenzo-ghiberti"
+   ]
   },
   {
    "id": "campanile-di-giotto",
@@ -301,7 +321,11 @@
     "fr": "Campanile de Giotto",
     "de": "Giotto-Campanile",
     "es": "Campanario de Giotto"
-   }
+   },
+   "personaggio": [
+    "giotto",
+    "donatello"
+   ]
   },
   {
    "id": "piazza-della-signoria",
@@ -381,6 +405,20 @@
      "licenza": "CC BY-SA 3.0",
      "fonte": "https://commons.wikimedia.org/wiki/User:Arnaud_25"
     }
+   ],
+   "personaggio": [
+    "dante-alighieri",
+    "giano-della-bella",
+    "michele-di-lando",
+    "farinata-degli-uberti",
+    "corso-donati",
+    "lorenzo-il-magnifico",
+    "sandro-botticelli",
+    "michelangelo-buonarroti",
+    "girolamo-savonarola",
+    "cosimo-i-de-medici",
+    "benvenuto-cellini",
+    "piero-soderini"
    ]
   },
   {
@@ -486,6 +524,24 @@
      "licenza": "CC BY-SA 4.0",
      "fonte": "https://commons.wikimedia.org/wiki/User:Mykola_Pokalyuk"
     }
+   ],
+   "personaggio": [
+    "flavio-stilicone",
+    "arnolfo-di-cambio",
+    "giano-della-bella",
+    "michele-di-lando",
+    "cosimo-il-vecchio",
+    "lorenzo-il-magnifico",
+    "leonardo-da-vinci",
+    "michelangelo-buonarroti",
+    "girolamo-savonarola",
+    "niccolo-machiavelli",
+    "cosimo-i-de-medici",
+    "giorgio-vasari",
+    "francesco-i-de-medici",
+    "andrea-del-verrocchio",
+    "piero-soderini",
+    "giorgio-la-pira"
    ]
   },
   {
@@ -561,6 +617,11 @@
      "licenza": "CC BY-SA 4.0",
      "fonte": "https://commons.wikimedia.org/wiki/User:Tanzania"
     }
+   ],
+   "personaggio": [
+    "cosimo-i-de-medici",
+    "giorgio-vasari",
+    "benvenuto-cellini"
    ]
   },
   {
@@ -665,7 +726,19 @@
     "fr": "Basilique de Santa Croce",
     "de": "Basilika Santa Croce",
     "es": "Basílica de Santa Croce"
-   }
+   },
+   "personaggio": [
+    "cimabue",
+    "giotto",
+    "arnolfo-di-cambio",
+    "dante-alighieri",
+    "filippo-brunelleschi",
+    "michelangelo-buonarroti",
+    "niccolo-machiavelli",
+    "giorgio-vasari",
+    "galileo-galilei",
+    "piero-bargellini"
+   ]
   },
   {
    "id": "palazzo-pitti",
@@ -769,6 +842,12 @@
      "licenza": "CC BY 4.0",
      "fonte": "https://commons.wikimedia.org/wiki/User:Zairon"
     }
+   ],
+   "personaggio": [
+    "cosimo-i-de-medici",
+    "pietro-leopoldo-di-lorena",
+    "leopoldo-ii-di-lorena",
+    "giovanni-fattori"
    ]
   },
   {
@@ -871,7 +950,18 @@
     "fr": "Basilique de San Lorenzo",
     "de": "Basilika San Lorenzo",
     "es": "Basílica de San Lorenzo"
-   }
+   },
+   "personaggio": [
+    "san-zanobi",
+    "cosimo-il-vecchio",
+    "lorenzo-il-magnifico",
+    "filippo-brunelleschi",
+    "donatello",
+    "michelangelo-buonarroti",
+    "cosimo-i-de-medici",
+    "anna-maria-luisa-de-medici",
+    "andrea-del-verrocchio"
+   ]
   },
   {
    "id": "chiesa-e-museo-di-orsanmichele",
@@ -973,7 +1063,14 @@
     "fr": "Église et musée d'Orsanmichele",
     "de": "Kirche und Museum Orsanmichele",
     "es": "Iglesia y Museo de Orsanmichele"
-   }
+   },
+   "personaggio": [
+    "giano-della-bella",
+    "michele-di-lando",
+    "donatello",
+    "lorenzo-ghiberti",
+    "andrea-del-verrocchio"
+   ]
   }
  ]
 }

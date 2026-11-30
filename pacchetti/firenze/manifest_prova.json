@@ -1,5 +1,5 @@
 {
- "versione": "8bb208742d34",
+ "versione": "e7a347c1137e",
  "tipo": "prova",
  "file": [
   {
@@ -3785,8 +3785,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/prova/dati/luoghi.json",
-   "sha256": "9713c9c21bd49851d5e45bc7ae02913568914c84bcd7a276675d512cc90ad023",
-   "byte": 93042
+   "sha256": "86770a16c3343d4a15867c5978b64bb8b97d79b992888643c1841f5fdec276d7",
+   "byte": 95194
   },
   {
    "path": "dati/mappa.json",
