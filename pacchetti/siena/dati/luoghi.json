@@ -2967,7 +2967,25 @@
         "fr": "Palazzo Piccolomini – Archives d'État et Museo delle Biccherne",
         "de": "Palazzo Piccolomini – Staatsarchiv und Museo delle Biccherne",
         "es": "Palazzo Piccolomini – Archivo de Estado y Museo delle Biccherne"
-      }
+      },
+      "immagine": {
+        "autore": "MarkusMark",
+        "licenza": "CC BY-SA 3.0"
+      },
+      "galleria": [
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 3.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 3.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 3.0"
+        }
+      ]
     },
     {
       "id": "loggia-della-mercanzia",
@@ -3850,6 +3868,10 @@
         "fr": "Palazzo Sansedoni",
         "de": "Palazzo Sansedoni",
         "es": "Palazzo Sansedoni"
+      },
+      "immagine": {
+        "autore": "Sailko",
+        "licenza": "CC BY-SA 3.0"
       }
     },
     {

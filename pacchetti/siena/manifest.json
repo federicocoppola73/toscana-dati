@@ -1,5 +1,5 @@
 {
- "versione": "c15de925b0be",
+ "versione": "b1a2b53413ea",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -428,6 +428,30 @@
    "byte": 186448
   },
   {
+   "path": "assets/luoghi/palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne.webp",
+   "sha256": "704ddb635ef6c233db6f8c83bacdfcb4b3743564f785888a80459e7d6a1a6215",
+   "byte": 124130
+  },
+  {
+   "path": "assets/luoghi/palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne_2.webp",
+   "sha256": "f61843d2613244d25a9aa695c4f35dfaf013566d3c001b2bf78a19008035ac1d",
+   "byte": 270326
+  },
+  {
+   "path": "assets/luoghi/palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne_3.webp",
+   "sha256": "81ba95bc8bcbba556cd6ebf296f8cac1bf8203847c68ce2e60da129ce5a8f537",
+   "byte": 212028
+  },
+  {
+   "path": "assets/luoghi/palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne_4.webp",
+   "sha256": "d3089dabde5a9e1e09eaa956a431906727e8738726a7160ea63e484b88a3b107",
+   "byte": 304202
+  },
+  {
    "path": "assets/luoghi/palazzo-pubblico-museo-civico.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-pubblico-museo-civico.webp",
    "sha256": "96a09887718bd4ae1b04ef878a83055ca261ea0e3a66d41b8ee019fce7bea3b1",
@@ -456,6 +480,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-pubblico-museo-civico_5.webp",
    "sha256": "7d220a810e95f15940f851ee1b3881b1cfa557d065ad56fe2c6fd9139101b52f",
    "byte": 117002
+  },
+  {
+   "path": "assets/luoghi/palazzo-sansedoni.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/palazzo-sansedoni.webp",
+   "sha256": "c7bd21a35cd5c3d2b0c5da2c9a771ed914c613e4d76dcfdd381d0af70eb54ae7",
+   "byte": 257360
   },
   {
    "path": "assets/luoghi/piazza-del-campo.webp",
@@ -4174,8 +4204,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "f9922bf0a2570d146b3783bb198a37fca49fe20fe97717b313c415ea053cdb19",
-   "byte": 864
+   "sha256": "4b4181b1415cf1eaed3cb01cde612606126d54cbccf01fcd29a20b83950e6a60",
+   "byte": 960
   },
   {
    "path": "dati/itinerari.json",
@@ -4186,8 +4216,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "30eb3b266a84a74fcab265e48c4754921ace0519440bd3d954346c0dd345c0ab",
-   "byte": 364347
+   "sha256": "a5dbc22abf25a894269df991192639244a8add3875d1cf5ed6b78ed505692c9c",
+   "byte": 364822
   },
   {
    "path": "dati/mappa.json",
@@ -4251,17 +4281,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "337594b428a9",
-   "da": "633a43b9fc70",
-   "data": "2026-11-29",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 1,
-   "byte": 253843
-  },
   {
    "versione": "da43c92b6488",
    "da": "337594b428a9",
@@ -4455,6 +4474,17 @@
    ],
    "foto_nuove": 5,
    "byte": 2133131
+  },
+  {
+   "versione": "b1a2b53413ea",
+   "da": "c15de925b0be",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 2,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 1533828
   }
  ]
 }
