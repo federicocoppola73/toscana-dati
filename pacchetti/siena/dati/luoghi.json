@@ -4449,7 +4449,17 @@
       "immagine": {
         "autore": "LigaDue",
         "licenza": "CC BY 3.0"
-      }
+      },
+      "galleria": [
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY 3.0"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY 3.0"
+        }
+      ]
     }
   ]
 }

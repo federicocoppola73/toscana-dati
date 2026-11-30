@@ -1,5 +1,5 @@
 {
- "versione": "0a13b57e073d",
+ "versione": "fb36907fd191",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -510,6 +510,18 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/orti-dei-tolomei.webp",
    "sha256": "6fbec8a5ddf7e0fb126bb668b94afb08ceba863616089bba972c02e3997afd41",
    "byte": 165796
+  },
+  {
+   "path": "assets/luoghi/orti-dei-tolomei_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/orti-dei-tolomei_2.webp",
+   "sha256": "df23c8a68b4af5378efc6b92e773bb95c1cfbc5f5c0393b84b2e1f68c868db28",
+   "byte": 302034
+  },
+  {
+   "path": "assets/luoghi/orti-dei-tolomei_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/orti-dei-tolomei_3.webp",
+   "sha256": "d82f9e278dfa112425866b3eba36edef2b89727bafb37d1e45e5cdad212d401f",
+   "byte": 332886
   },
   {
    "path": "assets/luoghi/orto-botanico-universita-di-siena.webp",
@@ -4456,7 +4468,7 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "ea9d8197c64c703d350c7d9ba7650e93579faef598d52d6f20904bbc5cc326f9",
+   "sha256": "2268e01e4cd42fccaf9d056d925a3317f27f9d53f8d889dd52fb9fb14d352279",
    "byte": 1290
   },
   {
@@ -4468,8 +4480,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "225a8a7fa9278152ee67a6a814c543623ff496f4d9c70d5077da287cc6d98538",
-   "byte": 391429
+   "sha256": "142f86a6964788a3c285346dcec04b7b676e2bc7707556ee96be391779331dd2",
+   "byte": 391627
   },
   {
    "path": "dati/mappa.json",
@@ -4533,17 +4545,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "95509c3163d1",
-   "da": "37557349354b",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1745344
-  },
   {
    "versione": "480ebb3b06e6",
    "da": "95509c3163d1",
@@ -4752,6 +4753,17 @@
    ],
    "foto_nuove": 1,
    "byte": 558515
+  },
+  {
+   "versione": "fb36907fd191",
+   "da": "0a13b57e073d",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 2,
+   "byte": 1027837
   }
  ]
 }
