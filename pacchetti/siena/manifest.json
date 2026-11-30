@@ -1,5 +1,5 @@
 {
- "versione": "e870ebc8e9be",
+ "versione": "0a13b57e073d",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -504,6 +504,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/oratorio-di-san-bernardino-e-museo-diocesano_4.webp",
    "sha256": "df355410da864812990b45598f8864e70bcf7fdbbeff0c3f24428a9063c79244",
    "byte": 196960
+  },
+  {
+   "path": "assets/luoghi/orti-dei-tolomei.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/orti-dei-tolomei.webp",
+   "sha256": "6fbec8a5ddf7e0fb126bb668b94afb08ceba863616089bba972c02e3997afd41",
+   "byte": 165796
   },
   {
    "path": "assets/luoghi/orto-botanico-universita-di-siena.webp",
@@ -4450,8 +4456,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "e0492e24978dfff5beb0815ff4c904cc477b31165f845faebcf3253544afc3dd",
-   "byte": 1265
+   "sha256": "ea9d8197c64c703d350c7d9ba7650e93579faef598d52d6f20904bbc5cc326f9",
+   "byte": 1290
   },
   {
    "path": "dati/itinerari.json",
@@ -4462,8 +4468,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "389583d91d14543cb4fa861135643c8c2a0cf89ac7c6d250eaf9aae496704131",
-   "byte": 391340
+   "sha256": "225a8a7fa9278152ee67a6a814c543623ff496f4d9c70d5077da287cc6d98538",
+   "byte": 391429
   },
   {
    "path": "dati/mappa.json",
@@ -4527,17 +4533,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "37557349354b",
-   "da": "ad25a3cb81ef",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1409670
-  },
   {
    "versione": "95509c3163d1",
    "da": "37557349354b",
@@ -4746,6 +4741,17 @@
    ],
    "foto_nuove": 4,
    "byte": 1159665
+  },
+  {
+   "versione": "0a13b57e073d",
+   "da": "e870ebc8e9be",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 1,
+   "byte": 558515
   }
  ]
 }
