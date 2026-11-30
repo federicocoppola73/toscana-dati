@@ -1,0 +1,43 @@
+{
+  "_nota": "Mappa disegnata con dati © OpenStreetMap contributors (licenza ODbL). I punti di riferimento servono all'app per posizionare i luoghi a partire da latitudine e longitudine.",
+  "immagine": "mappa-lucca.webp",
+  "larghezza": 6000,
+  "altezza": 6499,
+  "punti_riferimento": [
+    {
+      "nome": "Angolo nord-ovest",
+      "latitudine": 43.857,
+      "longitudine": 10.488,
+      "x": 0.0,
+      "y": 0.0
+    },
+    {
+      "nome": "Angolo nord-est",
+      "latitudine": 43.857,
+      "longitudine": 10.52,
+      "x": 6000.0,
+      "y": 0.0
+    },
+    {
+      "nome": "Angolo sud-ovest",
+      "latitudine": 43.832,
+      "longitudine": 10.488,
+      "x": 0.0,
+      "y": 6499.0
+    },
+    {
+      "nome": "Angolo sud-est",
+      "latitudine": 43.832,
+      "longitudine": 10.52,
+      "x": 6000.0,
+      "y": 6499.0
+    },
+    {
+      "nome": "Centro",
+      "latitudine": 43.843,
+      "longitudine": 10.5027,
+      "x": 2756.3,
+      "y": 3639.4
+    }
+  ]
+}

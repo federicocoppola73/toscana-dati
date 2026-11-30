@@ -1,12 +1,3756 @@
 {
- "versione": "38fb6082f353",
+ "versione": "e5417c4c16a8",
  "tipo": "prova",
  "file": [
   {
-   "path": "assets/mappa/.gitkeep",
-   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/.gitkeep",
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "byte": 0
+   "path": "assets/mappa-lucca.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa-lucca.webp",
+   "sha256": "bcef1355239fd43c9cadedf9cbd380a5951cb88c97538d977c5afae7ee2b65b9",
+   "byte": 1408374
+  },
+  {
+   "path": "assets/mappa/1/0_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_0.webp",
+   "sha256": "d7ef1a9051ed69290722c3b451021f845b942cc294b1a338a7a9698b56b21703",
+   "byte": 2208
+  },
+  {
+   "path": "assets/mappa/1/0_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_1.webp",
+   "sha256": "9bc60e370eb8afa3053c60c49e116feb393f14748baf2d0a577831d5bfda3aa5",
+   "byte": 2324
+  },
+  {
+   "path": "assets/mappa/1/0_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_10.webp",
+   "sha256": "a5684a11df2191a8ddf9b7a7ed23c68d4aa0dba6051e878f210184cd7aa78cf9",
+   "byte": 3428
+  },
+  {
+   "path": "assets/mappa/1/0_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_11.webp",
+   "sha256": "ecdf92474b28a24b5e192e130f64159305009a1f8a62ac4907691be94ff488f6",
+   "byte": 4736
+  },
+  {
+   "path": "assets/mappa/1/0_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_12.webp",
+   "sha256": "f1628128e93d3e81811a2a3adc68ce9cc45ea7d692c5869daefccbf10ed60c0f",
+   "byte": 6674
+  },
+  {
+   "path": "assets/mappa/1/0_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_13.webp",
+   "sha256": "bc128e06e46d3b40a1e6cc1da2afc1150a8f8894ca52be0bf3d248b6a65a4319",
+   "byte": 8704
+  },
+  {
+   "path": "assets/mappa/1/0_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_14.webp",
+   "sha256": "95e9a21ea566e364c56c8dcc58129c5a51dbdb14dd081fe9b5df8965c7c3ae51",
+   "byte": 4930
+  },
+  {
+   "path": "assets/mappa/1/0_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_15.webp",
+   "sha256": "8bce0c3c58600169d90c5dfd3d031f00d9d94c346a66ef494154f8cf55488bd1",
+   "byte": 3702
+  },
+  {
+   "path": "assets/mappa/1/0_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_16.webp",
+   "sha256": "5d718dba5540447dd07821baf86a6abba6668b2cb5cde8f40a5b3a1cca5dcb79",
+   "byte": 5174
+  },
+  {
+   "path": "assets/mappa/1/0_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_17.webp",
+   "sha256": "bf55d871e4263b68e2b843647962a1d4d3a87de9e0b89d7fadd5ca66ec3a44f0",
+   "byte": 5312
+  },
+  {
+   "path": "assets/mappa/1/0_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_18.webp",
+   "sha256": "dc0fd7e2da83acadae6debf6c3d59cdc1da3ee92ef7bbb9e7cac8c34d1156c8d",
+   "byte": 7146
+  },
+  {
+   "path": "assets/mappa/1/0_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_19.webp",
+   "sha256": "b142511cbb92b01973e8b4cfce86ba2cc97658768fcb49ad1fe8ef45eb127ac2",
+   "byte": 4528
+  },
+  {
+   "path": "assets/mappa/1/0_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_2.webp",
+   "sha256": "f5780dfc88a79cbbaea78b00f974a691bb9ec928699ad97fa33eb31a29e85cad",
+   "byte": 1982
+  },
+  {
+   "path": "assets/mappa/1/0_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_20.webp",
+   "sha256": "b1ff64100df1d389a15c702f3b09f28ece71348a9d41f19af32b75b101374ee1",
+   "byte": 3956
+  },
+  {
+   "path": "assets/mappa/1/0_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_21.webp",
+   "sha256": "6c23b9925c1162f859bbcd3fc362c4b810b1cb5a1f5b603aecc4a4add6431b51",
+   "byte": 3926
+  },
+  {
+   "path": "assets/mappa/1/0_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_22.webp",
+   "sha256": "2a822de63e623654af1f444427f4023a28f14561e955a4bf08cc7e60d85f7b27",
+   "byte": 2238
+  },
+  {
+   "path": "assets/mappa/1/0_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_23.webp",
+   "sha256": "a9df8b833b129d674f8d1a6074ff78e45e11fe6b0db8b44b28dda414698423d0",
+   "byte": 1764
+  },
+  {
+   "path": "assets/mappa/1/0_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_24.webp",
+   "sha256": "0d2a1e9a32d1ad62a3cf46aee6a7bae144cc9cfda509f37aab43a0ee79e0b64f",
+   "byte": 1200
+  },
+  {
+   "path": "assets/mappa/1/0_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_25.webp",
+   "sha256": "a8d62695997312151482dc32eaa7be39474832a50c09e4f925af664c33f34938",
+   "byte": 1494
+  },
+  {
+   "path": "assets/mappa/1/0_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_3.webp",
+   "sha256": "da1e9bff1a85ee7ffb3a9144ffff079ceffa91c136304895305fb86d5669c5fd",
+   "byte": 800
+  },
+  {
+   "path": "assets/mappa/1/0_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_4.webp",
+   "sha256": "b010ba47a4ceb8a16e728cf41807fea59a95bdbfa1077c260bc69bea54ecd1c6",
+   "byte": 1946
+  },
+  {
+   "path": "assets/mappa/1/0_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_5.webp",
+   "sha256": "384bfd93afdf5c64071889a19294e80b58cf2b4869a99c230afa7f4b4ae4a5de",
+   "byte": 540
+  },
+  {
+   "path": "assets/mappa/1/0_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_6.webp",
+   "sha256": "1c78f68ae5c0334943775f7aef94684b4e638727e3c9d22611f7d1bae7560f52",
+   "byte": 1512
+  },
+  {
+   "path": "assets/mappa/1/0_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_7.webp",
+   "sha256": "ef81ce39e85f16e286e20ad02ee3d055fee4083cec60e5774d1d93d7b3122162",
+   "byte": 2558
+  },
+  {
+   "path": "assets/mappa/1/0_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_8.webp",
+   "sha256": "ea6447978677a7adf56438d585f7f6efa99a415459763e468f7dc7e31fb464e6",
+   "byte": 2950
+  },
+  {
+   "path": "assets/mappa/1/0_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/0_9.webp",
+   "sha256": "5dcc20f9e547f73941947edb59dedb6291675bca5a131218054a6ec8f239c926",
+   "byte": 6224
+  },
+  {
+   "path": "assets/mappa/1/10_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_0.webp",
+   "sha256": "457153229f7a7a25130872de2832e35934af38ebe6f2c470e12306b9f60e5e25",
+   "byte": 4366
+  },
+  {
+   "path": "assets/mappa/1/10_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_1.webp",
+   "sha256": "36574b810d8f68ba9ebb5452e13809cc24a4894367fd48953ae837ce36bfbc27",
+   "byte": 2022
+  },
+  {
+   "path": "assets/mappa/1/10_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_10.webp",
+   "sha256": "dfaaa94f1b228b680054f06eb15ba578b08b30aa6974f5773307db4abb239170",
+   "byte": 8860
+  },
+  {
+   "path": "assets/mappa/1/10_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_11.webp",
+   "sha256": "19ef356d23858f68a77fa1fec5c9b3281bbd807cf7270461d757c9a10471b6b8",
+   "byte": 6082
+  },
+  {
+   "path": "assets/mappa/1/10_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_12.webp",
+   "sha256": "f7608a10100bd98f38f57f6646118202c78aedb872678a28e2b09e3d7370e1da",
+   "byte": 12814
+  },
+  {
+   "path": "assets/mappa/1/10_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_13.webp",
+   "sha256": "695c625ff8a24c4db6d2d0ad49efd7aac31a77e69f754b792f14b5321e81e3b0",
+   "byte": 10722
+  },
+  {
+   "path": "assets/mappa/1/10_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_14.webp",
+   "sha256": "173930379b6b6b95525c27b4dbc8e80d500662ca31d86fba10ac46c1354bdd1b",
+   "byte": 11168
+  },
+  {
+   "path": "assets/mappa/1/10_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_15.webp",
+   "sha256": "a00cb06b2b900cd770fff6c2e8bbf009ae041f46d97ce2e4978896c5dfff8e6f",
+   "byte": 10348
+  },
+  {
+   "path": "assets/mappa/1/10_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_16.webp",
+   "sha256": "3e121303badbc4666389981cac39cfaf85c5f078f7185e595ab026e061696553",
+   "byte": 7678
+  },
+  {
+   "path": "assets/mappa/1/10_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_17.webp",
+   "sha256": "3d56fbb132e63360bfc339b391783037c171a7c07f58a30632af90ca05a06fc6",
+   "byte": 11632
+  },
+  {
+   "path": "assets/mappa/1/10_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_18.webp",
+   "sha256": "21a50da11c7900842182347b1be563ee1b126575352d0ad887d7225ca4865dc9",
+   "byte": 9498
+  },
+  {
+   "path": "assets/mappa/1/10_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_19.webp",
+   "sha256": "295d0e23e3bd677807c192fa961bb69b919fd7dd4196dc8b64a678802d2d2fa4",
+   "byte": 12668
+  },
+  {
+   "path": "assets/mappa/1/10_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_2.webp",
+   "sha256": "3a3b0366d320a2094775996a006a7c301f842d01a9ec0822462b238f41cf9308",
+   "byte": 1548
+  },
+  {
+   "path": "assets/mappa/1/10_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_20.webp",
+   "sha256": "3e516716f33b35c73a5ee64d50c0af811b48b2dfa7ddf949ea9cdb336e21838b",
+   "byte": 2116
+  },
+  {
+   "path": "assets/mappa/1/10_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_21.webp",
+   "sha256": "d8da4e9db4979f5f597df52cd8e659820cdcd0d492fc74299ecf57da92cac842",
+   "byte": 6076
+  },
+  {
+   "path": "assets/mappa/1/10_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_22.webp",
+   "sha256": "d888014a8cbd6f92373abf14481f40b93ad6bf307f89cabb487074edd61f41e4",
+   "byte": 5224
+  },
+  {
+   "path": "assets/mappa/1/10_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_23.webp",
+   "sha256": "93db3e8e25318bb13360a8a6b6edbbc0e047cfd2f6b1a0a5ee2f64c50a9d89d3",
+   "byte": 2374
+  },
+  {
+   "path": "assets/mappa/1/10_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_24.webp",
+   "sha256": "ab6d455da4c1ed4796b37c766670a2fd4b1e5f1ea9a25565c09a363d54381d07",
+   "byte": 2194
+  },
+  {
+   "path": "assets/mappa/1/10_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_25.webp",
+   "sha256": "0e0f54fd3744c98e3c859c54e4d819f366874045ae2cb5cf33ebb1e097acafe7",
+   "byte": 1008
+  },
+  {
+   "path": "assets/mappa/1/10_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_3.webp",
+   "sha256": "294bcebec35d23b32bb659c9e23159c1aa8735a0882c4f5f44f6baff739c7316",
+   "byte": 3258
+  },
+  {
+   "path": "assets/mappa/1/10_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_4.webp",
+   "sha256": "61f33b913449e54e2d8e01413b225231a75f55fd29e5267f9f6156b6cd33578e",
+   "byte": 7862
+  },
+  {
+   "path": "assets/mappa/1/10_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_5.webp",
+   "sha256": "7afd17a25aca1aa00e10b6e879db2aeb5e355daf34232215833968818cf494a7",
+   "byte": 3466
+  },
+  {
+   "path": "assets/mappa/1/10_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_6.webp",
+   "sha256": "bab9a8443c2b754c027b3dd114ad7fa363b9225f7ddbac5d8672125696e259fe",
+   "byte": 5972
+  },
+  {
+   "path": "assets/mappa/1/10_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_7.webp",
+   "sha256": "ff26e9a3bb65568be8f23ca274ea4cac2a38b578b3d4997c2aa4c132b1b8b281",
+   "byte": 9038
+  },
+  {
+   "path": "assets/mappa/1/10_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_8.webp",
+   "sha256": "51541e86a676f00fbb950921722ee79eb3f3995d2cc18cc5c6794f5956c9d29d",
+   "byte": 7470
+  },
+  {
+   "path": "assets/mappa/1/10_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/10_9.webp",
+   "sha256": "3f3e8f0c95d18f7a25dff6ff9d9a962b56cc7b1850b7bfdd9701736d6f2634b3",
+   "byte": 4098
+  },
+  {
+   "path": "assets/mappa/1/11_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_0.webp",
+   "sha256": "1fddd8aeaa03ba4175d1dc749b4d3e03db2e833a27d0acbde8cd69321715315a",
+   "byte": 3068
+  },
+  {
+   "path": "assets/mappa/1/11_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_1.webp",
+   "sha256": "d52520120fa7412bbae7dae8baf3faa9a092b65ad3041f9abdde6dc7f56e1b0f",
+   "byte": 1876
+  },
+  {
+   "path": "assets/mappa/1/11_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_10.webp",
+   "sha256": "d68ecebfba8d0cf42c1598d1ef255c64c2dbca2c6ffe242cabce52be10975e9a",
+   "byte": 12276
+  },
+  {
+   "path": "assets/mappa/1/11_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_11.webp",
+   "sha256": "fe924cb5f763be1c597331dcefe6afb970fadd48c87d536edfcb9ca31a6a027b",
+   "byte": 12012
+  },
+  {
+   "path": "assets/mappa/1/11_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_12.webp",
+   "sha256": "333c6fab3af8649ea0d0e30fa18c3a091ca87a7d6fe956507e43b41438fefefe",
+   "byte": 10938
+  },
+  {
+   "path": "assets/mappa/1/11_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_13.webp",
+   "sha256": "d89ceae4dc412350f98cf35b75dd7e07b03358773e60a832f19e7900d4534bb0",
+   "byte": 10458
+  },
+  {
+   "path": "assets/mappa/1/11_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_14.webp",
+   "sha256": "dbefdeafb7d16552b78f528a9c72889d696815aa0302d69f11863a3dd876ed0b",
+   "byte": 9840
+  },
+  {
+   "path": "assets/mappa/1/11_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_15.webp",
+   "sha256": "335512139ba74e3ba0eaee6fdb015ff7b65ec119674278bc5017cbb297bf2a39",
+   "byte": 13050
+  },
+  {
+   "path": "assets/mappa/1/11_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_16.webp",
+   "sha256": "b70032e6b2bc37fcb686a5b0fe65f606486a4acdf6946c9779798ebb94295c1a",
+   "byte": 7734
+  },
+  {
+   "path": "assets/mappa/1/11_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_17.webp",
+   "sha256": "79b322d260f7b640dfb3888950172dc7e6f6e4b3d7b7fb53cbb82d7c45dd5802",
+   "byte": 10294
+  },
+  {
+   "path": "assets/mappa/1/11_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_18.webp",
+   "sha256": "3626ca89c2bfad34f0d42ceade70cff1083b3ec3c261bf780e98a6e22be8d4d5",
+   "byte": 8760
+  },
+  {
+   "path": "assets/mappa/1/11_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_19.webp",
+   "sha256": "093713d4602d15bcfff002cf3d28c81a1b30513fc906de01bc9a0a053c928d24",
+   "byte": 9270
+  },
+  {
+   "path": "assets/mappa/1/11_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_2.webp",
+   "sha256": "d268f67c8315bef9bf80dbc1fe2e3a4e1f10a333666c7668451b530588e47a6d",
+   "byte": 5164
+  },
+  {
+   "path": "assets/mappa/1/11_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_20.webp",
+   "sha256": "812127843d71f370f3676fd96f0005834ad0c84e1f04e2f4c6fafca0a12c184f",
+   "byte": 7068
+  },
+  {
+   "path": "assets/mappa/1/11_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_21.webp",
+   "sha256": "4c9a302180c502a78c7675185a033e03ed5ac8a028bf7ad053f38933f1a36821",
+   "byte": 6238
+  },
+  {
+   "path": "assets/mappa/1/11_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_22.webp",
+   "sha256": "739460ca26b68823ab08bbda04b00d5bbbc8090f4ea9dc735bcd3d3267e5c294",
+   "byte": 5980
+  },
+  {
+   "path": "assets/mappa/1/11_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_23.webp",
+   "sha256": "7ea0bdf250b77d077bb6c0cfb587643861e3f53b7ce2b0bb2754209363f3f270",
+   "byte": 6982
+  },
+  {
+   "path": "assets/mappa/1/11_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_24.webp",
+   "sha256": "c753030799a5ef9a4666f6faa257c0c87802372709bce19912c3b257de1bebee",
+   "byte": 6600
+  },
+  {
+   "path": "assets/mappa/1/11_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_25.webp",
+   "sha256": "ce00730492e8053a0dc2657a7e8dee4e1f2fa8efe83bdbb53b22e52fdf824408",
+   "byte": 3096
+  },
+  {
+   "path": "assets/mappa/1/11_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_3.webp",
+   "sha256": "7e0eb7b95adeffa2996bb31cb89a1c4c58b928b784a31ec308da833617da5721",
+   "byte": 5930
+  },
+  {
+   "path": "assets/mappa/1/11_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_4.webp",
+   "sha256": "37066989ea3ab8f14ace7dcddfa3592129fa273cb671af65bf5a47a32bf8bf81",
+   "byte": 4720
+  },
+  {
+   "path": "assets/mappa/1/11_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_5.webp",
+   "sha256": "091e7b7698fda42d219e34aa986c511d5a9ef2568074310d5c6957ce44770c4f",
+   "byte": 5800
+  },
+  {
+   "path": "assets/mappa/1/11_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_6.webp",
+   "sha256": "750aaa11211a94ea0bcd9982a8da7dca8027cef101508a36ff7071335d5dc32f",
+   "byte": 8690
+  },
+  {
+   "path": "assets/mappa/1/11_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_7.webp",
+   "sha256": "2e16c33187cc671e3215c1a81806c9a0dfbacc86770cde601d91228264e4b3f8",
+   "byte": 5874
+  },
+  {
+   "path": "assets/mappa/1/11_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_8.webp",
+   "sha256": "b62883e39611ad7f35a49ab32cd2b1f9623257a3a28e4e547db357fa9ec52620",
+   "byte": 3870
+  },
+  {
+   "path": "assets/mappa/1/11_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/11_9.webp",
+   "sha256": "9b2e1ecf32b77dfc55883205b755965f45ccf94879f0b86bde88eafd164701cf",
+   "byte": 3274
+  },
+  {
+   "path": "assets/mappa/1/12_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_0.webp",
+   "sha256": "32299096a8889b2e8c782f068cacc0b9ee3a3a926259e03aa03126ff3a100554",
+   "byte": 4240
+  },
+  {
+   "path": "assets/mappa/1/12_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_1.webp",
+   "sha256": "fe2249ea2cced3687f3c025c886a34c084b4f9b671065de3fe82cca5a9522753",
+   "byte": 3730
+  },
+  {
+   "path": "assets/mappa/1/12_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_10.webp",
+   "sha256": "0122817155ea3b01acaf844d7bda0bfc599dbac1cbf3faca2cd2e4b815b0ea5e",
+   "byte": 6962
+  },
+  {
+   "path": "assets/mappa/1/12_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_11.webp",
+   "sha256": "d92a92079772def9fdaed7abe470546517f4c10c4540a6bd7538512e7b417f14",
+   "byte": 13780
+  },
+  {
+   "path": "assets/mappa/1/12_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_12.webp",
+   "sha256": "952ef15f986273b79c473696ed6a300ce72c1fa066acd270a037c593b17c4baf",
+   "byte": 12940
+  },
+  {
+   "path": "assets/mappa/1/12_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_13.webp",
+   "sha256": "ce1b37531fd4edbdbea345a20747bccfbe1a2d71c9d3346651ae81f76abbd166",
+   "byte": 12312
+  },
+  {
+   "path": "assets/mappa/1/12_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_14.webp",
+   "sha256": "cb550afe6dc08a23e45a40e15b2f0cbbc637c551c4741752473412a0fef5fab7",
+   "byte": 10912
+  },
+  {
+   "path": "assets/mappa/1/12_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_15.webp",
+   "sha256": "a4e64dd608c2f6dbe8c747e38b2ac67bfede95639564b1e8bde9e60234d4a9bb",
+   "byte": 8390
+  },
+  {
+   "path": "assets/mappa/1/12_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_16.webp",
+   "sha256": "9655ac7f6c91ea1d6e41fc0ed43e1d197af140285bac1d9ff0220066f5fa53fe",
+   "byte": 8316
+  },
+  {
+   "path": "assets/mappa/1/12_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_17.webp",
+   "sha256": "c32b52f35e42c049960a63ef71fdee18cea5b95555abf1e6406e806de5c72209",
+   "byte": 10982
+  },
+  {
+   "path": "assets/mappa/1/12_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_18.webp",
+   "sha256": "39ed1f0006141781daef9257a70e35c51f8d59a3507e5623af4df0997d019bcc",
+   "byte": 5348
+  },
+  {
+   "path": "assets/mappa/1/12_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_19.webp",
+   "sha256": "ec4072039fa889745a880358a2d284771ec95e33d47e174c0b850f0a2e1b81ba",
+   "byte": 7672
+  },
+  {
+   "path": "assets/mappa/1/12_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_2.webp",
+   "sha256": "4e18f33377f55cf96476b850178f128aefe5b0fb081541adde12e3215a211cc4",
+   "byte": 4016
+  },
+  {
+   "path": "assets/mappa/1/12_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_20.webp",
+   "sha256": "01d65f69dd8a5391ea8779a1039b6d91dd63ef94265d549391d0994efb857fd9",
+   "byte": 5108
+  },
+  {
+   "path": "assets/mappa/1/12_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_21.webp",
+   "sha256": "860d00f1f8f22a4bd6473bb95514d424206a5074f9da3a3f6611ad3f48662f79",
+   "byte": 4584
+  },
+  {
+   "path": "assets/mappa/1/12_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_22.webp",
+   "sha256": "1a1d189b3fde6bc4ab647900c607efe67727353a15c9cb17fd25ee20b363b527",
+   "byte": 5950
+  },
+  {
+   "path": "assets/mappa/1/12_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_23.webp",
+   "sha256": "a80bd15cb0115f04c0fa72eae65a6476403854f63ca2bdeb3955a7c4b256614a",
+   "byte": 5922
+  },
+  {
+   "path": "assets/mappa/1/12_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_24.webp",
+   "sha256": "e807f84ee27057a5c20b2b2b1dde78ace69472d147a3f67af47930a89d3b5257",
+   "byte": 4928
+  },
+  {
+   "path": "assets/mappa/1/12_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_25.webp",
+   "sha256": "6880dfa889d25d5fb68cb56b19c05b7b1cbecf319dcbbb1043b0374c5acca242",
+   "byte": 2432
+  },
+  {
+   "path": "assets/mappa/1/12_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_3.webp",
+   "sha256": "7c1b9f2bba5e8cf36d7fa29e8f3158a691f81b106b32aeda3593c36e62ef7db5",
+   "byte": 5358
+  },
+  {
+   "path": "assets/mappa/1/12_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_4.webp",
+   "sha256": "1b8ee58e7920cadb529d5612172fcb82a3ca82d1cd536cfad112de2df6b98992",
+   "byte": 5274
+  },
+  {
+   "path": "assets/mappa/1/12_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_5.webp",
+   "sha256": "8bb6142dbad5653a3631b3eebe2450fbd2f445c8569fba83d14bd00db3c549b9",
+   "byte": 7966
+  },
+  {
+   "path": "assets/mappa/1/12_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_6.webp",
+   "sha256": "61121a10286228f9d8c95f8dcd72aab0d9b6e5f599e90176f0b8458525d3d2d7",
+   "byte": 4676
+  },
+  {
+   "path": "assets/mappa/1/12_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_7.webp",
+   "sha256": "f5081988365f3bad68eb55f81b06ed29e2bd7a6b3cf551af944f3e347e92f1cb",
+   "byte": 4100
+  },
+  {
+   "path": "assets/mappa/1/12_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_8.webp",
+   "sha256": "bb0cce1c50696b0eca846243afdfe49bfbdea3c8af38a3fe47073a2b61b122bd",
+   "byte": 6330
+  },
+  {
+   "path": "assets/mappa/1/12_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/12_9.webp",
+   "sha256": "5c8544a72805a579bdffbc4c32d8afa7f36ab8ddd21a0ca74b1f03bbb976a6ae",
+   "byte": 5740
+  },
+  {
+   "path": "assets/mappa/1/13_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_0.webp",
+   "sha256": "2efcdf88abb0f7c35f93a749dae680dc40e68706bb0a7327485d7a0047885e02",
+   "byte": 5260
+  },
+  {
+   "path": "assets/mappa/1/13_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_1.webp",
+   "sha256": "e2f81e6a6d071716dccaffc656d0c81561d8af41dfe34c29f1e5c17864bacfd0",
+   "byte": 4754
+  },
+  {
+   "path": "assets/mappa/1/13_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_10.webp",
+   "sha256": "4257f11a7b90f396aa61e200c3149be9e0b10ca133cc44bb6c344012dc13a8ce",
+   "byte": 6182
+  },
+  {
+   "path": "assets/mappa/1/13_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_11.webp",
+   "sha256": "4d98e9b34086618bb9f5e7cd6c16d20f96ad0a072ba6ac8a9495198ded6aba64",
+   "byte": 11202
+  },
+  {
+   "path": "assets/mappa/1/13_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_12.webp",
+   "sha256": "b2081ca938e8b812618904163a36a4761943afff4364a09b1b9d1378e7870d5f",
+   "byte": 9948
+  },
+  {
+   "path": "assets/mappa/1/13_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_13.webp",
+   "sha256": "ce04ce46e11fc4937d9da56bf4bd1a760905fbf4afcbe702ef572a40dddda556",
+   "byte": 11128
+  },
+  {
+   "path": "assets/mappa/1/13_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_14.webp",
+   "sha256": "e2955a1680417a6bb97c1467598bfe4793952b2e5c683b4bc52bad42278c96fb",
+   "byte": 10518
+  },
+  {
+   "path": "assets/mappa/1/13_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_15.webp",
+   "sha256": "a7736eb693e8ad8ea1edb41a35bb3ce86ef0a8f60c0ffd700882e979675b0033",
+   "byte": 8530
+  },
+  {
+   "path": "assets/mappa/1/13_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_16.webp",
+   "sha256": "83d95f3ab9444c171664b1a8f1f4feaeffa124d2babc3bae741138572ed3245d",
+   "byte": 9156
+  },
+  {
+   "path": "assets/mappa/1/13_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_17.webp",
+   "sha256": "466a952fcfcc72510266b9490e89c73d8f58677789cb1f6d8039506049b3fcd1",
+   "byte": 12350
+  },
+  {
+   "path": "assets/mappa/1/13_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_18.webp",
+   "sha256": "58c28533d4cf903f97b0f3566a3ef02603d013adccd30cfce1642ce27570a46f",
+   "byte": 3892
+  },
+  {
+   "path": "assets/mappa/1/13_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_19.webp",
+   "sha256": "458105324d6d20f2abf8c1ebbaf4bc5b76fd7078614ce327c00c00076dfe8200",
+   "byte": 9232
+  },
+  {
+   "path": "assets/mappa/1/13_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_2.webp",
+   "sha256": "bef680c0eea06dc204393002b1377de6e5e4cff4f6bd4ba148e08ac6858202a7",
+   "byte": 7118
+  },
+  {
+   "path": "assets/mappa/1/13_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_20.webp",
+   "sha256": "341b9077bc9bea187088a22587a68d65e631d6f61e6ba740f096f0a7e5e937d8",
+   "byte": 8464
+  },
+  {
+   "path": "assets/mappa/1/13_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_21.webp",
+   "sha256": "e4dee482eb682069a56ec9a8cce66a98302909f72769d75173f9d671ee5b939e",
+   "byte": 5620
+  },
+  {
+   "path": "assets/mappa/1/13_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_22.webp",
+   "sha256": "6208be898cfd8f023f46ea2a94cd24e59eba48a196ce2fda1e4e380d55539a82",
+   "byte": 6686
+  },
+  {
+   "path": "assets/mappa/1/13_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_23.webp",
+   "sha256": "b80e566067bd122b95eb640491cd41c3c6c5b6c7c8dfcc3d03f57d8669327c0a",
+   "byte": 4712
+  },
+  {
+   "path": "assets/mappa/1/13_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_24.webp",
+   "sha256": "8ee0e891806dd0b962c4579040ec206fef3f7bea9d67fef244fc83f287868112",
+   "byte": 7670
+  },
+  {
+   "path": "assets/mappa/1/13_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_25.webp",
+   "sha256": "340128549f78e2f79f4e4bc82fb78e18ae394782a6fd4de4079f4c3ad23f3698",
+   "byte": 2444
+  },
+  {
+   "path": "assets/mappa/1/13_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_3.webp",
+   "sha256": "a3a24cb6157a2de8ff6b97efe7bb7beaeedfa1e375e0492820891ba2314376bf",
+   "byte": 2622
+  },
+  {
+   "path": "assets/mappa/1/13_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_4.webp",
+   "sha256": "d4ef9e9304800a26fe31f797c83bb4453e959239d5d8c6397ac390708d24e831",
+   "byte": 3370
+  },
+  {
+   "path": "assets/mappa/1/13_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_5.webp",
+   "sha256": "ee4646c7742db07c4bd4a1cd87a99bafdde594f256452678cb149cbd85144880",
+   "byte": 11340
+  },
+  {
+   "path": "assets/mappa/1/13_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_6.webp",
+   "sha256": "4f3cafde394dc3e3bf9556dc57995d04567f1e39686b0a1cf8d89ec78aab37c6",
+   "byte": 5244
+  },
+  {
+   "path": "assets/mappa/1/13_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_7.webp",
+   "sha256": "4740f6f25f3a7c38f8e4a6564eb703e168490f7a9b100eed992fe11d2d591eda",
+   "byte": 4386
+  },
+  {
+   "path": "assets/mappa/1/13_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_8.webp",
+   "sha256": "23b50de9adb66e9ace1679a07a47c50502259bc3c9e1e819cb1011d5f982f716",
+   "byte": 11840
+  },
+  {
+   "path": "assets/mappa/1/13_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/13_9.webp",
+   "sha256": "feda0459cae6130faf36f0728b6eff6d6bb4d9facbd980a118a2b83b53c0cd5a",
+   "byte": 13526
+  },
+  {
+   "path": "assets/mappa/1/14_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_0.webp",
+   "sha256": "e31947542c74e59fb6cea0fc0cd33bb987e4e5fc3082f3a527767df32f4bb3cc",
+   "byte": 10042
+  },
+  {
+   "path": "assets/mappa/1/14_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_1.webp",
+   "sha256": "e570f5d876cb7f2e1c6766a760385febeb8966b39578ad84de423e712a88110f",
+   "byte": 10298
+  },
+  {
+   "path": "assets/mappa/1/14_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_10.webp",
+   "sha256": "809817cf2c6dbbbad4934b023a9083583633ea5619548303fa8b45fff37e1110",
+   "byte": 11158
+  },
+  {
+   "path": "assets/mappa/1/14_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_11.webp",
+   "sha256": "679f8b3739b0b99b437e58c7cb7ae18f3e670f863d5a45c73ce5be816a368234",
+   "byte": 7718
+  },
+  {
+   "path": "assets/mappa/1/14_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_12.webp",
+   "sha256": "10f44552438489cee8bbd3301d71a7634a1bd4fe34ce46c867ac8710efb51fdb",
+   "byte": 7790
+  },
+  {
+   "path": "assets/mappa/1/14_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_13.webp",
+   "sha256": "30cfdfcfe39e651aa51877c23f73c1690daf93d7ef730e61c5864c2af4195d27",
+   "byte": 6938
+  },
+  {
+   "path": "assets/mappa/1/14_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_14.webp",
+   "sha256": "665d7b31262caa326c32ae317b6f5daaca37657fc409b6abc0d592258a7ed477",
+   "byte": 8594
+  },
+  {
+   "path": "assets/mappa/1/14_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_15.webp",
+   "sha256": "24d165536c75408c14190895edf524cd9b8e9e153524d810833a8e0cbf64f708",
+   "byte": 6692
+  },
+  {
+   "path": "assets/mappa/1/14_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_16.webp",
+   "sha256": "ece5e4191ead69887288b288aae98a3aecc02fd2fcf49588812f3db4df21db4e",
+   "byte": 9098
+  },
+  {
+   "path": "assets/mappa/1/14_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_17.webp",
+   "sha256": "fdc678bcd4ec75546f174ca44b42daf140dc98ed58772464b5c9f395fda050b2",
+   "byte": 12268
+  },
+  {
+   "path": "assets/mappa/1/14_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_18.webp",
+   "sha256": "fcaeb21a24b1d4af83898a37e15c1267f58eef303f6d2329771044eea5d0414a",
+   "byte": 7004
+  },
+  {
+   "path": "assets/mappa/1/14_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_19.webp",
+   "sha256": "e191da405a2475e69be81856f64e90351f02ad2a69dbd76e67487eff12977025",
+   "byte": 5930
+  },
+  {
+   "path": "assets/mappa/1/14_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_2.webp",
+   "sha256": "3694b9aa6ddb417c8b9d7e23c3c6c635c006fdae6ed269dd37fb16981d76b752",
+   "byte": 8704
+  },
+  {
+   "path": "assets/mappa/1/14_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_20.webp",
+   "sha256": "62c6952c6b84e3ffa58253af865d91c1bf314aad74b8e8d79bd8afe51bf75594",
+   "byte": 6508
+  },
+  {
+   "path": "assets/mappa/1/14_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_21.webp",
+   "sha256": "5145c6311aa2f7e7fdcc752f7ec9f6c3aead354024ef03405c3fedce1eebdcc4",
+   "byte": 4614
+  },
+  {
+   "path": "assets/mappa/1/14_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_22.webp",
+   "sha256": "6829e1c4cc8b681852c7d4b351bc18f81cd8909dd2d4657f769809757afcc1f6",
+   "byte": 6072
+  },
+  {
+   "path": "assets/mappa/1/14_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_23.webp",
+   "sha256": "3b35f158e2e08ef0734e7a4c97fde9d5e8b3d5e7d7a5763df36b888aa76e7d73",
+   "byte": 4708
+  },
+  {
+   "path": "assets/mappa/1/14_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_24.webp",
+   "sha256": "d0813b9b372605729983af66b9449a72f8f90ed71bd4b315947448797000fd05",
+   "byte": 5672
+  },
+  {
+   "path": "assets/mappa/1/14_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_25.webp",
+   "sha256": "d46e52721f801ed64ff2c33bc4274c4d0b10b5620027fcfda776cbe7bf53fa68",
+   "byte": 2118
+  },
+  {
+   "path": "assets/mappa/1/14_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_3.webp",
+   "sha256": "e523b542a6b7f8dc4f10e05f922742c0412081580340d1e0368b384605950eec",
+   "byte": 7892
+  },
+  {
+   "path": "assets/mappa/1/14_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_4.webp",
+   "sha256": "6b063026faa880cd426f6defa709173f97b7b828a43aec190922fbb1aaf94002",
+   "byte": 7622
+  },
+  {
+   "path": "assets/mappa/1/14_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_5.webp",
+   "sha256": "c37b1202f8c40d16b0b779c5a627fa4ca41bd4b2023e450e873a7857f599b866",
+   "byte": 5800
+  },
+  {
+   "path": "assets/mappa/1/14_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_6.webp",
+   "sha256": "6f45e50a1c6a7df8fe9899263c6525ee1e7cbd390c1a9c6697449a9535917a71",
+   "byte": 7252
+  },
+  {
+   "path": "assets/mappa/1/14_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_7.webp",
+   "sha256": "2ec782bc0723b0ed7c50dce591450bb68561851dde39ff3b706b3dc6ca7a7453",
+   "byte": 6390
+  },
+  {
+   "path": "assets/mappa/1/14_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_8.webp",
+   "sha256": "1f8b8f9b730e10d8a2122c216ff50f00155d99d3e9c35b965999d0da8ddc1c87",
+   "byte": 10444
+  },
+  {
+   "path": "assets/mappa/1/14_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/14_9.webp",
+   "sha256": "5894db0d87fb843df36b934f7337b9d3b39cdaff26c2ecdbd1dbcffb78ef8c85",
+   "byte": 13140
+  },
+  {
+   "path": "assets/mappa/1/15_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_0.webp",
+   "sha256": "bae4098b3ff4016974eb409ad4bf0a60eb57bcd72fec387c60077eb93cb2f117",
+   "byte": 6744
+  },
+  {
+   "path": "assets/mappa/1/15_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_1.webp",
+   "sha256": "8b62269b2ba07e2b66bfbaaa4d0e8c71960693c63836f6a579d19792309e9855",
+   "byte": 8100
+  },
+  {
+   "path": "assets/mappa/1/15_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_10.webp",
+   "sha256": "d1014dbeedaa43d8792b22071376e2e887324eb720333cc8c5d0b03ffc62e2a1",
+   "byte": 4682
+  },
+  {
+   "path": "assets/mappa/1/15_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_11.webp",
+   "sha256": "e64158977b8d7748c62b47d024743e5a7db4d79ebd376867625ee1f741bac346",
+   "byte": 10440
+  },
+  {
+   "path": "assets/mappa/1/15_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_12.webp",
+   "sha256": "4f06dd5fa6a2ccfdd6171d107ae1c177234b97973b5d2ad4fa724ee5a4fb1b7a",
+   "byte": 8028
+  },
+  {
+   "path": "assets/mappa/1/15_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_13.webp",
+   "sha256": "8f0e5bcc6161c2a2d7f2e314633a30d02c7908cef5b538137979e5a77b0adf6c",
+   "byte": 4772
+  },
+  {
+   "path": "assets/mappa/1/15_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_14.webp",
+   "sha256": "cdc2251731fd1194095f5952b213353bf2f8fc9bd5734be7f9f71084e6150ca7",
+   "byte": 7828
+  },
+  {
+   "path": "assets/mappa/1/15_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_15.webp",
+   "sha256": "4335a9509c795834180faed8f75e47da681db9b55968f8a0d83766a5fd44067b",
+   "byte": 7142
+  },
+  {
+   "path": "assets/mappa/1/15_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_16.webp",
+   "sha256": "01bae2ed8b3de8a26a74e476480b5a523bb2348fe53eeabe0823baee1525e916",
+   "byte": 12550
+  },
+  {
+   "path": "assets/mappa/1/15_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_17.webp",
+   "sha256": "2a94dbf892c2db3ddfd37c9be51342604ee43f80d8b90abb58cb779ee8d233a5",
+   "byte": 3626
+  },
+  {
+   "path": "assets/mappa/1/15_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_18.webp",
+   "sha256": "1f7e6370b61a49961ecd11609a6a11297dc50e18ca0a443bad5d1c6914264a64",
+   "byte": 7540
+  },
+  {
+   "path": "assets/mappa/1/15_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_19.webp",
+   "sha256": "70eb81e7a3c0f67017239333c93b10ff9476b9e28770ac5a19285524ded57912",
+   "byte": 5654
+  },
+  {
+   "path": "assets/mappa/1/15_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_2.webp",
+   "sha256": "d908ffcb22925eb1b3ace046dd0bc16d7e4e3dc8d47c537937b0920d05c6a622",
+   "byte": 8360
+  },
+  {
+   "path": "assets/mappa/1/15_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_20.webp",
+   "sha256": "cf4f8c77a94e9537831e250f3cc0a6387f77509b4852cc5accbcf8e900ea1829",
+   "byte": 4650
+  },
+  {
+   "path": "assets/mappa/1/15_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_21.webp",
+   "sha256": "0279d325369720e74dc27082281e2b6fae16deaa886059337dc7016301e1ad2a",
+   "byte": 6410
+  },
+  {
+   "path": "assets/mappa/1/15_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_22.webp",
+   "sha256": "ced534aea157b2c89b5f19a64be2eda6ba675083e3dff065fbf970556a34e8e8",
+   "byte": 3524
+  },
+  {
+   "path": "assets/mappa/1/15_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_23.webp",
+   "sha256": "42b663a147c29252bebbc2a70536ed82a4e717b5d24b5c7fb3abe62ed5f90e5d",
+   "byte": 4240
+  },
+  {
+   "path": "assets/mappa/1/15_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_24.webp",
+   "sha256": "cd80047b7002ede1411fdf8fdb9c4c4f155bc989607a4ff13b70d25e38e4438d",
+   "byte": 2928
+  },
+  {
+   "path": "assets/mappa/1/15_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_25.webp",
+   "sha256": "2eb8a1fa8f1849c31c1b47a31dfce9fc0af8b294da6d2dd8fe2b5cd88d22d73d",
+   "byte": 256
+  },
+  {
+   "path": "assets/mappa/1/15_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_3.webp",
+   "sha256": "8abd76d4f0a92581fd40876ae7c31f0b8cfc89f0a9f298b5df549927aebee8a2",
+   "byte": 6598
+  },
+  {
+   "path": "assets/mappa/1/15_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_4.webp",
+   "sha256": "c683992dde31b20f4d557d14f8ab449d9cbca0e634beb342b2106bbe92f436f5",
+   "byte": 5260
+  },
+  {
+   "path": "assets/mappa/1/15_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_5.webp",
+   "sha256": "ada7c5062cccc0963b5ebff91c2bd22deb3b7675e30a257d37e1458ba38f30c6",
+   "byte": 4620
+  },
+  {
+   "path": "assets/mappa/1/15_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_6.webp",
+   "sha256": "a32340df1c97710bc3f4f35073e91ca4cb775d282a2f7d661a162541b5b8b697",
+   "byte": 5270
+  },
+  {
+   "path": "assets/mappa/1/15_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_7.webp",
+   "sha256": "d4366391f5da9774c71f5e12c88d3ad16467400539f8d234455fff4986b7ef1a",
+   "byte": 8274
+  },
+  {
+   "path": "assets/mappa/1/15_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_8.webp",
+   "sha256": "7ffbdab330c6d421e692321f1f13e69018da776f6a9bc894f593b9df07f9a5cf",
+   "byte": 7578
+  },
+  {
+   "path": "assets/mappa/1/15_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/15_9.webp",
+   "sha256": "18532d7ad7209a173e01b4a5f07292e845aff3895f1691de6f41ed7e70445858",
+   "byte": 8852
+  },
+  {
+   "path": "assets/mappa/1/16_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_0.webp",
+   "sha256": "d7e271a3264fc910d4c60ace952a2ee5570b1d7b42b2714c593119cfbb5bad19",
+   "byte": 5202
+  },
+  {
+   "path": "assets/mappa/1/16_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_1.webp",
+   "sha256": "63e2ad2089d95be84300617c6eed969ff229e4d55d820261efe0e11a42741245",
+   "byte": 7088
+  },
+  {
+   "path": "assets/mappa/1/16_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_10.webp",
+   "sha256": "630e8a910568ef2e987639b24ee88a13ba1b7dee7f213ad507aa8b91c62b7199",
+   "byte": 7208
+  },
+  {
+   "path": "assets/mappa/1/16_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_11.webp",
+   "sha256": "696094b9f1cf254aa4ad59aaf7217a9db640ce88e0138a77c516d638350c5e14",
+   "byte": 9408
+  },
+  {
+   "path": "assets/mappa/1/16_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_12.webp",
+   "sha256": "a5844f6694f6f0312acaa1673af35f470a5043ffba8fd4581c94d8fa9bc316c9",
+   "byte": 5524
+  },
+  {
+   "path": "assets/mappa/1/16_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_13.webp",
+   "sha256": "cf616c758ce6c4f029dbd1acef4a0b132ea92342752d90efb40183bd59741cfb",
+   "byte": 3594
+  },
+  {
+   "path": "assets/mappa/1/16_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_14.webp",
+   "sha256": "061c99797657019df72d68464fa7e12be8586c3271d64fc115b6256f39b8e10a",
+   "byte": 6674
+  },
+  {
+   "path": "assets/mappa/1/16_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_15.webp",
+   "sha256": "1840bff45e1996ffaf74976fc9d87b4bf57f9218811040d2349ba20e60854b76",
+   "byte": 9408
+  },
+  {
+   "path": "assets/mappa/1/16_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_16.webp",
+   "sha256": "52668707385638c2efe59c3445830b789bf1a4e673a19d002576b64e25bef58d",
+   "byte": 10418
+  },
+  {
+   "path": "assets/mappa/1/16_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_17.webp",
+   "sha256": "e055f2eae792571ff33631c915b534bb8a71e7909830f10bb95fda5a06911818",
+   "byte": 3994
+  },
+  {
+   "path": "assets/mappa/1/16_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_18.webp",
+   "sha256": "87ab6d8b2968a899103b3107da699af16416e56086699448af99ee1f7a8472b9",
+   "byte": 6032
+  },
+  {
+   "path": "assets/mappa/1/16_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_19.webp",
+   "sha256": "f92b1f8f30796bc745b69fc5546d12d626d9e3264a364b0920b0a975c1fee017",
+   "byte": 2330
+  },
+  {
+   "path": "assets/mappa/1/16_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_2.webp",
+   "sha256": "1fdca501a1290d5e8cca66e6340785cf53a5c5c0015cf172081405ef8541a197",
+   "byte": 6506
+  },
+  {
+   "path": "assets/mappa/1/16_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_20.webp",
+   "sha256": "4eab216f54ab6229a541b85dc0ea3eae3b212a6a209472686631e8c5f826ce79",
+   "byte": 2250
+  },
+  {
+   "path": "assets/mappa/1/16_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_21.webp",
+   "sha256": "b5d0fcb41c4f1e9ef03495c2babc5fd29dd5bcf37e6486aaeac60c5322ad686b",
+   "byte": 4608
+  },
+  {
+   "path": "assets/mappa/1/16_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_22.webp",
+   "sha256": "69f30a200e51b6e42e46cb25c4f65d7c62a92b45fd9641af84ae91557f28e14f",
+   "byte": 7928
+  },
+  {
+   "path": "assets/mappa/1/16_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_23.webp",
+   "sha256": "65418b0d443fb0b39d8cc772f44f1f623d9c87bd97bd1ec9579c18fc5ca26ddf",
+   "byte": 5248
+  },
+  {
+   "path": "assets/mappa/1/16_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_24.webp",
+   "sha256": "a0baacb1deb9c8d2faa09086c22825a2bbe9313d95c3776211ba924359661473",
+   "byte": 1524
+  },
+  {
+   "path": "assets/mappa/1/16_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_25.webp",
+   "sha256": "c5fb872d052a9f0af9efa3c4afd1691ae2e5e9477ae832180120fe9f9013df8c",
+   "byte": 398
+  },
+  {
+   "path": "assets/mappa/1/16_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_3.webp",
+   "sha256": "92bc863aa3d62f0613af66b7172fea6f922247cd095614eb70d633e3983aa9e4",
+   "byte": 4640
+  },
+  {
+   "path": "assets/mappa/1/16_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_4.webp",
+   "sha256": "c79086e87380489e2a5a6d000d250ee5be402176dea6237f400ff018e4260d03",
+   "byte": 5344
+  },
+  {
+   "path": "assets/mappa/1/16_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_5.webp",
+   "sha256": "9f9076ff2406a97ff5944386b357022d96126ba010dd879ec6f530928ad3ad3f",
+   "byte": 5662
+  },
+  {
+   "path": "assets/mappa/1/16_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_6.webp",
+   "sha256": "17b51d1b8b5a7780232cfa5ce373507bfffd07d052ea0aca4fafd1dc894b2fed",
+   "byte": 5804
+  },
+  {
+   "path": "assets/mappa/1/16_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_7.webp",
+   "sha256": "a7d45ee56cb22b4d646c220bc1a01417630d69e9c35068e467e5632970210b1a",
+   "byte": 5746
+  },
+  {
+   "path": "assets/mappa/1/16_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_8.webp",
+   "sha256": "c1818f6c513b2fb3b01134f19c3f7804b1b814f91c33d1d021fa30b7bc5c64eb",
+   "byte": 7162
+  },
+  {
+   "path": "assets/mappa/1/16_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/16_9.webp",
+   "sha256": "a83d959ba087d29839abe1b81cce4ff15ac7227630f51a65dfef8cf185ca867b",
+   "byte": 6492
+  },
+  {
+   "path": "assets/mappa/1/17_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_0.webp",
+   "sha256": "08eed3d60a568cb5be1e00e58359035820117cf2fd87590185141f3e113a7737",
+   "byte": 7072
+  },
+  {
+   "path": "assets/mappa/1/17_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_1.webp",
+   "sha256": "355f57efa606beaae9ed20572b9092a2efb561a16d374613748bf4b78ff99b36",
+   "byte": 5198
+  },
+  {
+   "path": "assets/mappa/1/17_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_10.webp",
+   "sha256": "dbeafdffc15e2f1d05335db24714fbcaa6993dae2a1cbd911a3392cac1585483",
+   "byte": 6110
+  },
+  {
+   "path": "assets/mappa/1/17_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_11.webp",
+   "sha256": "7032de83c65e26cbd6e7533e047d702ed075c1194779dfb6aedeb65057520fd3",
+   "byte": 8618
+  },
+  {
+   "path": "assets/mappa/1/17_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_12.webp",
+   "sha256": "1582d2e3be1c3fa574533953f0f15f0c97045d8b466ef028677063ebcb411540",
+   "byte": 4466
+  },
+  {
+   "path": "assets/mappa/1/17_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_13.webp",
+   "sha256": "42beb5b6bd573f739dd8ac14ff129e54a41c9afc74c97ae7fb95292a2a729313",
+   "byte": 6106
+  },
+  {
+   "path": "assets/mappa/1/17_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_14.webp",
+   "sha256": "12400e00a7cf21026ad57b5e0742b6fca4ea0e441762efd91a4a18442c3f6139",
+   "byte": 7784
+  },
+  {
+   "path": "assets/mappa/1/17_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_15.webp",
+   "sha256": "3ed2e581dcf3af46274dd8c8f1ec1ff8eca1ea306271fc862a6c01c449191cb7",
+   "byte": 7792
+  },
+  {
+   "path": "assets/mappa/1/17_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_16.webp",
+   "sha256": "8064e18a8eda76adae465045f495aa02e5fc8757ce45820daa5ac182b2c328d7",
+   "byte": 7552
+  },
+  {
+   "path": "assets/mappa/1/17_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_17.webp",
+   "sha256": "33949ff5089913423f5ab0305b7b356394f9e47dc7e9709404d3c7480d77f6f4",
+   "byte": 6806
+  },
+  {
+   "path": "assets/mappa/1/17_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_18.webp",
+   "sha256": "9ee80b0f2dc76f1e167125b45eab5745b5e0f664ffb2a625eac204dae802b9a2",
+   "byte": 5558
+  },
+  {
+   "path": "assets/mappa/1/17_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_19.webp",
+   "sha256": "4cfd80a13aa51ed4bcc4a62ac1e1d668467bee7eef11b9302802ada09544f6bc",
+   "byte": 2630
+  },
+  {
+   "path": "assets/mappa/1/17_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_2.webp",
+   "sha256": "5e9e24018f28edd9e83d14d6401a618c14119ce4899e919f1941003ba060dc45",
+   "byte": 3564
+  },
+  {
+   "path": "assets/mappa/1/17_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_20.webp",
+   "sha256": "31a56fcc21cf797d8d184053f4d37693f4f39a8c7da3ac0fbd7ab377dd096a99",
+   "byte": 2040
+  },
+  {
+   "path": "assets/mappa/1/17_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_21.webp",
+   "sha256": "0e72a7b03413b3fda68e2e01d26b53c3f566ff427c71e472f1fb0803e0436599",
+   "byte": 2602
+  },
+  {
+   "path": "assets/mappa/1/17_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_22.webp",
+   "sha256": "a8b777ff75734e14e26546732ab7cbe8781f6e1017b036110d5f9a4435ae313f",
+   "byte": 7960
+  },
+  {
+   "path": "assets/mappa/1/17_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_23.webp",
+   "sha256": "72bf501f80fd68ae81827c5e389abd6f2f5b92cb0b1132c53fa822bf2c7f8f02",
+   "byte": 3542
+  },
+  {
+   "path": "assets/mappa/1/17_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_24.webp",
+   "sha256": "9d7c66d4430a97f924478f3d6edbeead2f73c2f0bede95bd614d85492a72e836",
+   "byte": 5444
+  },
+  {
+   "path": "assets/mappa/1/17_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_25.webp",
+   "sha256": "45b725f6fdd7c104ef213397a68095b75270eeb679b0f222a8ef484e4c964aef",
+   "byte": 1802
+  },
+  {
+   "path": "assets/mappa/1/17_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_3.webp",
+   "sha256": "474f49fb1e0eb98e6c78fa1bdd34b44ad28a0672e5a7c11dff5129ce991cfbf9",
+   "byte": 5644
+  },
+  {
+   "path": "assets/mappa/1/17_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_4.webp",
+   "sha256": "cdac2211fd1a9bea118966844ddade2b327cea392149152615b5806d89e58626",
+   "byte": 6060
+  },
+  {
+   "path": "assets/mappa/1/17_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_5.webp",
+   "sha256": "7d4a79ed46bb6ce7a7b63a8606d3217861fc41ae2e8c4960e45957357ea5ff14",
+   "byte": 6270
+  },
+  {
+   "path": "assets/mappa/1/17_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_6.webp",
+   "sha256": "a19ca2a14a38dd8cde2eb44c71a70011a77138a0f45a52697512a1e47d869d67",
+   "byte": 4952
+  },
+  {
+   "path": "assets/mappa/1/17_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_7.webp",
+   "sha256": "15b903622f8ce385be764fb2763010a1dca6be2b8d613cf7768d2a094a8c9802",
+   "byte": 4650
+  },
+  {
+   "path": "assets/mappa/1/17_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_8.webp",
+   "sha256": "14f37615379a7cfd65a82894bf2df0c26f862fa63e3e10c6aea073db484d6267",
+   "byte": 6576
+  },
+  {
+   "path": "assets/mappa/1/17_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/17_9.webp",
+   "sha256": "4db28bedcc631f52c547d84a6dbd3960e5edf0499db78963ac131f3cfad91b26",
+   "byte": 8396
+  },
+  {
+   "path": "assets/mappa/1/18_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_0.webp",
+   "sha256": "8988495275fc7e12987de087fe555b9a7393f4a5ecceaf5c82de5a22a92b9194",
+   "byte": 6796
+  },
+  {
+   "path": "assets/mappa/1/18_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_1.webp",
+   "sha256": "6611e8c442b70aac96532706b3ef0fac67bcef1027f2179d30eea1456dc5e1dd",
+   "byte": 6198
+  },
+  {
+   "path": "assets/mappa/1/18_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_10.webp",
+   "sha256": "cc1392e0feb8adb1eb8e526e4949863e719b1aaca30015424026c429301746c6",
+   "byte": 3868
+  },
+  {
+   "path": "assets/mappa/1/18_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_11.webp",
+   "sha256": "eb516bffb09f1ea3793a0b0eb637016ba3d99f66afb57f0759d45ceeaf0079f4",
+   "byte": 8324
+  },
+  {
+   "path": "assets/mappa/1/18_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_12.webp",
+   "sha256": "64a4675b67bff22129ac2a2ac2b0194a22545c69b56bc287230d032ddfeeef11",
+   "byte": 9390
+  },
+  {
+   "path": "assets/mappa/1/18_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_13.webp",
+   "sha256": "a6ccd3c0fe36bf6d9dddcc651f7ea7061a14c9146c89f1e28a61bf1e545434be",
+   "byte": 4056
+  },
+  {
+   "path": "assets/mappa/1/18_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_14.webp",
+   "sha256": "ec51e9763d71cb72b5b1977dbf8df1b3f895a9fb34ebcb1dee8b4876e003bbce",
+   "byte": 8402
+  },
+  {
+   "path": "assets/mappa/1/18_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_15.webp",
+   "sha256": "955bdc439ff412fd43c8749e9a247b32023ab30f6bd64478424bfbbec1ec7760",
+   "byte": 7446
+  },
+  {
+   "path": "assets/mappa/1/18_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_16.webp",
+   "sha256": "2bf3e014a556751ed3720b9c936aca2dbea6366fb1ae91d80afdebdd58bc14d5",
+   "byte": 5060
+  },
+  {
+   "path": "assets/mappa/1/18_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_17.webp",
+   "sha256": "07e49ea0919be24df0c0c8f8ea4c61b98f142238f9e5d8aef56e93417717c119",
+   "byte": 5930
+  },
+  {
+   "path": "assets/mappa/1/18_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_18.webp",
+   "sha256": "99abc62da96c7903b37031ce4c71b19aa74455ba146caea681ec6842cc20a32d",
+   "byte": 4832
+  },
+  {
+   "path": "assets/mappa/1/18_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_19.webp",
+   "sha256": "1b1889f39581f5d65c1de68766e41450479d6fcaaf68a78d15c16858e1c1e84a",
+   "byte": 5972
+  },
+  {
+   "path": "assets/mappa/1/18_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_2.webp",
+   "sha256": "9a00da7d68a1533d186f4344d329ee0f3575b71513ad3e18103e359b2a4c5453",
+   "byte": 4384
+  },
+  {
+   "path": "assets/mappa/1/18_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_20.webp",
+   "sha256": "b2a290bccc80a6465e5bd46edb928ffc35595cd9457c540662163ae0bf6087b0",
+   "byte": 2978
+  },
+  {
+   "path": "assets/mappa/1/18_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_21.webp",
+   "sha256": "2c61117bd0715bb4040aa7566ddb84c1e28561edb4312b23a9459794a7ea35e1",
+   "byte": 1934
+  },
+  {
+   "path": "assets/mappa/1/18_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_22.webp",
+   "sha256": "61741a0cf031a5a6aa843808de418799b8a36cf1034cc91f045ca982b8439ca3",
+   "byte": 7096
+  },
+  {
+   "path": "assets/mappa/1/18_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_23.webp",
+   "sha256": "bbbabc070960e50d15908b7bf0073f949f20d49fdd16067b1aee5d162e429431",
+   "byte": 4242
+  },
+  {
+   "path": "assets/mappa/1/18_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_24.webp",
+   "sha256": "2413949ee9d5adb315f7abb5f16108252bfdf319cc65e9426199953bd9f58cd9",
+   "byte": 5196
+  },
+  {
+   "path": "assets/mappa/1/18_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_25.webp",
+   "sha256": "b9fed700173ba6e844dbbb2cd286db97704de9c33de2a008fc2a2ad94c63f04c",
+   "byte": 2542
+  },
+  {
+   "path": "assets/mappa/1/18_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_3.webp",
+   "sha256": "2a8f2e657cdb2c3258c8050261b396161329525d64a574d889e8ec3caa1c794c",
+   "byte": 6100
+  },
+  {
+   "path": "assets/mappa/1/18_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_4.webp",
+   "sha256": "d291c0fd7cc660aa691e3050cfea83a484ff0e595ece27fb2f9b1dc658a6026e",
+   "byte": 8348
+  },
+  {
+   "path": "assets/mappa/1/18_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_5.webp",
+   "sha256": "c2d413e10f6140bd5dd593dbea22b9702a68f55219ce859b131ed7f4b42a7099",
+   "byte": 6666
+  },
+  {
+   "path": "assets/mappa/1/18_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_6.webp",
+   "sha256": "959a08288132d24fd49a0c205971ff95e2ca6fe481e6723bdb2570bb80df1b9a",
+   "byte": 5760
+  },
+  {
+   "path": "assets/mappa/1/18_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_7.webp",
+   "sha256": "99f52cc81b9d8e739b6e8b7f71bd044d6b34d43a3d0e7abb901803513dd541d6",
+   "byte": 7528
+  },
+  {
+   "path": "assets/mappa/1/18_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_8.webp",
+   "sha256": "c32ac728e4892ca01d06e6eff0eeb7882eaa0274ddb539e17f25961de8e46251",
+   "byte": 9628
+  },
+  {
+   "path": "assets/mappa/1/18_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/18_9.webp",
+   "sha256": "67d8ce73e397acf545b8dc59a284eaa50d6206655c952d89322d9042847952c6",
+   "byte": 5412
+  },
+  {
+   "path": "assets/mappa/1/19_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_0.webp",
+   "sha256": "9d039ed9f0bc247683be3729e65f1a8ccdc909f291dfbe8ffc9d0bfd371f2317",
+   "byte": 6950
+  },
+  {
+   "path": "assets/mappa/1/19_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_1.webp",
+   "sha256": "f5504097885db859776d1debe07f98133891344b21d8194babafc5a6c25621de",
+   "byte": 2242
+  },
+  {
+   "path": "assets/mappa/1/19_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_10.webp",
+   "sha256": "ccdd344f93cc8f15ac9d327179cd6b71d50e41486896deffd8c5923df237d8c7",
+   "byte": 3470
+  },
+  {
+   "path": "assets/mappa/1/19_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_11.webp",
+   "sha256": "3f18a2fec733d327389194c4aeca5047b018dc065a90f01e6fe23f9878052670",
+   "byte": 7664
+  },
+  {
+   "path": "assets/mappa/1/19_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_12.webp",
+   "sha256": "60ba8fd28d8f9f4d78bbad6ced143412dba4d849360f5970d530af3b1e4d4ed6",
+   "byte": 4902
+  },
+  {
+   "path": "assets/mappa/1/19_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_13.webp",
+   "sha256": "0653250e28b6c5fde54b85ea168872f470602b01fc0d293c84e9b9fc8b22853f",
+   "byte": 5836
+  },
+  {
+   "path": "assets/mappa/1/19_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_14.webp",
+   "sha256": "cceca673294fa9bdcc14af319be283dfc93eefef81e848574e670d495692ebcb",
+   "byte": 8064
+  },
+  {
+   "path": "assets/mappa/1/19_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_15.webp",
+   "sha256": "9bcb09eb844c60601548730f2097470b4beef3ccd6f8ab87eab39eb37ec9037e",
+   "byte": 3768
+  },
+  {
+   "path": "assets/mappa/1/19_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_16.webp",
+   "sha256": "f456660d300278100bd05caa15f358570d875a5c70ddebef6be3129d686d9086",
+   "byte": 10056
+  },
+  {
+   "path": "assets/mappa/1/19_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_17.webp",
+   "sha256": "99035ee0e845c458fd625aa2efa656c5763529ef1774427e045460d85f21eed9",
+   "byte": 6166
+  },
+  {
+   "path": "assets/mappa/1/19_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_18.webp",
+   "sha256": "00e496f243f902ca38c040a2c687e32ad88a20eb9916c84a33cb2c30bb6362ce",
+   "byte": 3640
+  },
+  {
+   "path": "assets/mappa/1/19_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_19.webp",
+   "sha256": "71bf14c6187f71f019c960bc0ba52f7739639ec1d74f644b066c54e9118f2801",
+   "byte": 4480
+  },
+  {
+   "path": "assets/mappa/1/19_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_2.webp",
+   "sha256": "16805dc5bd5eca0638d6b79dda8dc22c3814cfc6f1e351332acd55394a296c32",
+   "byte": 4948
+  },
+  {
+   "path": "assets/mappa/1/19_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_20.webp",
+   "sha256": "1722b519caab1780b55390317e8f97a5208c96b221a111ad0b72709117c62c80",
+   "byte": 3972
+  },
+  {
+   "path": "assets/mappa/1/19_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_21.webp",
+   "sha256": "01aa6865907eeabf4533b4e0df7619de1bad44e0f2c6f685640b98334da9f77b",
+   "byte": 2204
+  },
+  {
+   "path": "assets/mappa/1/19_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_22.webp",
+   "sha256": "75517fce4260f18f230709df69dc88de72e0e502763cca69471138cf16044228",
+   "byte": 5534
+  },
+  {
+   "path": "assets/mappa/1/19_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_23.webp",
+   "sha256": "ac895dd0cab5b5ca6a9b24b835c8ef146fe3abf83e6be012b67e57888a060de4",
+   "byte": 5818
+  },
+  {
+   "path": "assets/mappa/1/19_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_24.webp",
+   "sha256": "edf1eaba4fbf06c53d6fc5c6a85348e017b61ca8321260bf439b9e4f49828993",
+   "byte": 5328
+  },
+  {
+   "path": "assets/mappa/1/19_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_25.webp",
+   "sha256": "8bf296e3bee986ae104c42d760d5646872ac17f9bab34f228959db947b26f02f",
+   "byte": 1360
+  },
+  {
+   "path": "assets/mappa/1/19_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_3.webp",
+   "sha256": "6f0d753faa02ece37cbc16da08902c177e152dae2da2c89f6edc8189de0a33a6",
+   "byte": 7470
+  },
+  {
+   "path": "assets/mappa/1/19_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_4.webp",
+   "sha256": "4479fd51b2b9a6a11ffc02caa94445fa6dce40985481dcb8cc78902848a3c69d",
+   "byte": 9120
+  },
+  {
+   "path": "assets/mappa/1/19_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_5.webp",
+   "sha256": "9f0b921a31ff1db0f80b41ebeba06798d55a7d0d1008cc33d35efd0bc226f969",
+   "byte": 6740
+  },
+  {
+   "path": "assets/mappa/1/19_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_6.webp",
+   "sha256": "e5715431f358655f1a2615bbfbd9d0518758202a2663411f15f95dd5da710482",
+   "byte": 7552
+  },
+  {
+   "path": "assets/mappa/1/19_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_7.webp",
+   "sha256": "153cee9de9c8e5b0dc44d131bd00b00c7793ce3906e59e045de14ea6ff16e2c4",
+   "byte": 6458
+  },
+  {
+   "path": "assets/mappa/1/19_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_8.webp",
+   "sha256": "25754acc5a2a9f7bff5ca5329a7fdf896a0e052b5cfe095002cf6da2303fd6e9",
+   "byte": 4630
+  },
+  {
+   "path": "assets/mappa/1/19_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/19_9.webp",
+   "sha256": "1212bc0bb88d1d47fb53756b4885a4c8d1e0cab0d69d5ed8a441074c804aac09",
+   "byte": 3484
+  },
+  {
+   "path": "assets/mappa/1/1_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_0.webp",
+   "sha256": "df734cb66d72124f878a39e745759a186889182071fe17be1bfe1bc7fc4c1cca",
+   "byte": 596
+  },
+  {
+   "path": "assets/mappa/1/1_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_1.webp",
+   "sha256": "fe6db2ea3aabc30af534d9d941cf5248e62e873036ebb266c5ecef45e3c46625",
+   "byte": 1698
+  },
+  {
+   "path": "assets/mappa/1/1_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_10.webp",
+   "sha256": "9a039bf73bec0b4b97a6cc92c331e3314ceeca61d74a4ec2c752cf4f20106ca2",
+   "byte": 4088
+  },
+  {
+   "path": "assets/mappa/1/1_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_11.webp",
+   "sha256": "1a3557f8edbb513bdc66a6be2c752413c92ade1bf469ace5d2212cf5fac0cd3b",
+   "byte": 6880
+  },
+  {
+   "path": "assets/mappa/1/1_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_12.webp",
+   "sha256": "6c4108b2c54ed7b9c42dbb8521949cfc04180c242463313b9fab9587032ac4d7",
+   "byte": 8386
+  },
+  {
+   "path": "assets/mappa/1/1_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_13.webp",
+   "sha256": "895c80cc63fb7e26449c5e20ac7d7a908536bc1546edc0dd82f769b475951691",
+   "byte": 10268
+  },
+  {
+   "path": "assets/mappa/1/1_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_14.webp",
+   "sha256": "d3f33d27c0b469fc4df2b5022fe4f5c7e49a31d425d2cb62e097f34fc54c74df",
+   "byte": 6952
+  },
+  {
+   "path": "assets/mappa/1/1_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_15.webp",
+   "sha256": "4e7b8d1bcee533b32c71d01140ab616c38e7731fdbd7d964baf09f7a376275b3",
+   "byte": 5620
+  },
+  {
+   "path": "assets/mappa/1/1_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_16.webp",
+   "sha256": "df96859aa89b488eb4a327f849e6b65167fc221301a4166a94d2f1e9f389681a",
+   "byte": 8446
+  },
+  {
+   "path": "assets/mappa/1/1_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_17.webp",
+   "sha256": "2249a2d9e9370177249d0742d20e995d314be613f81e85bee9efc05c34e40b19",
+   "byte": 7820
+  },
+  {
+   "path": "assets/mappa/1/1_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_18.webp",
+   "sha256": "701c52e4222d82ecb2a32cb461b008a4a2e51c22cf348e76a90ecfef20697dbc",
+   "byte": 7140
+  },
+  {
+   "path": "assets/mappa/1/1_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_19.webp",
+   "sha256": "2eeabe357b94590b1215a73ab48b88ad6fe376f79891973b931b35eac6d27a29",
+   "byte": 4830
+  },
+  {
+   "path": "assets/mappa/1/1_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_2.webp",
+   "sha256": "9bc21c9aae4a2de0ba966155d38c4a88c29dafa65c4c87e8b4561c94cd62da16",
+   "byte": 1420
+  },
+  {
+   "path": "assets/mappa/1/1_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_20.webp",
+   "sha256": "f9b52c880f9008ba920502fcf5bc951e2463d2f28f2a1f19e6dd62d6da572a73",
+   "byte": 1960
+  },
+  {
+   "path": "assets/mappa/1/1_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_21.webp",
+   "sha256": "ae0f8822b3968b058028f559731202d71b16b22f335ebf127b15858203ea49ca",
+   "byte": 2360
+  },
+  {
+   "path": "assets/mappa/1/1_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_22.webp",
+   "sha256": "313bc70306fb46c97caff8861e91411c7e49c91b412b8fdd701e25f7c888724e",
+   "byte": 4512
+  },
+  {
+   "path": "assets/mappa/1/1_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_23.webp",
+   "sha256": "88b73633b2c028543c899e9233393960d03355e45e235789086b7d91a86c8d65",
+   "byte": 1884
+  },
+  {
+   "path": "assets/mappa/1/1_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_24.webp",
+   "sha256": "f4b5ad4434906e0d04b97e3415840450f0ec8555761faaee13b1441fea1870c7",
+   "byte": 1404
+  },
+  {
+   "path": "assets/mappa/1/1_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_25.webp",
+   "sha256": "4277acd7a54821eda32f38883b1a6104c5db47f244efe8f183f8f99e073fb81d",
+   "byte": 992
+  },
+  {
+   "path": "assets/mappa/1/1_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_3.webp",
+   "sha256": "03a2d91b9644d75dd6221c7ef58285f5b5bcd5e88787d4175554e478034e5a03",
+   "byte": 1448
+  },
+  {
+   "path": "assets/mappa/1/1_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_4.webp",
+   "sha256": "ddb8bf42c78dcffd8c810eceae8f2db659b851f2ac78765221fe89e94e3a4157",
+   "byte": 2538
+  },
+  {
+   "path": "assets/mappa/1/1_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_5.webp",
+   "sha256": "d77a070740fb2ee93394d49b732761c0d3b72cb9b2613751ccce7bb7274f6c1f",
+   "byte": 784
+  },
+  {
+   "path": "assets/mappa/1/1_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_6.webp",
+   "sha256": "658d096995551fa97b92479300e6c90601013f4f319b6c1e58208c95f8990606",
+   "byte": 600
+  },
+  {
+   "path": "assets/mappa/1/1_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_7.webp",
+   "sha256": "e57e31a38b400bff169aaa531fc4f8a31f69edb7c676d0273762f3e088cd8218",
+   "byte": 1324
+  },
+  {
+   "path": "assets/mappa/1/1_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_8.webp",
+   "sha256": "b255e17cfefa2ee23dede25f1b678c96cee36250bb2d9a881be91f172b15733d",
+   "byte": 532
+  },
+  {
+   "path": "assets/mappa/1/1_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/1_9.webp",
+   "sha256": "cdef7bd11cf69cd9a45e0f6df3de94b48ca2b586b7ce8ea5e77b504a4c77dd5e",
+   "byte": 1748
+  },
+  {
+   "path": "assets/mappa/1/20_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_0.webp",
+   "sha256": "778a0846071c887e3b35045542768326e6c582f023a1eb02ca97e7ab76d9d532",
+   "byte": 4380
+  },
+  {
+   "path": "assets/mappa/1/20_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_1.webp",
+   "sha256": "5ec861174827d82e17cba2ba509f4992a0a5615b277de654255c00dbb2f3cf81",
+   "byte": 2066
+  },
+  {
+   "path": "assets/mappa/1/20_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_10.webp",
+   "sha256": "9c82463c8feb906123c4d6ed3ffdd39814c64f419acaacbb2e6eb49a10c26dea",
+   "byte": 5846
+  },
+  {
+   "path": "assets/mappa/1/20_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_11.webp",
+   "sha256": "eca5bb172fb0eba453a114adfe20e69c0144ac93cd62a7bc3e36d78f5f1e180d",
+   "byte": 5626
+  },
+  {
+   "path": "assets/mappa/1/20_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_12.webp",
+   "sha256": "1039700a2a85f4acb6327f25be3952289832be194554b65e06ba6dc6a294f542",
+   "byte": 4952
+  },
+  {
+   "path": "assets/mappa/1/20_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_13.webp",
+   "sha256": "11cf86df49b5cf78a095dd9ec9eda4ee58b96df39541324970e40ab2d47ae82c",
+   "byte": 10874
+  },
+  {
+   "path": "assets/mappa/1/20_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_14.webp",
+   "sha256": "e92f65d273edc5d1c3997aca454e21dd24dbdf68b001c78ae388e40b976b46c8",
+   "byte": 9578
+  },
+  {
+   "path": "assets/mappa/1/20_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_15.webp",
+   "sha256": "1e5739b829b49bf751715f792877503dce09d831740c10d9349734b7ae2fb4ed",
+   "byte": 6622
+  },
+  {
+   "path": "assets/mappa/1/20_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_16.webp",
+   "sha256": "29d725efcbf4663fc61531cf2e23bb560186e26813100ff18fc391692788405f",
+   "byte": 5204
+  },
+  {
+   "path": "assets/mappa/1/20_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_17.webp",
+   "sha256": "344ebd356a99ca10772273d6b0b0c348e2adb78350450c5875d6eae0baefda61",
+   "byte": 7724
+  },
+  {
+   "path": "assets/mappa/1/20_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_18.webp",
+   "sha256": "59e60771655a84cac15497dcb4a23fe50ea710142f7423c5562db97b0d690d12",
+   "byte": 5352
+  },
+  {
+   "path": "assets/mappa/1/20_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_19.webp",
+   "sha256": "90e7dad4529874432c7a0f8144d3896140d37a93097a48ce1f198189ac5a192c",
+   "byte": 5392
+  },
+  {
+   "path": "assets/mappa/1/20_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_2.webp",
+   "sha256": "1b12ea98af2f12b7f78dd59bb072d1adfa57a1daf58e62333430599166c27ffe",
+   "byte": 4150
+  },
+  {
+   "path": "assets/mappa/1/20_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_20.webp",
+   "sha256": "e07976bc3a731caf93ec68627cb7b670851db5352c5e68a811ec89f636892266",
+   "byte": 5956
+  },
+  {
+   "path": "assets/mappa/1/20_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_21.webp",
+   "sha256": "25a1ff878d4132ddb71721c3fbbbc3708a56f4864f09935f9e8891c51ca120fc",
+   "byte": 1718
+  },
+  {
+   "path": "assets/mappa/1/20_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_22.webp",
+   "sha256": "24472d207180a2c20307b1e4c92afbc9cf1ee2c8f08a67ad8c200b06b8ef04aa",
+   "byte": 3646
+  },
+  {
+   "path": "assets/mappa/1/20_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_23.webp",
+   "sha256": "fd8ad42c6dd5fbb6b7e32fb045a76e655389a9607a169c54b0eb9865d20b28fb",
+   "byte": 4360
+  },
+  {
+   "path": "assets/mappa/1/20_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_24.webp",
+   "sha256": "76530bdc794a71dc34c5fef88458e3c6681b55884ae00c78563667be050eaa37",
+   "byte": 6820
+  },
+  {
+   "path": "assets/mappa/1/20_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_25.webp",
+   "sha256": "233f23722f35fea036e2159b76db9fce4a835803a859f2d55069bb4a023f2063",
+   "byte": 2342
+  },
+  {
+   "path": "assets/mappa/1/20_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_3.webp",
+   "sha256": "50d24ef75733b07ab87089f43daa5d0b8b1ead0d2e8cdd1148a939707e43d4c4",
+   "byte": 5524
+  },
+  {
+   "path": "assets/mappa/1/20_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_4.webp",
+   "sha256": "d99f9cef19619e31ecc2bccb01c359ba4b198bd66771d910ad8d4129ef96ff72",
+   "byte": 7760
+  },
+  {
+   "path": "assets/mappa/1/20_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_5.webp",
+   "sha256": "1ce4129eb96290f8da4559d597221f224d8aa7a94032ad4efa4c82faccb3aa10",
+   "byte": 8386
+  },
+  {
+   "path": "assets/mappa/1/20_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_6.webp",
+   "sha256": "3f927b7974a1379b129754edb749e2dc7542a4db8058485091a1da72ae22bcac",
+   "byte": 8834
+  },
+  {
+   "path": "assets/mappa/1/20_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_7.webp",
+   "sha256": "97509df9d257bc5a77ac977f50f34f350333b6f61c7127cacee4ce838fc9a7c3",
+   "byte": 6502
+  },
+  {
+   "path": "assets/mappa/1/20_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_8.webp",
+   "sha256": "a9198c23c07d8ef377d761bc72226f18cf73a18c84f385e730200cd8954379a9",
+   "byte": 5628
+  },
+  {
+   "path": "assets/mappa/1/20_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/20_9.webp",
+   "sha256": "389870b79aa8b4baefcb7f061e615bdd8daa6f5efd97ae69d47bd627a290ce2e",
+   "byte": 5414
+  },
+  {
+   "path": "assets/mappa/1/21_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_0.webp",
+   "sha256": "e93b9c843d05fc2c34aeb7aa617b2ebb97d94ba77f40864ec6decf1237015cac",
+   "byte": 2694
+  },
+  {
+   "path": "assets/mappa/1/21_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_1.webp",
+   "sha256": "28f25c2684a2b2463b72b92457af4b47076e210d89e2b3bc328c46cb63e70f41",
+   "byte": 4274
+  },
+  {
+   "path": "assets/mappa/1/21_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_10.webp",
+   "sha256": "4ca9d679df45b3d7d79898262f53b936013e8934e7e871fda7df1d08966c2f6a",
+   "byte": 6396
+  },
+  {
+   "path": "assets/mappa/1/21_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_11.webp",
+   "sha256": "1fbace3159becda02c7e53730a7b0d247616e49bff2d8a06d7389565743870b2",
+   "byte": 6972
+  },
+  {
+   "path": "assets/mappa/1/21_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_12.webp",
+   "sha256": "3406f5d61c2ba86e0f7b529dda700df03cdf8deca041b2e318e10ddd3f088fd3",
+   "byte": 6608
+  },
+  {
+   "path": "assets/mappa/1/21_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_13.webp",
+   "sha256": "7fd7bd36e438fb0611fcd5b0d80216e9e2c9377039a920c7efe0cd6f5828735b",
+   "byte": 3660
+  },
+  {
+   "path": "assets/mappa/1/21_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_14.webp",
+   "sha256": "b4c75ee3bcd6527536fa692c9101601340ae370a4269aba1b90a4f5d9ccd20b2",
+   "byte": 7192
+  },
+  {
+   "path": "assets/mappa/1/21_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_15.webp",
+   "sha256": "153fd1b0715946e9bfac83ddd7975ecce0bfbb3cbc9f4f9111c2bfc486061e6f",
+   "byte": 5692
+  },
+  {
+   "path": "assets/mappa/1/21_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_16.webp",
+   "sha256": "8a11e383ba4fa7308c10b0e42928f6f433893bc0c807d1ba8279225c3798c20d",
+   "byte": 5640
+  },
+  {
+   "path": "assets/mappa/1/21_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_17.webp",
+   "sha256": "4963dde6720dd594bc4434f1031ccbbadc8d330738185dae110463f6ae0ee659",
+   "byte": 6264
+  },
+  {
+   "path": "assets/mappa/1/21_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_18.webp",
+   "sha256": "125ec01d0d63549ad32333118fe99b90c04d8b927a0dc4df43b6e198e889966f",
+   "byte": 5534
+  },
+  {
+   "path": "assets/mappa/1/21_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_19.webp",
+   "sha256": "90f2baff434cb50be922bf5388515c35a2cdf7dc7a2b1829e215198df1768995",
+   "byte": 8462
+  },
+  {
+   "path": "assets/mappa/1/21_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_2.webp",
+   "sha256": "57a2dd8b966f43314b41a18d929968680e32cc780e29cff69aeb71533eb841cc",
+   "byte": 7550
+  },
+  {
+   "path": "assets/mappa/1/21_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_20.webp",
+   "sha256": "5c7052810972371986390fd29ecd00f313e82835459d6a872118235fdcbf5677",
+   "byte": 6882
+  },
+  {
+   "path": "assets/mappa/1/21_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_21.webp",
+   "sha256": "970b3a4209d5126cd553065dbb02a748ccc143c6d72173da813933af563d332a",
+   "byte": 2236
+  },
+  {
+   "path": "assets/mappa/1/21_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_22.webp",
+   "sha256": "d5bae3e3f469d23588dbafd5ff48044cfc5e0f710777bc306a82757c1322671f",
+   "byte": 5060
+  },
+  {
+   "path": "assets/mappa/1/21_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_23.webp",
+   "sha256": "9899071faf9e76c7ddabca45a4ebc6bde1b6370bb438e79397226f0229eb0195",
+   "byte": 5192
+  },
+  {
+   "path": "assets/mappa/1/21_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_24.webp",
+   "sha256": "51b8e2462631d1ddde8b7c8b84b8a7c408dee329008d45d6f3f6d49d1f7cca3b",
+   "byte": 4194
+  },
+  {
+   "path": "assets/mappa/1/21_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_25.webp",
+   "sha256": "b868e92acc93ce4507d788208d5a05edee3f372504073e20cec71e9303696613",
+   "byte": 1258
+  },
+  {
+   "path": "assets/mappa/1/21_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_3.webp",
+   "sha256": "4ae9768745a7ac10d51ad4025dfdb33d5500a06b5a9f8b3c73dabe3b5fc7f3b1",
+   "byte": 4940
+  },
+  {
+   "path": "assets/mappa/1/21_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_4.webp",
+   "sha256": "ac8aafa2b0ebaa9e69995736489c05cbb3e56af965bbb67a373b3468e7852611",
+   "byte": 6670
+  },
+  {
+   "path": "assets/mappa/1/21_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_5.webp",
+   "sha256": "dc708c3b6be3ec403509346a62b22e7cde539751c41ecc54f4765da6beb2e809",
+   "byte": 6950
+  },
+  {
+   "path": "assets/mappa/1/21_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_6.webp",
+   "sha256": "85948fbd510e86365a105fc414dde78f85fef8e22c9c98abc9895f07a1ba8b9d",
+   "byte": 6554
+  },
+  {
+   "path": "assets/mappa/1/21_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_7.webp",
+   "sha256": "242987bcaf6c7f18bb98f269ed492a96f49c8c0798ea0684e7afc2bbae889748",
+   "byte": 4562
+  },
+  {
+   "path": "assets/mappa/1/21_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_8.webp",
+   "sha256": "aef96b67e3fd5dd4719680a34f15cf34ec5a4558c9c63fbc665b935db9d68ad9",
+   "byte": 5992
+  },
+  {
+   "path": "assets/mappa/1/21_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/21_9.webp",
+   "sha256": "4c7ad44a54443755cf793c885544b92498457bdd40a0aa3ce97126e274210220",
+   "byte": 2308
+  },
+  {
+   "path": "assets/mappa/1/22_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_0.webp",
+   "sha256": "7be04e5822a6a8e3fc9eb042dd2dd7d7c64f76ab939fa0d6ce721692c3eee91f",
+   "byte": 5688
+  },
+  {
+   "path": "assets/mappa/1/22_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_1.webp",
+   "sha256": "a1fd6e55097f311b3ab79ea76226dc438656bed57c7dbe09e4482d4715543695",
+   "byte": 8184
+  },
+  {
+   "path": "assets/mappa/1/22_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_10.webp",
+   "sha256": "3d62b8f1b38f2a9c0b44f7db3695c33140482478f2d0f39231625455d12dc930",
+   "byte": 8170
+  },
+  {
+   "path": "assets/mappa/1/22_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_11.webp",
+   "sha256": "ec3a53c173b9c391bb07fab8c7e550d33274fd0026cda87a9500e678ce6d9773",
+   "byte": 7464
+  },
+  {
+   "path": "assets/mappa/1/22_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_12.webp",
+   "sha256": "5691e65562e0d798d7661f09712c847b712e94b702f26eadd8903658da7fdf93",
+   "byte": 6948
+  },
+  {
+   "path": "assets/mappa/1/22_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_13.webp",
+   "sha256": "3d09a98bad7560ff98ab5d1cf2c8a38d3a7a7d826a0fac1f18be6629154de7ae",
+   "byte": 4790
+  },
+  {
+   "path": "assets/mappa/1/22_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_14.webp",
+   "sha256": "ff5d31c13a1a5e84b50aedf1947733eab40f80df0e7a23557def8762cd5e82d8",
+   "byte": 4148
+  },
+  {
+   "path": "assets/mappa/1/22_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_15.webp",
+   "sha256": "5759ed579b47408e844037a7bc9b851ef50f169029bc16bc848424ec3092d43d",
+   "byte": 5958
+  },
+  {
+   "path": "assets/mappa/1/22_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_16.webp",
+   "sha256": "54cefb1f11fa615282346d84ca6ad87f47d98e0fa2cbf49654cc0c4714e02774",
+   "byte": 5140
+  },
+  {
+   "path": "assets/mappa/1/22_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_17.webp",
+   "sha256": "6b87bfd512e1ce6a9d5b0266e9ac2588a30c73c1b794c9a469469c2d28e890f8",
+   "byte": 8772
+  },
+  {
+   "path": "assets/mappa/1/22_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_18.webp",
+   "sha256": "2aae418f5583b6bf202d1e78f557e24a7f0fc70c177637ebb1891b0a4a735c34",
+   "byte": 7700
+  },
+  {
+   "path": "assets/mappa/1/22_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_19.webp",
+   "sha256": "68e9e521a7544cac591e4ac27a7bd22e8e9e2da622aeab1769919cc9c0019e3b",
+   "byte": 3962
+  },
+  {
+   "path": "assets/mappa/1/22_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_2.webp",
+   "sha256": "f333bf7bbde7510faffe39094ce44ed4f6efa78bc781abc1b9092246be5743d0",
+   "byte": 7026
+  },
+  {
+   "path": "assets/mappa/1/22_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_20.webp",
+   "sha256": "3562ca2270ecf9859f0f190d17bf338d1ea63224085b0a5937ed41aab0cc9cf4",
+   "byte": 5890
+  },
+  {
+   "path": "assets/mappa/1/22_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_21.webp",
+   "sha256": "cf2bb67326e71062a4b8cb418f5e885b3b873306c0bf58682ed37a540984efa9",
+   "byte": 1758
+  },
+  {
+   "path": "assets/mappa/1/22_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_22.webp",
+   "sha256": "b63f8e84e3169653d3c6cd73aa193a0faf6724633ba1f0b9e42cfe40d4251fc7",
+   "byte": 1098
+  },
+  {
+   "path": "assets/mappa/1/22_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_23.webp",
+   "sha256": "43adc6fe756ca9b846d1a756914fff8c1b5319929a7e599a61336dfb7b580eae",
+   "byte": 2632
+  },
+  {
+   "path": "assets/mappa/1/22_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_24.webp",
+   "sha256": "574123ae70bb5a1fafbee8a99eeec64212d8cd7847e31d3bc6cd2046434adb69",
+   "byte": 3034
+  },
+  {
+   "path": "assets/mappa/1/22_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_25.webp",
+   "sha256": "2d64e308aa5549f5ed04726c60373b797356c628e65d556af7cf602c6a4839ec",
+   "byte": 1232
+  },
+  {
+   "path": "assets/mappa/1/22_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_3.webp",
+   "sha256": "d86cebd864d108b1b18bd2369b880737e51f826fe50ac41a2f652c5b35b81eb1",
+   "byte": 1170
+  },
+  {
+   "path": "assets/mappa/1/22_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_4.webp",
+   "sha256": "8af13acf8c56b977e1b2f905786546a974579f5be2bd026d17da1f3ebd007b02",
+   "byte": 5078
+  },
+  {
+   "path": "assets/mappa/1/22_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_5.webp",
+   "sha256": "a92bddbf225c4f3f2753944354514665515b5299d7019f74af169877c7c70958",
+   "byte": 5316
+  },
+  {
+   "path": "assets/mappa/1/22_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_6.webp",
+   "sha256": "4bdda2dd2162b73f6320a1c8aaa98fe9651470b6bd8d70aae9c8587728577521",
+   "byte": 4022
+  },
+  {
+   "path": "assets/mappa/1/22_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_7.webp",
+   "sha256": "f1e0f14ff1fe6c7c5bbf12a8a0db160b2d1cdb9e1e129fafffff34ccdd8e7294",
+   "byte": 3214
+  },
+  {
+   "path": "assets/mappa/1/22_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_8.webp",
+   "sha256": "e2ae336b9e08f4911df5abff7cf217fa54e1cba1966b936b556259f928b58d47",
+   "byte": 8288
+  },
+  {
+   "path": "assets/mappa/1/22_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/22_9.webp",
+   "sha256": "f8eefc531c5ea2ef7b86c7fbaedcdf2dba9560629542586a85fa761b51bd2903",
+   "byte": 5254
+  },
+  {
+   "path": "assets/mappa/1/23_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_0.webp",
+   "sha256": "75fced6d925aac590a293f0c63fcf118abd983f226c8ff0d17576ad56d80ab23",
+   "byte": 5190
+  },
+  {
+   "path": "assets/mappa/1/23_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_1.webp",
+   "sha256": "f4df1893e4fa75a404e0be116beefd24d2df2669268204a47c22bbf9e41ff87b",
+   "byte": 814
+  },
+  {
+   "path": "assets/mappa/1/23_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_10.webp",
+   "sha256": "d3690cc12546af9480f2a69b219e5e2470bde98385eedacec4a053efdf94ef24",
+   "byte": 2154
+  },
+  {
+   "path": "assets/mappa/1/23_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_11.webp",
+   "sha256": "2346a0300a0300f3cd923472b73872cb2e700a9d8b680320848e7479d19522b5",
+   "byte": 3900
+  },
+  {
+   "path": "assets/mappa/1/23_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_12.webp",
+   "sha256": "e6bb5723579103b70d17f9697613f56f49dd7cbefe0239d11a03ad9afbdac393",
+   "byte": 2278
+  },
+  {
+   "path": "assets/mappa/1/23_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_13.webp",
+   "sha256": "8f0e9c531963f1e312127160112ecc2ee7ad231ac317b7bf6d882da7b4223cc7",
+   "byte": 1946
+  },
+  {
+   "path": "assets/mappa/1/23_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_14.webp",
+   "sha256": "bbd42d874110b8363afb80b1576c2eaa0a71649fabdbd096b00cd5a50a6f6ce4",
+   "byte": 776
+  },
+  {
+   "path": "assets/mappa/1/23_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_15.webp",
+   "sha256": "1409bbef3c090328fa0d613641e0827721fb88533aa56cc16de0e4d8a42454aa",
+   "byte": 2154
+  },
+  {
+   "path": "assets/mappa/1/23_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_16.webp",
+   "sha256": "f4257e9a210922386c919c47a162993babf5eacbb53c531e5da1569179b08848",
+   "byte": 3584
+  },
+  {
+   "path": "assets/mappa/1/23_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_17.webp",
+   "sha256": "61e30a55bcebcfd32a4538dfa2f6214fba4421b7899fab4f761193b9e926c6d9",
+   "byte": 2544
+  },
+  {
+   "path": "assets/mappa/1/23_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_18.webp",
+   "sha256": "20b61f709a6fa89178caeda0b658eb47332321e18800ac62c900d4f0d842eceb",
+   "byte": 1680
+  },
+  {
+   "path": "assets/mappa/1/23_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_19.webp",
+   "sha256": "04a5dd6a1f337ab9ac542d27462e758376a4a1e260c293dc02ebd3ee8caa8ccc",
+   "byte": 2274
+  },
+  {
+   "path": "assets/mappa/1/23_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_2.webp",
+   "sha256": "4cd34c6f55e3e5993ea813ac1d0e6faa358e6d83d9e363bacc37fd091bfe6ff3",
+   "byte": 1596
+  },
+  {
+   "path": "assets/mappa/1/23_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_20.webp",
+   "sha256": "8d422e28a33976abf192078b4fc0587e06fb528bdfea43063da603e31db7f36b",
+   "byte": 1184
+  },
+  {
+   "path": "assets/mappa/1/23_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_21.webp",
+   "sha256": "f0a1686855b8149413b29d52649b06f00b06a4653818dd6cc20d3f48d0af4a8e",
+   "byte": 534
+  },
+  {
+   "path": "assets/mappa/1/23_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_22.webp",
+   "sha256": "815381ab5350c856fb491acc04af04fe0e361380bf383a0b6f6e40eb05d5546e",
+   "byte": 1278
+  },
+  {
+   "path": "assets/mappa/1/23_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_23.webp",
+   "sha256": "7314040b8fcdc40204d17968de816b59614a4054948444f0249b4124c6d6b787",
+   "byte": 2450
+  },
+  {
+   "path": "assets/mappa/1/23_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_24.webp",
+   "sha256": "81431adf1adfc6a2d65dd17dca096b910986504fcc998269a9730c4f5a1c6072",
+   "byte": 1364
+  },
+  {
+   "path": "assets/mappa/1/23_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_25.webp",
+   "sha256": "483cd6e97a3701bf3253da005071a4fc67b4452b4c58132b326fe98e1fdfb3c4",
+   "byte": 1116
+  },
+  {
+   "path": "assets/mappa/1/23_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_3.webp",
+   "sha256": "49d14be83f73b8da7ff5efab75eb0acd901806398a367d10b8dd55f7f088c486",
+   "byte": 2432
+  },
+  {
+   "path": "assets/mappa/1/23_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_4.webp",
+   "sha256": "46025903ee09b68f93de56b7f3ebee035293db830a3f344b6036cb13fce3f0c4",
+   "byte": 3086
+  },
+  {
+   "path": "assets/mappa/1/23_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_5.webp",
+   "sha256": "0dc7929302fda77b532e97dcd8f694704a1fb220fc9ca5edd2bf0341b8e0a30e",
+   "byte": 1402
+  },
+  {
+   "path": "assets/mappa/1/23_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_6.webp",
+   "sha256": "c7cd70e33f606b2fe3f5affb796fd399a99918a65d960a65434b2ec5954631f6",
+   "byte": 2472
+  },
+  {
+   "path": "assets/mappa/1/23_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_7.webp",
+   "sha256": "2867365eef573e683073fd035c25c69a345e1ca87ebb7b3d234c77577b9ecf9c",
+   "byte": 3178
+  },
+  {
+   "path": "assets/mappa/1/23_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_8.webp",
+   "sha256": "ff8041722c946f90af5c56ec56863d00a561bd4e45166c6fefb8f9e3c8e24081",
+   "byte": 2210
+  },
+  {
+   "path": "assets/mappa/1/23_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/23_9.webp",
+   "sha256": "ab053028bb47b4b269ff3c38f8743d2f093dfb82d0925a03f2e227317c3b8e8e",
+   "byte": 3376
+  },
+  {
+   "path": "assets/mappa/1/2_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_0.webp",
+   "sha256": "af9d28e6cd2bb39bcb557342ed713aa9a4fa0af22788bf50adcb1c13d6a1cc0d",
+   "byte": 2286
+  },
+  {
+   "path": "assets/mappa/1/2_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_1.webp",
+   "sha256": "ba38c7595600051e682f407eb9c7135fd2e0764ba9c6697810569bb0a74ca662",
+   "byte": 1554
+  },
+  {
+   "path": "assets/mappa/1/2_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_10.webp",
+   "sha256": "67523dd1ea0a564ba92a7578c51fb0376fa3039355b1e1bc1f3f95c64f33bf99",
+   "byte": 4114
+  },
+  {
+   "path": "assets/mappa/1/2_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_11.webp",
+   "sha256": "79fba205ee7a45fb690666d4d6b1134ad928a5252e5682e0533c0fc9e2f6d293",
+   "byte": 3084
+  },
+  {
+   "path": "assets/mappa/1/2_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_12.webp",
+   "sha256": "716410162c9802c50e9401d599ac22a0a5247d7de4997388e11bdb79eda0d97a",
+   "byte": 6954
+  },
+  {
+   "path": "assets/mappa/1/2_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_13.webp",
+   "sha256": "65f8e368a0ff6f3351da916330884742636610b415edd318f256609fd05e0bb1",
+   "byte": 9264
+  },
+  {
+   "path": "assets/mappa/1/2_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_14.webp",
+   "sha256": "a3feba80efe1ae630cfbcb1d0870b1a6a44ef4a45ee147105ecf268422dc1a01",
+   "byte": 10768
+  },
+  {
+   "path": "assets/mappa/1/2_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_15.webp",
+   "sha256": "4bb6fa206f42f8bf13bc326cd5a8eb3e6d9588c9a16a3294c49476ae977338ed",
+   "byte": 8364
+  },
+  {
+   "path": "assets/mappa/1/2_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_16.webp",
+   "sha256": "2ac0d57feac14c094830051cd5304485e71f01e49d1f2a11ea3c9c4b37938e75",
+   "byte": 10540
+  },
+  {
+   "path": "assets/mappa/1/2_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_17.webp",
+   "sha256": "b1342c33e3f034ec3232c8c4b787aa53915f0543ecea8e9659387f618fe71740",
+   "byte": 6462
+  },
+  {
+   "path": "assets/mappa/1/2_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_18.webp",
+   "sha256": "9397495fb19970c09522f489aa74d34eae154b554547504374515fe803c812e9",
+   "byte": 6178
+  },
+  {
+   "path": "assets/mappa/1/2_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_19.webp",
+   "sha256": "0dcda20b0a461566f6006dcdd85b1248830256f49bea724a8b394c25731e3a16",
+   "byte": 6536
+  },
+  {
+   "path": "assets/mappa/1/2_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_2.webp",
+   "sha256": "ef8b3c938bfd370e7caabd1549d40f1eec356736957cf44aec65b70e18bc9377",
+   "byte": 2870
+  },
+  {
+   "path": "assets/mappa/1/2_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_20.webp",
+   "sha256": "38a561e6e121065399800940ee31da8665ef9f7f9da77c7a55fb4dff5227e3ce",
+   "byte": 2440
+  },
+  {
+   "path": "assets/mappa/1/2_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_21.webp",
+   "sha256": "19291de3916eefa5db6f3b6d4f885f99dcb41cfb648215cd97de5a706a6dde2b",
+   "byte": 2162
+  },
+  {
+   "path": "assets/mappa/1/2_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_22.webp",
+   "sha256": "494714324021f17b98079ffd6033162bd35c6f852bdd5f33e04ed4c18aa35c9e",
+   "byte": 5874
+  },
+  {
+   "path": "assets/mappa/1/2_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_23.webp",
+   "sha256": "8126a8e401c1228b1d4acc1caf1f7e0c429b8d1e9165d3d2f16ea543fd18f8b0",
+   "byte": 1690
+  },
+  {
+   "path": "assets/mappa/1/2_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_24.webp",
+   "sha256": "ea60123a535f57b9e2e78ddaa162967dc6e0df520facdbe46e693adb2f74e8ce",
+   "byte": 1308
+  },
+  {
+   "path": "assets/mappa/1/2_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_25.webp",
+   "sha256": "750b88f719536f85207ce1332fe6024136bc9397d22608571fa5fc752656b06a",
+   "byte": 1762
+  },
+  {
+   "path": "assets/mappa/1/2_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_3.webp",
+   "sha256": "99d01868667f8bbddb1089c22e9ed0b85af469d0d174df7b909daa89b75d8066",
+   "byte": 1930
+  },
+  {
+   "path": "assets/mappa/1/2_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_4.webp",
+   "sha256": "da41ab59f4aebcabc75a32c29be062f11314c5ed17e5153c389b15084c632fb5",
+   "byte": 2170
+  },
+  {
+   "path": "assets/mappa/1/2_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_5.webp",
+   "sha256": "8e77b64d9b8cc97ecaa767b472c53e7ebedbb642741d96c286745ee6a67191d5",
+   "byte": 2970
+  },
+  {
+   "path": "assets/mappa/1/2_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_6.webp",
+   "sha256": "f948bd2e34a777e1840dbebb6bec86a5a11b183d743c72a7945cb962756c8c2d",
+   "byte": 1138
+  },
+  {
+   "path": "assets/mappa/1/2_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_7.webp",
+   "sha256": "5b13cbc1c218f1f3856da8caf6b14919bfaed160c080a416fbdff8bd3375169a",
+   "byte": 4284
+  },
+  {
+   "path": "assets/mappa/1/2_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_8.webp",
+   "sha256": "57a4c0e4e2e92064cc6dcc9bdc7514eaee577562ffdffe996e9a350d7b282ced",
+   "byte": 3890
+  },
+  {
+   "path": "assets/mappa/1/2_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/2_9.webp",
+   "sha256": "5b064c0ce6422640e345d0485291a9b2e71639ab60b0c817190ad73bffc2238c",
+   "byte": 2236
+  },
+  {
+   "path": "assets/mappa/1/3_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_0.webp",
+   "sha256": "88bf5c79fd33d5aa057559cdb804fff51b90a279f6e0d17d7e41bcb375d6b829",
+   "byte": 746
+  },
+  {
+   "path": "assets/mappa/1/3_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_1.webp",
+   "sha256": "09ba5eeab3cfb5e976d161dcabd5fe293b55bdf5969add90a6c01b79ec1b124e",
+   "byte": 2738
+  },
+  {
+   "path": "assets/mappa/1/3_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_10.webp",
+   "sha256": "8fa090ffb7f24e60bb52fa6d56922217d77b0674927fcb09028253c1c0fb794f",
+   "byte": 2424
+  },
+  {
+   "path": "assets/mappa/1/3_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_11.webp",
+   "sha256": "cd3febdb781e03352bfeb8e5b1c64c7198a8e7b8468a2f05536c0b74325f3516",
+   "byte": 6374
+  },
+  {
+   "path": "assets/mappa/1/3_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_12.webp",
+   "sha256": "0d5cbefe62eda566aed407a68401d300f51cf8708ff0e9e1bac18d0cd005936f",
+   "byte": 10266
+  },
+  {
+   "path": "assets/mappa/1/3_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_13.webp",
+   "sha256": "9b98ec700347ba4f7775370fce648cfa370209f25d51463782664deba670437b",
+   "byte": 8366
+  },
+  {
+   "path": "assets/mappa/1/3_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_14.webp",
+   "sha256": "691072d3956b700e14c7874bd5be22ef25a9d0361a4ae5141ac76a900d4dfc42",
+   "byte": 8894
+  },
+  {
+   "path": "assets/mappa/1/3_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_15.webp",
+   "sha256": "d17d76db46ca5f7c8943e2ee813d837c97ec379367cc77f6a480373ab69db3e2",
+   "byte": 9944
+  },
+  {
+   "path": "assets/mappa/1/3_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_16.webp",
+   "sha256": "ab4f87aad9104430e555239243c1ed1b1b3392f6f408169bc8f5cca13e9d0071",
+   "byte": 8886
+  },
+  {
+   "path": "assets/mappa/1/3_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_17.webp",
+   "sha256": "fd0984d32a64666772c3834d67c5c54d8c77361fea207b3834cd88b0723f6c0b",
+   "byte": 5296
+  },
+  {
+   "path": "assets/mappa/1/3_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_18.webp",
+   "sha256": "36ec2be65e3c0ec8134409ac095abcceb6b9b2b9358526ce13d4f962f085b1a6",
+   "byte": 8402
+  },
+  {
+   "path": "assets/mappa/1/3_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_19.webp",
+   "sha256": "2ebf262c4078eb4aeb4cf81fcf946f5f39c6b94522651e39af0f9ddd7eaa60d3",
+   "byte": 5312
+  },
+  {
+   "path": "assets/mappa/1/3_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_2.webp",
+   "sha256": "9d18c12ac68964783f4dc6bbe2902b829f23b8d5ca16e2806df690defc855d58",
+   "byte": 1342
+  },
+  {
+   "path": "assets/mappa/1/3_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_20.webp",
+   "sha256": "921c89229afb98bd11d3b2ea8678e271c25d806b035ebc4b8b425fdd1fa3741b",
+   "byte": 5172
+  },
+  {
+   "path": "assets/mappa/1/3_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_21.webp",
+   "sha256": "16df328d9138af7b5d897f18158008ff7fc1f286a0cfbd7686022947f9fa6386",
+   "byte": 7800
+  },
+  {
+   "path": "assets/mappa/1/3_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_22.webp",
+   "sha256": "d6234e009abb6346f7ad7a1c1fa6e731a05b36e6ab3413dd9fc59c9b7ebe3f90",
+   "byte": 2310
+  },
+  {
+   "path": "assets/mappa/1/3_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_23.webp",
+   "sha256": "f00e8e28e46d1c6172363ca8202b4763f434ea4c43b68ed458f236aa1b34fa80",
+   "byte": 1218
+  },
+  {
+   "path": "assets/mappa/1/3_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_24.webp",
+   "sha256": "214d14ceb64edcf59636c75ef9a3ddf0e67e60bb2fc5d6b127d2bf31d2b544d3",
+   "byte": 4008
+  },
+  {
+   "path": "assets/mappa/1/3_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_25.webp",
+   "sha256": "bebd724863c6f0ae02685da3bfb6fceab14097de8023f88ff35bbfdd82fbdd4e",
+   "byte": 1406
+  },
+  {
+   "path": "assets/mappa/1/3_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_3.webp",
+   "sha256": "c76aa95eab6ac5aa2c85f6250dab03a5aec75c3ab774dad48336af02fe357e31",
+   "byte": 1234
+  },
+  {
+   "path": "assets/mappa/1/3_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_4.webp",
+   "sha256": "12363dfb96e586968b5465987168a0097b26a6432e1e72615d4a9fdb55bc2eaa",
+   "byte": 1600
+  },
+  {
+   "path": "assets/mappa/1/3_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_5.webp",
+   "sha256": "f3e6c8fcafde88adf728b377727a0fe9ecbe58aac92d384e342e12ff4909b547",
+   "byte": 2048
+  },
+  {
+   "path": "assets/mappa/1/3_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_6.webp",
+   "sha256": "75b8c0922a0f6d98fb564a55d325269d9f0ff3308c2dff3d0e5da80126bdc03f",
+   "byte": 2328
+  },
+  {
+   "path": "assets/mappa/1/3_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_7.webp",
+   "sha256": "2b204eba04d1ed7a874f8d5bb17a365341b7e748e5d45488821c2815a0a7f4f0",
+   "byte": 5244
+  },
+  {
+   "path": "assets/mappa/1/3_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_8.webp",
+   "sha256": "9fbc955aa75a48af1649b42ef0ba20fd9d694f9e6afc5b87323e234cac42e065",
+   "byte": 6582
+  },
+  {
+   "path": "assets/mappa/1/3_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/3_9.webp",
+   "sha256": "8e020ad538539a3c09fce874de585382342a572e062e7354da7482e30f56e583",
+   "byte": 5580
+  },
+  {
+   "path": "assets/mappa/1/4_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_0.webp",
+   "sha256": "cac103d940f85057d257ea679ebb12cabda424134464ceee962a05a5eee80256",
+   "byte": 666
+  },
+  {
+   "path": "assets/mappa/1/4_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_1.webp",
+   "sha256": "b2a6f84e21fb3c5362c921188bf7f25ab2a5a1bfc620939c8fb77e9d6c713c8a",
+   "byte": 4154
+  },
+  {
+   "path": "assets/mappa/1/4_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_10.webp",
+   "sha256": "d86ad33c20b7297de9e1bfaf9debca1fbcd49ecc1c68f5c41627dd889c1ced91",
+   "byte": 5184
+  },
+  {
+   "path": "assets/mappa/1/4_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_11.webp",
+   "sha256": "20a7f02d84ac7e84c1292955ebb1b403e0de3f8767c8a4747284cf34407e3a85",
+   "byte": 7026
+  },
+  {
+   "path": "assets/mappa/1/4_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_12.webp",
+   "sha256": "f10fa02e05e3e56feb6bcdae839067480814a42e0e72682555d247c5fa039c70",
+   "byte": 10218
+  },
+  {
+   "path": "assets/mappa/1/4_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_13.webp",
+   "sha256": "61746aab799990072c256019ca508c267b14b8aac4d5eafda8840e1226dc0273",
+   "byte": 9404
+  },
+  {
+   "path": "assets/mappa/1/4_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_14.webp",
+   "sha256": "ea4da1154a0824217e08f05cb78b9be6fc680bc2a3cfd64a1703eb4f88cdf063",
+   "byte": 9764
+  },
+  {
+   "path": "assets/mappa/1/4_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_15.webp",
+   "sha256": "f249d753e932ecba554c1a24892aeab42f7cbc5d2da01e45e4b5b56901bb66b4",
+   "byte": 9316
+  },
+  {
+   "path": "assets/mappa/1/4_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_16.webp",
+   "sha256": "4b950b517d51b2638ebf053b81025bb9cdb097774b3307a350453f00e9c172bf",
+   "byte": 8664
+  },
+  {
+   "path": "assets/mappa/1/4_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_17.webp",
+   "sha256": "3fb1e7dbec2dda96d6bffbbc53504220cd0b539ceeb051be6c364309ca219352",
+   "byte": 5628
+  },
+  {
+   "path": "assets/mappa/1/4_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_18.webp",
+   "sha256": "952c113bdbf71ce9ed3bdd304fd810dc365fe637a1fd4edd5f1ff27a13e59204",
+   "byte": 4398
+  },
+  {
+   "path": "assets/mappa/1/4_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_19.webp",
+   "sha256": "a836002fa8f5341c249b53cb04ca1f1153461f414616c091e429cabfe20d6618",
+   "byte": 5712
+  },
+  {
+   "path": "assets/mappa/1/4_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_2.webp",
+   "sha256": "384bfd93afdf5c64071889a19294e80b58cf2b4869a99c230afa7f4b4ae4a5de",
+   "byte": 540
+  },
+  {
+   "path": "assets/mappa/1/4_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_20.webp",
+   "sha256": "4444726fee0ca634f2fa8e4b3164201fcbddaced7f2613b6c9387dc2dc501ee2",
+   "byte": 4308
+  },
+  {
+   "path": "assets/mappa/1/4_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_21.webp",
+   "sha256": "46cf6409e54d27070132a97ebc85a1fe4d41b1915d8742cf1cc102abe1fe7f01",
+   "byte": 7430
+  },
+  {
+   "path": "assets/mappa/1/4_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_22.webp",
+   "sha256": "32104f3a979d42f3e81784b03bcf7dac82889288368e956d405557ab13431d69",
+   "byte": 5330
+  },
+  {
+   "path": "assets/mappa/1/4_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_23.webp",
+   "sha256": "c4b7b415c6a7d7dcdc3c2d2713992a0f2092c305312ab3239dd056112c94467d",
+   "byte": 4632
+  },
+  {
+   "path": "assets/mappa/1/4_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_24.webp",
+   "sha256": "58276cf0fc5d641f08b39fd9ffc36e5035247c235f053a7d82ad955a8aa17e2a",
+   "byte": 4814
+  },
+  {
+   "path": "assets/mappa/1/4_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_25.webp",
+   "sha256": "19a1f2075b4c225314fa06d19e19917e20f91c48b84807489d5a49854ccb3696",
+   "byte": 3716
+  },
+  {
+   "path": "assets/mappa/1/4_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_3.webp",
+   "sha256": "1022759ce902810bb83ef149968cd5fe2ecfc96b4996016e156471a829f12818",
+   "byte": 2232
+  },
+  {
+   "path": "assets/mappa/1/4_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_4.webp",
+   "sha256": "74fbfb411ae58d2080fc712387fcc5c3c713a15ce1f62dc683000f72eebbfb99",
+   "byte": 3568
+  },
+  {
+   "path": "assets/mappa/1/4_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_5.webp",
+   "sha256": "318077d113fb24e915781a39d72ecb145f5259de08fe21f9fd50442928d370d3",
+   "byte": 1194
+  },
+  {
+   "path": "assets/mappa/1/4_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_6.webp",
+   "sha256": "90286aa5539a148bb67801040c033ff76a37aa08e0e44d1782cc750efd6eb2af",
+   "byte": 3198
+  },
+  {
+   "path": "assets/mappa/1/4_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_7.webp",
+   "sha256": "8f0ed96dca9a68ad5ad38429267de0f52037cddde3b88dd961cae82755b1d99c",
+   "byte": 5340
+  },
+  {
+   "path": "assets/mappa/1/4_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_8.webp",
+   "sha256": "7bfb6eede488c8b3c201568865b8daf6ef8042057a14f7ffd768c44f63882c9d",
+   "byte": 8598
+  },
+  {
+   "path": "assets/mappa/1/4_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/4_9.webp",
+   "sha256": "53d23dd97d9474438210da0465ee2f0488b38248988ce6e064471347e06121ea",
+   "byte": 7214
+  },
+  {
+   "path": "assets/mappa/1/5_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_0.webp",
+   "sha256": "a64764cc68f1c97301d54c0f05a78edb3b25e907a43215cf3516f8e8eda05f58",
+   "byte": 1434
+  },
+  {
+   "path": "assets/mappa/1/5_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_1.webp",
+   "sha256": "707ebb5e8efec9e8011e1465ec3e140b07a7ec2dcb0e5bfda34410015d2c0603",
+   "byte": 2102
+  },
+  {
+   "path": "assets/mappa/1/5_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_10.webp",
+   "sha256": "067e08c903ef9d36c6224ee7f8eb9065bc48d8d7009e3b8362c5c0616c6a325c",
+   "byte": 6216
+  },
+  {
+   "path": "assets/mappa/1/5_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_11.webp",
+   "sha256": "53c4a39321d3fbac812c97363802da88e395a76ab29bb06bf67ff31fa7b548f3",
+   "byte": 5824
+  },
+  {
+   "path": "assets/mappa/1/5_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_12.webp",
+   "sha256": "1eac74f3b6a740a4380588b1cfcba34692839358fbef03f35248263ada308e99",
+   "byte": 9928
+  },
+  {
+   "path": "assets/mappa/1/5_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_13.webp",
+   "sha256": "8283aaf93acf2c0eeeb43c0bfb26eb0bfbedd6b4574dfa3b7f7f8939f89382bc",
+   "byte": 7984
+  },
+  {
+   "path": "assets/mappa/1/5_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_14.webp",
+   "sha256": "a699cbf5df3dbb7beda9579cb6fc746e42a443d5c8c1976de7dccd68b50874cc",
+   "byte": 10184
+  },
+  {
+   "path": "assets/mappa/1/5_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_15.webp",
+   "sha256": "fefbe3c49344d66f158a07792dbd90ec60201b01dc14cc3bda428e37b48618a3",
+   "byte": 8998
+  },
+  {
+   "path": "assets/mappa/1/5_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_16.webp",
+   "sha256": "cc767b9397bc6a3cd2a077272ae56189e17c432a91bc887eec1e6fe4c66c168c",
+   "byte": 4912
+  },
+  {
+   "path": "assets/mappa/1/5_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_17.webp",
+   "sha256": "dfc491707d938894a9474b698feb1fca03e8da8af5943b60fefccf2abe24ac7a",
+   "byte": 9924
+  },
+  {
+   "path": "assets/mappa/1/5_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_18.webp",
+   "sha256": "fd57abe8e3ba0ff9accb145520290f1a383a1cafae9334bf906f7f707ba7ea4f",
+   "byte": 3838
+  },
+  {
+   "path": "assets/mappa/1/5_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_19.webp",
+   "sha256": "df6048c1f43deec04532805f53b4bd8f5415eafcba1486551282b6f905d29041",
+   "byte": 5546
+  },
+  {
+   "path": "assets/mappa/1/5_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_2.webp",
+   "sha256": "623abd305bd48d0d3b3659eff0b2e22d4514b961cb043568aca5716cddd308c5",
+   "byte": 2774
+  },
+  {
+   "path": "assets/mappa/1/5_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_20.webp",
+   "sha256": "26ade9bb4f406c89415126fd2d9b1deeba9d83231889d78fbb847d9708ca2f6f",
+   "byte": 6970
+  },
+  {
+   "path": "assets/mappa/1/5_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_21.webp",
+   "sha256": "b57def288583418c4f370e3aa2fb53d79f7978d6c9c550e10b3200cbdb099151",
+   "byte": 5076
+  },
+  {
+   "path": "assets/mappa/1/5_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_22.webp",
+   "sha256": "9552b463fff6a9bfe5c16d9a36a991eedb88cb98262c99512a87a32934e99841",
+   "byte": 7182
+  },
+  {
+   "path": "assets/mappa/1/5_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_23.webp",
+   "sha256": "05fcfa664988573e6e1f413e45ca20a57a981d3a925c354926a841bf06fe1f9c",
+   "byte": 3890
+  },
+  {
+   "path": "assets/mappa/1/5_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_24.webp",
+   "sha256": "dcde4314c97acbc79b5617bcc5a9c1e5ea3794106ef35644d05b81030694cf42",
+   "byte": 8524
+  },
+  {
+   "path": "assets/mappa/1/5_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_25.webp",
+   "sha256": "eb442d21b1c48fd78c8c7c833eaa7161935113e2fc935c23135255c1668dfd4a",
+   "byte": 1828
+  },
+  {
+   "path": "assets/mappa/1/5_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_3.webp",
+   "sha256": "c2fddfdb54eda690c69f77a2fc6d2c8dcaac3c556ff36fc853581a2a90f79c7e",
+   "byte": 2062
+  },
+  {
+   "path": "assets/mappa/1/5_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_4.webp",
+   "sha256": "ef913f91cf7a0f3f4579960010565d13145f67a9f0314226381c88ccbf4df3bd",
+   "byte": 2618
+  },
+  {
+   "path": "assets/mappa/1/5_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_5.webp",
+   "sha256": "c0d41b0a7fa0b0ded97466a58ffe283d16b5930e62e2ef520ccc36123223c2b5",
+   "byte": 2356
+  },
+  {
+   "path": "assets/mappa/1/5_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_6.webp",
+   "sha256": "f06184e6599e474d40ecdffa98483315bbcc4a7874ecdc18b255bd840a55fccb",
+   "byte": 712
+  },
+  {
+   "path": "assets/mappa/1/5_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_7.webp",
+   "sha256": "1dcebb3c417c41a70f04d612af54b48399988f8f89e72593064851aaca319f95",
+   "byte": 1216
+  },
+  {
+   "path": "assets/mappa/1/5_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_8.webp",
+   "sha256": "530d95340496b6c3bf924c67d28aa51bf0a0bddf518e472cafc1c83fa4ef8747",
+   "byte": 6442
+  },
+  {
+   "path": "assets/mappa/1/5_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/5_9.webp",
+   "sha256": "f845173f9b1353d3a11d8515da4d4b856bf9b8b98a16fa02b8b52e4fb45c31b5",
+   "byte": 7318
+  },
+  {
+   "path": "assets/mappa/1/6_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_0.webp",
+   "sha256": "c8f98ab15964f78632a8371be962f663dbf171077c8b29c8fff30a1abd6eec75",
+   "byte": 654
+  },
+  {
+   "path": "assets/mappa/1/6_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_1.webp",
+   "sha256": "1a70a57a31db77e2a3cb8a38c11029cb7799c107aae08ddd92e28ae89b36cb70",
+   "byte": 974
+  },
+  {
+   "path": "assets/mappa/1/6_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_10.webp",
+   "sha256": "53dd24a88d7fc13acbf9582a84acd15eecf5d7a33a87ba8fe1dd1b1ce89cc025",
+   "byte": 3724
+  },
+  {
+   "path": "assets/mappa/1/6_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_11.webp",
+   "sha256": "306692c6618808a630b0f48c157180eb23b86104e4941a623ca2da6b542b9d25",
+   "byte": 5342
+  },
+  {
+   "path": "assets/mappa/1/6_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_12.webp",
+   "sha256": "b7e483ad16bec8227b795d1851a316f9f72b31d5ec55164b736a564c461e0be2",
+   "byte": 10756
+  },
+  {
+   "path": "assets/mappa/1/6_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_13.webp",
+   "sha256": "b730333e45b16be291b544dfca09e940deca44f33ed8ba8e494c03bfa63f1223",
+   "byte": 8350
+  },
+  {
+   "path": "assets/mappa/1/6_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_14.webp",
+   "sha256": "39cba337fd9f2531360586cd7fea6425d102593cb10771881f5ed0ca456e4135",
+   "byte": 8822
+  },
+  {
+   "path": "assets/mappa/1/6_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_15.webp",
+   "sha256": "db98b89cdc7242b768a882b06d5271e1dd64569cc197ead9f456361489a4a2d3",
+   "byte": 7700
+  },
+  {
+   "path": "assets/mappa/1/6_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_16.webp",
+   "sha256": "cda04f0648243ba0d4baa6aa391d094a0ec98e269ec6e8d3aff3744de281b83b",
+   "byte": 10172
+  },
+  {
+   "path": "assets/mappa/1/6_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_17.webp",
+   "sha256": "51dacdc97ec37852e4ba2a5cab444bbb1eeae75cf002cd96b0ff6e1b97a92a10",
+   "byte": 5736
+  },
+  {
+   "path": "assets/mappa/1/6_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_18.webp",
+   "sha256": "963a95b7f11730ed7e82713f2865fdf072bcc38484e8aba65bb3eb050acec595",
+   "byte": 5394
+  },
+  {
+   "path": "assets/mappa/1/6_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_19.webp",
+   "sha256": "4ed731d17b7b5d29677f8bf2a9f3cf0852da0928987c7a45158ed7dbf2cca5e5",
+   "byte": 4980
+  },
+  {
+   "path": "assets/mappa/1/6_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_2.webp",
+   "sha256": "6828d32b688b3217d78a1aa41c4281e50bd6ccf2d18f3278a08241b5e6603d9c",
+   "byte": 3518
+  },
+  {
+   "path": "assets/mappa/1/6_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_20.webp",
+   "sha256": "717136c00cd874b5fef0099f6fe4867c1a09560b8314c7aa559890e1bd9d3a5c",
+   "byte": 5462
+  },
+  {
+   "path": "assets/mappa/1/6_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_21.webp",
+   "sha256": "b630fe6c9ca122ec1d2a578ff5720b34fe64b0860ff56d272e23ca50c5ef5c17",
+   "byte": 8062
+  },
+  {
+   "path": "assets/mappa/1/6_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_22.webp",
+   "sha256": "b3aa5fd4ee464e2f686cc05731037d702ae039bf15a550885eda650ae01bf4fa",
+   "byte": 5180
+  },
+  {
+   "path": "assets/mappa/1/6_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_23.webp",
+   "sha256": "727e26bcea85582669c7e2878e16804543ad5155023e0120888d59b70f72e658",
+   "byte": 5820
+  },
+  {
+   "path": "assets/mappa/1/6_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_24.webp",
+   "sha256": "963d809f722b5111b71d03e7d58e8f277a7755ef3f606a342cfeb23c98b61c6b",
+   "byte": 5704
+  },
+  {
+   "path": "assets/mappa/1/6_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_25.webp",
+   "sha256": "3f9611f3e60348448ec2f58b2c5a9f2d0ad89c47cdca8c0ce14ef046903bf58e",
+   "byte": 3884
+  },
+  {
+   "path": "assets/mappa/1/6_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_3.webp",
+   "sha256": "1ee201da28f90dba60579a8f42ee2732fb1d4cb8505dee3f6f7bd3a599037d40",
+   "byte": 1546
+  },
+  {
+   "path": "assets/mappa/1/6_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_4.webp",
+   "sha256": "a5adbce0ac117b868de89d8db8e928b8c2ddb603d44a8e57d875b89b3b7efbe0",
+   "byte": 2600
+  },
+  {
+   "path": "assets/mappa/1/6_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_5.webp",
+   "sha256": "15681ec736f9d38d2124fa10cb0232588856495ee2c2d7513ba9d0ba2b74fd1a",
+   "byte": 2102
+  },
+  {
+   "path": "assets/mappa/1/6_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_6.webp",
+   "sha256": "146f7ab9f87ad8736015c1c801dfde98e58319f2990f8e28bb8be035b93c9b0c",
+   "byte": 1386
+  },
+  {
+   "path": "assets/mappa/1/6_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_7.webp",
+   "sha256": "e466a3df9a9a3978e3c91e06a92018bb70b19e015f6e3fc627ea54f6f26e70ea",
+   "byte": 1426
+  },
+  {
+   "path": "assets/mappa/1/6_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_8.webp",
+   "sha256": "47ca2902389a3ba567ad0b4a59fe7007dc0001a28f2188aaa59fcee0d6e88ce1",
+   "byte": 3480
+  },
+  {
+   "path": "assets/mappa/1/6_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/6_9.webp",
+   "sha256": "ad24cc1863747a421193a1e2dd07f20d69c3ea08d9a270156155498ec2421b78",
+   "byte": 4410
+  },
+  {
+   "path": "assets/mappa/1/7_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_0.webp",
+   "sha256": "b255e17cfefa2ee23dede25f1b678c96cee36250bb2d9a881be91f172b15733d",
+   "byte": 532
+  },
+  {
+   "path": "assets/mappa/1/7_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_1.webp",
+   "sha256": "441491fea517344f7d1dbd943670f1df762b0b231d0f3b3ccd2846f9e358d277",
+   "byte": 2008
+  },
+  {
+   "path": "assets/mappa/1/7_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_10.webp",
+   "sha256": "36ff68a41ce0deb004c85b41b017844a2adddd199c5e651c8a1e2e50e2d618b2",
+   "byte": 2880
+  },
+  {
+   "path": "assets/mappa/1/7_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_11.webp",
+   "sha256": "95f54087679f756c5a345b7326f24dfa6dff1851ef496215820c698a9acef7da",
+   "byte": 10224
+  },
+  {
+   "path": "assets/mappa/1/7_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_12.webp",
+   "sha256": "765599c839ae0cda9b623baa24a5212530064b6077050eebfdb304f928d5fa83",
+   "byte": 5368
+  },
+  {
+   "path": "assets/mappa/1/7_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_13.webp",
+   "sha256": "9ce294aa720a6d5f01bab2ebcba1121d6a0a7bb5e2fb224ef2111d9df54df5c2",
+   "byte": 4370
+  },
+  {
+   "path": "assets/mappa/1/7_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_14.webp",
+   "sha256": "001bb624cbd68ea0d71b5121d3308036ad86cb9b2d952d24757c21a091db0b54",
+   "byte": 8886
+  },
+  {
+   "path": "assets/mappa/1/7_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_15.webp",
+   "sha256": "e33db7c9d34fd50ef1e5bbc484deb4f8f4a63a3485855c5c4c316f75e91922ce",
+   "byte": 6524
+  },
+  {
+   "path": "assets/mappa/1/7_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_16.webp",
+   "sha256": "960201d4865ec8c48d8b4b573fd3916e88b501b6c6a3408030ffb2d6ea32fea0",
+   "byte": 8800
+  },
+  {
+   "path": "assets/mappa/1/7_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_17.webp",
+   "sha256": "317c075bc23cc3a3f5d2129076c8aea2bb3eebd859674276fb6b56f41509067c",
+   "byte": 8570
+  },
+  {
+   "path": "assets/mappa/1/7_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_18.webp",
+   "sha256": "14aa491c64b51fa826904f3ab4324a0fa957e0d25dd04876abc5e07915e42340",
+   "byte": 6044
+  },
+  {
+   "path": "assets/mappa/1/7_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_19.webp",
+   "sha256": "81e3ebf1790b2a8cce05e37a433f305ca10b528ad987208b446052a6a14cfdaf",
+   "byte": 4708
+  },
+  {
+   "path": "assets/mappa/1/7_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_2.webp",
+   "sha256": "3a43adc572b832104a45fc437545a035c19deaae70c31ffb16f4542105b1e7d0",
+   "byte": 2844
+  },
+  {
+   "path": "assets/mappa/1/7_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_20.webp",
+   "sha256": "e02d136146f07ffd48e5d54b587f3f3eb454db4dbe1a6e2ff7b7b93f09721fc4",
+   "byte": 5900
+  },
+  {
+   "path": "assets/mappa/1/7_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_21.webp",
+   "sha256": "451919d3d8815fb3519662afbf1a60959944cab82f48e2d45073e0ec501ac422",
+   "byte": 4914
+  },
+  {
+   "path": "assets/mappa/1/7_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_22.webp",
+   "sha256": "09a1682ab3fa83cdbb96990ef7856c14ae76c6eddfe8e759f078454aef798ef9",
+   "byte": 5148
+  },
+  {
+   "path": "assets/mappa/1/7_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_23.webp",
+   "sha256": "c78b05787e19e87d338d1c525387b4eaedbe659330a0ca99ecbb9b4f0a6f3e78",
+   "byte": 5916
+  },
+  {
+   "path": "assets/mappa/1/7_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_24.webp",
+   "sha256": "d1f24dbbde5c6d25e3670dd52984a796b9ea6c30c92aaec51e99aebff1d5f9cc",
+   "byte": 6092
+  },
+  {
+   "path": "assets/mappa/1/7_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_25.webp",
+   "sha256": "ae78d7a7847899ad88f1c8091ed5212abe7bf41f5d25eb434992d2db53b6f67a",
+   "byte": 2408
+  },
+  {
+   "path": "assets/mappa/1/7_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_3.webp",
+   "sha256": "f32d49ac7e305752dce0926106d4d2eae86bc8a72afbb02c99276715d9baf9fd",
+   "byte": 2496
+  },
+  {
+   "path": "assets/mappa/1/7_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_4.webp",
+   "sha256": "a25cf78d5d00562e49a5e1f6bdf633efcb59f1e976be72f4e237af6c6c2f84ae",
+   "byte": 3416
+  },
+  {
+   "path": "assets/mappa/1/7_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_5.webp",
+   "sha256": "b1880498819d1fafe349d1b47f6b249e2965b8976e10053fc23a917dc12d068d",
+   "byte": 4500
+  },
+  {
+   "path": "assets/mappa/1/7_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_6.webp",
+   "sha256": "8395bf258d32458aabbd6cb974b3a2818704daa79d6a0c2089db165e852d5c56",
+   "byte": 4784
+  },
+  {
+   "path": "assets/mappa/1/7_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_7.webp",
+   "sha256": "61b7cbc229f243c24da1527a9c8016ae05a9232bf3e29089afefbc6dad5f7d58",
+   "byte": 4016
+  },
+  {
+   "path": "assets/mappa/1/7_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_8.webp",
+   "sha256": "62ee870a52edfc409fdf3cacd7434da6bee9470e7a0c49bc1b68fc1e4ee03be5",
+   "byte": 8146
+  },
+  {
+   "path": "assets/mappa/1/7_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/7_9.webp",
+   "sha256": "8eaa55d54177e9c4167f3b6a4e892e5c288f922237e4bb31d0f5ea2f4e2939c4",
+   "byte": 3664
+  },
+  {
+   "path": "assets/mappa/1/8_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_0.webp",
+   "sha256": "f37986593ae1ad9bbb5e9b49785a827b4b74366cb844a1fe408d11618de1d177",
+   "byte": 1418
+  },
+  {
+   "path": "assets/mappa/1/8_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_1.webp",
+   "sha256": "6f588a4c3a800c8f9518fbb2da63b675100b13a35a675d9f5f550c8ede7eac62",
+   "byte": 5282
+  },
+  {
+   "path": "assets/mappa/1/8_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_10.webp",
+   "sha256": "4afd95c5fbd9ed5b0aca728e2a43be6ee8a3c66565a11dcb829ebdcb1d48fdfd",
+   "byte": 2864
+  },
+  {
+   "path": "assets/mappa/1/8_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_11.webp",
+   "sha256": "f21b0cd37a667a9a3eda50c0dfac66dda832b904b88e0bcbcfd46162a0722bc0",
+   "byte": 5272
+  },
+  {
+   "path": "assets/mappa/1/8_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_12.webp",
+   "sha256": "4231ea0b079e30f6c82dd821a04bc0dda827eb5744d029d76ac1267bc18e2741",
+   "byte": 5786
+  },
+  {
+   "path": "assets/mappa/1/8_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_13.webp",
+   "sha256": "d710b87009b380b5b03a7ee003700f2a12ff8ea200acedd26a07fe5e777029dd",
+   "byte": 6656
+  },
+  {
+   "path": "assets/mappa/1/8_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_14.webp",
+   "sha256": "6512aa00c133fe7e63d1cd65ba07ecaff10a0cee76d66e3eb5d95c3eb01b28f6",
+   "byte": 12078
+  },
+  {
+   "path": "assets/mappa/1/8_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_15.webp",
+   "sha256": "19b07b8b4d90877742cbb0c4c3e4748e6e3ed525f5803fd0ead73195da4edaf1",
+   "byte": 9950
+  },
+  {
+   "path": "assets/mappa/1/8_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_16.webp",
+   "sha256": "a9c760890c37e3fddc64aa2958dfdec552430bbfa7c67a4f3cecdd80319aa8e5",
+   "byte": 2882
+  },
+  {
+   "path": "assets/mappa/1/8_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_17.webp",
+   "sha256": "dc073f15364f38d9061b66278b5c50eb08a4e1914d0b42e00b2dda834c82ed00",
+   "byte": 9862
+  },
+  {
+   "path": "assets/mappa/1/8_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_18.webp",
+   "sha256": "764ebf24ceb75509b4a2dadfb383e6b4e61250f8fb365f029e971841ad583e42",
+   "byte": 3286
+  },
+  {
+   "path": "assets/mappa/1/8_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_19.webp",
+   "sha256": "4d54ddf67ea61bd9fe67f731dbba1306964745a2a06a14310564070f87a2cdf9",
+   "byte": 5568
+  },
+  {
+   "path": "assets/mappa/1/8_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_2.webp",
+   "sha256": "0b043a3b03fb96be706479897e1eab0c1ab0113d07fdef29de41eb52aaffa220",
+   "byte": 2516
+  },
+  {
+   "path": "assets/mappa/1/8_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_20.webp",
+   "sha256": "4ca086b506ceb50ab578c1e49f481037d19c7ad1425772b8ed0f47f8376c5daa",
+   "byte": 6258
+  },
+  {
+   "path": "assets/mappa/1/8_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_21.webp",
+   "sha256": "15367a504c9a41c471fcec71b39fc40470cff95bcc7a1b0301f2c1fc1735ffe0",
+   "byte": 6810
+  },
+  {
+   "path": "assets/mappa/1/8_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_22.webp",
+   "sha256": "8ae1a2c837c3adf58a533a0c775457230b41cb9d0e7ec2eaf58da0cfb08090ad",
+   "byte": 7524
+  },
+  {
+   "path": "assets/mappa/1/8_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_23.webp",
+   "sha256": "c14a31d24ea36238d05a7993932b90a0c3773631f3ce70b96ec29ffae1333369",
+   "byte": 4886
+  },
+  {
+   "path": "assets/mappa/1/8_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_24.webp",
+   "sha256": "ee8cac48fdff8d0af68e912ac3a82ca06b4c9fbe905dc1cf7abbb6d4069b32d6",
+   "byte": 3382
+  },
+  {
+   "path": "assets/mappa/1/8_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_25.webp",
+   "sha256": "f18176fc21f2c8ce3b7c994c687ce1ce6f61a3e406a84ca37758310a1854a732",
+   "byte": 1140
+  },
+  {
+   "path": "assets/mappa/1/8_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_3.webp",
+   "sha256": "9313269cbfa60d370606e0955d9128d21f2a29cf9812849f5eae944347e36df7",
+   "byte": 2458
+  },
+  {
+   "path": "assets/mappa/1/8_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_4.webp",
+   "sha256": "87846c61014dfd094cf0705e76342981e2a5caa528ee6399cb47090c04d7eefa",
+   "byte": 3094
+  },
+  {
+   "path": "assets/mappa/1/8_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_5.webp",
+   "sha256": "81c216b29f7a98149f22a75bc8d783b60a3ecbf6778cdcbb2b0757cf8a412c5a",
+   "byte": 1800
+  },
+  {
+   "path": "assets/mappa/1/8_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_6.webp",
+   "sha256": "3dae2e4964718bf907343b1a29f885e367632f4e1876461920a71b2d3eaae668",
+   "byte": 4090
+  },
+  {
+   "path": "assets/mappa/1/8_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_7.webp",
+   "sha256": "36680cdf34f2a4b0fd1ceb28189b63f241cb60d273674b64045dd58e9284805a",
+   "byte": 8658
+  },
+  {
+   "path": "assets/mappa/1/8_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_8.webp",
+   "sha256": "93d1d84441006d1d3bfdb779cac2e4a836081ac74ff6bf6d32e3dda848eeb67b",
+   "byte": 8430
+  },
+  {
+   "path": "assets/mappa/1/8_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/8_9.webp",
+   "sha256": "85ea57d13b42a8bf16269fdf1f739f2d6b33df76dcc8e37de10d2aef9dd27df9",
+   "byte": 3462
+  },
+  {
+   "path": "assets/mappa/1/9_0.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_0.webp",
+   "sha256": "50e61fe7f0f671102ff843925b2569fa49e480138b371a1587a8e104bcd7c20b",
+   "byte": 1874
+  },
+  {
+   "path": "assets/mappa/1/9_1.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_1.webp",
+   "sha256": "c8778fd77c6e070ad809af0073c2cb3a4627a58e7d3af80955d40d9309d6179c",
+   "byte": 5736
+  },
+  {
+   "path": "assets/mappa/1/9_10.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_10.webp",
+   "sha256": "0590cf6a034f2304e133190f84b5128ae14d73790e4427eae945889e894160f2",
+   "byte": 7084
+  },
+  {
+   "path": "assets/mappa/1/9_11.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_11.webp",
+   "sha256": "00ce067f848919cf52814181b6cc7e679654841a222db7bcba662089fe867137",
+   "byte": 9858
+  },
+  {
+   "path": "assets/mappa/1/9_12.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_12.webp",
+   "sha256": "8c90710a052c29fed35ee0a97192905c9d57c73429cc79776415ee0c24e92357",
+   "byte": 12184
+  },
+  {
+   "path": "assets/mappa/1/9_13.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_13.webp",
+   "sha256": "dad8d3398c55003e7dc88a6bdcb35514cc7d4ca5b9d4b71b197fd4c71e499b4e",
+   "byte": 9278
+  },
+  {
+   "path": "assets/mappa/1/9_14.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_14.webp",
+   "sha256": "f1d60a9ac2a83d07f4147f45c82f93b6eedcb27ffe1be9eebf97df0aa72cf675",
+   "byte": 11558
+  },
+  {
+   "path": "assets/mappa/1/9_15.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_15.webp",
+   "sha256": "6d44cffc3636c289d02c7d83f07a83b22576c630134006dd7ba025cdca632872",
+   "byte": 10672
+  },
+  {
+   "path": "assets/mappa/1/9_16.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_16.webp",
+   "sha256": "1edbe015e5475aacb4bb2b5213b3e8ff79cbed15c0175f83882009603898779a",
+   "byte": 6632
+  },
+  {
+   "path": "assets/mappa/1/9_17.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_17.webp",
+   "sha256": "48ebcd34f6e7a3dc2e44c6916daf52e3fa58f4dc81be6b3644f89a883c434efd",
+   "byte": 8606
+  },
+  {
+   "path": "assets/mappa/1/9_18.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_18.webp",
+   "sha256": "f4c48dae7c2c9612a29f1dba062e736a0802cb2b6f6067024ffe30a92a1bbc70",
+   "byte": 9022
+  },
+  {
+   "path": "assets/mappa/1/9_19.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_19.webp",
+   "sha256": "a6ae06cb0365445bbf1da75d0798e04b517bbb2e845841a68cbbc6ca0322b8ad",
+   "byte": 10964
+  },
+  {
+   "path": "assets/mappa/1/9_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_2.webp",
+   "sha256": "0e620aac02a1613ae1970ef13e617938c153d8538439d70eb1fefa097814473d",
+   "byte": 1508
+  },
+  {
+   "path": "assets/mappa/1/9_20.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_20.webp",
+   "sha256": "3ab266fbd127bf781a11cb1aab1d85a84cd7d5b23a1d2a790f725a702a50837e",
+   "byte": 6206
+  },
+  {
+   "path": "assets/mappa/1/9_21.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_21.webp",
+   "sha256": "bb5223593a98733694b19a7a719ec5f186d863ff83c29fde020d36632b17ef56",
+   "byte": 6292
+  },
+  {
+   "path": "assets/mappa/1/9_22.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_22.webp",
+   "sha256": "a5e70ecb6cf68de161599d30ba05868fa869425233e6b0067a30408dba037457",
+   "byte": 7206
+  },
+  {
+   "path": "assets/mappa/1/9_23.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_23.webp",
+   "sha256": "6ca808a74838c83d45efde54837bdbcf2ba235bca7173b79ba7e1f26fce575c1",
+   "byte": 3668
+  },
+  {
+   "path": "assets/mappa/1/9_24.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_24.webp",
+   "sha256": "dd596ae636dde615b745681d8af55fb0c40ca60a26692c66908751836df3630f",
+   "byte": 4374
+  },
+  {
+   "path": "assets/mappa/1/9_25.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_25.webp",
+   "sha256": "bbb631de01d52d695ba67558c712ff9e0d3fcd55908fc995fad3ec208cafdf82",
+   "byte": 1266
+  },
+  {
+   "path": "assets/mappa/1/9_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_3.webp",
+   "sha256": "97eaaa5281199148c468970ef65ff5f81f8b01611ab1666afeb36e5410e26b79",
+   "byte": 2942
+  },
+  {
+   "path": "assets/mappa/1/9_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_4.webp",
+   "sha256": "7526cf6a6d1db29f407242a29960ca8c454583a85bbd7d89e215e0e3ea7c9506",
+   "byte": 4238
+  },
+  {
+   "path": "assets/mappa/1/9_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_5.webp",
+   "sha256": "803700bb2dc77781eaf7dd9092a2c1be9d79741ff519037a6b4bfdf2ac1509f7",
+   "byte": 4800
+  },
+  {
+   "path": "assets/mappa/1/9_6.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_6.webp",
+   "sha256": "b3fcd13d2e5d4673d68403122c7c678ddb9e34088bbe6df3a4750f16c6092bbc",
+   "byte": 5590
+  },
+  {
+   "path": "assets/mappa/1/9_7.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_7.webp",
+   "sha256": "90c9a5ee9523c7a995339fa3b82437981ac48b370ea4bf0346b5a8f28f0af5c7",
+   "byte": 6774
+  },
+  {
+   "path": "assets/mappa/1/9_8.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_8.webp",
+   "sha256": "49580ea69c1338267671ba81d08c31ce60f7ed8df3e9b3c78bf3176473e157f8",
+   "byte": 9130
+  },
+  {
+   "path": "assets/mappa/1/9_9.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa/1/9_9.webp",
+   "sha256": "c8339767151388937b0df497bdd98da462b4ffe9a7ddde1d0524b2999c063277",
+   "byte": 1942
   },
   {
    "path": "dati/aguzza.json",
@@ -65,8 +3809,14 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/luoghi.json",
-   "sha256": "0697b1a349de8b6b5a4d6ccc23452b5f5a1b43d9df018b062643e3032db78d39",
-   "byte": 3371
+   "sha256": "6bdd6eb85d8ab30033bb5b8415d529a2963a790cb50b4edeff2f2d5933ce3a07",
+   "byte": 3370
+  },
+  {
+   "path": "dati/mappa.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/mappa.json",
+   "sha256": "8d798b8f21dc9746d187df55cf3532b61fa62528f084b0c154f8485800d2367e",
+   "byte": 974
   },
   {
    "path": "dati/orari_autobus.json",
@@ -109,6 +3859,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/storia.json",
    "sha256": "1157a1f365ac9b5caad213110f4f47224110fc74763c1d9a004b32a9b55dc837",
    "byte": 19
+  },
+  {
+   "path": "dati/tessere.json",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/tessere.json",
+   "sha256": "acfe20865275353a0c377597e5f168ec5fcaa5e0ca47fabc6a5a68aa21859fc4",
+   "byte": 7153
   },
   {
    "path": "dati/vaporetti.json",
