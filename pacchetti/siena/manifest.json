@@ -1,5 +1,5 @@
 {
- "versione": "0fbd12bd8cda",
+ "versione": "475dae5be876",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -144,6 +144,30 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/battistero-di-san-giovanni_5.webp",
    "sha256": "9dc1013459289e1292fba1a600af98827f5059c6b3c317e7da1a86145b0ebbb0",
    "byte": 182778
+  },
+  {
+   "path": "assets/luoghi/bottini-di-siena.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/bottini-di-siena.webp",
+   "sha256": "1216cbd20636dbb4839a155d39fe73d6ccdbeee9fde106a6e85da3ba45a297ef",
+   "byte": 380562
+  },
+  {
+   "path": "assets/luoghi/bottini-di-siena_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/bottini-di-siena_2.webp",
+   "sha256": "63e70eec3a8c8ae1275647fb066106c50b8a5b28f96ba36d328496f58b69cae1",
+   "byte": 131098
+  },
+  {
+   "path": "assets/luoghi/bottini-di-siena_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/bottini-di-siena_3.webp",
+   "sha256": "082d80005e50f3b4d8d6634b51a36b3fb4a0b64d158bffd1f932129599cd4b65",
+   "byte": 269336
+  },
+  {
+   "path": "assets/luoghi/bottini-di-siena_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/bottini-di-siena_4.webp",
+   "sha256": "a95d607f00f69d0e0dab67ee7658a70f45a3995d192a5faa770e68254b1cbae9",
+   "byte": 102520
   },
   {
    "path": "assets/luoghi/cattedrale-di-santa-maria-assunta.webp",
@@ -4348,8 +4372,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "7f66d33b44686cbdce6dfbf9817ec2dad7e3eb13f4cd4d00d89bba9245b73ae9",
-   "byte": 1155
+   "sha256": "e99076b4891ee292b1ade9939f0010cd385f11da88210417544057c8490afdc6",
+   "byte": 1180
   },
   {
    "path": "dati/itinerari.json",
@@ -4360,8 +4384,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "97e778d476baf7b01aa3f44d395230f4541b6a358d35a395fa1305b5f76e7c9c",
-   "byte": 367825
+   "sha256": "a25aa3a9df74a92b9725d82f3df0ca57b695640ac6270dbd7fbfab99a32416dd",
+   "byte": 368209
   },
   {
    "path": "dati/mappa.json",
@@ -4425,17 +4449,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "fbb2a52b7512",
-   "da": "5a79a1516b90",
-   "data": "2026-11-29",
-   "luoghi_nuovi": [
-    "Orto Botanico dell'Università di Siena",
-    "Palazzo Piccolomini – Archivio di Stato e Museo delle Biccherne",
-    "Loggia della Mercanzia"
-   ],
-   "byte": 835841
-  },
   {
    "versione": "5672d5755fed",
    "da": "fbb2a52b7512",
@@ -4636,6 +4649,17 @@
    ],
    "foto_nuove": 5,
    "byte": 1130554
+  },
+  {
+   "versione": "475dae5be876",
+   "da": "0fbd12bd8cda",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 4,
+   "byte": 1252905
   }
  ]
 }

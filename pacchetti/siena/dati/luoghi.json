@@ -3865,7 +3865,25 @@
         "fr": "Bottini de Sienne (aqueducs souterrains médiévaux)",
         "de": "Bottini von Siena (mittelalterliche unterirdische Wasserleitungen)",
         "es": "Bottini de Siena (acueductos subterráneos medievales)"
-      }
+      },
+      "immagine": {
+        "autore": "LigaDue",
+        "licenza": "CC BY-SA 4.0"
+      },
+      "galleria": [
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0"
+        }
+      ]
     },
     {
       "id": "palazzo-sansedoni",
