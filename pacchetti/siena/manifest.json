@@ -1,5 +1,5 @@
 {
- "versione": "d16aaf2323b6",
+ "versione": "5a10571fd692",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -432,6 +432,30 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-di-storia-naturale-dei-fisiocritici_5.webp",
    "sha256": "f450ccd77c30a78477d761f17d683a7a8cdc5197b27439f987b8c3b19efb19bf",
    "byte": 120792
+  },
+  {
+   "path": "assets/luoghi/oratorio-di-san-bernardino-e-museo-diocesano.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/oratorio-di-san-bernardino-e-museo-diocesano.webp",
+   "sha256": "493891ef584a540c31b9b1db941c8f79094b09fdcdd99805dc8bec19708755c4",
+   "byte": 117686
+  },
+  {
+   "path": "assets/luoghi/oratorio-di-san-bernardino-e-museo-diocesano_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/oratorio-di-san-bernardino-e-museo-diocesano_2.webp",
+   "sha256": "be708e70cbcbb76ee51223bcc930eb17168c34bb78c0d03973b87c1f3e7ed77f",
+   "byte": 250856
+  },
+  {
+   "path": "assets/luoghi/oratorio-di-san-bernardino-e-museo-diocesano_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/oratorio-di-san-bernardino-e-museo-diocesano_3.webp",
+   "sha256": "61985d8513ec3fc0a053684cb0170b98be27996fcc3fcfc67d916c69164432a8",
+   "byte": 163376
+  },
+  {
+   "path": "assets/luoghi/oratorio-di-san-bernardino-e-museo-diocesano_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/oratorio-di-san-bernardino-e-museo-diocesano_4.webp",
+   "sha256": "df355410da864812990b45598f8864e70bcf7fdbbeff0c3f24428a9063c79244",
+   "byte": 196960
   },
   {
    "path": "assets/luoghi/orto-botanico-universita-di-siena.webp",
@@ -4294,8 +4318,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "9a70f322d1edbfbca52f4e6d6ab9c63cfc6910c69b0a34e2d1efd7c645883bad",
-   "byte": 1060
+   "sha256": "165bbbc58aded6433ee911ef705177da069ec234f9f027f4c2f536e3e59dcd1b",
+   "byte": 1113
   },
   {
    "path": "dati/itinerari.json",
@@ -4306,8 +4330,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "2f56c8fb4c4a3f9c522e129bf9ae26b643d36222bfcede2b20f9efd76520add9",
-   "byte": 366620
+   "sha256": "1091f16c7b304b7a372667ef68403e65fbc3f5da9a861bd429904f37d92e3c03",
+   "byte": 367373
   },
   {
    "path": "dati/mappa.json",
@@ -4371,18 +4395,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "659d6c4b5ad3",
-   "da": "86763d2aa527",
-   "data": "2026-11-29",
-   "luoghi_nuovi": [
-    "Piazza Salimbeni e Palazzo Salimbeni",
-    "Palazzo Chigi Saracini",
-    "Basilica di San Clemente in Santa Maria dei Servi",
-    "Insigne Collegiata di Santa Maria in Provenzano"
-   ],
-   "byte": 771326
-  },
   {
    "versione": "5a79a1516b90",
    "da": "659d6c4b5ad3",
@@ -4581,6 +4593,17 @@
    ],
    "foto_nuove": 5,
    "byte": 1089862
+  },
+  {
+   "versione": "5a10571fd692",
+   "da": "d16aaf2323b6",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 4,
+   "byte": 1097364
   }
  ]
 }

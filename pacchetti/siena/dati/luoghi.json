@@ -3551,7 +3551,29 @@
       "biglietto": {
         "intero": 14,
         "ridotto": 3
-      }
+      },
+      "immagine": {
+        "autore": "MarkusMark",
+        "licenza": "Pubblico dominio",
+        "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/7101680"
+      },
+      "galleria": [
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 3.0",
+          "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/29212854"
+        },
+        {
+          "autore": "Domenico Beccafumi",
+          "licenza": "Pubblico dominio",
+          "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/15451428"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY-SA 3.0",
+          "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/29212670"
+        }
+      ]
     },
     {
       "id": "sinagoga-e-museo-ebraico-di-siena",
