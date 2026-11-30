@@ -1,5 +1,5 @@
 {
- "versione": "3356631a4db5",
+ "versione": "f6023b71eb48",
  "voce": "it-IT-Chirp3-HD-Kore",
  "luoghi": {
   "basilica-di-san-clemente-in-santa-maria-dei-servi": {
@@ -101,6 +101,21 @@
      "secondi": 88,
      "sha256": "db18b42705aaf9e391ba9ad5a87276e275e61cf254082150b64fc2e89cea5bea",
      "testo": "f592f989a819624f"
+    }
+   ]
+  },
+  "chiesa-di-sant-agostino": {
+   "byte": 1331612,
+   "secondi": 222,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "chiesa-di-sant-agostino.mp3",
+     "byte": 1331612,
+     "secondi": 222,
+     "sha256": "22c6753944cf8ff14194a0902c38d689305a38a401a3a8037615cd08b1165444",
+     "testo": "c2f9f4d4eacc687f"
     }
    ]
   },
@@ -236,6 +251,21 @@
      "secondi": 208,
      "sha256": "2ffc41b7dadcad70bd8bd81bd0e9313c0a045fadd16c550b96d38b5a4ed23a6f",
      "testo": "754e39ce96bc9f99"
+    }
+   ]
+  },
+  "palazzo-delle-papesse": {
+   "byte": 1281500,
+   "secondi": 214,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "palazzo-delle-papesse.mp3",
+     "byte": 1281500,
+     "secondi": 214,
+     "sha256": "483467055002798ca1de4517d7f129879963413e2d67ab8a54be743d24805b8a",
+     "testo": "7c66ea7592aaa296"
     }
    ]
   },
