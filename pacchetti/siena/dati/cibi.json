@@ -1,4 +1,640 @@
 {
  "_nota": "Siena: cibi e prodotti tipici",
- "cibi": []
+ "cibi": [
+  {
+   "id": "pici-senesi",
+   "nome": "Pici senesi",
+   "portata": "primo",
+   "testo": {
+    "it": "I pici sono uno dei simboli gastronomici del Senese, soprattutto della Val d'Orcia e della Val di Chiana. Nascono come pasta contadina: pochi ingredienti, facilmente reperibili, e una lavorazione interamente manuale. Le origini molto antiche vengono talvolta ricondotte agli Etruschi, ma non esiste una prova definitiva che consenta di datarne con certezza la nascita.\n\nI condimenti tradizionali più caratteristici sono le briciole di pane toscano rosolate nell'olio, il sugo all'aglione, il ragù di nana (anatra) e il cacio e pepe.\n\nCuriosità: il gesto di lavorare la pasta con le mani per ottenere cordoncini lunghi e spessi si chiama «appiciare». I pici non devono essere perfettamente uguali: la loro irregolarità è parte della loro identità.",
+    "en": "Pici are one of the gastronomic symbols of the Siena area, especially of the Val d'Orcia and the Val di Chiana. They began as peasant pasta: few ingredients, easy to find, and entirely hand-made. Their very ancient origins are sometimes traced back to the Etruscans, but there is no definitive proof that allows their birth to be dated with certainty.\n\nThe most characteristic traditional sauces are Tuscan breadcrumbs toasted in oil, aglione sauce (a rich garlic and tomato sauce), nana (duck) ragù and cacio e pepe.\n\nDid you know? The gesture of working the dough by hand to obtain long, thick strands is called “appiciare”. Pici do not have to be perfectly identical: their irregularity is part of their identity.",
+    "fr": "Les pici sont l'un des symboles gastronomiques du Siennois, surtout du Val d'Orcia et du Val di Chiana. Ils sont nés comme pâtes paysannes : peu d'ingrédients, faciles à trouver, et une préparation entièrement manuelle. Leurs origines très anciennes sont parfois attribuées aux Étrusques, mais il n'existe aucune preuve définitive permettant d'en dater la naissance avec certitude.\n\nLes sauces traditionnelles les plus caractéristiques sont la chapelure de pain toscan dorée à l'huile, la sauce à l'aglione (une riche sauce à l'ail et à la tomate), le ragoût de nana (canard) et le cacio e pepe.\n\nLe saviez-vous ? Le geste qui consiste à travailler la pâte à la main pour obtenir de longs et épais cordons s'appelle « appiciare ». Les pici ne doivent pas être parfaitement identiques : leur irrégularité fait partie de leur identité.",
+    "de": "Pici sind eines der gastronomischen Symbole der Gegend um Siena, besonders des Val d'Orcia und des Val di Chiana. Sie entstanden als bäuerliche Pasta: wenige, leicht erhältliche Zutaten und eine ganz von Hand ausgeführte Herstellung. Ihre sehr alten Ursprünge werden manchmal auf die Etrusker zurückgeführt, doch es gibt keinen endgültigen Beweis, der ihre Entstehung sicher datieren ließe.\n\nZu den typischen traditionellen Saucen gehören in Öl geröstete Brösel von toskanischem Brot, die Aglione-Sauce (eine kräftige Knoblauch-Tomaten-Sauce), das Ragù von der Nana (Ente) und Cacio e Pepe.\n\nWusstest du? Das Formen des Teigs mit den Händen zu langen, dicken Strängen heißt „appiciare“. Pici müssen nicht vollkommen gleich sein: Ihre Unregelmäßigkeit gehört zu ihrer Identität.",
+    "es": "Los pici son uno de los símbolos gastronómicos del territorio de Siena, sobre todo del Val d'Orcia y del Val di Chiana. Nacen como pasta campesina: pocos ingredientes, fáciles de encontrar, y una elaboración totalmente manual. Sus orígenes muy antiguos se atribuyen a veces a los etruscos, pero no existe una prueba definitiva que permita fechar con certeza su nacimiento.\n\nLas salsas tradicionales más características son el pan rallado toscano dorado en aceite, la salsa all'aglione (una salsa intensa de ajo y tomate), el ragú de nana (pato) y el cacio e pepe.\n\nCuriosidad: el gesto de trabajar la masa con las manos para obtener cordones largos y gruesos se llama «appiciare». Los pici no tienen que ser perfectamente iguales: su irregularidad forma parte de su identidad."
+   },
+   "ricetta": {
+    "porzioni": 4,
+    "preparazione": {
+     "it": "30 min di riposo dell'impasto + pochi minuti di cottura",
+     "en": "30 min resting the dough + a few minutes cooking",
+     "fr": "30 min de repos de la pâte + quelques minutes de cuisson",
+     "de": "30 Min. Teig ruhen lassen + wenige Minuten Garzeit",
+     "es": "30 min de reposo de la masa + pocos minutos de cocción"
+    },
+    "ingredienti": {
+     "it": [
+      "400 g di farina",
+      "Circa 200 ml di acqua",
+      "1 cucchiaio di olio extravergine d'oliva",
+      "Sale"
+     ],
+     "en": [
+      "400 g flour",
+      "About 200 ml water",
+      "1 tablespoon extra virgin olive oil",
+      "Salt"
+     ],
+     "fr": [
+      "400 g de farine",
+      "Environ 200 ml d'eau",
+      "1 cuillère à soupe d'huile d'olive extra vierge",
+      "Sel"
+     ],
+     "de": [
+      "400 g Mehl",
+      "Etwa 200 ml Wasser",
+      "1 Esslöffel natives Olivenöl extra",
+      "Salz"
+     ],
+     "es": [
+      "400 g de harina",
+      "Unos 200 ml de agua",
+      "1 cucharada de aceite de oliva virgen extra",
+      "Sal"
+     ]
+    },
+    "passaggi": {
+     "it": [
+      "Prepara l'impasto. Disponi la farina a fontana, aggiungi sale, olio e acqua poco alla volta e impasta fino a ottenere un composto liscio ed elastico.",
+      "Fai riposare. Lascia riposare l'impasto coperto per circa 30 minuti.",
+      "Forma i pici. Stendi l'impasto in una sfoglia spessa, ricava delle striscioline e arrotolale con le mani sulla spianatoia fino a formare lunghi spaghetti irregolari.",
+      "Cuoci. Cuoci i pici in acqua bollente salata per alcuni minuti, assaggiandoli per verificare la cottura, e condiscili a piacere."
+     ],
+     "en": [
+      "Make the dough. Pour the flour into a mound, add salt, oil and water little by little and knead until smooth and elastic.",
+      "Let it rest. Leave the dough covered for about 30 minutes.",
+      "Shape the pici. Roll the dough into a thick sheet, cut it into thin strips and roll them with your hands on the board until you have long, irregular spaghetti.",
+      "Cook. Cook the pici in boiling salted water for a few minutes, tasting to check, and dress them as you like."
+     ],
+     "fr": [
+      "Prépare la pâte. Dispose la farine en fontaine, ajoute le sel, l'huile et l'eau peu à peu et pétris jusqu'à obtenir une pâte lisse et élastique.",
+      "Laisse reposer. Laisse la pâte couverte pendant environ 30 minutes.",
+      "Façonne les pici. Étale la pâte en une abaisse épaisse, découpe de petites bandes et roule-les avec les mains sur le plan de travail pour obtenir de longs spaghettis irréguliers.",
+      "Cuis. Cuis les pici quelques minutes dans l'eau bouillante salée en les goûtant pour vérifier la cuisson, puis assaisonne-les à ton goût."
+     ],
+     "de": [
+      "Bereite den Teig zu. Häufe das Mehl zu einem Berg, gib nach und nach Salz, Öl und Wasser dazu und knete, bis ein glatter, elastischer Teig entsteht.",
+      "Lass ihn ruhen. Lass den Teig abgedeckt etwa 30 Minuten ruhen.",
+      "Forme die Pici. Rolle den Teig zu einer dicken Platte aus, schneide dünne Streifen und rolle sie mit den Händen auf der Arbeitsfläche zu langen, unregelmäßigen Spaghetti.",
+      "Koche sie. Koche die Pici einige Minuten in kochendem Salzwasser, probiere zwischendurch, und würze sie nach Belieben."
+     ],
+     "es": [
+      "Prepara la masa. Pon la harina en forma de volcán, añade sal, aceite y agua poco a poco y amasa hasta obtener una mezcla lisa y elástica.",
+      "Déjala reposar. Deja reposar la masa tapada unos 30 minutos.",
+      "Da forma a los pici. Extiende la masa en una lámina gruesa, corta tiras finas y enróllalas con las manos sobre la mesa hasta formar espaguetis largos e irregulares.",
+      "Cuécelos. Cuece los pici unos minutos en agua hirviendo con sal, probándolos para comprobar la cocción, y aliña a tu gusto."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ribollita-alla-senese",
+   "nome": "Ribollita alla senese",
+   "portata": "primo",
+   "testo": {
+    "it": "La ribollita è una zuppa della tradizione contadina toscana, diffusa anche nel territorio senese. Nasce dall'esigenza di recuperare il pane raffermo e utilizzare le verdure disponibili nell'orto. Il nome deriva dalla consuetudine di prepararla in quantità abbondante e riscaldarla nei giorni successivi: la seconda cottura rende il sapore più intenso.\n\nCuriosità: non esiste un'unica ricetta, e ogni famiglia ha la propria combinazione di verdure e legumi. Il cavolo nero è uno degli ingredienti che più caratterizzano questa preparazione.",
+    "en": "Ribollita is a soup from Tuscan peasant tradition, also common in the Siena area. It began from the need to use up stale bread and the vegetables available from the garden. The name comes from the habit of making it in large quantity and reheating it over the following days: the second cooking makes the flavour more intense.\n\nDid you know? There is no single recipe, and every family has its own combination of vegetables and legumes. Black cabbage (cavolo nero) is one of the ingredients that most characterise this dish.",
+    "fr": "La ribollita est une soupe de la tradition paysanne toscane, répandue aussi dans le Siennois. Elle est née du besoin de récupérer le pain rassis et d'utiliser les légumes du potager. Le nom vient de l'habitude de la préparer en grande quantité et de la réchauffer les jours suivants : la seconde cuisson rend le goût plus intense.\n\nLe saviez-vous ? Il n'existe pas de recette unique, et chaque famille a sa propre combinaison de légumes et de légumineuses. Le chou noir est l'un des ingrédients qui caractérisent le plus cette préparation.",
+    "de": "Die Ribollita ist eine Suppe der toskanischen Bauerntradition, die auch in der Gegend um Siena verbreitet ist. Sie entstand aus der Notwendigkeit, altbackenes Brot und das Gemüse aus dem Garten zu verwerten. Der Name kommt von der Gewohnheit, sie in großer Menge zuzubereiten und an den folgenden Tagen aufzuwärmen: Das zweite Kochen macht den Geschmack intensiver.\n\nWusstest du? Es gibt kein einheitliches Rezept, jede Familie hat ihre eigene Kombination aus Gemüse und Hülsenfrüchten. Schwarzkohl gehört zu den Zutaten, die dieses Gericht am stärksten prägen.",
+    "es": "La ribollita es una sopa de la tradición campesina toscana, extendida también en el territorio de Siena. Nace de la necesidad de aprovechar el pan duro y las verduras disponibles en la huerta. El nombre procede de la costumbre de prepararla en abundancia y recalentarla los días siguientes: la segunda cocción hace el sabor más intenso.\n\nCuriosidad: no existe una única receta, y cada familia tiene su propia combinación de verduras y legumbres. La col negra es uno de los ingredientes que más caracterizan este plato."
+   },
+   "ricetta": {
+    "porzioni": 4,
+    "preparazione": {
+     "it": "cottura lenta fino a quando le verdure sono morbide + riposo di una notte",
+     "en": "slow cooking until the vegetables are soft + overnight rest",
+     "fr": "cuisson lente jusqu'à ce que les légumes soient tendres + repos d'une nuit",
+     "de": "langes Garen, bis das Gemüse weich ist + Ruhen über Nacht",
+     "es": "cocción lenta hasta que las verduras estén tiernas + reposo de una noche"
+    },
+    "ingredienti": {
+     "it": [
+      "300 g di fagioli cannellini già lessati",
+      "250 g di cavolo nero",
+      "200 g di cavolo verza",
+      "2 carote",
+      "2 coste di sedano",
+      "1 cipolla",
+      "2 patate",
+      "300 g di pane toscano raffermo",
+      "Passata o pomodori pelati",
+      "Olio extravergine d'oliva, sale e pepe"
+     ],
+     "en": [
+      "300 g cooked cannellini beans",
+      "250 g black cabbage (cavolo nero)",
+      "200 g savoy cabbage",
+      "2 carrots",
+      "2 celery stalks",
+      "1 onion",
+      "2 potatoes",
+      "300 g stale Tuscan bread",
+      "Tomato passata or peeled tomatoes",
+      "Extra virgin olive oil, salt and pepper"
+     ],
+     "fr": [
+      "300 g de haricots cannellini déjà cuits",
+      "250 g de chou noir",
+      "200 g de chou frisé",
+      "2 carottes",
+      "2 branches de céleri",
+      "1 oignon",
+      "2 pommes de terre",
+      "300 g de pain toscan rassis",
+      "Coulis ou tomates pelées",
+      "Huile d'olive extra vierge, sel et poivre"
+     ],
+     "de": [
+      "300 g bereits gekochte Cannellini-Bohnen",
+      "250 g Schwarzkohl",
+      "200 g Wirsing",
+      "2 Karotten",
+      "2 Stangen Sellerie",
+      "1 Zwiebel",
+      "2 Kartoffeln",
+      "300 g altbackenes toskanisches Brot",
+      "Passierte Tomaten oder geschälte Tomaten",
+      "Natives Olivenöl extra, Salz und Pfeffer"
+     ],
+     "es": [
+      "300 g de judías cannellini ya cocidas",
+      "250 g de col negra",
+      "200 g de col rizada",
+      "2 zanahorias",
+      "2 ramas de apio",
+      "1 cebolla",
+      "2 patatas",
+      "300 g de pan toscano duro",
+      "Tomate triturado o tomates pelados",
+      "Aceite de oliva virgen extra, sal y pimienta"
+     ]
+    },
+    "passaggi": {
+     "it": [
+      "Prepara il soffritto. Fai appassire cipolla, sedano e carote in un po' d'olio.",
+      "Aggiungi le verdure. Unisci le patate a cubetti, il cavolo nero e la verza tagliati a strisce, quindi il pomodoro e i fagioli.",
+      "Cuoci. Copri con acqua o brodo vegetale e cuoci lentamente fino a quando le verdure saranno morbide.",
+      "Aggiungi il pane. Unisci il pane raffermo a pezzi e lascia che assorba il liquido.",
+      "Fai riposare. Per rispettare la tradizione, lascia riposare la zuppa e riscaldala il giorno successivo, aggiungendo un filo d'olio a crudo."
+     ],
+     "en": [
+      "Make the soffritto. Soften onion, celery and carrots in a little oil.",
+      "Add the vegetables. Add the diced potatoes, the black cabbage and savoy cabbage cut into strips, then the tomato and the beans.",
+      "Cook. Cover with water or vegetable stock and cook slowly until the vegetables are soft.",
+      "Add the bread. Add the stale bread in pieces and let it absorb the liquid.",
+      "Let it rest. To follow tradition, let the soup rest and reheat it the next day, adding a drizzle of raw oil."
+     ],
+     "fr": [
+      "Prépare le soffritto. Fais revenir doucement l'oignon, le céleri et les carottes dans un peu d'huile.",
+      "Ajoute les légumes. Ajoute les pommes de terre en dés, le chou noir et le chou frisé coupés en lanières, puis la tomate et les haricots.",
+      "Cuis. Couvre d'eau ou de bouillon de légumes et cuis lentement jusqu'à ce que les légumes soient tendres.",
+      "Ajoute le pain. Ajoute le pain rassis en morceaux et laisse-le absorber le liquide.",
+      "Laisse reposer. Pour respecter la tradition, laisse reposer la soupe et réchauffe-la le lendemain, en ajoutant un filet d'huile crue."
+     ],
+     "de": [
+      "Bereite das Soffritto zu. Dünste Zwiebel, Sellerie und Karotten in etwas Öl an.",
+      "Gib das Gemüse dazu. Füge die gewürfelten Kartoffeln, den in Streifen geschnittenen Schwarzkohl und Wirsing, dann die Tomaten und die Bohnen hinzu.",
+      "Koche. Bedecke alles mit Wasser oder Gemüsebrühe und koche langsam, bis das Gemüse weich ist.",
+      "Gib das Brot dazu. Gib das altbackene Brot in Stücken dazu und lass es die Flüssigkeit aufsaugen.",
+      "Lass sie ruhen. Der Tradition entsprechend lässt du die Suppe ruhen und wärmst sie am nächsten Tag auf, mit einem Schuss rohem Öl."
+     ],
+     "es": [
+      "Prepara el sofrito. Pocha la cebolla, el apio y las zanahorias en un poco de aceite.",
+      "Añade las verduras. Incorpora las patatas en dados, la col negra y la col rizada cortadas en tiras, luego el tomate y las judías.",
+      "Cuece. Cubre con agua o caldo vegetal y cuece lentamente hasta que las verduras estén tiernas.",
+      "Añade el pan. Incorpora el pan duro en trozos y deja que absorba el líquido.",
+      "Déjala reposar. Para respetar la tradición, deja reposar la sopa y recaliéntala al día siguiente, añadiendo un chorrito de aceite en crudo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "acquacotta",
+   "nome": "Acquacotta",
+   "portata": "primo",
+   "testo": {
+    "it": "L'acquacotta è una zuppa povera della tradizione rurale della Toscana meridionale, particolarmente legata alla Maremma ma conosciuta anche nelle campagne del Senese. Era il pasto dei lavoratori e dei pastori: si preparava con ciò che si aveva a disposizione, soprattutto verdure, cipolle e pane secco.\n\nCuriosità: il nome significa letteralmente «acqua cotta». È una preparazione che cambia molto da una zona all'altra: in alcune versioni si aggiungono patate, verdure di stagione o erbe spontanee.",
+    "en": "Acquacotta is a humble soup from the rural tradition of southern Tuscany, especially tied to the Maremma but also known in the countryside around Siena. It was the meal of workers and shepherds: it was made with whatever was at hand, mainly vegetables, onions and dry bread.\n\nDid you know? The name literally means “cooked water”. It changes a lot from one area to another: some versions add potatoes, seasonal vegetables or wild herbs.",
+    "fr": "L'acquacotta est une soupe pauvre de la tradition rurale de la Toscane méridionale, particulièrement liée à la Maremme mais connue aussi dans les campagnes du Siennois. C'était le repas des ouvriers et des bergers : on la préparait avec ce que l'on avait sous la main, surtout des légumes, des oignons et du pain sec.\n\nLe saviez-vous ? Le nom signifie littéralement « eau cuite ». C'est une préparation qui change beaucoup d'une zone à l'autre : certaines versions ajoutent des pommes de terre, des légumes de saison ou des herbes sauvages.",
+    "de": "Die Acquacotta ist eine einfache Suppe der ländlichen Tradition der südlichen Toskana, besonders mit der Maremma verbunden, aber auch auf dem Land um Siena bekannt. Sie war die Mahlzeit von Arbeitern und Hirten: Man bereitete sie mit dem zu, was zur Verfügung stand, vor allem Gemüse, Zwiebeln und trockenem Brot.\n\nWusstest du? Der Name bedeutet wörtlich „gekochtes Wasser“. Das Gericht verändert sich von Gegend zu Gegend stark: In manchen Varianten kommen Kartoffeln, saisonales Gemüse oder wilde Kräuter dazu.",
+    "es": "La acquacotta es una sopa humilde de la tradición rural de la Toscana meridional, especialmente ligada a la Maremma pero conocida también en el campo de Siena. Era la comida de trabajadores y pastores: se preparaba con lo que había a mano, sobre todo verduras, cebollas y pan duro.\n\nCuriosidad: el nombre significa literalmente «agua cocida». Es una preparación que cambia mucho de una zona a otra: algunas versiones añaden patatas, verduras de temporada o hierbas silvestres."
+   },
+   "ricetta": {
+    "porzioni": 4,
+    "preparazione": {
+     "it": "circa 40 min di cottura",
+     "en": "about 40 min cooking",
+     "fr": "environ 40 min de cuisson",
+     "de": "etwa 40 Min. Garzeit",
+     "es": "unos 40 min de cocción"
+    },
+    "ingredienti": {
+     "it": [
+      "4 fette di pane casereccio raffermo",
+      "2 cipolle",
+      "2 coste di sedano",
+      "2 pomodori maturi",
+      "4 uova",
+      "Pecorino grattugiato",
+      "Olio extravergine d'oliva, sale e pepe"
+     ],
+     "en": [
+      "4 slices of stale country bread",
+      "2 onions",
+      "2 celery stalks",
+      "2 ripe tomatoes",
+      "4 eggs",
+      "Grated pecorino",
+      "Extra virgin olive oil, salt and pepper"
+     ],
+     "fr": [
+      "4 tranches de pain de campagne rassis",
+      "2 oignons",
+      "2 branches de céleri",
+      "2 tomates mûres",
+      "4 œufs",
+      "Pecorino râpé",
+      "Huile d'olive extra vierge, sel et poivre"
+     ],
+     "de": [
+      "4 Scheiben altbackenes Landbrot",
+      "2 Zwiebeln",
+      "2 Stangen Sellerie",
+      "2 reife Tomaten",
+      "4 Eier",
+      "Geriebener Pecorino",
+      "Natives Olivenöl extra, Salz und Pfeffer"
+     ],
+     "es": [
+      "4 rebanadas de pan casero duro",
+      "2 cebollas",
+      "2 ramas de apio",
+      "2 tomates maduros",
+      "4 huevos",
+      "Pecorino rallado",
+      "Aceite de oliva virgen extra, sal y pimienta"
+     ]
+    },
+    "passaggi": {
+     "it": [
+      "Prepara le verdure. Affetta cipolle e sedano e fai appassire lentamente in una pentola con olio.",
+      "Cuoci la zuppa. Aggiungi i pomodori a pezzi, copri con acqua e cuoci a fuoco moderato per circa 40 minuti.",
+      "Prepara le ciotole. Sistema il pane tostato nelle ciotole e versa sopra la zuppa bollente.",
+      "Aggiungi le uova. Aggiungi un uovo per porzione, lasciandolo cuocere nel brodo caldo oppure cuocendolo direttamente nella pentola.",
+      "Completa. Termina con pecorino e pepe."
+     ],
+     "en": [
+      "Prepare the vegetables. Slice onions and celery and soften them slowly in a pot with oil.",
+      "Cook the soup. Add the chopped tomatoes, cover with water and cook over moderate heat for about 40 minutes.",
+      "Prepare the bowls. Place the toasted bread in the bowls and pour the boiling soup over it.",
+      "Add the eggs. Add one egg per serving, letting it cook in the hot broth, or cook it directly in the pot.",
+      "Finish. Top with pecorino and pepper."
+     ],
+     "fr": [
+      "Prépare les légumes. Émince les oignons et le céleri et fais-les fondre lentement dans une casserole avec de l'huile.",
+      "Cuis la soupe. Ajoute les tomates en morceaux, couvre d'eau et cuis à feu moyen pendant environ 40 minutes.",
+      "Prépare les bols. Place le pain grillé dans les bols et verse dessus la soupe bouillante.",
+      "Ajoute les œufs. Ajoute un œuf par portion, en le laissant cuire dans le bouillon chaud, ou cuis-le directement dans la casserole.",
+      "Termine. Finis avec du pecorino et du poivre."
+     ],
+     "de": [
+      "Bereite das Gemüse zu. Schneide Zwiebeln und Sellerie in Scheiben und dünste sie langsam in einem Topf mit Öl an.",
+      "Koche die Suppe. Gib die gehackten Tomaten dazu, bedecke alles mit Wasser und koche bei mittlerer Hitze etwa 40 Minuten.",
+      "Bereite die Schalen vor. Lege das geröstete Brot in die Schalen und gieße die kochend heiße Suppe darüber.",
+      "Gib die Eier dazu. Gib pro Portion ein Ei dazu und lass es in der heißen Brühe garen, oder gare es direkt im Topf.",
+      "Vollende das Gericht. Gib zum Schluss Pecorino und Pfeffer darüber."
+     ],
+     "es": [
+      "Prepara las verduras. Corta la cebolla y el apio en rodajas y pocha lentamente en una olla con aceite.",
+      "Cuece la sopa. Añade los tomates en trozos, cubre con agua y cuece a fuego moderado unos 40 minutos.",
+      "Prepara los cuencos. Coloca el pan tostado en los cuencos y vierte encima la sopa hirviendo.",
+      "Añade los huevos. Añade un huevo por ración, dejándolo cocer en el caldo caliente, o cuécelo directamente en la olla.",
+      "Termina. Remata con pecorino y pimienta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "crostini-neri-senesi",
+   "nome": "Crostini neri toscani",
+   "portata": "antipasto",
+   "testo": {
+    "it": "I crostini neri sono uno degli antipasti più riconoscibili della cucina toscana e sono presenti anche sulle tavole senesi. Nascono dalla cucina del recupero, che utilizzava le parti meno pregiate del pollo e le trasformava in una crema saporita da spalmare sul pane.\n\nCuriosità: il paté tradizionale non è sempre completamente liscio, e alcune versioni mantengono una consistenza granulosa. In certe ricette si aggiunge anche un po' di milza o di carne di pollo.",
+    "en": "Crostini neri are one of the most recognisable starters of Tuscan cooking and are also found on Sienese tables. They come from the cooking of recovery, which took the less prized parts of the chicken and turned them into a tasty cream to spread on bread.\n\nDid you know? The traditional pâté is not always completely smooth, and some versions keep a grainy texture. Some recipes also add a little spleen or chicken meat.",
+    "fr": "Les crostini neri sont l'un des amuse-bouches les plus reconnaissables de la cuisine toscane et on les trouve aussi sur les tables siennoises. Ils viennent de la cuisine de récupération, qui utilisait les morceaux les moins nobles du poulet pour en faire une crème savoureuse à tartiner sur le pain.\n\nLe saviez-vous ? Le pâté traditionnel n'est pas toujours parfaitement lisse, et certaines versions gardent une texture granuleuse. Certaines recettes ajoutent aussi un peu de rate ou de viande de poulet.",
+    "de": "Crostini neri gehören zu den bekanntesten Vorspeisen der toskanischen Küche und finden sich auch auf den Tischen von Siena. Sie stammen aus der Resteküche, die die weniger edlen Teile des Huhns zu einer würzigen Creme zum Aufstreichen auf Brot verarbeitete.\n\nWusstest du? Die traditionelle Pastete ist nicht immer ganz glatt, manche Varianten behalten eine körnige Konsistenz. In manchen Rezepten kommt auch etwas Milz oder Hühnerfleisch dazu.",
+    "es": "Los crostini neri son uno de los entrantes más reconocibles de la cocina toscana y también están presentes en las mesas de Siena. Nacen de la cocina de aprovechamiento, que usaba las partes menos valoradas del pollo y las transformaba en una crema sabrosa para untar en el pan.\n\nCuriosidad: el paté tradicional no siempre es totalmente liso, y algunas versiones mantienen una textura granulosa. En ciertas recetas se añade también un poco de bazo o de carne de pollo."
+   },
+   "ricetta": {
+    "porzioni": 4,
+    "ingredienti": {
+     "it": [
+      "300 g di fegatini di pollo",
+      "1 cipolla piccola",
+      "2-3 filetti di acciuga",
+      "Capperi",
+      "Vino bianco o Vin Santo",
+      "Brodo",
+      "Pane toscano",
+      "Olio extravergine d'oliva, sale e pepe"
+     ],
+     "en": [
+      "300 g chicken livers",
+      "1 small onion",
+      "2-3 anchovy fillets",
+      "Capers",
+      "White wine or Vin Santo",
+      "Stock",
+      "Tuscan bread",
+      "Extra virgin olive oil, salt and pepper"
+     ],
+     "fr": [
+      "300 g de foies de volaille",
+      "1 petit oignon",
+      "2-3 filets d'anchois",
+      "Câpres",
+      "Vin blanc ou Vin Santo",
+      "Bouillon",
+      "Pain toscan",
+      "Huile d'olive extra vierge, sel et poivre"
+     ],
+     "de": [
+      "300 g Hühnerleber",
+      "1 kleine Zwiebel",
+      "2-3 Sardellenfilets",
+      "Kapern",
+      "Weißwein oder Vin Santo",
+      "Brühe",
+      "Toskanisches Brot",
+      "Natives Olivenöl extra, Salz und Pfeffer"
+     ],
+     "es": [
+      "300 g de hígados de pollo",
+      "1 cebolla pequeña",
+      "2-3 filetes de anchoa",
+      "Alcaparras",
+      "Vino blanco o Vin Santo",
+      "Caldo",
+      "Pan toscano",
+      "Aceite de oliva virgen extra, sal y pimienta"
+     ]
+    },
+    "passaggi": {
+     "it": [
+      "Prepara la base. Trita la cipolla e falla appassire nell'olio.",
+      "Cuoci i fegatini. Aggiungi i fegatini puliti e tagliati a pezzetti, sfuma con vino bianco o Vin Santo e cuoci con poco brodo.",
+      "Prepara la crema. Unisci acciughe e capperi, quindi trita o frulla il composto fino a ottenere una crema rustica.",
+      "Servi. Spalma la crema sulle fette di pane tostato e servi tiepido."
+     ],
+     "en": [
+      "Make the base. Chop the onion and soften it in oil.",
+      "Cook the livers. Add the cleaned livers cut into small pieces, deglaze with white wine or Vin Santo and cook with a little stock.",
+      "Make the cream. Add anchovies and capers, then chop or blend the mixture to a rustic cream.",
+      "Serve. Spread the cream on slices of toasted bread and serve warm."
+     ],
+     "fr": [
+      "Prépare la base. Hache l'oignon et fais-le fondre dans l'huile.",
+      "Cuis les foies. Ajoute les foies nettoyés et coupés en petits morceaux, déglace avec du vin blanc ou du Vin Santo et cuis avec un peu de bouillon.",
+      "Prépare la crème. Ajoute les anchois et les câpres, puis hache ou mixe le mélange pour obtenir une crème rustique.",
+      "Sers. Étale la crème sur les tranches de pain grillé et sers tiède."
+     ],
+     "de": [
+      "Bereite die Basis zu. Hacke die Zwiebel und dünste sie in Öl an.",
+      "Gare die Leber. Gib die gesäuberte, in kleine Stücke geschnittene Leber dazu, lösche mit Weißwein oder Vin Santo ab und gare sie mit wenig Brühe.",
+      "Bereite die Creme zu. Füge Sardellen und Kapern hinzu, dann hacke oder püriere die Masse zu einer rustikalen Creme.",
+      "Serviere. Streiche die Creme auf geröstete Brotscheiben und serviere sie lauwarm."
+     ],
+     "es": [
+      "Prepara la base. Pica la cebolla y pochala en el aceite.",
+      "Cuece los hígados. Añade los hígados limpios y cortados en trocitos, desglasa con vino blanco o Vin Santo y cuece con un poco de caldo.",
+      "Prepara la crema. Añade las anchoas y las alcaparras, luego pica o tritura la mezcla hasta obtener una crema rústica.",
+      "Sirve. Unta la crema sobre rebanadas de pan tostado y sirve templado."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cinta-senese-in-umido",
+   "nome": "Cinta Senese in umido",
+   "portata": "secondo",
+   "testo": {
+    "it": "La Cinta Senese è una razza suina autoctona del territorio senese, riconoscibile dalla caratteristica fascia bianca che attraversa il mantello scuro. È una presenza storica nelle campagne locali e oggi è tutelata dalla denominazione DOP. La sua carne è utilizzata sia fresca sia per la produzione di salumi.\n\nCuriosità: la Cinta Senese non è soltanto un ingrediente, ma un simbolo dell'allevamento tradizionale locale. Tra i prodotti più noti ci sono prosciutto, salame, capocollo, pancetta e guanciale.",
+    "en": "The Cinta Senese is a pig breed native to the Siena area, recognisable by the white band that crosses its dark coat. It has long been present in the local countryside and is now protected by the DOP designation. Its meat is used both fresh and for making cured meats.\n\nDid you know? The Cinta Senese is not just an ingredient but a symbol of traditional local farming. Among its best-known products are ham, salami, capocollo, pancetta and guanciale.",
+    "fr": "La Cinta Senese est une race porcine autochtone du territoire de Sienne, reconnaissable à la bande blanche qui traverse sa robe sombre. Elle est présente depuis longtemps dans les campagnes locales et est aujourd'hui protégée par l'appellation DOP. Sa viande est utilisée aussi bien fraîche que pour la production de charcuteries.\n\nLe saviez-vous ? La Cinta Senese n'est pas seulement un ingrédient, c'est un symbole de l'élevage traditionnel local. Parmi ses produits les plus connus figurent le jambon, le saucisson, le capocollo, la pancetta et le guanciale.",
+    "de": "Die Cinta Senese ist eine einheimische Schweinerasse der Gegend um Siena, erkennbar an dem weißen Band, das das dunkle Fell durchzieht. Sie ist seit langem auf dem Land der Gegend präsent und wird heute durch die DOP-Bezeichnung geschützt. Ihr Fleisch wird sowohl frisch als auch für die Herstellung von Wurstwaren verwendet.\n\nWusstest du? Die Cinta Senese ist nicht nur eine Zutat, sondern ein Symbol der traditionellen lokalen Viehzucht. Zu den bekanntesten Produkten gehören Schinken, Salami, Capocollo, Pancetta und Guanciale.",
+    "es": "La Cinta Senese es una raza porcina autóctona del territorio de Siena, reconocible por la característica banda blanca que cruza su pelaje oscuro. Es una presencia histórica en el campo local y hoy está protegida por la denominación DOP. Su carne se utiliza tanto fresca como para la elaboración de embutidos.\n\nCuriosidad: la Cinta Senese no es solo un ingrediente, sino un símbolo de la ganadería tradicional local. Entre sus productos más conocidos están el jamón, el salami, el capocollo, la panceta y el guanciale."
+   },
+   "ricetta": {
+    "porzioni": 4,
+    "preparazione": {
+     "it": "circa 1 h 30 di cottura",
+     "en": "about 1 h 30 cooking",
+     "fr": "environ 1 h 30 de cuisson",
+     "de": "etwa 1 Std. 30 Min. Garzeit",
+     "es": "alrededor de 1 h 30 de cocción"
+    },
+    "ingredienti": {
+     "it": [
+      "800 g di carne di Cinta Senese a pezzi",
+      "1 cipolla",
+      "1 carota",
+      "1 costa di sedano",
+      "1 bicchiere di vino rosso",
+      "Pomodoro pelato",
+      "Rosmarino e salvia",
+      "Olio extravergine d'oliva, sale e pepe"
+     ],
+     "en": [
+      "800 g Cinta Senese meat, in pieces",
+      "1 onion",
+      "1 carrot",
+      "1 celery stalk",
+      "1 glass of red wine",
+      "Peeled tomatoes",
+      "Rosemary and sage",
+      "Extra virgin olive oil, salt and pepper"
+     ],
+     "fr": [
+      "800 g de viande de Cinta Senese en morceaux",
+      "1 oignon",
+      "1 carotte",
+      "1 branche de céleri",
+      "1 verre de vin rouge",
+      "Tomates pelées",
+      "Romarin et sauge",
+      "Huile d'olive extra vierge, sel et poivre"
+     ],
+     "de": [
+      "800 g Fleisch der Cinta Senese in Stücken",
+      "1 Zwiebel",
+      "1 Karotte",
+      "1 Stange Sellerie",
+      "1 Glas Rotwein",
+      "Geschälte Tomaten",
+      "Rosmarin und Salbei",
+      "Natives Olivenöl extra, Salz und Pfeffer"
+     ],
+     "es": [
+      "800 g de carne de Cinta Senese en trozos",
+      "1 cebolla",
+      "1 zanahoria",
+      "1 rama de apio",
+      "1 vaso de vino tinto",
+      "Tomate pelado",
+      "Romero y salvia",
+      "Aceite de oliva virgen extra, sal y pimienta"
+     ]
+    },
+    "passaggi": {
+     "it": [
+      "Prepara il trito. Fai rosolare in una casseruola un trito di cipolla, carota e sedano.",
+      "Rosola la carne. Aggiungi la carne e falla dorare su tutti i lati.",
+      "Aggiungi gli aromi. Sfuma con il vino rosso, poi unisci pomodoro, rosmarino e salvia.",
+      "Cuoci. Cuoci a fuoco basso per circa un'ora e mezza, aggiungendo poca acqua o brodo se necessario. La carne dovrà risultare tenera e il fondo di cottura ristretto."
+     ],
+     "en": [
+      "Make the soffritto. Brown a chopped mix of onion, carrot and celery in a casserole.",
+      "Brown the meat. Add the meat and brown it on all sides.",
+      "Add the flavourings. Deglaze with the red wine, then add the tomato, rosemary and sage.",
+      "Cook. Cook over low heat for about an hour and a half, adding a little water or stock if needed. The meat should be tender and the cooking juices reduced."
+     ],
+     "fr": [
+      "Prépare le hachis. Fais revenir dans une cocotte un hachis d'oignon, de carotte et de céleri.",
+      "Fais dorer la viande. Ajoute la viande et fais-la dorer de tous les côtés.",
+      "Ajoute les aromates. Déglace avec le vin rouge, puis ajoute la tomate, le romarin et la sauge.",
+      "Cuis. Cuis à feu doux pendant environ une heure et demie, en ajoutant un peu d'eau ou de bouillon si nécessaire. La viande doit être tendre et le jus de cuisson réduit."
+     ],
+     "de": [
+      "Bereite das Soffritto zu. Brate in einem Schmortopf eine gehackte Mischung aus Zwiebel, Karotte und Sellerie an.",
+      "Brate das Fleisch an. Gib das Fleisch dazu und bräune es von allen Seiten.",
+      "Gib die Aromen dazu. Lösche mit dem Rotwein ab, dann füge Tomaten, Rosmarin und Salbei hinzu.",
+      "Koche es. Koche bei niedriger Hitze etwa anderthalb Stunden und gib bei Bedarf etwas Wasser oder Brühe dazu. Das Fleisch soll zart und der Bratenfond eingekocht sein."
+     ],
+     "es": [
+      "Prepara el sofrito. Sofríe en una cazuela un picado de cebolla, zanahoria y apio.",
+      "Dora la carne. Añade la carne y dórala por todos los lados.",
+      "Añade los aromas. Desglasa con el vino tinto, luego incorpora el tomate, el romero y la salvia.",
+      "Cuece. Cuece a fuego bajo durante aproximadamente una hora y media, añadiendo un poco de agua o caldo si es necesario. La carne debe quedar tierna y el fondo de cocción reducido."
+     ]
+    }
+   }
+  },
+  {
+   "id": "pan-co-santi",
+   "nome": "Pan co' Santi",
+   "portata": "dolce",
+   "testo": {
+    "it": "Il Pan co' Santi è un pane dolce della tradizione senese, preparato soprattutto nel periodo autunnale, in particolare in occasione della festa di Ognissanti: il nome richiama proprio questa ricorrenza. È una preparazione casalinga che unisce ingredienti semplici ma ricchi di sapore.\n\nCuriosità: il contrasto tra la dolcezza dell'uvetta e delle noci e la nota pungente del pepe è il tratto più caratteristico di questo pane.",
+    "en": "Pan co' Santi is a sweet bread of the Sienese tradition, made especially in autumn, in particular around the feast of All Saints: the name recalls exactly this occasion. It is a home-baked preparation that combines simple but flavourful ingredients.\n\nDid you know? The contrast between the sweetness of raisins and walnuts and the sharp note of pepper is the most characteristic trait of this bread.",
+    "fr": "Le Pan co' Santi est un pain doux de la tradition siennoise, préparé surtout en automne, en particulier à l'occasion de la fête de la Toussaint : le nom rappelle justement cette fête. C'est une préparation familiale qui réunit des ingrédients simples mais riches en saveur.\n\nLe saviez-vous ? Le contraste entre la douceur des raisins secs et des noix et la note piquante du poivre est le trait le plus caractéristique de ce pain.",
+    "de": "Das Pan co' Santi ist ein süßes Brot der sienesischen Tradition, das vor allem im Herbst zubereitet wird, besonders zu Allerheiligen: Der Name erinnert genau an diesen Festtag. Es ist eine Hausbäckerei, die einfache, aber geschmackvolle Zutaten verbindet.\n\nWusstest du? Der Kontrast zwischen der Süße von Rosinen und Walnüssen und der scharfen Note des Pfeffers ist das charakteristischste Merkmal dieses Brotes.",
+    "es": "El Pan co' Santi es un pan dulce de la tradición sienesa, que se prepara sobre todo en otoño, en particular con motivo de la fiesta de Todos los Santos: el nombre recuerda precisamente esa celebración. Es una preparación casera que une ingredientes sencillos pero llenos de sabor.\n\nCuriosidad: el contraste entre la dulzura de las pasas y las nueces y la nota picante de la pimienta es el rasgo más característico de este pan."
+   },
+   "ricetta": {
+    "resa": {
+     "it": "1 pagnotta",
+     "en": "1 loaf",
+     "fr": "1 pain",
+     "de": "1 Laib",
+     "es": "1 hogaza"
+    },
+    "preparazione": {
+     "it": "lievitazione fino al raddoppio + 35-40 min di cottura a 180 °C",
+     "en": "rising until doubled + 35-40 min baking at 180 °C",
+     "fr": "levée jusqu'au doublement + 35-40 min de cuisson à 180 °C",
+     "de": "Gehen lassen bis zur Verdopplung + 35-40 Min. Backen bei 180 °C",
+     "es": "fermentación hasta duplicar el volumen + 35-40 min de horno a 180 °C"
+    },
+    "ingredienti": {
+     "it": [
+      "500 g di farina",
+      "200 g di uvetta",
+      "150 g di noci sgusciate",
+      "20 g di lievito di birra fresco",
+      "100 g di zucchero",
+      "80 ml di olio extravergine d'oliva",
+      "Acqua tiepida",
+      "Pepe nero e sale"
+     ],
+     "en": [
+      "500 g flour",
+      "200 g raisins",
+      "150 g shelled walnuts",
+      "20 g fresh brewer's yeast",
+      "100 g sugar",
+      "80 ml extra virgin olive oil",
+      "Lukewarm water",
+      "Black pepper and salt"
+     ],
+     "fr": [
+      "500 g de farine",
+      "200 g de raisins secs",
+      "150 g de noix décortiquées",
+      "20 g de levure de boulanger fraîche",
+      "100 g de sucre",
+      "80 ml d'huile d'olive extra vierge",
+      "Eau tiède",
+      "Poivre noir et sel"
+     ],
+     "de": [
+      "500 g Mehl",
+      "200 g Rosinen",
+      "150 g geschälte Walnüsse",
+      "20 g frische Hefe",
+      "100 g Zucker",
+      "80 ml natives Olivenöl extra",
+      "Lauwarmes Wasser",
+      "Schwarzer Pfeffer und Salz"
+     ],
+     "es": [
+      "500 g de harina",
+      "200 g de pasas",
+      "150 g de nueces peladas",
+      "20 g de levadura fresca de panadero",
+      "100 g de azúcar",
+      "80 ml de aceite de oliva virgen extra",
+      "Agua tibia",
+      "Pimienta negra y sal"
+     ]
+    },
+    "passaggi": {
+     "it": [
+      "Ammorbidisci l'uvetta. Metti l'uvetta in ammollo in acqua tiepida.",
+      "Prepara l'impasto. Sciogli il lievito in poca acqua e uniscilo alla farina con lo zucchero, l'olio, il sale e una generosa macinata di pepe. Impasta.",
+      "Aggiungi uvetta e noci. Unisci uvetta e noci e lavora fino a ottenere un composto omogeneo.",
+      "Fai lievitare. Lascia lievitare fino al raddoppio e forma una pagnotta.",
+      "Cuoci. Cuoci in forno a 180 °C per circa 35-40 minuti."
+     ],
+     "en": [
+      "Soften the raisins. Soak the raisins in lukewarm water.",
+      "Make the dough. Dissolve the yeast in a little water and add it to the flour with the sugar, oil, salt and a generous grind of pepper. Knead.",
+      "Add raisins and walnuts. Add the raisins and walnuts and work until the mixture is even.",
+      "Let it rise. Leave it to rise until doubled and shape a loaf.",
+      "Bake. Bake in the oven at 180 °C for about 35-40 minutes."
+     ],
+     "fr": [
+      "Ramollis les raisins secs. Mets les raisins secs à tremper dans de l'eau tiède.",
+      "Prépare la pâte. Dilue la levure dans un peu d'eau et ajoute-la à la farine avec le sucre, l'huile, le sel et un bon tour de moulin de poivre. Pétris.",
+      "Ajoute raisins et noix. Ajoute les raisins secs et les noix et travaille jusqu'à obtenir un mélange homogène.",
+      "Laisse lever. Laisse lever jusqu'à ce que le volume double et façonne un pain.",
+      "Cuis. Cuis au four à 180 °C pendant environ 35-40 minutes."
+     ],
+     "de": [
+      "Weiche die Rosinen ein. Lege die Rosinen in lauwarmes Wasser.",
+      "Bereite den Teig zu. Löse die Hefe in wenig Wasser auf und gib sie mit Zucker, Öl, Salz und reichlich gemahlenem Pfeffer zum Mehl. Knete.",
+      "Gib Rosinen und Nüsse dazu. Gib Rosinen und Walnüsse dazu und arbeite alles zu einer gleichmäßigen Masse.",
+      "Lass ihn gehen. Lass den Teig bis zur Verdopplung gehen und forme einen Laib.",
+      "Backe ihn. Backe ihn im Ofen bei 180 °C etwa 35-40 Minuten."
+     ],
+     "es": [
+      "Ablanda las pasas. Pon las pasas en remojo en agua tibia.",
+      "Prepara la masa. Disuelve la levadura en un poco de agua y añádela a la harina con el azúcar, el aceite, la sal y una buena molienda de pimienta. Amasa.",
+      "Añade pasas y nueces. Incorpora las pasas y las nueces y trabaja hasta obtener una mezcla homogénea.",
+      "Deja fermentar. Deja fermentar hasta que doble su volumen y forma una hogaza.",
+      "Hornea. Hornea a 180 °C durante unos 35-40 minutos."
+     ]
+    }
+   }
+  }
+ ]
 }
