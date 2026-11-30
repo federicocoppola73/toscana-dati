@@ -2690,7 +2690,34 @@
         "fr": "Pinacothèque nationale de Sienne",
         "de": "Pinacoteca Nazionale Siena",
         "es": "Pinacoteca Nazionale de Siena"
-      }
+      },
+      "immagine": {
+        "autore": "MarkusMark",
+        "licenza": "Pubblico dominio",
+        "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/7198255"
+      },
+      "galleria": [
+        {
+          "autore": "Bysshebez",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/119678437"
+        },
+        {
+          "autore": "Fabrizio Garrisi",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/114445113"
+        },
+        {
+          "autore": "Combusken",
+          "licenza": "CC BY-SA 3.0",
+          "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/17135362"
+        },
+        {
+          "autore": "Bernardino Mei",
+          "licenza": "Pubblico dominio",
+          "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/48881956"
+        }
+      ]
     },
     {
       "id": "orto-botanico-universita-di-siena",
