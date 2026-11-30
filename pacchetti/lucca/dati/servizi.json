@@ -1,4 +1,949 @@
 {
- "_nota": "Lucca: servizi pratici",
- "servizi": []
+ "_nota": "Generato da strumenti/servizi_osm.py con i dati OpenStreetMap. Dati © OpenStreetMap contributors (ODbL). Fermate degli autobus: solo quelle delle linee urbane, con le linee che vi fermano.",
+ "servizi": [
+  {
+   "id": "farmacie-1",
+   "tipo": "farmacie",
+   "lat": 43.836249,
+   "lon": 10.499926
+  },
+  {
+   "id": "farmacie-2",
+   "tipo": "farmacie",
+   "lat": 43.838451,
+   "lon": 10.507915,
+   "nome": "Farmacia 24h"
+  },
+  {
+   "id": "farmacie-3",
+   "tipo": "farmacie",
+   "lat": 43.840471,
+   "lon": 10.490363,
+   "nome": "Farmacia Mazzorini"
+  },
+  {
+   "id": "farmacie-4",
+   "tipo": "farmacie",
+   "lat": 43.842614,
+   "lon": 10.504203
+  },
+  {
+   "id": "farmacie-5",
+   "tipo": "farmacie",
+   "lat": 43.842619,
+   "lon": 10.503544,
+   "nome": "Melosi"
+  },
+  {
+   "id": "farmacie-6",
+   "tipo": "farmacie",
+   "lat": 43.842645,
+   "lon": 10.502926,
+   "nome": "Farmacia Centrale"
+  },
+  {
+   "id": "farmacie-7",
+   "tipo": "farmacie",
+   "lat": 43.842773,
+   "lon": 10.49176,
+   "nome": "Farmacia Maffei"
+  },
+  {
+   "id": "farmacie-8",
+   "tipo": "farmacie",
+   "lat": 43.842925,
+   "lon": 10.503212,
+   "nome": "Farmacia Massagli"
+  },
+  {
+   "id": "farmacie-9",
+   "tipo": "farmacie",
+   "lat": 43.843769,
+   "lon": 10.503263,
+   "nome": "Farmacia Angeli",
+   "disabili": true
+  },
+  {
+   "id": "farmacie-10",
+   "tipo": "farmacie",
+   "lat": 43.844409,
+   "lon": 10.517199,
+   "nome": "Raffo"
+  },
+  {
+   "id": "farmacie-11",
+   "tipo": "farmacie",
+   "lat": 43.845695,
+   "lon": 10.505474,
+   "nome": "Farmacia Giannini"
+  },
+  {
+   "id": "farmacie-12",
+   "tipo": "farmacie",
+   "lat": 43.850014,
+   "lon": 10.50959,
+   "nome": "Malagrinò",
+   "disabili": true
+  },
+  {
+   "id": "farmacie-13",
+   "tipo": "farmacie",
+   "lat": 43.852751,
+   "lon": 10.507268,
+   "nome": "Contucci"
+  },
+  {
+   "id": "parcheggi-1",
+   "tipo": "parcheggi",
+   "lat": 43.836901,
+   "lon": 10.518268,
+   "nome": "Parcheggio"
+  },
+  {
+   "id": "parcheggi-2",
+   "tipo": "parcheggi",
+   "lat": 43.83783,
+   "lon": 10.50948,
+   "nome": "Parcheggio Stazione",
+   "pagamento": true
+  },
+  {
+   "id": "parcheggi-3",
+   "tipo": "parcheggi",
+   "lat": 43.838228,
+   "lon": 10.514598,
+   "nome": "Piazza Cleobulina Cotenna Leonardi"
+  },
+  {
+   "id": "parcheggi-4",
+   "tipo": "parcheggi",
+   "lat": 43.838315,
+   "lon": 10.496483,
+   "nome": "Parcheggio Carducci",
+   "pagamento": true
+  },
+  {
+   "id": "parcheggi-5",
+   "tipo": "parcheggi",
+   "lat": 43.839545,
+   "lon": 10.515834,
+   "nome": "Piazza Caduti sul Lavoro"
+  },
+  {
+   "id": "parcheggi-6",
+   "tipo": "parcheggi",
+   "lat": 43.840029,
+   "lon": 10.498902,
+   "nome": "Piazza della Caserma",
+   "pagamento": true
+  },
+  {
+   "id": "parcheggi-7",
+   "tipo": "parcheggi",
+   "lat": 43.840598,
+   "lon": 10.499833,
+   "nome": "Parcheggio Lorenzini",
+   "pagamento": true
+  },
+  {
+   "id": "parcheggi-8",
+   "tipo": "parcheggi",
+   "lat": 43.840989,
+   "lon": 10.497476,
+   "nome": "Parcheggio Cittadella",
+   "pagamento": true
+  },
+  {
+   "id": "parcheggi-9",
+   "tipo": "parcheggi",
+   "lat": 43.840997,
+   "lon": 10.498269,
+   "nome": "Parcheggio Cittadella",
+   "pagamento": true
+  },
+  {
+   "id": "parcheggi-10",
+   "tipo": "parcheggi",
+   "lat": 43.841795,
+   "lon": 10.496466,
+   "nome": "Parcheggio Via del Pallone",
+   "pagamento": true
+  },
+  {
+   "id": "parcheggi-11",
+   "tipo": "parcheggi",
+   "lat": 43.84196,
+   "lon": 10.499157,
+   "nome": "Piazza della Magione",
+   "pagamento": true
+  },
+  {
+   "id": "parcheggi-12",
+   "tipo": "parcheggi",
+   "lat": 43.846335,
+   "lon": 10.512505,
+   "nome": "Parcheggio Mazzini",
+   "pagamento": true
+  },
+  {
+   "id": "parcheggi-13",
+   "tipo": "parcheggi",
+   "lat": 43.846696,
+   "lon": 10.495018,
+   "nome": "Parking Giovanni Palatucci",
+   "pagamento": true
+  },
+  {
+   "id": "parcheggi-14",
+   "tipo": "parcheggi",
+   "lat": 43.848809,
+   "lon": 10.499613,
+   "nome": "Parcheggio Esselunga",
+   "disabili": true
+  },
+  {
+   "id": "parcheggi-15",
+   "tipo": "parcheggi",
+   "lat": 43.849751,
+   "lon": 10.499446,
+   "disabili": true
+  },
+  {
+   "id": "parcheggi-16",
+   "tipo": "parcheggi",
+   "lat": 43.850454,
+   "lon": 10.498322,
+   "nome": "Piazza Erno Erbstein",
+   "disabili": true
+  },
+  {
+   "id": "parcheggi-17",
+   "tipo": "parcheggi",
+   "lat": 43.850557,
+   "lon": 10.500322,
+   "nome": "Parcheggio Tagliate"
+  },
+  {
+   "id": "parcheggi-18",
+   "tipo": "parcheggi",
+   "lat": 43.85126,
+   "lon": 10.501691,
+   "nome": "Piazzale Don Franco",
+   "disabili": true
+  },
+  {
+   "id": "parcheggi-19",
+   "tipo": "parcheggi",
+   "lat": 43.85338,
+   "lon": 10.512427,
+   "nome": "Piazza Paolo Francesco Finucci",
+   "disabili": true
+  },
+  {
+   "id": "parcheggi-20",
+   "tipo": "parcheggi",
+   "lat": 43.855244,
+   "lon": 10.513252,
+   "nome": "Piazzale Gugliemo Lera"
+  },
+  {
+   "id": "ospedali-1",
+   "tipo": "ospedali",
+   "lat": 43.850657,
+   "lon": 10.517812,
+   "nome": "Cittadella della Salute Campo di Marte",
+   "disabili": true,
+   "prontoSoccorso": true
+  },
+  {
+   "id": "acqua-1",
+   "tipo": "acqua",
+   "lat": 43.832499,
+   "lon": 10.516274
+  },
+  {
+   "id": "acqua-2",
+   "tipo": "acqua",
+   "lat": 43.83288,
+   "lon": 10.510015
+  },
+  {
+   "id": "acqua-3",
+   "tipo": "acqua",
+   "lat": 43.833497,
+   "lon": 10.504763
+  },
+  {
+   "id": "acqua-4",
+   "tipo": "acqua",
+   "lat": 43.833815,
+   "lon": 10.501663,
+   "disabili": true
+  },
+  {
+   "id": "acqua-5",
+   "tipo": "acqua",
+   "lat": 43.834997,
+   "lon": 10.503966
+  },
+  {
+   "id": "acqua-6",
+   "tipo": "acqua",
+   "lat": 43.836,
+   "lon": 10.500087,
+   "disabili": true
+  },
+  {
+   "id": "acqua-7",
+   "tipo": "acqua",
+   "lat": 43.836677,
+   "lon": 10.508417
+  },
+  {
+   "id": "acqua-8",
+   "tipo": "acqua",
+   "lat": 43.838329,
+   "lon": 10.507264
+  },
+  {
+   "id": "acqua-9",
+   "tipo": "acqua",
+   "lat": 43.840058,
+   "lon": 10.500776
+  },
+  {
+   "id": "acqua-10",
+   "tipo": "acqua",
+   "lat": 43.840248,
+   "lon": 10.488954
+  },
+  {
+   "id": "acqua-11",
+   "tipo": "acqua",
+   "lat": 43.840579,
+   "lon": 10.510369,
+   "disabili": true
+  },
+  {
+   "id": "acqua-12",
+   "tipo": "acqua",
+   "lat": 43.84065,
+   "lon": 10.509308
+  },
+  {
+   "id": "acqua-13",
+   "tipo": "acqua",
+   "lat": 43.840705,
+   "lon": 10.496897
+  },
+  {
+   "id": "acqua-14",
+   "tipo": "acqua",
+   "lat": 43.84129,
+   "lon": 10.505547
+  },
+  {
+   "id": "acqua-15",
+   "tipo": "acqua",
+   "lat": 43.841563,
+   "lon": 10.50156
+  },
+  {
+   "id": "acqua-16",
+   "tipo": "acqua",
+   "lat": 43.841608,
+   "lon": 10.513639,
+   "disabili": true
+  },
+  {
+   "id": "acqua-17",
+   "tipo": "acqua",
+   "lat": 43.84169,
+   "lon": 10.511766
+  },
+  {
+   "id": "acqua-18",
+   "tipo": "acqua",
+   "lat": 43.841815,
+   "lon": 10.510665
+  },
+  {
+   "id": "acqua-19",
+   "tipo": "acqua",
+   "lat": 43.842056,
+   "lon": 10.501488
+  },
+  {
+   "id": "acqua-20",
+   "tipo": "acqua",
+   "lat": 43.8424,
+   "lon": 10.496813
+  },
+  {
+   "id": "acqua-21",
+   "tipo": "acqua",
+   "lat": 43.842661,
+   "lon": 10.509793
+  },
+  {
+   "id": "acqua-22",
+   "tipo": "acqua",
+   "lat": 43.844149,
+   "lon": 10.502594
+  },
+  {
+   "id": "acqua-23",
+   "tipo": "acqua",
+   "lat": 43.844239,
+   "lon": 10.497409
+  },
+  {
+   "id": "acqua-24",
+   "tipo": "acqua",
+   "lat": 43.84431,
+   "lon": 10.514024,
+   "disabili": true
+  },
+  {
+   "id": "acqua-25",
+   "tipo": "acqua",
+   "lat": 43.84467,
+   "lon": 10.511461
+  },
+  {
+   "id": "acqua-26",
+   "tipo": "acqua",
+   "lat": 43.844884,
+   "lon": 10.51292
+  },
+  {
+   "id": "acqua-27",
+   "tipo": "acqua",
+   "lat": 43.845188,
+   "lon": 10.514781,
+   "disabili": true
+  },
+  {
+   "id": "acqua-28",
+   "tipo": "acqua",
+   "lat": 43.845195,
+   "lon": 10.505885
+  },
+  {
+   "id": "acqua-29",
+   "tipo": "acqua",
+   "lat": 43.845239,
+   "lon": 10.498611
+  },
+  {
+   "id": "acqua-30",
+   "tipo": "acqua",
+   "lat": 43.845293,
+   "lon": 10.509703
+  },
+  {
+   "id": "acqua-31",
+   "tipo": "acqua",
+   "lat": 43.8453,
+   "lon": 10.49732
+  },
+  {
+   "id": "acqua-32",
+   "tipo": "acqua",
+   "lat": 43.84561,
+   "lon": 10.497704
+  },
+  {
+   "id": "acqua-33",
+   "tipo": "acqua",
+   "lat": 43.847302,
+   "lon": 10.508109
+  },
+  {
+   "id": "acqua-34",
+   "tipo": "acqua",
+   "lat": 43.847948,
+   "lon": 10.501304
+  },
+  {
+   "id": "acqua-35",
+   "tipo": "acqua",
+   "lat": 43.848583,
+   "lon": 10.509787
+  },
+  {
+   "id": "acqua-36",
+   "tipo": "acqua",
+   "lat": 43.8499,
+   "lon": 10.503669
+  },
+  {
+   "id": "acqua-37",
+   "tipo": "acqua",
+   "lat": 43.849916,
+   "lon": 10.503674
+  },
+  {
+   "id": "acqua-38",
+   "tipo": "acqua",
+   "lat": 43.84993,
+   "lon": 10.503678
+  },
+  {
+   "id": "acqua-39",
+   "tipo": "acqua",
+   "lat": 43.853007,
+   "lon": 10.514063,
+   "disabili": true
+  },
+  {
+   "id": "acqua-40",
+   "tipo": "acqua",
+   "lat": 43.855547,
+   "lon": 10.50658
+  },
+  {
+   "id": "acqua-41",
+   "tipo": "acqua",
+   "lat": 43.856093,
+   "lon": 10.506248
+  },
+  {
+   "id": "acqua-42",
+   "tipo": "acqua",
+   "lat": 43.856374,
+   "lon": 10.507504
+  },
+  {
+   "id": "polizia-1",
+   "tipo": "polizia",
+   "lat": 43.837373,
+   "lon": 10.505741,
+   "nome": "Polizia Ferroviaria"
+  },
+  {
+   "id": "polizia-2",
+   "tipo": "polizia",
+   "lat": 43.83774,
+   "lon": 10.504254
+  },
+  {
+   "id": "polizia-3",
+   "tipo": "polizia",
+   "lat": 43.840752,
+   "lon": 10.501148,
+   "nome": "Carabinieri - Comando Provinciale di Lucca",
+   "telefono": "+39 0583 4751"
+  },
+  {
+   "id": "polizia-4",
+   "tipo": "polizia",
+   "lat": 43.842988,
+   "lon": 10.497415,
+   "nome": "Carabinieri Comando Gruppo Nucleo Forestale Lucca"
+  },
+  {
+   "id": "polizia-5",
+   "tipo": "polizia",
+   "lat": 43.844541,
+   "lon": 10.497548,
+   "nome": "Vigili Urbani"
+  },
+  {
+   "id": "polizia-6",
+   "tipo": "polizia",
+   "lat": 43.849136,
+   "lon": 10.506175,
+   "nome": "Polizia di Stato"
+  },
+  {
+   "id": "bagni-1",
+   "tipo": "bagni",
+   "lat": 43.837375,
+   "lon": 10.505697,
+   "disabili": true
+  },
+  {
+   "id": "bagni-2",
+   "tipo": "bagni",
+   "lat": 43.840549,
+   "lon": 10.505413,
+   "pagamento": true
+  },
+  {
+   "id": "bagni-3",
+   "tipo": "bagni",
+   "lat": 43.84234,
+   "lon": 10.502712,
+   "pagamento": true
+  },
+  {
+   "id": "bagni-4",
+   "tipo": "bagni",
+   "lat": 43.843243,
+   "lon": 10.513828,
+   "disabili": true
+  },
+  {
+   "id": "bagni-5",
+   "tipo": "bagni",
+   "lat": 43.843324,
+   "lon": 10.510636
+  },
+  {
+   "id": "bagni-6",
+   "tipo": "bagni",
+   "lat": 43.843621,
+   "lon": 10.497017
+  },
+  {
+   "id": "bagni-7",
+   "tipo": "bagni",
+   "lat": 43.846925,
+   "lon": 10.495689,
+   "disabili": true
+  },
+  {
+   "id": "bagni-8",
+   "tipo": "bagni",
+   "lat": 43.852648,
+   "lon": 10.503662
+  },
+  {
+   "id": "autobus-via-mugnano-poste",
+   "tipo": "autobus",
+   "lat": 43.832054,
+   "lon": 10.519881,
+   "nome": "Via Mugnano poste",
+   "linee": [
+    "4"
+   ]
+  },
+  {
+   "id": "autobus-via-vitali",
+   "tipo": "autobus",
+   "lat": 43.832476,
+   "lon": 10.517214,
+   "nome": "Via Vitali",
+   "linee": [
+    "4"
+   ]
+  },
+  {
+   "id": "autobus-via-nottolini-civ-1000",
+   "tipo": "autobus",
+   "lat": 43.833947,
+   "lon": 10.514585,
+   "nome": "Via Nottolini civ.1000",
+   "linee": [
+    "4"
+   ]
+  },
+  {
+   "id": "autobus-via-squaglia-ang-bastia",
+   "tipo": "autobus",
+   "lat": 43.834518,
+   "lon": 10.51556,
+   "nome": "Via Squaglia ang. Bastia",
+   "linee": [
+    "4"
+   ]
+  },
+  {
+   "id": "autobus-stazione-fs",
+   "tipo": "autobus",
+   "lat": 43.837552,
+   "lon": 10.505438,
+   "nome": "Stazione Fs",
+   "linee": [
+    "4",
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-passerella",
+   "tipo": "autobus",
+   "lat": 43.837644,
+   "lon": 10.503556,
+   "nome": "Passerella",
+   "linee": [
+    "4",
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-ingrellini-2",
+   "tipo": "autobus",
+   "lat": 43.837746,
+   "lon": 10.5181,
+   "nome": "Ingrellini 2",
+   "linee": [
+    "4"
+   ]
+  },
+  {
+   "id": "autobus-ingrellini-1",
+   "tipo": "autobus",
+   "lat": 43.837879,
+   "lon": 10.517975,
+   "nome": "Ingrellini 1",
+   "linee": [
+    "4"
+   ]
+  },
+  {
+   "id": "autobus-carducci-4",
+   "tipo": "autobus",
+   "lat": 43.838011,
+   "lon": 10.500211,
+   "nome": "Carducci 4",
+   "linee": [
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-carducci-1",
+   "tipo": "autobus",
+   "lat": 43.838217,
+   "lon": 10.500093,
+   "nome": "Carducci 1",
+   "linee": [
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-regina-margherita-fs",
+   "tipo": "autobus",
+   "lat": 43.838432,
+   "lon": 10.505012,
+   "nome": "Regina Margherita FS",
+   "linee": [
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-carducci-2",
+   "tipo": "autobus",
+   "lat": 43.838526,
+   "lon": 10.498633,
+   "nome": "Carducci 2",
+   "linee": [
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-giusti-1",
+   "tipo": "autobus",
+   "lat": 43.838576,
+   "lon": 10.508046,
+   "nome": "Giusti 1",
+   "linee": [
+    "4",
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-giusti-6",
+   "tipo": "autobus",
+   "lat": 43.838968,
+   "lon": 10.508939,
+   "nome": "Giusti 6",
+   "linee": [
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-carducci-3",
+   "tipo": "autobus",
+   "lat": 43.839221,
+   "lon": 10.496919,
+   "nome": "Carducci 3",
+   "linee": [
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-giusti-3",
+   "tipo": "autobus",
+   "lat": 43.83933,
+   "lon": 10.510849,
+   "nome": "Giusti 3",
+   "linee": [
+    "4",
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-del-peso",
+   "tipo": "autobus",
+   "lat": 43.839455,
+   "lon": 10.503131,
+   "nome": "Del Peso",
+   "linee": [
+    "4"
+   ]
+  },
+  {
+   "id": "autobus-giusti-4",
+   "tipo": "autobus",
+   "lat": 43.839933,
+   "lon": 10.512357,
+   "nome": "Giusti 4",
+   "linee": [
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-arrigoni-2",
+   "tipo": "autobus",
+   "lat": 43.839944,
+   "lon": 10.506275,
+   "nome": "Arrigoni 2",
+   "linee": [
+    "4"
+   ]
+  },
+  {
+   "id": "autobus-giusti-5",
+   "tipo": "autobus",
+   "lat": 43.840095,
+   "lon": 10.513415,
+   "nome": "Giusti 5",
+   "linee": [
+    "4",
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-del-fosso-6",
+   "tipo": "autobus",
+   "lat": 43.840321,
+   "lon": 10.508416,
+   "nome": "Del Fosso 6",
+   "linee": [
+    "4"
+   ]
+  },
+  {
+   "id": "autobus-pacini-2",
+   "tipo": "autobus",
+   "lat": 43.841794,
+   "lon": 10.515153,
+   "nome": "Pacini 2",
+   "linee": [
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-pacini-1",
+   "tipo": "autobus",
+   "lat": 43.842225,
+   "lon": 10.515515,
+   "nome": "Pacini 1",
+   "linee": [
+    "4",
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-verdi-3",
+   "tipo": "autobus",
+   "lat": 43.842237,
+   "lon": 10.496756,
+   "nome": "Verdi 3",
+   "linee": [
+    "67"
+   ]
+  },
+  {
+   "id": "autobus-cadorna-1",
+   "tipo": "autobus",
+   "lat": 43.842417,
+   "lon": 10.517664,
+   "nome": "Cadorna 1",
+   "linee": [
+    "4"
+   ]
+  },
+  {
+   "id": "autobus-san-gervasio",
+   "tipo": "autobus",
+   "lat": 43.842542,
+   "lon": 10.509718,
+   "nome": "San Gervasio",
+   "linee": [
+    "4"
+   ]
+  },
+  {
+   "id": "autobus-cadorna-2",
+   "tipo": "autobus",
+   "lat": 43.842544,
+   "lon": 10.517682,
+   "nome": "Cadorna 2",
+   "linee": [
+    "4"
+   ]
+  },
+  {
+   "id": "autobus-piazzale-verdi",
+   "tipo": "autobus",
+   "lat": 43.842863,
+   "lon": 10.496641,
+   "nome": "Piazzale Verdi",
+   "linee": [
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-via-tiglio-ang-romana",
+   "tipo": "autobus",
+   "lat": 43.843566,
+   "lon": 10.518516,
+   "nome": "Via Tiglio ang. Romana",
+   "linee": [
+    "4"
+   ]
+  },
+  {
+   "id": "autobus-castracani-farmacia",
+   "tipo": "autobus",
+   "lat": 43.844296,
+   "lon": 10.517026,
+   "nome": "Castracani Farmacia",
+   "linee": [
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-castracani-fotografo",
+   "tipo": "autobus",
+   "lat": 43.844509,
+   "lon": 10.517776,
+   "nome": "Castracani Fotografo",
+   "linee": [
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-castracani-civ-436",
+   "tipo": "autobus",
+   "lat": 43.845603,
+   "lon": 10.519606,
+   "nome": "Castracani Civ.436",
+   "linee": [
+    "6"
+   ]
+  },
+  {
+   "id": "autobus-castracani-scuole-elementari",
+   "tipo": "autobus",
+   "lat": 43.845644,
+   "lon": 10.519294,
+   "nome": "Castracani Scuole Elementari",
+   "linee": [
+    "6"
+   ]
+  }
+ ]
 }

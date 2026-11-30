@@ -1,5 +1,5 @@
 {
- "versione": "ca1d0a6d1789",
+ "versione": "e78490a6c484",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -124,8 +124,8 @@
   {
    "path": "dati/servizi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/servizi.json",
-   "sha256": "920dbba4e430988cc54963d8357866c3d09583f6c20afb744065cdc42b240fc4",
-   "byte": 55
+   "sha256": "36d43c4006829cb0119ffbcedfe61ce43929f61bcc38cf87fc44c6b28132852c",
+   "byte": 15953
   },
   {
    "path": "dati/storia.json",
@@ -140,5 +140,13 @@
    "byte": 101
   }
  ],
- "novita": []
+ "novita": [
+  {
+   "versione": "e78490a6c484",
+   "da": "ca1d0a6d1789",
+   "data": "2026-11-30",
+   "servizi": true,
+   "byte": 15953
+  }
+ ]
 }
