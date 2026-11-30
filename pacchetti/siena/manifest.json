@@ -1,5 +1,5 @@
 {
- "versione": "4f1c5f1e85b0",
+ "versione": "c15de925b0be",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -342,6 +342,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-di-storia-naturale-dei-fisiocritici_5.webp",
    "sha256": "f450ccd77c30a78477d761f17d683a7a8cdc5197b27439f987b8c3b19efb19bf",
    "byte": 120792
+  },
+  {
+   "path": "assets/luoghi/orto-botanico-universita-di-siena.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/orto-botanico-universita-di-siena.webp",
+   "sha256": "1128d4ffbbf46016c55189c340a36e75a8b4ee7302030a64d13d4bb66042caaa",
+   "byte": 435106
+  },
+  {
+   "path": "assets/luoghi/orto-botanico-universita-di-siena_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/orto-botanico-universita-di-siena_2.webp",
+   "sha256": "c16397662316434a1e221ef8e1dc64a0975640fc59e1652071d88bb2c7ddfe27",
+   "byte": 419968
+  },
+  {
+   "path": "assets/luoghi/orto-botanico-universita-di-siena_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/orto-botanico-universita-di-siena_3.webp",
+   "sha256": "48c823ad2c238e94538f6bf2698974977fa80a9a4c5c943ba1b58a9546c8dfea",
+   "byte": 200706
+  },
+  {
+   "path": "assets/luoghi/orto-botanico-universita-di-siena_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/orto-botanico-universita-di-siena_4.webp",
+   "sha256": "d03bb3d19ddb9fcd4bb004948712547501bc882f5add1db04719a876efacb98d",
+   "byte": 479040
+  },
+  {
+   "path": "assets/luoghi/orto-botanico-universita-di-siena_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/orto-botanico-universita-di-siena_5.webp",
+   "sha256": "138f9089167dc25ad2692da9c0ae70e4f4683b0d1e75041e260f7041f8d0c041",
+   "byte": 233100
   },
   {
    "path": "assets/luoghi/orto-de-pecci.webp",
@@ -4144,8 +4174,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "682dc72f98c908145c2ed8b443b46ae8ad95c2692cf2124a6fd0f1031500e075",
-   "byte": 822
+   "sha256": "f9922bf0a2570d146b3783bb198a37fca49fe20fe97717b313c415ea053cdb19",
+   "byte": 864
   },
   {
    "path": "dati/itinerari.json",
@@ -4156,8 +4186,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "fef210cb20863ec771e83af2aba77a564c1ac372e4a4d353cb74b284fd22768c",
-   "byte": 363875
+   "sha256": "30eb3b266a84a74fcab265e48c4754921ace0519440bd3d954346c0dd345c0ab",
+   "byte": 364347
   },
   {
    "path": "dati/mappa.json",
@@ -4221,17 +4251,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "633a43b9fc70",
-   "da": "6c31773d4551",
-   "data": "2026-11-29",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 3,
-   "byte": 799767
-  },
   {
    "versione": "337594b428a9",
    "da": "633a43b9fc70",
@@ -4425,6 +4444,17 @@
    ],
    "foto_nuove": 5,
    "byte": 1143331
+  },
+  {
+   "versione": "c15de925b0be",
+   "da": "4f1c5f1e85b0",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 2133131
   }
  ]
 }

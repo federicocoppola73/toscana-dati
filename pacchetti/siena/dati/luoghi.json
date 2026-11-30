@@ -2831,7 +2831,29 @@
         "fr": "Jardin botanique de l'Université de Sienne",
         "de": "Botanischer Garten der Universität Siena",
         "es": "Jardín Botánico de la Universidad de Siena"
-      }
+      },
+      "immagine": {
+        "autore": "LigaDue",
+        "licenza": "CC BY-SA 4.0"
+      },
+      "galleria": [
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0"
+        }
+      ]
     },
     {
       "id": "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne",
