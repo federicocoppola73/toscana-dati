@@ -1,5 +1,5 @@
 {
- "versione": "1e5d4fdfe5c5",
+ "versione": "e870ebc8e9be",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -198,6 +198,30 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/cattedrale-di-santa-maria-assunta_5.webp",
    "sha256": "31ae3a6df02a5e1658f97c0d8d804542cd60509957b430bafea5238bc428fe05",
    "byte": 260958
+  },
+  {
+   "path": "assets/luoghi/chiesa-di-sant-agostino.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/chiesa-di-sant-agostino.webp",
+   "sha256": "78a4e9660f4de83fc06df14e7ee6b34e5357da79708602d6aa76154c3afabb97",
+   "byte": 84602
+  },
+  {
+   "path": "assets/luoghi/chiesa-di-sant-agostino_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/chiesa-di-sant-agostino_2.webp",
+   "sha256": "cfc55efb7826adf7310bbc1fc1fb11443782008600acd6c2ab73a60fefb24bd4",
+   "byte": 124392
+  },
+  {
+   "path": "assets/luoghi/chiesa-di-sant-agostino_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/chiesa-di-sant-agostino_3.webp",
+   "sha256": "1640aadf42b71384cc6c03d7c370ba2a55229551cc1aee45f6fab7d99b51c510",
+   "byte": 230130
+  },
+  {
+   "path": "assets/luoghi/chiesa-di-sant-agostino_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/chiesa-di-sant-agostino_4.webp",
+   "sha256": "6ce9f358e857b166167ad99fe039e2d469663c51ec618fa1d423c3da75aa8255",
+   "byte": 327936
   },
   {
    "path": "assets/luoghi/collegiata-di-santa-maria-in-provenzano.webp",
@@ -4426,8 +4450,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "7a900e37ac26b51a33a3ac0fd3ac62b6689fbfef2a1c25cac6c8a6b50a5fa829",
-   "byte": 1233
+   "sha256": "e0492e24978dfff5beb0815ff4c904cc477b31165f845faebcf3253544afc3dd",
+   "byte": 1265
   },
   {
    "path": "dati/itinerari.json",
@@ -4438,8 +4462,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "034318b1440e8f6848296a403b46a400e90851fc4c37670d9967072bc60f0c58",
-   "byte": 390971
+   "sha256": "389583d91d14543cb4fa861135643c8c2a0cf89ac7c6d250eaf9aae496704131",
+   "byte": 391340
   },
   {
    "path": "dati/mappa.json",
@@ -4503,17 +4527,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "ad25a3cb81ef",
-   "da": "07d698cf6980",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 2114669
-  },
   {
    "versione": "37557349354b",
    "da": "ad25a3cb81ef",
@@ -4722,6 +4735,17 @@
    ],
    "foto_nuove": 1,
    "byte": 694042
+  },
+  {
+   "versione": "e870ebc8e9be",
+   "da": "1e5d4fdfe5c5",
+   "data": "2026-11-30",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 4,
+   "byte": 1159665
   }
  ]
 }

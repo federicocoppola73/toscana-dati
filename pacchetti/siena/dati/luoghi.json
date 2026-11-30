@@ -4345,7 +4345,25 @@
         "fr": "Église Sant'Agostino",
         "de": "Kirche Sant'Agostino",
         "es": "Iglesia de Sant'Agostino"
-      }
+      },
+      "immagine": {
+        "autore": "LigaDue",
+        "licenza": "CC BY 3.0"
+      },
+      "galleria": [
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0"
+        }
+      ]
     },
     {
       "id": "orti-dei-tolomei",
