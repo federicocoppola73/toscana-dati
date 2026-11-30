@@ -880,7 +880,8 @@
         "piazza-del-campo",
         "pinacoteca-nazionale-di-siena",
         "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne",
-        "cripta-del-duomo-di-siena"
+        "cripta-del-duomo-di-siena",
+        "chiesa-di-sant-agostino"
       ],
       "luoghiNote": {
         "palazzo-pubblico-museo-civico": {
@@ -977,6 +978,22 @@
             "fr": "Référence importante pour comprendre le développement artistique de la Sienne du XIVe siècle.",
             "de": "Wichtiger Bezugspunkt, um die künstlerische Entwicklung des sienesischen Trecento zu verstehen.",
             "es": "Importante referencia para comprender el desarrollo artístico de la Siena del siglo XIV."
+          }
+        },
+        "chiesa-di-sant-agostino": {
+          "tipo": {
+            "it": "Legame diretto – opera",
+            "en": "Direct link – work",
+            "fr": "Lien direct – œuvre",
+            "de": "Direkter Bezug – Werk",
+            "es": "Vínculo directo – obra"
+          },
+          "testo": {
+            "it": "Qui si conserva la sua Maestà del 1337–1338, riscoperta nel 1944.",
+            "en": "The church holds his Maestà of 1337–1338, rediscovered in 1944.",
+            "fr": "L'église conserve sa Maestà de 1337–1338, redécouverte en 1944.",
+            "de": "Hier wird seine Maestà von 1337–1338 aufbewahrt, 1944 wiederentdeckt.",
+            "es": "Aquí se conserva su Maestà de 1337–1338, redescubierta en 1944."
           }
         }
       },
@@ -2125,7 +2142,8 @@
       "luoghi": [
         "cattedrale-di-santa-maria-assunta",
         "libreria-piccolomini",
-        "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne"
+        "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne",
+        "palazzo-delle-papesse"
       ],
       "luoghiNote": {
         "cattedrale-di-santa-maria-assunta": {
@@ -2174,6 +2192,22 @@
             "fr": "Pape siennois et protagoniste de la Renaissance italienne : le palais est lié à sa famille.",
             "de": "Sienesischer Papst und Protagonist der italienischen Renaissance: Der Palast ist mit seiner Familie verbunden.",
             "es": "Papa sienés y protagonista del Renacimiento italiano: el palacio está ligado a su familia."
+          }
+        },
+        "palazzo-delle-papesse": {
+          "tipo": {
+            "it": "Legame storico – famiglia",
+            "en": "Historical link – family",
+            "fr": "Lien historique – famille",
+            "de": "Historischer Bezug – Familie",
+            "es": "Vínculo histórico – familia"
+          },
+          "testo": {
+            "it": "Il palazzo fu destinato a sua sorella Caterina e prende il nome dalle sorelle del papa.",
+            "en": "The palace was intended for his sister Caterina and takes its name from the pope's sisters.",
+            "fr": "Le palais fut destiné à sa sœur Caterina et tire son nom des sœurs du pape.",
+            "de": "Der Palast war für seine Schwester Caterina bestimmt und trägt den Namen nach den Schwestern des Papstes.",
+            "es": "El palacio estaba destinado a su hermana Caterina y toma su nombre de las hermanas del papa."
           }
         }
       },
@@ -2469,7 +2503,8 @@
       },
       "luoghi": [
         "cattedrale-di-santa-maria-assunta",
-        "palazzo-pubblico-museo-civico"
+        "palazzo-pubblico-museo-civico",
+        "chiesa-di-sant-agostino"
       ],
       "luoghiNote": {
         "cattedrale-di-santa-maria-assunta": {
@@ -2502,6 +2537,22 @@
             "fr": "C'est le centre institutionnel de la ville dans laquelle il mena une partie de son activité technique et artistique.",
             "de": "Er ist das institutionelle Zentrum der Stadt, in der er einen Teil seiner technischen und künstlerischen Tätigkeit ausübte.",
             "es": "Es el centro institucional de la ciudad en la que desarrolló parte de su actividad técnica y artística."
+          }
+        },
+        "chiesa-di-sant-agostino": {
+          "tipo": {
+            "it": "Legame diretto – opera",
+            "en": "Direct link – work",
+            "fr": "Lien direct – œuvre",
+            "de": "Direkter Bezug – Werk",
+            "es": "Vínculo directo – obra"
+          },
+          "testo": {
+            "it": "La chiesa custodisce opere dell'artista e architetto senese.",
+            "en": "The church holds works by the Sienese artist and architect.",
+            "fr": "L'église abrite des œuvres de l'artiste et architecte siennois.",
+            "de": "Die Kirche bewahrt Werke des sienesischen Künstlers und Architekten.",
+            "es": "La iglesia custodia obras del artista y arquitecto sienés."
           }
         }
       },

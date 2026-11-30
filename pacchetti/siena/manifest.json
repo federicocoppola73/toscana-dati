@@ -1,5 +1,5 @@
 {
- "versione": "5c307cfe689e",
+ "versione": "5b9c3ed1a5b3",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -4414,8 +4414,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "c73b148b049dfdf723390a96e18a3c3d5b24ab292c9042e0ad26b8b1404d8504",
-   "byte": 368887
+   "sha256": "faab7d5f7ccf1609723314806761b5037f914a7bac1ca52b2fab52ac160fd5b9",
+   "byte": 390587
   },
   {
    "path": "dati/mappa.json",
@@ -4438,8 +4438,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/personaggi.json",
-   "sha256": "ce86d9c7c8881d5a56ae234b35e7f0405af7277b240673c63ba8cb04bb972fc4",
-   "byte": 579058
+   "sha256": "d81b674dfdd46d6afe2be17ea35e75ead968ab7999d96b3a4285c4493d2cfcb4",
+   "byte": 581633
   },
   {
    "path": "dati/principali.json",
@@ -4479,15 +4479,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "33f50caf8d02",
-   "da": "6a79e8c7b533",
-   "data": "2026-11-29",
-   "luoghi_nuovi": [
-    "Sinagoga e Museo Ebraico di Siena"
-   ],
-   "byte": 321019
-  },
   {
    "versione": "f57386073343",
    "da": "33f50caf8d02",
@@ -4693,6 +4684,17 @@
    ],
    "foto_nuove": 2,
    "byte": 811508
+  },
+  {
+   "versione": "5b9c3ed1a5b3",
+   "da": "5c307cfe689e",
+   "data": "2026-11-30",
+   "luoghi_nuovi": [
+    "Palazzo delle Papesse",
+    "Chiesa di Sant'Agostino",
+    "Orti dei Tolomei"
+   ],
+   "byte": 972220
   }
  ]
 }

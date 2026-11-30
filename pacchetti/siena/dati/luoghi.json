@@ -4147,6 +4147,269 @@
           "licenza": "CC BY-SA 4.0"
         }
       ]
+    },
+    {
+      "id": "palazzo-delle-papesse",
+      "nome": "Palazzo delle Papesse",
+      "categoria": "palazzi",
+      "sestiere": "Centro",
+      "latitudine": 43.31696,
+      "longitudine": 11.33055,
+      "descrizione": {
+        "it": "Palazzo delle Papesse è uno degli edifici più rappresentativi della Siena rinascimentale. Fu voluto dalla famiglia Piccolomini e destinato a Caterina Piccolomini, sorella di papa Pio II. La costruzione iniziò intorno al 1460 e il progetto è tradizionalmente attribuito a Bernardo Rossellino, architetto legato anche alla trasformazione urbanistica di Pienza.\n\nLa facciata in bugnato, i grandi portali e le finestre bifore testimoniano il dialogo tra il linguaggio rinascimentale fiorentino e la tradizione architettonica senese. All'interno trovi un cortile con loggia affrescata, ambienti storici, spazi espositivi e una terrazza panoramica. Oggi il palazzo ospita mostre temporanee e iniziative culturali.",
+        "en": "Palazzo delle Papesse is one of the most representative buildings of Renaissance Siena. It was commissioned by the Piccolomini family and intended for Caterina Piccolomini, sister of Pope Pius II. Construction began around 1460 and the design is traditionally attributed to Bernardo Rossellino, an architect also linked to the urban transformation of Pienza.\n\nThe rusticated façade, the large portals and the mullioned windows show the dialogue between the Florentine Renaissance idiom and the Sienese architectural tradition. Inside you will find a courtyard with a frescoed loggia, historic rooms, exhibition spaces and a panoramic terrace. Today the palace hosts temporary exhibitions and cultural events.",
+        "fr": "Le Palazzo delle Papesse est l'un des édifices les plus représentatifs de la Sienne de la Renaissance. Il fut voulu par la famille Piccolomini et destiné à Caterina Piccolomini, sœur du pape Pie II. La construction commença vers 1460 et le projet est traditionnellement attribué à Bernardo Rossellino, architecte lié aussi à la transformation urbaine de Pienza.\n\nLa façade à bossages, les grands portails et les fenêtres à meneaux témoignent du dialogue entre le langage de la Renaissance florentine et la tradition architecturale siennoise. À l'intérieur, tu trouves une cour avec une loggia ornée de fresques, des salles historiques, des espaces d'exposition et une terrasse panoramique. Aujourd'hui, le palais accueille des expositions temporaires et des initiatives culturelles.",
+        "de": "Der Palazzo delle Papesse ist eines der repräsentativsten Gebäude des Siena der Renaissance. Er wurde von der Familie Piccolomini in Auftrag gegeben und war für Caterina Piccolomini, die Schwester von Papst Pius II., bestimmt. Der Bau begann um 1460, und der Entwurf wird traditionell Bernardo Rossellino zugeschrieben, einem Architekten, der auch mit dem städtebaulichen Umbau von Pienza verbunden ist.\n\nDie Bossenquaderfassade, die großen Portale und die Doppelbogenfenster zeigen den Dialog zwischen der florentinischen Formensprache der Renaissance und der sienesischen Bautradition. Im Inneren findest du einen Hof mit freskierter Loggia, historische Räume, Ausstellungsflächen und eine Panoramaterrasse. Heute beherbergt der Palast Wechselausstellungen und kulturelle Veranstaltungen.",
+        "es": "El Palazzo delle Papesse es uno de los edificios más representativos de la Siena renacentista. Lo quiso la familia Piccolomini y estaba destinado a Caterina Piccolomini, hermana del papa Pío II. La construcción comenzó hacia 1460 y el proyecto se atribuye tradicionalmente a Bernardo Rossellino, arquitecto vinculado también a la transformación urbanística de Pienza.\n\nLa fachada almohadillada, los grandes portales y las ventanas geminadas muestran el diálogo entre el lenguaje renacentista florentino y la tradición arquitectónica sienesa. En el interior encuentras un patio con logia al fresco, estancias históricas, espacios expositivos y una terraza panorámica. Hoy el palacio acoge exposiciones temporales e iniciativas culturales."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          },
+          "testo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          }
+        },
+        {
+          "titolo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          },
+          "testo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          }
+        },
+        {
+          "titolo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          },
+          "testo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          }
+        }
+      ],
+      "biglietto": {
+        "intero": 14,
+        "ridotto": 10
+      },
+      "nota": {
+        "it": "Via di Città 126. Ingresso a pagamento. Tariffe indicate dal sito ufficiale per la stagione 2026: intero 14 €, ridotto 10 €, bambini 7–14 anni 5 €; gratuito per bambini 0–6 anni, persone con disabilità e accompagnatori, guide abilitate e altre categorie previste dal gestore. Il biglietto comprende palazzo, caveau, panorama e mostra in corso. Orari e tariffe variano con la stagione e le mostre: verifica il calendario aggiornato sul sito prima della visita. Il centro storico è pedonale.",
+        "en": "Via di Città 126. Paid entry. Prices given by the official website for the 2026 season: full price €14, reduced €10, children 7–14 €5; free for children 0–6, visitors with disabilities and their companion, licensed guides and other categories set by the operator. The ticket covers the palace, the vault, the panorama and the current exhibition. Hours and prices vary with the season and the exhibitions: check the up-to-date calendar on the website before your visit. The historic centre is pedestrian.",
+        "fr": "Via di Città 126. Entrée payante. Tarifs indiqués par le site officiel pour la saison 2026 : plein tarif 14 €, tarif réduit 10 €, enfants 7–14 ans 5 € ; gratuit pour les enfants de 0 à 6 ans, les personnes handicapées et leurs accompagnateurs, les guides agréés et d'autres catégories prévues par le gestionnaire. Le billet comprend le palais, le caveau, le panorama et l'exposition en cours. Horaires et tarifs varient selon la saison et les expositions : vérifie le calendrier à jour sur le site avant la visite. Le centre historique est piéton.",
+        "de": "Via di Città 126. Eintritt kostenpflichtig. Preise laut offizieller Website für die Saison 2026: Normalpreis 14 €, ermäßigt 10 €, Kinder 7–14 Jahre 5 €; frei für Kinder von 0 bis 6 Jahren, Menschen mit Behinderung und Begleitpersonen, zugelassene Führer und weitere vom Betreiber vorgesehene Gruppen. Das Ticket umfasst Palast, Tresorraum, Panorama und die laufende Ausstellung. Öffnungszeiten und Preise ändern sich mit Saison und Ausstellungen: Prüfe vor dem Besuch den aktuellen Kalender auf der Website. Die Altstadt ist Fußgängerzone.",
+        "es": "Via di Città 126. Entrada de pago. Tarifas indicadas por el sitio oficial para la temporada 2026: general 14 €, reducida 10 €, niños de 7 a 14 años 5 €; gratis para niños de 0 a 6 años, personas con discapacidad y acompañantes, guías habilitados y otras categorías previstas por el gestor. La entrada incluye palacio, cámara acorazada, panorama y la exposición en curso. Horarios y tarifas varían según la temporada y las exposiciones: consulta el calendario actualizado en el sitio web antes de la visita. El centro histórico es peatonal."
+      },
+      "sito": "https://palazzodellepapesse.it/",
+      "nomi": {
+        "en": "Palazzo delle Papesse",
+        "fr": "Palazzo delle Papesse",
+        "de": "Palazzo delle Papesse",
+        "es": "Palazzo delle Papesse"
+      }
+    },
+    {
+      "id": "chiesa-di-sant-agostino",
+      "nome": "Chiesa di Sant'Agostino",
+      "categoria": "chiese",
+      "sestiere": "Centro",
+      "latitudine": 43.31444,
+      "longitudine": 11.33139,
+      "descrizione": {
+        "it": "La Chiesa di Sant'Agostino fu fondata dagli Agostiniani a partire dal 1258 e la sua costruzione si protrasse per oltre cinquant'anni. L'edificio originario, in stile gotico e caratterizzato dall'uso del laterizio, fu profondamente trasformato dopo il devastante incendio del 1747.\n\nIl rinnovamento degli interni fu affidato a Luigi Vanvitelli, che realizzò un ambiente di gusto settecentesco, con altari monumentali e decorazioni di grande ricchezza. La facciata è preceduta da un portico neoclassico progettato da Agostino Fantastici.\n\nLa chiesa custodisce opere di alcuni tra i più importanti artisti della storia senese e italiana, tra cui Ambrogio Lorenzetti, il Sodoma, il Perugino e Francesco di Giorgio Martini.",
+        "en": "The Church of Sant'Agostino was founded by the Augustinians starting in 1258, and its construction lasted over fifty years. The original Gothic building, marked by the use of brick, was deeply transformed after the devastating fire of 1747.\n\nThe renovation of the interior was entrusted to Luigi Vanvitelli, who created an eighteenth-century setting with monumental altars and lavish decoration. The façade is preceded by a neoclassical portico designed by Agostino Fantastici.\n\nThe church holds works by some of the most important artists in Sienese and Italian history, including Ambrogio Lorenzetti, Sodoma, Perugino and Francesco di Giorgio Martini.",
+        "fr": "L'église Sant'Agostino fut fondée par les Augustins à partir de 1258 et sa construction se prolongea pendant plus de cinquante ans. L'édifice d'origine, de style gothique et caractérisé par l'emploi de la brique, fut profondément transformé après le terrible incendie de 1747.\n\nLa rénovation des intérieurs fut confiée à Luigi Vanvitelli, qui créa un cadre de goût du XVIIIe siècle, avec des autels monumentaux et des décorations d'une grande richesse. La façade est précédée d'un portique néoclassique conçu par Agostino Fantastici.\n\nL'église abrite des œuvres de quelques-uns des plus importants artistes de l'histoire siennoise et italienne, dont Ambrogio Lorenzetti, le Sodoma, le Pérugin et Francesco di Giorgio Martini.",
+        "de": "Die Kirche Sant'Agostino wurde ab 1258 von den Augustinern gegründet, und ihr Bau zog sich über mehr als fünfzig Jahre hin. Das ursprüngliche gotische Gebäude, geprägt durch die Verwendung von Backstein, wurde nach dem verheerenden Brand von 1747 tiefgreifend umgestaltet.\n\nDie Erneuerung des Innenraums wurde Luigi Vanvitelli anvertraut, der ein Ambiente im Geschmack des 18. Jahrhunderts mit monumentalen Altären und überaus reichem Schmuck schuf. Der Fassade ist ein klassizistischer Portikus nach einem Entwurf von Agostino Fantastici vorgelagert.\n\nDie Kirche bewahrt Werke einiger der bedeutendsten Künstler der sienesischen und italienischen Geschichte, darunter Ambrogio Lorenzetti, Sodoma, Perugino und Francesco di Giorgio Martini.",
+        "es": "La iglesia de Sant'Agostino fue fundada por los agustinos a partir de 1258 y su construcción se prolongó durante más de cincuenta años. El edificio original, de estilo gótico y caracterizado por el uso del ladrillo, fue profundamente transformado tras el devastador incendio de 1747.\n\nLa renovación de los interiores se encargó a Luigi Vanvitelli, que creó un ambiente de gusto dieciochesco, con altares monumentales y decoraciones de gran riqueza. La fachada está precedida por un pórtico neoclásico proyectado por Agostino Fantastici.\n\nLa iglesia custodia obras de algunos de los artistas más importantes de la historia sienesa e italiana, entre ellos Ambrogio Lorenzetti, el Sodoma, el Perugino y Francesco di Giorgio Martini."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          },
+          "testo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          }
+        },
+        {
+          "titolo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          },
+          "testo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          }
+        },
+        {
+          "titolo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          },
+          "testo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          }
+        },
+        {
+          "titolo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          },
+          "testo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          }
+        }
+      ],
+      "nota": {
+        "it": "Prato di Sant'Agostino. Secondo il sito turistico ufficiale la chiesa non è aperta alla visita turistica ordinaria: apre in occasione di eventi e celebrazioni. Per visite di studio è possibile contattare la Curia. Non risulta un biglietto turistico ordinario: ingresso da considerare gratuito in occasione delle aperture. Verifica la possibilità di visita e l'accessibilità prima di andare.",
+        "en": "Prato di Sant'Agostino. According to the official tourism website the church is not open for ordinary tourist visits: it opens for events and celebrations. For study visits you can contact the Curia. There is no ordinary tourist ticket: entry is to be considered free when the church is open. Check whether a visit is possible, and the accessibility, before you go.",
+        "fr": "Prato di Sant'Agostino. Selon le site touristique officiel, l'église n'est pas ouverte à la visite touristique ordinaire : elle ouvre à l'occasion d'événements et de célébrations. Pour des visites d'étude, tu peux contacter la Curie. Il n'existe pas de billet touristique ordinaire : l'entrée est à considérer comme gratuite lors des ouvertures. Vérifie la possibilité de visite et l'accessibilité avant d'y aller.",
+        "de": "Prato di Sant'Agostino. Laut der offiziellen Tourismus-Website ist die Kirche nicht für den gewöhnlichen touristischen Besuch geöffnet: Sie öffnet bei Veranstaltungen und Gottesdiensten. Für Studienbesuche kannst du die Kurie kontaktieren. Ein gewöhnliches Touristenticket gibt es nicht: Der Eintritt gilt bei den Öffnungen als kostenlos. Prüfe vor dem Besuch, ob eine Besichtigung möglich ist, und die Zugänglichkeit.",
+        "es": "Prato di Sant'Agostino. Según el sitio turístico oficial, la iglesia no está abierta a la visita turística ordinaria: abre con motivo de eventos y celebraciones. Para visitas de estudio puedes contactar con la Curia. No existe una entrada turística ordinaria: la entrada se considera gratuita cuando abre. Comprueba si es posible visitarla, y la accesibilidad, antes de ir."
+      },
+      "sito": "https://www.visitsiena.it/chiesa-di-sant-agostino",
+      "wikipedia": {
+        "en": "Sant'Agostino, Siena"
+      },
+      "nomi": {
+        "en": "Church of Sant'Agostino",
+        "fr": "Église Sant'Agostino",
+        "de": "Kirche Sant'Agostino",
+        "es": "Iglesia de Sant'Agostino"
+      }
+    },
+    {
+      "id": "orti-dei-tolomei",
+      "nome": "Orti dei Tolomei",
+      "categoria": "giardini",
+      "sestiere": "Centro",
+      "latitudine": 43.3145,
+      "longitudine": 11.332,
+      "descrizione": {
+        "it": "Gli Orti dei Tolomei sono un piccolo spazio verde nascosto nel centro storico di Siena, a pochi passi dalla Chiesa di Sant'Agostino. Il giardino occupa un'area che in origine era coltivata dai frati del convento agostiniano.\n\nOlivi e alberi da frutto, prati e scorci panoramici creano un ambiente tranquillo, molto diverso dalle strade affollate del centro. La posizione sopraelevata offre una bella veduta sulla città e sul paesaggio circostante.\n\nÈ un luogo ideale per una pausa durante la visita, ma anche per capire quanto fossero presenti gli spazi verdi e gli orti conventuali nella struttura della città medievale.",
+        "en": "The Orti dei Tolomei are a small green space hidden in the historic centre of Siena, a few steps from the Church of Sant'Agostino. The garden occupies an area originally cultivated by the friars of the Augustinian convent.\n\nOlive and fruit trees, lawns and panoramic glimpses create a quiet setting, very different from the crowded streets of the centre. The raised position offers a fine view over the city and the surrounding landscape.\n\nIt is an ideal place for a break during your visit, and also for understanding how much green space and convent vegetable gardens belonged to the structure of the medieval city.",
+        "fr": "Les Orti dei Tolomei sont un petit espace vert caché dans le centre historique de Sienne, à quelques pas de l'église Sant'Agostino. Le jardin occupe une zone qui, à l'origine, était cultivée par les frères du couvent augustin.\n\nOliviers et arbres fruitiers, pelouses et échappées panoramiques créent un cadre tranquille, très différent des rues animées du centre. La position surélevée offre une belle vue sur la ville et sur le paysage environnant.\n\nC'est un lieu idéal pour une pause pendant la visite, mais aussi pour comprendre la place qu'occupaient les espaces verts et les potagers conventuels dans la structure de la ville médiévale.",
+        "de": "Die Orti dei Tolomei sind ein kleiner grüner Fleck, versteckt im historischen Zentrum von Siena, nur wenige Schritte von der Kirche Sant'Agostino entfernt. Der Garten liegt auf einem Gelände, das ursprünglich von den Brüdern des Augustinerklosters bewirtschaftet wurde.\n\nOlivenbäume und Obstbäume, Wiesen und Ausblicke schaffen eine ruhige Atmosphäre, ganz anders als die belebten Straßen des Zentrums. Die erhöhte Lage bietet einen schönen Blick auf die Stadt und die umliegende Landschaft.\n\nEs ist ein idealer Ort für eine Pause während des Besuchs, aber auch, um zu verstehen, welche Rolle Grünflächen und Klostergärten im Gefüge der mittelalterlichen Stadt spielten.",
+        "es": "Los Orti dei Tolomei son un pequeño espacio verde escondido en el centro histórico de Siena, a pocos pasos de la iglesia de Sant'Agostino. El jardín ocupa un área que originalmente cultivaban los frailes del convento agustino.\n\nOlivos y árboles frutales, praderas y vistas panorámicas crean un ambiente tranquilo, muy distinto de las calles concurridas del centro. La posición elevada ofrece una bonita vista sobre la ciudad y el paisaje circundante.\n\nEs un lugar ideal para una pausa durante la visita, pero también para entender cuánta presencia tenían los espacios verdes y los huertos conventuales en la estructura de la ciudad medieval."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          },
+          "testo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          }
+        },
+        {
+          "titolo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          },
+          "testo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          }
+        },
+        {
+          "titolo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          },
+          "testo": {
+            "it": "it",
+            "en": "en",
+            "fr": "fr",
+            "de": "de",
+            "es": "es"
+          }
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Giardino pubblico, accesso libero. Possibili variazioni in occasione di eventi o iniziative della Contrada. Non c'è un orario ufficiale dettagliato.",
+        "en": "Public garden, free access. Possible changes during events or initiatives of the Contrada. There is no detailed official timetable.",
+        "fr": "Jardin public, accès libre. Variations possibles à l'occasion d'événements ou d'initiatives de la Contrada. Il n'existe pas d'horaire officiel détaillé.",
+        "de": "Öffentlicher Garten, freier Zugang. Änderungen bei Veranstaltungen oder Initiativen der Contrada sind möglich. Es gibt keinen detaillierten offiziellen Zeitplan.",
+        "es": "Jardín público, acceso libre. Posibles variaciones con motivo de eventos o iniciativas de la Contrada. No hay un horario oficial detallado."
+      },
+      "sito": "https://www.visittuscany.com/en/ideas/the-gardens-of-siena/",
+      "nomi": {
+        "en": "Tolomei Gardens",
+        "fr": "Jardins Tolomei",
+        "de": "Tolomei-Gärten",
+        "es": "Huertos Tolomei"
+      }
     }
   ]
 }
