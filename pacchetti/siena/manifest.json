@@ -1,5 +1,5 @@
 {
- "versione": "f61eb6876950",
+ "versione": "52c862f539b9",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -4462,8 +4462,8 @@
   {
    "path": "dati/eventi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/eventi.json",
-   "sha256": "c56a250b929d65bddb60a672947c42c40f8a738b797f4dc64cfba704c01c0235",
-   "byte": 73
+   "sha256": "06a01bdf75ab6ece84ae8a6fee01ca548bd660ec712b371a5a5804ccd1e683b3",
+   "byte": 8661
   },
   {
    "path": "dati/immagini.json",
@@ -4545,17 +4545,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "c3c6f95d315b",
-   "da": "b1a2b53413ea",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1187854
-  },
   {
    "versione": "4683ebc1eb94",
    "da": "c3c6f95d315b",
@@ -4744,6 +4733,13 @@
    "data": "2026-11-30",
    "cibi_nuovi": 5,
    "byte": 106850
+  },
+  {
+   "versione": "52c862f539b9",
+   "da": "f61eb6876950",
+   "data": "2026-12-01",
+   "eventi_nuovi": 8,
+   "byte": 8661
   }
  ]
 }

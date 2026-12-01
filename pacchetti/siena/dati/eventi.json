@@ -1,4 +1,178 @@
 {
- "_nota": "Siena: eventi (aggiornati ogni 15 giorni)",
- "eventi": []
+ "_nota": "Siena: eventi da fonti ufficiali del Comune e dei musei (1 dicembre 2026). Aggiornati ogni 15 giorni.",
+ "eventi": [
+  {
+   "nome": "Alessandro Franchi nella Siena tra Otto e Novecento",
+   "tipo": {
+    "it": "Mostra",
+    "en": "Exhibition",
+    "fr": "Exposition",
+    "de": "Ausstellung",
+    "es": "Exposición"
+   },
+   "inizio": "2026-10-30",
+   "fine": "2027-02-28",
+   "luogo": "Palazzo Pubblico: Magazzini del Sale e Museo Civico",
+   "luogoId": "palazzo-pubblico-museo-civico",
+   "descrizione": {
+    "it": "Mostra dedicata ad Alessandro Franchi, artista legato a Siena e al Corteo Storico del Palio, ai Magazzini del Sale e al Museo Civico.",
+    "en": "Exhibition devoted to Alessandro Franchi, an artist linked to Siena and the Palio Historical Parade, at the Magazzini del Sale and the Civic Museum.",
+    "fr": "Exposition consacrée à Alessandro Franchi, artiste lié à Sienne et au Cortège historique du Palio, aux Magazzini del Sale et au Musée civique.",
+    "de": "Ausstellung über Alessandro Franchi, einen mit Siena und dem historischen Palio-Umzug verbundenen Künstler, in den Magazzini del Sale und im Stadtmuseum.",
+    "es": "Exposición dedicada a Alessandro Franchi, artista vinculado a Siena y al Desfile Histórico del Palio, en los Magazzini del Sale y el Museo Cívico."
+   },
+   "link": "https://www.comune.siena.it/novita/siena-incanta-si-accende-il-natale-siena-eventi-spettacoli-e-mostre-internazionali-le"
+  },
+  {
+   "nome": "Siena Incanta – Il Natale si accende",
+   "tipo": {
+    "it": "Iniziativa",
+    "en": "Initiative",
+    "fr": "Initiative",
+    "de": "Initiative",
+    "es": "Iniciativa"
+   },
+   "inizio": "2026-11-28",
+   "fine": "2027-01-10",
+   "luogo": "Centro storico di Siena",
+   "descrizione": {
+    "it": "Programma natalizio del Comune di Siena con luminarie, mercatini, spettacoli, concerti e mostre in tutta la città.",
+    "en": "Christmas programme of the Municipality of Siena with lights, markets, shows, concerts and exhibitions throughout the city.",
+    "fr": "Programme de Noël de la Ville de Sienne avec illuminations, marchés, spectacles, concerts et expositions dans toute la ville.",
+    "de": "Weihnachtsprogramm der Stadt Siena mit Lichtern, Märkten, Aufführungen, Konzerten und Ausstellungen in der ganzen Stadt.",
+    "es": "Programa navideño del Ayuntamiento de Siena con luminarias, mercadillos, espectáculos, conciertos y exposiciones por toda la ciudad."
+   },
+   "link": "https://www.comune.siena.it/novita/siena-incanta-si-accende-il-natale-siena-eventi-spettacoli-e-mostre-internazionali-le"
+  },
+  {
+   "nome": "Santa Caterina da Siena. Estasi e ardore",
+   "tipo": {
+    "it": "Mostra",
+    "en": "Exhibition",
+    "fr": "Exposition",
+    "de": "Ausstellung",
+    "es": "Exposición"
+   },
+   "inizio": "2026-11-28",
+   "fine": "2027-03-30",
+   "luogo": "Santa Maria della Scala",
+   "luogoId": "santa-maria-della-scala",
+   "descrizione": {
+    "it": "Mostra sulla fortuna figurativa di Santa Caterina tra età post-tridentina e Seicento, con circa sessanta opere tra dipinti, sculture, libri e stampe.",
+    "en": "Exhibition on the artistic image of Saint Catherine between the post-Tridentine period and the 17th century, with about sixty paintings, sculptures, books and prints.",
+    "fr": "Exposition sur l'image artistique de sainte Catherine entre l'époque post-tridentine et le XVIIe siècle, avec une soixantaine d'œuvres : peintures, sculptures, livres et gravures.",
+    "de": "Ausstellung über das Bild der heiligen Katharina von der nachtridentinischen Zeit bis zum 17. Jahrhundert, mit rund sechzig Gemälden, Skulpturen, Büchern und Drucken.",
+    "es": "Exposición sobre la imagen artística de santa Catalina entre la época posterior a Trento y el siglo XVII, con unas sesenta obras entre pinturas, esculturas, libros y grabados."
+   },
+   "link": "https://www.santamariadellascala.com/eventi/santa-caterina-da-siena-estasi-e-ardore"
+  },
+  {
+   "nome": "Mercatini di Natale",
+   "tipo": {
+    "it": "Mercato",
+    "en": "Market",
+    "fr": "Marché",
+    "de": "Markt",
+    "es": "Mercado"
+   },
+   "inizio": "2026-11-29",
+   "fine": "2027-01-06",
+   "luogo": "Piazza Matteotti, piazza Gramsci e viale XXV Aprile",
+   "descrizione": {
+    "it": "Mercatini natalizi aperti tutti i giorni dalle 10 alle 20.",
+    "en": "Christmas markets open every day from 10 am to 8 pm.",
+    "fr": "Marchés de Noël ouverts tous les jours de 10 h à 20 h.",
+    "de": "Weihnachtsmärkte, täglich von 10 bis 20 Uhr geöffnet.",
+    "es": "Mercadillos navideños abiertos todos los días de 10 a 20 horas."
+   },
+   "link": "https://www.comune.siena.it/novita/siena-incanta-si-accende-il-natale-siena-eventi-spettacoli-e-mostre-internazionali-le"
+  },
+  {
+   "nome": "Il Mercato nel Campo",
+   "tipo": {
+    "it": "Mercato",
+    "en": "Market",
+    "fr": "Marché",
+    "de": "Markt",
+    "es": "Mercado"
+   },
+   "inizio": "2026-12-04",
+   "fine": "2026-12-08",
+   "luogo": "Piazza del Campo",
+   "luogoId": "piazza-del-campo",
+   "descrizione": {
+    "it": "Il tradizionale mercato di Piazza del Campo, quest'anno in un'edizione di cinque giorni, ogni giorno dalle 8 alle 20.",
+    "en": "The traditional market in Piazza del Campo, this year in a five-day edition, open daily from 8 am to 8 pm.",
+    "fr": "Le marché traditionnel de la Piazza del Campo, cette année sur cinq jours, chaque jour de 8 h à 20 h.",
+    "de": "Der traditionelle Markt auf der Piazza del Campo, in diesem Jahr an fünf Tagen, täglich von 8 bis 20 Uhr.",
+    "es": "El tradicional mercado de la Piazza del Campo, este año en una edición de cinco días, cada día de 8 a 20 horas."
+   },
+   "link": "https://www.comune.siena.it/novita/siena-incanta-si-accende-il-natale-siena-eventi-spettacoli-e-mostre-internazionali-le"
+  },
+  {
+   "nome": "Whispers – A Julian Lennon Retrospective",
+   "tipo": {
+    "it": "Mostra",
+    "en": "Exhibition",
+    "fr": "Exposition",
+    "de": "Ausstellung",
+    "es": "Exposición"
+   },
+   "inizio": "2026-12-04",
+   "fine": "2027-07-04",
+   "luogo": "Santa Maria della Scala",
+   "luogoId": "santa-maria-della-scala",
+   "descrizione": {
+    "it": "Retrospettiva dedicata all'artista Julian Lennon al complesso museale di Santa Maria della Scala.",
+    "en": "Retrospective devoted to the artist Julian Lennon at the Santa Maria della Scala museum complex.",
+    "fr": "Rétrospective consacrée à l'artiste Julian Lennon au complexe muséal de Santa Maria della Scala.",
+    "de": "Retrospektive über den Künstler Julian Lennon im Museumskomplex Santa Maria della Scala.",
+    "es": "Retrospectiva dedicada al artista Julian Lennon en el complejo museístico de Santa Maria della Scala."
+   },
+   "link": "https://www.comune.siena.it/novita/siena-incanta-si-accende-il-natale-siena-eventi-spettacoli-e-mostre-internazionali-le"
+  },
+  {
+   "nome": "Fiera di Santa Lucia",
+   "tipo": {
+    "it": "Mercato",
+    "en": "Market",
+    "fr": "Marché",
+    "de": "Markt",
+    "es": "Mercado"
+   },
+   "inizio": "2026-12-13",
+   "fine": "2026-12-13",
+   "luogo": "Pian dei Mantellini",
+   "descrizione": {
+    "it": "Fiera tradizionale di Santa Lucia a Pian dei Mantellini.",
+    "en": "Traditional Saint Lucy fair at Pian dei Mantellini.",
+    "fr": "Foire traditionnelle de sainte Lucie au Pian dei Mantellini.",
+    "de": "Traditioneller Markt zu Ehren der heiligen Lucia am Pian dei Mantellini.",
+    "es": "Feria tradicional de santa Lucía en el Pian dei Mantellini."
+   },
+   "link": "https://www.comune.siena.it/novita/siena-incanta-si-accende-il-natale-siena-eventi-spettacoli-e-mostre-internazionali-le"
+  },
+  {
+   "nome": "Concerto di Francesco Gabbani per l'ultimo dell'anno",
+   "tipo": {
+    "it": "Concerto",
+    "en": "Concert",
+    "fr": "Concert",
+    "de": "Konzert",
+    "es": "Concierto"
+   },
+   "inizio": "2026-12-31",
+   "fine": "2026-12-31",
+   "luogo": "Piazza del Campo",
+   "luogoId": "piazza-del-campo",
+   "descrizione": {
+    "it": "Concerto di Francesco Gabbani in Piazza del Campo per la notte di San Silvestro, dalle 21.",
+    "en": "Francesco Gabbani concert in Piazza del Campo on New Year's Eve, from 9 pm.",
+    "fr": "Concert de Francesco Gabbani sur la Piazza del Campo pour la Saint-Sylvestre, à partir de 21 h.",
+    "de": "Konzert von Francesco Gabbani auf der Piazza del Campo in der Silvesternacht, ab 21 Uhr.",
+    "es": "Concierto de Francesco Gabbani en la Piazza del Campo en Nochevieja, a partir de las 21 horas."
+   },
+   "link": "https://www.comune.siena.it/novita/siena-incanta-si-accende-il-natale-siena-eventi-spettacoli-e-mostre-internazionali-le"
+  }
+ ]
 }
