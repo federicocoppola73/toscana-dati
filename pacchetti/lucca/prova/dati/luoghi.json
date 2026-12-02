@@ -8,6 +8,48 @@
    "sestiere": "Centro",
    "latitudine": 43.84622,
    "longitudine": 10.50011,
+   "descrizione": {
+    "it": "Le Mura di Lucca sono uno dei sistemi di fortificazione rinascimentale meglio conservati d'Europa. L'anello, lungo circa 4,2 km, circonda interamente il centro storico ed è oggi un grande parco sopraelevato, percorribile a piedi e in bicicletta.\n\nIl percorso attraversa bastioni, porte, alberature e ampi spazi verdi, offrendo scorci suggestivi sui tetti, sulle torri e sulle colline circostanti.\n\nCostruite tra il Cinquecento e il Seicento per difendere la Repubblica di Lucca, non furono mai coinvolte in una guerra d'assedio.",
+    "en": "The Walls of Lucca are one of the best-preserved Renaissance fortification systems in Europe. The ring, about 4.2 km long, completely surrounds the historic centre and is now a large raised park that can be explored on foot or by bicycle.\n\nThe route crosses bastions, gates, tree-lined avenues and wide green spaces, with striking views of the rooftops, the towers and the surrounding hills.\n\nBuilt between the 16th and 17th centuries to defend the Republic of Lucca, they were never involved in a siege.",
+    "fr": "Les remparts de Lucques sont l'un des systèmes de fortification de la Renaissance les mieux conservés d'Europe. L'anneau, long d'environ 4,2 km, entoure entièrement le centre historique et constitue aujourd'hui un grand parc surélevé, que l'on parcourt à pied ou à vélo.\n\nLe parcours traverse bastions, portes, allées arborées et vastes espaces verts, offrant des vues saisissantes sur les toits, les tours et les collines alentour.\n\nConstruits entre le XVIe et le XVIIe siècle pour défendre la République de Lucques, ils n'ont jamais connu de siège.",
+    "de": "Die Stadtmauer von Lucca ist eines der am besten erhaltenen Befestigungssysteme der Renaissance in Europa. Der etwa 4,2 km lange Ring umschließt die gesamte Altstadt und ist heute ein großer, erhöhter Park, den man zu Fuß oder mit dem Fahrrad erkunden kann.\n\nDer Weg führt über Bastionen, Tore, Baumalleen und weite Grünflächen und bietet reizvolle Ausblicke auf die Dächer, die Türme und die umliegenden Hügel.\n\nDie zwischen dem 16. und 17. Jahrhundert zur Verteidigung der Republik Lucca errichteten Mauern waren nie in eine Belagerung verwickelt.",
+    "es": "Las Murallas de Lucca son uno de los sistemas de fortificación renacentista mejor conservados de Europa. El anillo, de unos 4,2 km, rodea por completo el centro histórico y hoy es un gran parque elevado que se recorre a pie o en bicicleta.\n\nEl recorrido atraviesa baluartes, puertas, arboledas y amplios espacios verdes, con vistas sugerentes de los tejados, las torres y las colinas de los alrededores.\n\nConstruidas entre los siglos XVI y XVII para defender la República de Lucca, nunca se vieron envueltas en un asedio."
+   },
+   "lo_sapevi_che": [
+    {
+     "titolo": {
+      "it": "Da difesa a passeggiata",
+      "en": "From defence to promenade",
+      "fr": "De la défense à la promenade",
+      "de": "Von der Verteidigung zur Promenade",
+      "es": "De defensa a paseo"
+     },
+     "testo": {
+      "it": "Le Mura furono trasformate in passeggiata pubblica nell'Ottocento. La loro funzione militare lasciò gradualmente spazio a quella di parco urbano, diventando uno dei luoghi più amati dai lucchesi.",
+      "en": "The Walls were turned into a public promenade in the 19th century. Their military role gradually gave way to that of an urban park, and they became one of the places the people of Lucca love most.",
+      "fr": "Les remparts furent transformés en promenade publique au XIXe siècle. Leur fonction militaire céda peu à peu la place à celle de parc urbain, et ils devinrent l'un des lieux les plus aimés des Lucquois.",
+      "de": "Die Mauern wurden im 19. Jahrhundert in eine öffentliche Promenade umgewandelt. Ihre militärische Funktion wich nach und nach der eines Stadtparks, und sie wurden zu einem der beliebtesten Orte der Lucchesen.",
+      "es": "Las murallas se convirtieron en paseo público en el siglo XIX. Su función militar fue dejando paso a la de parque urbano, y hoy son uno de los lugares más queridos por los lucenses."
+     }
+    }
+   ],
+   "orari": [
+    {
+     "giorni": "tutti",
+     "ore": "sempre"
+    }
+   ],
+   "biglietto": {
+    "gratuito": true
+   },
+   "nota": {
+    "it": "Il percorso sulle Mura è generalmente accessibile tutti i giorni. Gli accessi agli spazi espositivi e ai sotterranei hanno orari specifici.",
+    "en": "The walk along the Walls is generally open every day. Access to the exhibition spaces and underground areas has its own opening hours.",
+    "fr": "Le parcours sur les remparts est généralement accessible tous les jours. L'accès aux espaces d'exposition et aux souterrains a des horaires spécifiques.",
+    "de": "Der Weg auf den Mauern ist in der Regel täglich zugänglich. Die Zugänge zu den Ausstellungsräumen und zu den unterirdischen Bereichen haben eigene Öffnungszeiten.",
+    "es": "El paseo por las Murallas suele ser accesible todos los días. Los accesos a los espacios expositivos y a los subterráneos tienen horarios específicos."
+   },
+   "sito": "https://turismo.lucca.it/le-mura-lucca/parco-delle-mura-urbane/",
    "nomi": {
     "en": "Walls of Lucca",
     "fr": "Remparts de Lucques",
@@ -22,6 +64,61 @@
    "sestiere": "Centro",
    "latitudine": 43.84535,
    "longitudine": 10.50612,
+   "descrizione": {
+    "it": "È una delle piazze più riconoscibili d'Italia, grazie alla sua caratteristica forma ellittica. Il suo profilo ricalca quello dell'antico anfiteatro romano, costruito fuori dalle mura della città tra il I e il II secolo d.C.\n\nNel Medioevo le strutture romane furono progressivamente riutilizzate per abitazioni, botteghe e magazzini. La piazza attuale nacque nell'Ottocento grazie all'intervento dell'architetto Lorenzo Nottolini, che liberò lo spazio centrale e ne valorizzò la forma originaria.\n\nOggi è un luogo vivace, circondato da edifici storici, locali e attività commerciali.",
+    "en": "It is one of the most recognisable squares in Italy, thanks to its distinctive elliptical shape. Its outline follows that of the ancient Roman amphitheatre, built outside the city walls between the 1st and 2nd century AD.\n\nIn the Middle Ages the Roman structures were gradually reused for homes, workshops and warehouses. The present square was created in the 19th century by the architect Lorenzo Nottolini, who cleared the central space and brought out its original shape.\n\nToday it is a lively place, surrounded by historic buildings, restaurants and shops.",
+    "fr": "C'est l'une des places les plus reconnaissables d'Italie, grâce à sa forme elliptique caractéristique. Son tracé reprend celui de l'ancien amphithéâtre romain, construit hors des murs de la ville entre le Ier et le IIe siècle apr. J.-C.\n\nAu Moyen Âge, les structures romaines furent peu à peu réutilisées pour des habitations, des boutiques et des entrepôts. La place actuelle est née au XIXe siècle grâce à l'architecte Lorenzo Nottolini, qui dégagea l'espace central et mit en valeur sa forme d'origine.\n\nAujourd'hui, c'est un lieu animé, entouré de bâtiments historiques, de restaurants et de commerces.",
+    "de": "Sie ist dank ihrer charakteristischen elliptischen Form eine der bekanntesten Piazze Italiens. Ihr Umriss folgt dem des antiken römischen Amphitheaters, das zwischen dem 1. und 2. Jahrhundert n. Chr. außerhalb der Stadtmauern errichtet wurde.\n\nIm Mittelalter wurden die römischen Strukturen nach und nach als Wohnungen, Werkstätten und Lager wiederverwendet. Der heutige Platz entstand im 19. Jahrhundert durch den Architekten Lorenzo Nottolini, der den zentralen Raum freilegte und seine ursprüngliche Form zur Geltung brachte.\n\nHeute ist sie ein lebhafter Ort, umgeben von historischen Gebäuden, Lokalen und Geschäften.",
+    "es": "Es una de las plazas más reconocibles de Italia, gracias a su característica forma elíptica. Su perfil recuerda el del antiguo anfiteatro romano, construido fuera de las murallas de la ciudad entre los siglos I y II d. C.\n\nEn la Edad Media las estructuras romanas se reutilizaron poco a poco como viviendas, talleres y almacenes. La plaza actual nació en el siglo XIX gracias al arquitecto Lorenzo Nottolini, que despejó el espacio central y realzó su forma original.\n\nHoy es un lugar animado, rodeado de edificios históricos, locales y comercios."
+   },
+   "lo_sapevi_che": [
+    {
+     "titolo": {
+      "it": "Un anfiteatro da 10.000 posti",
+      "en": "An amphitheatre for 10,000",
+      "fr": "Un amphithéâtre de 10 000 places",
+      "de": "Ein Amphitheater für 10.000 Zuschauer",
+      "es": "Un anfiteatro para 10.000 personas"
+     },
+     "testo": {
+      "it": "L'antico anfiteatro poteva accogliere circa 10.000 spettatori. Le abitazioni medievali conservarono così bene il perimetro dell'edificio romano che la forma ellittica è rimasta leggibile fino a oggi.",
+      "en": "The ancient amphitheatre could hold about 10,000 spectators. The medieval houses preserved the outline of the Roman building so well that the elliptical shape can still be read today.",
+      "fr": "L'ancien amphithéâtre pouvait accueillir environ 10 000 spectateurs. Les habitations médiévales ont si bien conservé le périmètre de l'édifice romain que la forme elliptique reste lisible aujourd'hui.",
+      "de": "Das antike Amphitheater bot Platz für etwa 10.000 Zuschauer. Die mittelalterlichen Häuser bewahrten den Grundriss des römischen Baus so gut, dass die elliptische Form bis heute erkennbar ist.",
+      "es": "El antiguo anfiteatro podía acoger a unos 10.000 espectadores. Las casas medievales conservaron tan bien el perímetro del edificio romano que la forma elíptica sigue siendo legible hoy."
+     }
+    }
+   ],
+   "orari": [
+    {
+     "giorni": "tutti",
+     "ore": "sempre"
+    }
+   ],
+   "biglietto": {
+    "gratuito": true
+   },
+   "nota": {
+    "it": "Piazza pubblica, sempre accessibile.",
+    "en": "Public square, always open.",
+    "fr": "Place publique, toujours accessible.",
+    "de": "Öffentlicher Platz, immer zugänglich.",
+    "es": "Plaza pública, siempre accesible."
+   },
+   "sito": "https://turismo.lucca.it/le-attrazioni-di-lucca/monumenti-e-piazze/piazza-anfiteatro/",
+   "accessibilita": {
+    "fonte": "https://www.luccaaccessibile.it/a-ruota-libera/",
+    "verificato": "2026-12-02",
+    "voci": {
+     "motoria": {
+      "it": "La pavimentazione lungo il perimetro della piazza scende di circa tre metri verso il centro. Per muoverti in sedia a rotelle è consigliato passare al centro, con le due ruote sul centro dei lastroni, per ridurre le vibrazioni dovute alle fughe, in alcuni punti sconnesse.",
+      "en": "The paving around the edge of the square slopes down about three metres towards the centre. If you use a wheelchair, it is best to move through the middle, with both wheels on the centre of the slabs, to reduce vibration from the joints, which are uneven in places.",
+      "fr": "Le pavage sur le pourtour de la place descend d'environ trois mètres vers le centre. Si tu utilises un fauteuil roulant, il est conseillé de passer au milieu, avec les deux roues au centre des dalles, pour réduire les vibrations dues aux joints, par endroits disjoints.",
+      "de": "Das Pflaster am Rand der Piazza fällt um etwa drei Meter zur Mitte hin ab. Mit dem Rollstuhl empfiehlt es sich, in der Mitte zu fahren, mit beiden Rädern mitten auf den Steinplatten, um die Erschütterungen durch die stellenweise unebenen Fugen zu verringern.",
+      "es": "El pavimento del perímetro de la plaza desciende unos tres metros hacia el centro. Si usas silla de ruedas, conviene moverse por el centro, con las dos ruedas en medio de las losas, para reducir las vibraciones de las juntas, en algunos puntos desiguales."
+     }
+    }
+   },
    "nomi": {
     "en": "Piazza dell'Anfiteatro",
     "fr": "Piazza dell'Anfiteatro",
@@ -36,6 +133,70 @@
    "sestiere": "Centro",
    "latitudine": 43.84096,
    "longitudine": 10.50564,
+   "descrizione": {
+    "it": "La Cattedrale di San Martino è il principale edificio religioso della città e uno dei capolavori dell'architettura romanica toscana. La facciata, ricca di colonne, loggette e decorazioni, presenta una caratteristica asimmetria dovuta alla presenza del campanile.\n\nAll'interno si conservano opere di grande valore, tra cui il celebre monumento funebre di Ilaria del Carretto, realizzato da Jacopo della Quercia, e il Volto Santo, antico crocifisso ligneo venerato dai lucchesi e dai pellegrini.\n\nLa Cattedrale racconta secoli di arte, fede e storia cittadina.",
+    "en": "The Cathedral of San Martino is the city's main religious building and one of the masterpieces of Tuscan Romanesque architecture. The façade, rich in columns, little loggias and decoration, has a distinctive asymmetry caused by the bell tower.\n\nInside are works of great value, including the famous funerary monument of Ilaria del Carretto, made by Jacopo della Quercia, and the Volto Santo, an ancient wooden crucifix venerated by the people of Lucca and by pilgrims.\n\nThe Cathedral tells of centuries of art, faith and city history.",
+    "fr": "La cathédrale Saint-Martin est le principal édifice religieux de la ville et l'un des chefs-d'œuvre de l'architecture romane toscane. La façade, riche en colonnes, en petites loggias et en décorations, présente une asymétrie caractéristique due au campanile.\n\nÀ l'intérieur se trouvent des œuvres de grande valeur, dont le célèbre monument funéraire d'Ilaria del Carretto, réalisé par Jacopo della Quercia, et le Volto Santo, ancien crucifix en bois vénéré par les Lucquois et par les pèlerins.\n\nLa cathédrale raconte des siècles d'art, de foi et d'histoire de la ville.",
+    "de": "Die Kathedrale San Martino ist das wichtigste Kirchengebäude der Stadt und eines der Meisterwerke der toskanischen Romanik. Die Fassade, reich an Säulen, kleinen Loggien und Verzierungen, zeigt eine charakteristische Asymmetrie, die durch den Glockenturm entsteht.\n\nIm Inneren befinden sich wertvolle Werke, darunter das berühmte Grabmal der Ilaria del Carretto von Jacopo della Quercia und der Volto Santo, ein altes hölzernes Kruzifix, das von den Lucchesen und von Pilgern verehrt wird.\n\nDie Kathedrale erzählt von Jahrhunderten der Kunst, des Glaubens und der Stadtgeschichte.",
+    "es": "La catedral de San Martino es el principal edificio religioso de la ciudad y una de las obras maestras de la arquitectura románica toscana. La fachada, rica en columnas, galerías y decoraciones, presenta una característica asimetría debida al campanario.\n\nEn el interior se conservan obras de gran valor, entre ellas el célebre monumento funerario de Ilaria del Carretto, obra de Jacopo della Quercia, y el Volto Santo, antiguo crucifijo de madera venerado por los lucenses y por los peregrinos.\n\nLa catedral cuenta siglos de arte, fe e historia de la ciudad."
+   },
+   "lo_sapevi_che": [
+    {
+     "titolo": {
+      "it": "Il Volto Santo",
+      "en": "The Volto Santo",
+      "fr": "Le Volto Santo",
+      "de": "Der Volto Santo",
+      "es": "El Volto Santo"
+     },
+     "testo": {
+      "it": "Il Volto Santo è una delle immagini sacre più importanti della tradizione lucchese. Secondo la leggenda, il crocifisso sarebbe stato scolpito da Nicodemo, che avrebbe cercato di riprodurre il vero volto di Cristo.",
+      "en": "The Volto Santo is one of the most important sacred images of Lucca's tradition. According to legend, the crucifix was carved by Nicodemus, who tried to reproduce the true face of Christ.",
+      "fr": "Le Volto Santo est l'une des images sacrées les plus importantes de la tradition lucquoise. Selon la légende, le crucifix aurait été sculpté par Nicodème, qui aurait tenté de reproduire le vrai visage du Christ.",
+      "de": "Der Volto Santo ist eines der wichtigsten heiligen Bilder der Tradition von Lucca. Der Legende nach wurde das Kruzifix von Nikodemus geschnitzt, der versucht haben soll, das wahre Gesicht Christi wiederzugeben.",
+      "es": "El Volto Santo es una de las imágenes sagradas más importantes de la tradición lucense. Según la leyenda, el crucifijo fue esculpido por Nicodemo, que habría intentado reproducir el verdadero rostro de Cristo."
+     }
+    }
+   ],
+   "orari": [
+    {
+     "giorni": "lun-ven",
+     "ore": "09:30–17:00"
+    },
+    {
+     "giorni": "sab",
+     "ore": "09:30–18:00"
+    },
+    {
+     "giorni": "dom",
+     "ore": "12:00–17:00"
+    }
+   ],
+   "biglietto": {
+    "intero": 5,
+    "ridotto": 3
+   },
+   "nota": {
+    "it": "Piazza Antelminelli. Il biglietto Cattedrale e Ilaria del Carretto costa 5 € intero e 3 € ridotto (studenti fino a 25 anni, over 65, insegnanti, gruppi); l'ingresso è gratuito per i residenti a Lucca e provincia, i bambini sotto i 6 anni, i disabili con accompagnatore e i pellegrini con credenziale. Il biglietto combinato (Cattedrale, campanile, Museo della Cattedrale e complesso di San Giovanni e Reparata) costa 10 € intero e 8 € ridotto. Ultimo ingresso 30 minuti prima della chiusura; gli orari possono variare per le celebrazioni.",
+    "en": "Piazza Antelminelli. The Cathedral and Ilaria del Carretto ticket costs €5 full price and €3 reduced (students up to 25, over-65s, teachers, groups); entry is free for residents of Lucca and its province, children under 6, disabled visitors with a companion and pilgrims with a credential. The combined ticket (Cathedral, bell tower, Cathedral Museum and the San Giovanni e Reparata complex) costs €10 full price and €8 reduced. Last entry 30 minutes before closing; hours may change for services.",
+    "fr": "Piazza Antelminelli. Le billet Cathédrale et Ilaria del Carretto coûte 5 € plein tarif et 3 € tarif réduit (étudiants jusqu'à 25 ans, plus de 65 ans, enseignants, groupes) ; l'entrée est gratuite pour les résidents de Lucques et de sa province, les enfants de moins de 6 ans, les personnes handicapées avec accompagnateur et les pèlerins munis d'une accréditation. Le billet combiné (cathédrale, campanile, musée de la Cathédrale et complexe de San Giovanni e Reparata) coûte 10 € plein tarif et 8 € tarif réduit. Dernière entrée 30 minutes avant la fermeture ; les horaires peuvent varier lors des célébrations.",
+    "de": "Piazza Antelminelli. Das Ticket für Kathedrale und Ilaria del Carretto kostet 5 € regulär und 3 € ermäßigt (Studierende bis 25, über 65, Lehrkräfte, Gruppen); frei ist der Eintritt für Einwohner von Lucca und Provinz, Kinder unter 6 Jahren, Menschen mit Behinderung mit Begleitung und Pilger mit Pilgerausweis. Das Kombiticket (Kathedrale, Glockenturm, Dommuseum und Komplex San Giovanni e Reparata) kostet 10 € regulär und 8 € ermäßigt. Letzter Einlass 30 Minuten vor Schließung; bei Gottesdiensten können sich die Zeiten ändern.",
+    "es": "Piazza Antelminelli. La entrada a la Catedral e Ilaria del Carretto cuesta 5 € la general y 3 € la reducida (estudiantes hasta 25 años, mayores de 65, docentes, grupos); es gratuita para residentes en Lucca y provincia, niños menores de 6 años, personas con discapacidad con acompañante y peregrinos con credencial. La entrada combinada (catedral, campanario, Museo de la Catedral y complejo de San Giovanni e Reparata) cuesta 10 € la general y 8 € la reducida. Última entrada 30 minutos antes del cierre; los horarios pueden variar por las celebraciones."
+   },
+   "sito": "https://www.museocattedralelucca.it/",
+   "accessibilita": {
+    "fonte": "https://www.museocattedralelucca.it/accessibilita/",
+    "verificato": "2026-12-02",
+    "voci": {
+     "motoria": {
+      "it": "La Cattedrale ha ingressi con rampe per sedie a rotelle e servizi igienici accessibili (rivolgiti ai sacrestani). Il Museo della Cattedrale ha un ascensore che serve le sale 1, 2, 3, 5, 8 e l'Oratorio di San Giuseppe. Gli scavi archeologici di San Giovanni e Reparata non sono accessibili, ma si vedono in parte dal livello della chiesa e del battistero.",
+      "en": "The Cathedral has entrances with ramps for wheelchairs and accessible toilets (ask the sacristans). The Cathedral Museum has a lift serving rooms 1, 2, 3, 5, 8 and the Oratory of San Giuseppe. The archaeological excavations of San Giovanni e Reparata are not accessible, but can be partly seen from the level of the church and the baptistery.",
+      "fr": "La cathédrale dispose d'entrées avec rampes pour fauteuils roulants et de toilettes accessibles (demande aux sacristains). Le musée de la Cathédrale a un ascenseur qui dessert les salles 1, 2, 3, 5, 8 et l'Oratoire de San Giuseppe. Les fouilles archéologiques de San Giovanni e Reparata ne sont pas accessibles, mais se voient en partie depuis le niveau de l'église et du baptistère.",
+      "de": "Die Kathedrale hat Eingänge mit Rampen für Rollstühle und barrierefreie Toiletten (frag die Küster). Das Domuseum hat einen Aufzug zu den Räumen 1, 2, 3, 5, 8 und zum Oratorium San Giuseppe. Die archäologischen Grabungen von San Giovanni e Reparata sind nicht zugänglich, aber teilweise von der Ebene der Kirche und des Baptisteriums aus zu sehen.",
+      "es": "La catedral tiene entradas con rampas para sillas de ruedas y baños accesibles (pregunta a los sacristanes). El Museo de la Catedral tiene un ascensor que sirve las salas 1, 2, 3, 5, 8 y el Oratorio de San Giuseppe. Las excavaciones arqueológicas de San Giovanni e Reparata no son accesibles, pero se ven en parte desde el nivel de la iglesia y del baptisterio."
+     }
+    }
+   },
    "nomi": {
     "en": "Lucca Cathedral",
     "fr": "Cathédrale Saint-Martin",
@@ -50,6 +211,61 @@
    "sestiere": "Centro",
    "latitudine": 43.84317,
    "longitudine": 10.50267,
+   "descrizione": {
+    "it": "Piazza San Michele occupa l'area dell'antico foro romano, il centro della vita pubblica e commerciale della città. A dominarla è la chiesa di San Michele, uno degli edifici più scenografici di Lucca.\n\nLa sua facciata romanica si sviluppa su più ordini di loggette e colonne, con una ricca decorazione di marmi, sculture e intarsi. In cima si trova la statua dell'Arcangelo Michele, raffigurato mentre sconfigge il drago.\n\nAll'interno si possono ammirare opere d'arte di grande interesse, tra cui una terracotta invetriata di Luca della Robbia.",
+    "en": "Piazza San Michele occupies the site of the ancient Roman forum, the centre of the city's public and commercial life. It is dominated by the church of San Michele, one of the most spectacular buildings in Lucca.\n\nIts Romanesque façade rises in several tiers of little loggias and columns, richly decorated with marble, sculpture and inlay. At the top stands the statue of the Archangel Michael, shown defeating the dragon.\n\nInside you can admire artworks of great interest, including a glazed terracotta by Luca della Robbia.",
+    "fr": "La Piazza San Michele occupe l'emplacement de l'ancien forum romain, centre de la vie publique et commerciale de la ville. Elle est dominée par l'église San Michele, l'un des édifices les plus spectaculaires de Lucques.\n\nSa façade romane se déploie sur plusieurs rangs de petites loggias et de colonnes, avec une riche décoration de marbres, de sculptures et de marqueteries. Au sommet se trouve la statue de l'archange Michel, représenté terrassant le dragon.\n\nÀ l'intérieur, on peut admirer des œuvres d'art d'un grand intérêt, dont une terre cuite émaillée de Luca della Robbia.",
+    "de": "Die Piazza San Michele liegt auf dem Gelände des antiken römischen Forums, dem Zentrum des öffentlichen und wirtschaftlichen Lebens der Stadt. Sie wird von der Kirche San Michele beherrscht, einem der eindrucksvollsten Bauwerke Luccas.\n\nIhre romanische Fassade entfaltet sich in mehreren Ordnungen aus kleinen Loggien und Säulen, reich verziert mit Marmor, Skulpturen und Intarsien. Ganz oben steht die Statue des Erzengels Michael, der den Drachen besiegt.\n\nIm Inneren kann man bedeutende Kunstwerke bewundern, darunter eine glasierte Terrakotta von Luca della Robbia.",
+    "es": "La Piazza San Michele ocupa el área del antiguo foro romano, centro de la vida pública y comercial de la ciudad. La domina la iglesia de San Michele, uno de los edificios más espectaculares de Lucca.\n\nSu fachada románica se desarrolla en varios órdenes de galerías y columnas, con una rica decoración de mármoles, esculturas e incrustaciones. En lo alto está la estatua del arcángel Miguel, representado venciendo al dragón.\n\nEn el interior pueden admirarse obras de arte de gran interés, entre ellas una terracota vidriada de Luca della Robbia."
+   },
+   "lo_sapevi_che": [
+    {
+     "titolo": {
+      "it": "Il diamante dell'Arcangelo",
+      "en": "The Archangel's diamond",
+      "fr": "Le diamant de l'archange",
+      "de": "Der Diamant des Erzengels",
+      "es": "El diamante del arcángel"
+     },
+     "testo": {
+      "it": "Una leggenda racconta che nell'anello al dito della statua dell'Arcangelo sia incastonato un grande diamante. In determinate condizioni di luce, dalla piazza si potrebbe scorgere un piccolo luccichio.",
+      "en": "A legend says that a large diamond is set in the ring on the finger of the Archangel's statue. In certain light, you might spot a small glint from the square.",
+      "fr": "Une légende raconte qu'un grand diamant serait serti dans la bague au doigt de la statue de l'archange. Dans certaines conditions de lumière, on pourrait apercevoir un petit scintillement depuis la place.",
+      "de": "Einer Legende nach ist in den Ring am Finger der Erzengel-Statue ein großer Diamant eingelassen. Bei bestimmtem Licht könnte man von der Piazza aus ein kleines Funkeln erkennen.",
+      "es": "Una leyenda cuenta que en el anillo del dedo de la estatua del arcángel hay engastado un gran diamante. Con determinada luz, desde la plaza podría distinguirse un pequeño destello."
+     }
+    }
+   ],
+   "orari": [
+    {
+     "giorni": "tutti",
+     "ore": "07:40–12:00 · 15:00–18:00"
+    }
+   ],
+   "biglietto": {
+    "gratuito": true
+   },
+   "nota": {
+    "it": "Piazza San Michele. La chiesa è a ingresso libero; la visita al campanile è a pagamento. Gli orari sono quelli pubblicati dal Comune di Lucca e possono variare per le celebrazioni.",
+    "en": "Piazza San Michele. The church is free to enter; climbing the bell tower requires a ticket. Hours are those published by the Comune di Lucca and may change for services.",
+    "fr": "Piazza San Michele. L'entrée de l'église est libre ; la visite du campanile est payante. Les horaires sont ceux publiés par la Ville de Lucques et peuvent varier lors des célébrations.",
+    "de": "Piazza San Michele. Der Eintritt in die Kirche ist frei; die Besichtigung des Glockenturms ist kostenpflichtig. Die Zeiten sind die von der Stadt Lucca veröffentlichten und können sich bei Gottesdiensten ändern.",
+    "es": "Piazza San Michele. La entrada a la iglesia es libre; la visita al campanario es de pago. Los horarios son los publicados por el Ayuntamiento de Lucca y pueden variar por las celebraciones."
+   },
+   "sito": "https://www.comune.lucca.it/vivere-il-comune/luoghi/chiesa-di-s-michele/",
+   "accessibilita": {
+    "fonte": "https://turismo.lucca.it/le-attrazioni-di-lucca/chiese/chiesa-di-san-michele/",
+    "verificato": "2026-12-02",
+    "voci": {
+     "motoria": {
+      "it": "Il campanile è un edificio storico vincolato e non dispone di ascensore. Per l'ingresso alla chiesa non sono pubblicate informazioni ufficiali sull'accessibilità; la piazza ha pavimentazione mista: sul percorso accessibile del Comune è consigliato preferire le zone ad asfalto naturale.",
+      "en": "The bell tower is a listed historic building and has no lift. No official accessibility information is published for entering the church; the square has mixed paving, and the city's accessible route recommends keeping to the natural-asphalt areas.",
+      "fr": "Le campanile est un édifice historique protégé et ne dispose pas d'ascenseur. Aucune information officielle sur l'accessibilité n'est publiée pour l'entrée de l'église ; la place a un revêtement mixte et l'itinéraire accessible de la Ville recommande de privilégier les zones en asphalte naturel.",
+      "de": "Der Glockenturm ist ein denkmalgeschütztes Gebäude und hat keinen Aufzug. Für den Zugang zur Kirche gibt es keine offiziellen Informationen zur Barrierefreiheit; die Piazza hat gemischtes Pflaster, und die barrierefreie Route der Stadt empfiehlt, die Bereiche mit Naturasphalt zu bevorzugen.",
+      "es": "El campanario es un edificio histórico protegido y no tiene ascensor. No hay información oficial sobre la accesibilidad de la entrada a la iglesia; la plaza tiene pavimento mixto, y el itinerario accesible del Ayuntamiento recomienda preferir las zonas de asfalto natural."
+     }
+    }
+   },
    "nomi": {
     "en": "San Michele in Foro",
     "fr": "San Michele in Foro",
@@ -64,6 +280,70 @@
    "sestiere": "Centro",
    "latitudine": 43.84611,
    "longitudine": 10.50472,
+   "descrizione": {
+    "it": "La Basilica di San Frediano è uno degli edifici romanici più importanti della città. La sua facciata è dominata da un grande mosaico dorato che raffigura l'Ascensione di Cristo, un elemento raro e particolarmente suggestivo nell'architettura religiosa toscana.\n\nL'interno è suddiviso in tre navate e custodisce cappelle, dipinti, sculture e un prezioso fonte battesimale del XII secolo, decorato con scene bibliche.\n\nLa basilica è inoltre legata al culto di Santa Zita, una delle figure religiose più amate di Lucca.",
+    "en": "The Basilica of San Frediano is one of the most important Romanesque buildings in the city. Its façade is dominated by a large golden mosaic depicting the Ascension of Christ, a rare and especially striking feature in Tuscan religious architecture.\n\nThe interior has three naves and holds chapels, paintings, sculptures and a precious 12th-century baptismal font decorated with biblical scenes.\n\nThe basilica is also linked to the cult of Saint Zita, one of the best-loved religious figures in Lucca.",
+    "fr": "La basilique San Frediano est l'un des édifices romans les plus importants de la ville. Sa façade est dominée par une grande mosaïque dorée représentant l'Ascension du Christ, un élément rare et particulièrement saisissant dans l'architecture religieuse toscane.\n\nL'intérieur est divisé en trois nefs et abrite des chapelles, des peintures, des sculptures et de précieux fonts baptismaux du XIIe siècle, décorés de scènes bibliques.\n\nLa basilique est également liée au culte de sainte Zita, l'une des figures religieuses les plus aimées de Lucques.",
+    "de": "Die Basilika San Frediano ist eines der bedeutendsten romanischen Bauwerke der Stadt. Ihre Fassade wird von einem großen goldenen Mosaik beherrscht, das die Himmelfahrt Christi zeigt, ein seltenes und besonders eindrucksvolles Element in der toskanischen Sakralarchitektur.\n\nDas Innere ist in drei Schiffe gegliedert und birgt Kapellen, Gemälde, Skulpturen und ein kostbares Taufbecken aus dem 12. Jahrhundert, verziert mit biblischen Szenen.\n\nDie Basilika ist außerdem mit der Verehrung der heiligen Zita verbunden, einer der beliebtesten religiösen Gestalten Luccas.",
+    "es": "La basílica de San Frediano es uno de los edificios románicos más importantes de la ciudad. Su fachada está dominada por un gran mosaico dorado que representa la Ascensión de Cristo, un elemento raro y especialmente sugerente en la arquitectura religiosa toscana.\n\nEl interior se divide en tres naves y custodia capillas, pinturas, esculturas y una preciosa pila bautismal del siglo XII, decorada con escenas bíblicas.\n\nLa basílica está además ligada al culto de santa Zita, una de las figuras religiosas más queridas de Lucca."
+   },
+   "lo_sapevi_che": [
+    {
+     "titolo": {
+      "it": "Il mosaico della facciata",
+      "en": "The façade mosaic",
+      "fr": "La mosaïque de la façade",
+      "de": "Das Fassadenmosaik",
+      "es": "El mosaico de la fachada"
+     },
+     "testo": {
+      "it": "Il mosaico della facciata raffigura Cristo che ascende al cielo, accompagnato dagli angeli e dagli apostoli. È una delle immagini più caratteristiche del panorama artistico lucchese.",
+      "en": "The façade mosaic shows Christ ascending to heaven, accompanied by angels and apostles. It is one of the most distinctive images in Lucca's artistic landscape.",
+      "fr": "La mosaïque de la façade représente le Christ montant au ciel, accompagné des anges et des apôtres. C'est l'une des images les plus caractéristiques du paysage artistique lucquois.",
+      "de": "Das Fassadenmosaik zeigt Christus, der in den Himmel auffährt, begleitet von Engeln und Aposteln. Es ist eines der charakteristischsten Bilder der Kunstlandschaft Luccas.",
+      "es": "El mosaico de la fachada representa a Cristo ascendiendo al cielo, acompañado de ángeles y apóstoles. Es una de las imágenes más características del panorama artístico lucense."
+     }
+    }
+   ],
+   "orari": [
+    {
+     "giorni": "lun-ven",
+     "ore": "09:30–17:00"
+    },
+    {
+     "giorni": "sab",
+     "ore": "09:30–17:30"
+    },
+    {
+     "giorni": "dom",
+     "ore": "09:30–17:00"
+    }
+   ],
+   "biglietto": {
+    "intero": 4,
+    "ridotto": 3
+   },
+   "nota": {
+    "it": "Piazza San Frediano. Biglietto 4 € intero, 3 € ridotto; ingresso gratuito per i residenti nella provincia di Lucca e per alcune categorie. Il biglietto combinato con il campanile (8 € intero) non è al momento utilizzabile: il campanile risulta chiuso fino ad aprile 2027. Ultimo ingresso 30 minuti prima della chiusura. Durante le celebrazioni (lunedì e venerdì alle 8:00, sabato alle 17:30) non si può visitare da mezz'ora prima e fino alla fine. Prenotazione online disponibile.",
+    "en": "Piazza San Frediano. Ticket €4 full price, €3 reduced; free for residents of the province of Lucca and some categories. The combined ticket with the bell tower (€8 full price) cannot currently be used: the bell tower is closed until April 2027. Last entry 30 minutes before closing. During services (Mondays and Fridays at 8:00, Saturdays at 17:30) visits are not allowed from half an hour before until they end. Online booking available.",
+    "fr": "Piazza San Frediano. Billet 4 € plein tarif, 3 € tarif réduit ; entrée gratuite pour les résidents de la province de Lucques et certaines catégories. Le billet combiné avec le campanile (8 € plein tarif) n'est pas utilisable pour le moment : le campanile est fermé jusqu'en avril 2027. Dernière entrée 30 minutes avant la fermeture. Pendant les célébrations (lundi et vendredi à 8h00, samedi à 17h30), la visite n'est pas possible de une demi-heure avant jusqu'à la fin. Réservation en ligne disponible.",
+    "de": "Piazza San Frediano. Ticket 4 € regulär, 3 € ermäßigt; frei für Einwohner der Provinz Lucca und einige Kategorien. Das Kombiticket mit dem Glockenturm (8 € regulär) ist derzeit nicht nutzbar: Der Glockenturm ist bis April 2027 geschlossen. Letzter Einlass 30 Minuten vor Schließung. Während der Gottesdienste (montags und freitags um 8:00, samstags um 17:30) ist eine Besichtigung von einer halben Stunde vorher bis zum Ende nicht möglich. Online-Buchung möglich.",
+    "es": "Piazza San Frediano. Entrada 4 € la general, 3 € la reducida; gratuita para residentes en la provincia de Lucca y algunas categorías. La entrada combinada con el campanario (8 € la general) no puede usarse por ahora: el campanario está cerrado hasta abril de 2027. Última entrada 30 minutos antes del cierre. Durante las celebraciones (lunes y viernes a las 8:00, sábado a las 17:30) no se puede visitar desde media hora antes hasta el final. Reserva en línea disponible."
+   },
+   "sito": "https://www.sanfredianolucca.com/",
+   "accessibilita": {
+    "fonte": "https://turismo.lucca.it/le-attrazioni-di-lucca/chiese/basilica-di-san-frediano/",
+    "verificato": "2026-12-02",
+    "voci": {
+     "motoria": {
+      "it": "La basilica (ma non il campanile) è accessibile a persone con disabilità motoria tramite una rampa sul lato destro della facciata.",
+      "en": "The basilica (but not the bell tower) is accessible to people with mobility disabilities via a ramp on the right side of the façade.",
+      "fr": "La basilique (mais pas le campanile) est accessible aux personnes à mobilité réduite par une rampe située sur le côté droit de la façade.",
+      "de": "Die Basilika (nicht aber der Glockenturm) ist für Menschen mit Gehbehinderung über eine Rampe an der rechten Seite der Fassade zugänglich.",
+      "es": "La basílica (pero no el campanario) es accesible para personas con discapacidad motora mediante una rampa en el lado derecho de la fachada."
+     }
+    }
+   },
    "nomi": {
     "en": "Basilica of San Frediano",
     "fr": "Basilique San Frediano",
@@ -78,6 +358,52 @@
    "sestiere": "Centro",
    "latitudine": 43.84371,
    "longitudine": 10.50701,
+   "descrizione": {
+    "it": "La Torre Guinigi è uno dei simboli più famosi di Lucca. Costruita nel XIV secolo dalla potente famiglia mercantile dei Guinigi, è alta circa 44 metri ed è l'unica torre medievale lucchese ad aver conservato sulla sommità un giardino pensile con grandi lecci.\n\nLa salita di 230 gradini conduce a una terrazza panoramica dalla quale si osservano i tetti del centro storico, le altre torri, le chiese e le colline che circondano la città.\n\nLa presenza degli alberi sulla cima rende la torre immediatamente riconoscibile anche da lontano.",
+    "en": "The Guinigi Tower is one of Lucca's most famous symbols. Built in the 14th century by the powerful merchant family of the Guinigi, it is about 44 metres tall and the only medieval tower in Lucca to have kept a hanging garden of large holm oaks on its top.\n\nThe climb of 230 steps leads to a panoramic terrace overlooking the rooftops of the historic centre, the other towers, the churches and the hills around the city.\n\nThe trees at the top make the tower instantly recognisable even from afar.",
+    "fr": "La tour Guinigi est l'un des symboles les plus célèbres de Lucques. Construite au XIVe siècle par la puissante famille de marchands des Guinigi, elle mesure environ 44 mètres et est la seule tour médiévale lucquoise à avoir conservé à son sommet un jardin suspendu planté de grands chênes verts.\n\nLa montée de 230 marches mène à une terrasse panoramique d'où l'on voit les toits du centre historique, les autres tours, les églises et les collines qui entourent la ville.\n\nLa présence des arbres au sommet rend la tour immédiatement reconnaissable, même de loin.",
+    "de": "Der Torre Guinigi ist eines der berühmtesten Wahrzeichen Luccas. Er wurde im 14. Jahrhundert von der mächtigen Kaufmannsfamilie Guinigi erbaut, ist etwa 44 Meter hoch und der einzige mittelalterliche Turm Luccas, der auf seiner Spitze einen hängenden Garten mit großen Steineichen bewahrt hat.\n\nDer Aufstieg über 230 Stufen führt zu einer Panoramaterrasse, von der man die Dächer der Altstadt, die anderen Türme, die Kirchen und die Hügel rund um die Stadt sieht.\n\nDie Bäume auf der Spitze machen den Turm schon von Weitem unverwechselbar.",
+    "es": "La Torre Guinigi es uno de los símbolos más famosos de Lucca. Construida en el siglo XIV por la poderosa familia de mercaderes de los Guinigi, mide unos 44 metros y es la única torre medieval lucense que ha conservado en lo alto un jardín colgante con grandes encinas.\n\nLa subida de 230 escalones lleva a una terraza panorámica desde la que se ven los tejados del centro histórico, las demás torres, las iglesias y las colinas que rodean la ciudad.\n\nLos árboles de la cima hacen que la torre sea inmediatamente reconocible incluso desde lejos."
+   },
+   "lo_sapevi_che": [
+    {
+     "titolo": {
+      "it": "Gli alberi in cima",
+      "en": "The trees at the top",
+      "fr": "Les arbres au sommet",
+      "de": "Die Bäume auf der Spitze",
+      "es": "Los árboles de la cima"
+     },
+     "testo": {
+      "it": "I lecci che crescono sulla sommità sono diventati un vero e proprio simbolo della città. La loro presenza rende la Torre Guinigi una delle immagini più insolite e memorabili del paesaggio urbano italiano.",
+      "en": "The holm oaks growing on the summit have become a true symbol of the city. They make the Guinigi Tower one of the most unusual and memorable sights in Italian cityscapes.",
+      "fr": "Les chênes verts qui poussent au sommet sont devenus un véritable symbole de la ville. Leur présence fait de la tour Guinigi l'une des images les plus insolites et les plus mémorables du paysage urbain italien.",
+      "de": "Die Steineichen auf der Spitze sind zu einem echten Wahrzeichen der Stadt geworden. Sie machen den Torre Guinigi zu einem der ungewöhnlichsten und einprägsamsten Bilder der italienischen Stadtlandschaft.",
+      "es": "Las encinas que crecen en la cima se han convertido en un auténtico símbolo de la ciudad. Su presencia hace de la Torre Guinigi una de las imágenes más insólitas y memorables del paisaje urbano italiano."
+     }
+    }
+   ],
+   "nota": {
+    "it": "Via Sant'Andrea 41. Ingresso a pagamento: orari e tariffe cambiano con la stagione e sono pubblicati sulla biglietteria online del Comune (cultura.comune.lucca.it). La prenotazione è consigliata nei giorni feriali e obbligatoria nei fine settimana e nei festivi; per i gruppi: 0583 48090.",
+    "en": "Via Sant'Andrea 41. Paid entry: hours and prices change with the season and are published on the city's online ticket office (cultura.comune.lucca.it). Booking is recommended on weekdays and required at weekends and on public holidays; for groups: 0583 48090.",
+    "fr": "Via Sant'Andrea 41. Entrée payante : les horaires et les tarifs changent selon la saison et sont publiés sur la billetterie en ligne de la Ville (cultura.comune.lucca.it). La réservation est conseillée en semaine et obligatoire le week-end et les jours fériés ; pour les groupes : 0583 48090.",
+    "de": "Via Sant'Andrea 41. Eintritt kostenpflichtig: Öffnungszeiten und Preise ändern sich je nach Saison und stehen im Online-Ticketshop der Stadt (cultura.comune.lucca.it). Eine Reservierung wird an Werktagen empfohlen und ist am Wochenende und an Feiertagen Pflicht; für Gruppen: 0583 48090.",
+    "es": "Via Sant'Andrea 41. Entrada de pago: los horarios y las tarifas cambian según la temporada y se publican en la taquilla en línea del Ayuntamiento (cultura.comune.lucca.it). Se recomienda reservar entre semana y es obligatorio en fines de semana y festivos; para grupos: 0583 48090."
+   },
+   "sito": "https://www.comune.lucca.it/vivere-il-comune/luoghi/torre-guinigi/",
+   "accessibilita": {
+    "fonte": "https://turismo.lucca.it/en/Lucca%27s-attractions/towers/Guinigi-Tower/",
+    "verificato": "2026-12-02",
+    "voci": {
+     "non_accessibile": {
+      "it": "La torre è un edificio storico vincolato e non ha ascensore: al giardino in cima si sale con una scala metallica (230 gradini). Non è accessibile a persone con disabilità motoria.",
+      "en": "The tower is a listed historic building with no lift: the garden at the top is reached by a metal staircase (230 steps). It is not accessible to people with mobility disabilities.",
+      "fr": "La tour est un édifice historique protégé et n'a pas d'ascenseur : on monte au jardin du sommet par un escalier métallique (230 marches). Elle n'est pas accessible aux personnes à mobilité réduite.",
+      "de": "Der Turm ist ein denkmalgeschütztes Gebäude ohne Aufzug: Zum Garten auf der Spitze führt eine Metalltreppe (230 Stufen). Er ist für Menschen mit Gehbehinderung nicht zugänglich.",
+      "es": "La torre es un edificio histórico protegido y no tiene ascensor: al jardín de la cima se sube por una escalera metálica (230 escalones). No es accesible para personas con discapacidad motora."
+     }
+    }
+   },
    "nomi": {
     "en": "Guinigi Tower",
     "fr": "Tour Guinigi",
@@ -92,6 +418,52 @@
    "sestiere": "Centro",
    "latitudine": 43.8434,
    "longitudine": 10.5041,
+   "descrizione": {
+    "it": "Con i suoi circa 50 metri di altezza, la Torre delle Ore è la più alta torre di Lucca. In origine appartenne alla famiglia Quartigiani; nel 1490 fu acquistata dal Comune per diventare la torre civica destinata a scandire il tempo della città.\n\nAl suo interno si conserva un antico meccanismo di orologio a carica manuale, installato nel Settecento e ancora funzionante.\n\nLa salita di 207 gradini, attraverso una scala lignea, conduce alla sommità e offre una bella vista sul centro storico.",
+    "en": "At about 50 metres, the Clock Tower is the tallest tower in Lucca. It originally belonged to the Quartigiani family; in 1490 it was bought by the city to become the civic tower that marked the time for the whole town.\n\nInside is an ancient hand-wound clock mechanism, installed in the 18th century and still working.\n\nThe climb of 207 steps, up a wooden staircase, leads to the top and gives a fine view of the historic centre.",
+    "fr": "Avec ses quelque 50 mètres de hauteur, la tour de l'Horloge est la plus haute tour de Lucques. Elle appartenait à l'origine à la famille Quartigiani ; en 1490, elle fut achetée par la commune pour devenir la tour civique chargée de rythmer le temps de la ville.\n\nÀ l'intérieur se conserve un ancien mécanisme d'horloge à remontage manuel, installé au XVIIIe siècle et toujours en fonctionnement.\n\nLa montée de 207 marches, par un escalier en bois, mène au sommet et offre une belle vue sur le centre historique.",
+    "de": "Mit ihren rund 50 Metern Höhe ist die Torre delle Ore der höchste Turm Luccas. Ursprünglich gehörte sie der Familie Quartigiani; 1490 kaufte sie die Stadt, damit sie als Stadtturm die Zeit für die ganze Stadt angab.\n\nIm Inneren ist ein altes, von Hand aufzuziehendes Uhrwerk erhalten, das im 18. Jahrhundert eingebaut wurde und noch heute funktioniert.\n\nDer Aufstieg über 207 Stufen auf einer Holztreppe führt nach oben und bietet einen schönen Blick auf die Altstadt.",
+    "es": "Con sus unos 50 metros de altura, la Torre delle Ore es la torre más alta de Lucca. En origen perteneció a la familia Quartigiani; en 1490 la compró el Ayuntamiento para convertirla en la torre cívica que marcaba el tiempo de la ciudad.\n\nEn su interior se conserva un antiguo mecanismo de reloj de cuerda manual, instalado en el siglo XVIII y aún en funcionamiento.\n\nLa subida de 207 escalones, por una escalera de madera, lleva a la cima y ofrece una hermosa vista del centro histórico."
+   },
+   "lo_sapevi_che": [
+    {
+     "titolo": {
+      "it": "Un orologio a carica manuale",
+      "en": "A hand-wound clock",
+      "fr": "Une horloge à remontage manuel",
+      "de": "Eine von Hand aufgezogene Uhr",
+      "es": "Un reloj de cuerda manual"
+     },
+     "testo": {
+      "it": "Il meccanismo dell'orologio è ancora a carica manuale: un sistema tradizionale che testimonia l'importanza della misurazione pubblica del tempo nella vita cittadina.",
+      "en": "The clock mechanism is still wound by hand: a traditional system that shows how important public timekeeping was in city life.",
+      "fr": "Le mécanisme de l'horloge se remonte encore à la main : un système traditionnel qui témoigne de l'importance de la mesure publique du temps dans la vie de la cité.",
+      "de": "Das Uhrwerk wird noch immer von Hand aufgezogen: ein traditionelles System, das zeigt, wie wichtig die öffentliche Zeitmessung im Leben der Stadt war.",
+      "es": "El mecanismo del reloj sigue siendo de cuerda manual: un sistema tradicional que testimonia la importancia de la medición pública del tiempo en la vida de la ciudad."
+     }
+    }
+   ],
+   "nota": {
+    "it": "Via Fillungo, angolo Via dell'Arancio. Ingresso a pagamento: orari e tariffe cambiano con la stagione e sono pubblicati sulla biglietteria online del Comune (cultura.comune.lucca.it). La prenotazione è consigliata nei giorni feriali e obbligatoria nei fine settimana e nei festivi; per i gruppi: 0583 48090.",
+    "en": "Via Fillungo, corner of Via dell'Arancio. Paid entry: hours and prices change with the season and are published on the city's online ticket office (cultura.comune.lucca.it). Booking is recommended on weekdays and required at weekends and on public holidays; for groups: 0583 48090.",
+    "fr": "Via Fillungo, angle de la Via dell'Arancio. Entrée payante : les horaires et les tarifs changent selon la saison et sont publiés sur la billetterie en ligne de la Ville (cultura.comune.lucca.it). La réservation est conseillée en semaine et obligatoire le week-end et les jours fériés ; pour les groupes : 0583 48090.",
+    "de": "Via Fillungo, Ecke Via dell'Arancio. Eintritt kostenpflichtig: Öffnungszeiten und Preise ändern sich je nach Saison und stehen im Online-Ticketshop der Stadt (cultura.comune.lucca.it). Eine Reservierung wird an Werktagen empfohlen und ist am Wochenende und an Feiertagen Pflicht; für Gruppen: 0583 48090.",
+    "es": "Via Fillungo, esquina con Via dell'Arancio. Entrada de pago: los horarios y las tarifas cambian según la temporada y se publican en la taquilla en línea del Ayuntamiento (cultura.comune.lucca.it). Se recomienda reservar entre semana y es obligatorio en fines de semana y festivos; para grupos: 0583 48090."
+   },
+   "sito": "https://www.comune.lucca.it/vivere-il-comune/luoghi/torre-delle-ore/",
+   "accessibilita": {
+    "fonte": "https://turismo.lucca.it/es/Atracciones-de-Lucca/torres/torre-de-horas/",
+    "verificato": "2026-12-02",
+    "voci": {
+     "non_accessibile": {
+      "it": "La torre è un edificio storico vincolato e non ha ascensore: si sale al campanile con una scala di legno di 207 gradini.",
+      "en": "The tower is a listed historic building with no lift: the belfry is reached by a wooden staircase of 207 steps.",
+      "fr": "La tour est un édifice historique protégé et n'a pas d'ascenseur : on accède au beffroi par un escalier en bois de 207 marches.",
+      "de": "Der Turm ist ein denkmalgeschütztes Gebäude ohne Aufzug: Zur Glockenstube führt eine Holztreppe mit 207 Stufen.",
+      "es": "La torre es un edificio histórico protegido y no tiene ascensor: al campanario se sube por una escalera de madera de 207 escalones."
+     }
+    }
+   },
    "nomi": {
     "en": "Clock Tower",
     "fr": "Tour de l'Horloge",
@@ -106,6 +478,105 @@
    "sestiere": "Centro",
    "latitudine": 43.8433,
    "longitudine": 10.5015,
+   "descrizione": {
+    "it": "Il Puccini Museum si trova nella casa in cui nacque Giacomo Puccini il 22 dicembre 1858. Il percorso espositivo permette di conoscere la vita del compositore attraverso fotografie, lettere, documenti, oggetti personali, arredi e testimonianze della sua famiglia.\n\nTra gli elementi più significativi si trovano il pianoforte utilizzato da Puccini per comporre e materiali legati alle sue opere più celebri, come La Bohème, Tosca e Madama Butterfly.\n\nLa visita offre uno sguardo intimo sull'uomo dietro il grande musicista e sul legame tra Puccini e la sua città.",
+    "en": "The Puccini Museum is in the house where Giacomo Puccini was born on 22 December 1858. The exhibition lets you get to know the composer's life through photographs, letters, documents, personal objects, furnishings and testimonies of his family.\n\nAmong the most significant items are the piano Puccini used to compose and material linked to his most famous operas, such as La Bohème, Tosca and Madama Butterfly.\n\nThe visit gives an intimate look at the man behind the great musician and at the bond between Puccini and his city.",
+    "fr": "Le Puccini Museum se trouve dans la maison où naquit Giacomo Puccini le 22 décembre 1858. Le parcours d'exposition permet de connaître la vie du compositeur à travers des photographies, des lettres, des documents, des objets personnels, du mobilier et des témoignages de sa famille.\n\nParmi les éléments les plus significatifs figurent le piano dont Puccini se servait pour composer et des documents liés à ses opéras les plus célèbres, comme La Bohème, Tosca et Madama Butterfly.\n\nLa visite offre un regard intime sur l'homme derrière le grand musicien et sur le lien entre Puccini et sa ville.",
+    "de": "Das Puccini Museum befindet sich in dem Haus, in dem Giacomo Puccini am 22. Dezember 1858 geboren wurde. Die Ausstellung lässt das Leben des Komponisten anhand von Fotografien, Briefen, Dokumenten, persönlichen Gegenständen, Möbeln und Zeugnissen seiner Familie kennenlernen.\n\nZu den bedeutendsten Stücken gehören das Klavier, an dem Puccini komponierte, und Material zu seinen berühmtesten Opern wie La Bohème, Tosca und Madama Butterfly.\n\nDer Besuch gewährt einen intimen Blick auf den Menschen hinter dem großen Musiker und auf die Verbindung zwischen Puccini und seiner Stadt.",
+    "es": "El Puccini Museum está en la casa donde nació Giacomo Puccini el 22 de diciembre de 1858. El recorrido expositivo permite conocer la vida del compositor a través de fotografías, cartas, documentos, objetos personales, mobiliario y testimonios de su familia.\n\nEntre los elementos más significativos están el piano que Puccini usaba para componer y materiales ligados a sus óperas más célebres, como La Bohème, Tosca y Madama Butterfly.\n\nLa visita ofrece una mirada íntima al hombre que había detrás del gran músico y al vínculo entre Puccini y su ciudad."
+   },
+   "lo_sapevi_che": [
+    {
+     "titolo": {
+      "it": "Una famiglia di musicisti",
+      "en": "A family of musicians",
+      "fr": "Une famille de musiciens",
+      "de": "Eine Musikerfamilie",
+      "es": "Una familia de músicos"
+     },
+     "testo": {
+      "it": "Puccini nacque proprio in questo appartamento e apparteneva a una famiglia di musicisti che per generazioni aveva ricoperto incarichi musicali nella città di Lucca.",
+      "en": "Puccini was born in this very apartment, into a family of musicians who for generations had held musical posts in the city of Lucca.",
+      "fr": "Puccini naquit dans cet appartement même, au sein d'une famille de musiciens qui occupait depuis des générations des charges musicales dans la ville de Lucques.",
+      "de": "Puccini wurde in dieser Wohnung geboren, in eine Musikerfamilie, die in Lucca seit Generationen musikalische Ämter innehatte.",
+      "es": "Puccini nació en este mismo apartamento, en una familia de músicos que durante generaciones había desempeñado cargos musicales en la ciudad de Lucca."
+     }
+    }
+   ],
+   "orari": [
+    {
+     "giorni": "lun",
+     "ore": "10:00–14:00",
+     "periodo": "11-01/01-31"
+    },
+    {
+     "giorni": "mer-gio",
+     "ore": "10:00–14:00",
+     "periodo": "11-01/01-31"
+    },
+    {
+     "giorni": "ven-dom",
+     "ore": "10:00–17:00",
+     "periodo": "11-01/01-31"
+    },
+    {
+     "giorni": "lun",
+     "ore": "09:30–17:30",
+     "periodo": "02-01/03-31"
+    },
+    {
+     "giorni": "mer-dom",
+     "ore": "09:30–17:30",
+     "periodo": "02-01/03-31"
+    },
+    {
+     "giorni": "tutti",
+     "ore": "09:30–19:00",
+     "periodo": "04-01/09-30"
+    },
+    {
+     "giorni": "lun",
+     "ore": "09:30–17:30",
+     "periodo": "10-01/10-31"
+    },
+    {
+     "giorni": "mer-dom",
+     "ore": "09:30–17:30",
+     "periodo": "10-01/10-31"
+    }
+   ],
+   "biglietto": {
+    "intero": 9,
+    "ridotto": 7
+   },
+   "nota": {
+    "it": "Ingresso al museo in Corte San Lorenzo 9; biglietteria e bookshop in Piazza Cittadella 5. Biglietto 9 € intero, 7 € ridotto (minori di 18 e over 65, studenti fino a 26 anni, residenti nel Comune di Lucca, disabili); gratuito fino a 8 anni, per gli accompagnatori di visitatori disabili, giornalisti e guide turistiche. Sono previste tariffe famiglia e gruppi. Chiuso il martedì (salvo festivi) tranne da aprile a settembre, e il 25 dicembre. Ultimo ingresso 30 minuti prima della chiusura. È disponibile una videoguida in LIS (Lingua dei Segni Italiana).",
+    "en": "Museum entrance at Corte San Lorenzo 9; ticket office and bookshop at Piazza Cittadella 5. Ticket €9 full price, €7 reduced (under 18s and over 65s, students up to 26, residents of the Comune di Lucca, disabled visitors); free up to age 8, for companions of disabled visitors, journalists and tour guides. Family and group rates are available. Closed on Tuesdays (except holidays) apart from April to September, and on 25 December. Last entry 30 minutes before closing. A video guide in Italian Sign Language (LIS) is available.",
+    "fr": "Entrée du musée Corte San Lorenzo 9 ; billetterie et boutique Piazza Cittadella 5. Billet 9 € plein tarif, 7 € tarif réduit (moins de 18 ans et plus de 65 ans, étudiants jusqu'à 26 ans, résidents de la commune de Lucques, personnes handicapées) ; gratuit jusqu'à 8 ans, pour les accompagnateurs de visiteurs handicapés, les journalistes et les guides touristiques. Des tarifs famille et groupes existent. Fermé le mardi (sauf jours fériés) sauf d'avril à septembre, et le 25 décembre. Dernière entrée 30 minutes avant la fermeture. Une vidéoguide en langue des signes italienne (LIS) est disponible.",
+    "de": "Museumseingang in der Corte San Lorenzo 9; Kasse und Bookshop an der Piazza Cittadella 5. Ticket 9 € regulär, 7 € ermäßigt (unter 18 und über 65, Studierende bis 26, Einwohner der Gemeinde Lucca, Menschen mit Behinderung); frei bis 8 Jahre, für Begleitpersonen von Besuchern mit Behinderung, Journalisten und Reiseleiter. Es gibt Familien- und Gruppentarife. Dienstags geschlossen (außer an Feiertagen), ausgenommen April bis September, sowie am 25. Dezember. Letzter Einlass 30 Minuten vor Schließung. Ein Videoguide in italienischer Gebärdensprache (LIS) ist verfügbar.",
+    "es": "Entrada al museo en Corte San Lorenzo 9; taquilla y tienda en Piazza Cittadella 5. Entrada 9 € la general, 7 € la reducida (menores de 18 y mayores de 65, estudiantes hasta 26 años, residentes en el municipio de Lucca, personas con discapacidad); gratuita hasta los 8 años, para acompañantes de visitantes con discapacidad, periodistas y guías turísticos. Hay tarifas para familias y grupos. Cierra los martes (salvo festivos) excepto de abril a septiembre, y el 25 de diciembre. Última entrada 30 minutos antes del cierre. Hay disponible una videoguía en lengua de signos italiana (LIS)."
+   },
+   "sito": "https://www.puccinimuseum.org/",
+   "accessibilita": {
+    "fonte": "https://www.puccinimuseum.org/news/accessibilita-inclusione/",
+    "verificato": "2026-12-02",
+    "voci": {
+     "motoria": {
+      "it": "Rampa e montascale permettono di raggiungere il museo anche con mobilità ridotta. Due sale non sono accessibili alle persone con disabilità motoria a causa delle scale: per queste è disponibile una visita virtuale con un'applicazione multimediale in italiano e inglese, su 10 tablet.",
+      "en": "A ramp and a stairlift let visitors with reduced mobility reach the museum. Two rooms are not accessible to people with mobility disabilities because of stairs: for these there is a virtual visit through a multimedia app in Italian and English, on 10 tablets.",
+      "fr": "Une rampe et un monte-escalier permettent d'accéder au musée même à mobilité réduite. Deux salles ne sont pas accessibles aux personnes à mobilité réduite à cause des escaliers : pour celles-ci, une visite virtuelle est proposée via une application multimédia en italien et en anglais, sur 10 tablettes.",
+      "de": "Eine Rampe und ein Treppenlift ermöglichen auch Menschen mit eingeschränkter Mobilität den Zugang zum Museum. Zwei Räume sind wegen Treppen für Menschen mit Gehbehinderung nicht zugänglich: Dafür gibt es einen virtuellen Rundgang über eine multimediale App auf Italienisch und Englisch, auf 10 Tablets.",
+      "es": "Una rampa y un salvaescaleras permiten llegar al museo con movilidad reducida. Dos salas no son accesibles para personas con discapacidad motora por las escaleras: para ellas hay una visita virtual con una aplicación multimedia en italiano e inglés, en 10 tabletas."
+     },
+     "uditiva": {
+      "it": "È disponibile una videoguida in LIS (Lingua dei Segni Italiana), realizzata con la Sezione Provinciale ENS di Lucca e la Fondazione Istituto Sordi di Torino.",
+      "en": "A video guide in Italian Sign Language (LIS) is available, made with the Lucca provincial branch of ENS and the Fondazione Istituto Sordi di Torino.",
+      "fr": "Une vidéoguide en langue des signes italienne (LIS) est disponible, réalisée avec la section provinciale de Lucques de l'ENS et la Fondation Istituto Sordi de Turin.",
+      "de": "Ein Videoguide in italienischer Gebärdensprache (LIS) ist verfügbar, entstanden mit der Provinzsektion Lucca des ENS und der Fondazione Istituto Sordi di Torino.",
+      "es": "Hay disponible una videoguía en lengua de signos italiana (LIS), realizada con la sección provincial de Lucca de la ENS y la Fondazione Istituto Sordi di Torino."
+     }
+    }
+   },
    "nomi": {
     "en": "Puccini Museum – Birthplace",
     "fr": "Musée Puccini – Maison natale",
@@ -120,6 +591,63 @@
    "sestiere": "Centro",
    "latitudine": 43.84615,
    "longitudine": 10.5033,
+   "descrizione": {
+    "it": "Palazzo Pfanner è una raffinata residenza storica del Seicento e Settecento, famosa soprattutto per il suo giardino barocco all'italiana. Il giardino, attribuito all'architetto Filippo Juvarra, è organizzato intorno a una fontana centrale e decorato con statue, aiuole e alberi ornamentali.\n\nAll'interno del palazzo si possono visitare ambienti affrescati, arredi storici e una raccolta di strumenti medico-chirurgici appartenuti a Pietro Pfanner, medico, filantropo e sindaco di Lucca.\n\nÈ un luogo che permette di scoprire un volto più elegante e aristocratico della città.",
+    "en": "Palazzo Pfanner is a refined historic residence of the 17th and 18th centuries, famous above all for its Baroque Italian-style garden. The garden, attributed to the architect Filippo Juvarra, is laid out around a central fountain and decorated with statues, flowerbeds and ornamental trees.\n\nInside the palace you can visit frescoed rooms, historic furnishings and a collection of medical and surgical instruments that belonged to Pietro Pfanner, physician, philanthropist and mayor of Lucca.\n\nIt is a place that reveals a more elegant, aristocratic side of the city.",
+    "fr": "Le Palazzo Pfanner est une élégante demeure historique des XVIIe et XVIIIe siècles, célèbre surtout pour son jardin baroque à l'italienne. Le jardin, attribué à l'architecte Filippo Juvarra, s'organise autour d'une fontaine centrale et est décoré de statues, de parterres et d'arbres d'ornement.\n\nÀ l'intérieur du palais, on peut visiter des salles ornées de fresques, du mobilier historique et une collection d'instruments médicaux et chirurgicaux ayant appartenu à Pietro Pfanner, médecin, philanthrope et maire de Lucques.\n\nC'est un lieu qui permet de découvrir un visage plus élégant et plus aristocratique de la ville.",
+    "de": "Der Palazzo Pfanner ist eine edle historische Residenz des 17. und 18. Jahrhunderts, berühmt vor allem für seinen barocken Garten im italienischen Stil. Der Garten, dem Architekten Filippo Juvarra zugeschrieben, ist um einen zentralen Brunnen angelegt und mit Statuen, Beeten und Zierbäumen geschmückt.\n\nIm Inneren des Palastes kann man freskengeschmückte Räume, historische Einrichtung und eine Sammlung medizinisch-chirurgischer Instrumente besichtigen, die Pietro Pfanner gehörten, Arzt, Philanthrop und Bürgermeister von Lucca.\n\nEs ist ein Ort, an dem man eine elegantere, aristokratische Seite der Stadt entdeckt.",
+    "es": "El Palazzo Pfanner es una refinada residencia histórica de los siglos XVII y XVIII, famosa sobre todo por su jardín barroco a la italiana. El jardín, atribuido al arquitecto Filippo Juvarra, se organiza en torno a una fuente central y está decorado con estatuas, parterres y árboles ornamentales.\n\nEn el interior del palacio pueden visitarse estancias con frescos, mobiliario histórico y una colección de instrumentos médico-quirúrgicos que pertenecieron a Pietro Pfanner, médico, filántropo y alcalde de Lucca.\n\nEs un lugar que permite descubrir una cara más elegante y aristocrática de la ciudad."
+   },
+   "lo_sapevi_che": [
+    {
+     "titolo": {
+      "it": "Set cinematografico",
+      "en": "A film set",
+      "fr": "Un décor de cinéma",
+      "de": "Filmkulisse",
+      "es": "Plató de cine"
+     },
+     "testo": {
+      "it": "Palazzo Pfanner è stato scelto come set per diversi film, tra cui Il Marchese del Grillo e Ritratto di Signora. Il giardino è uno degli scorci più fotografati della città.",
+      "en": "Palazzo Pfanner has been used as a film location several times, including for Il Marchese del Grillo and The Portrait of a Lady. The garden is one of the most photographed views in the city.",
+      "fr": "Le Palazzo Pfanner a servi de décor à plusieurs films, dont Il Marchese del Grillo et Portrait de femme. Le jardin est l'un des coins les plus photographiés de la ville.",
+      "de": "Der Palazzo Pfanner diente mehreren Filmen als Kulisse, darunter Il Marchese del Grillo und Portrait of a Lady. Der Garten gehört zu den meistfotografierten Ansichten der Stadt.",
+      "es": "El Palazzo Pfanner ha servido de escenario a varias películas, entre ellas El marqués del Grillo y Retrato de una dama. El jardín es uno de los rincones más fotografiados de la ciudad."
+     }
+    }
+   ],
+   "orari": [
+    {
+     "giorni": "tutti",
+     "ore": "11:00–16:00",
+     "periodo": "11-01/01-06"
+    }
+   ],
+   "biglietto": {
+    "intero": 10,
+    "ridotto": 8
+   },
+   "nota": {
+    "it": "Via degli Asili 33. Orario invernale fino al 6 gennaio 2027: tutti i giorni 11:00–16:00, ultimo ingresso 15:40; chiuso il 25 e 26 dicembre. Possibili variazioni per eventi privati: gli orari degli altri periodi sono sul sito ufficiale. Biglietto combinato Giardino e Museo 10 € intero, 8 € ridotto (ragazzi da 10 a 18 anni), 7 € gruppi e famiglie; gratuito sotto i 10 anni e per le persone con disabilità con un accompagnatore. In giardino gli animali sono ammessi al guinzaglio; nel museo solo se di piccola taglia e nel trasportino.",
+    "en": "Via degli Asili 33. Winter hours until 6 January 2027: every day 11:00–16:00, last entry 15:40; closed on 25 and 26 December. Hours may change for private events; hours for other periods are on the official website. Combined Garden and Museum ticket €10 full price, €8 reduced (ages 10 to 18), €7 for groups and families; free under 10 and for people with disabilities with a companion. Animals are allowed in the garden on a lead; in the museum only if small and in a carrier.",
+    "fr": "Via degli Asili 33. Horaires d'hiver jusqu'au 6 janvier 2027 : tous les jours 11h00–16h00, dernière entrée 15h40 ; fermé les 25 et 26 décembre. Des changements sont possibles pour des événements privés ; les horaires des autres périodes sont sur le site officiel. Billet combiné Jardin et Musée 10 € plein tarif, 8 € tarif réduit (de 10 à 18 ans), 7 € groupes et familles ; gratuit avant 10 ans et pour les personnes handicapées avec un accompagnateur. Les animaux sont admis dans le jardin en laisse ; dans le musée seulement s'ils sont de petite taille et en caisse de transport.",
+    "de": "Via degli Asili 33. Winteröffnungszeiten bis zum 6. Januar 2027: täglich 11:00–16:00, letzter Einlass 15:40; am 25. und 26. Dezember geschlossen. Bei privaten Veranstaltungen sind Änderungen möglich; die Zeiten für die übrigen Zeiträume stehen auf der offiziellen Website. Kombiticket Garten und Museum 10 € regulär, 8 € ermäßigt (10 bis 18 Jahre), 7 € für Gruppen und Familien; frei unter 10 Jahren und für Menschen mit Behinderung mit Begleitperson. Im Garten sind Tiere an der Leine erlaubt; im Museum nur kleine Tiere in einer Transportbox.",
+    "es": "Via degli Asili 33. Horario de invierno hasta el 6 de enero de 2027: todos los días 11:00–16:00, última entrada 15:40; cerrado el 25 y 26 de diciembre. Pueden darse cambios por eventos privados; los horarios de los demás periodos están en la web oficial. Entrada combinada Jardín y Museo 10 € la general, 8 € la reducida (de 10 a 18 años), 7 € grupos y familias; gratuita por debajo de 10 años y para personas con discapacidad con acompañante. En el jardín se admiten animales con correa; en el museo solo si son pequeños y van en transportín."
+   },
+   "sito": "https://www.palazzopfanner.it/",
+   "accessibilita": {
+    "fonte": "https://www.palazzopfanner.it/info-utili-e-accessibilita/",
+    "verificato": "2026-12-02",
+    "voci": {
+     "motoria": {
+      "it": "Il giardino è accessibile alle persone con disabilità motoria e dispone di servizi igienici dedicati. Il sito ufficiale non pubblica informazioni sull'accessibilità del palazzo e dei suoi piani.",
+      "en": "The garden is accessible to people with mobility disabilities and has dedicated toilets. The official website does not publish accessibility information for the palace and its floors.",
+      "fr": "Le jardin est accessible aux personnes à mobilité réduite et dispose de toilettes dédiées. Le site officiel ne publie pas d'informations sur l'accessibilité du palais et de ses étages.",
+      "de": "Der Garten ist für Menschen mit Gehbehinderung zugänglich und hat eigene Toiletten. Die offizielle Website veröffentlicht keine Informationen zur Barrierefreiheit des Palastes und seiner Stockwerke.",
+      "es": "El jardín es accesible para personas con discapacidad motora y dispone de baños adaptados. La web oficial no publica información sobre la accesibilidad del palacio y de sus plantas."
+     }
+    }
+   },
    "nomi": {
     "en": "Palazzo Pfanner",
     "fr": "Palazzo Pfanner",
@@ -134,6 +662,61 @@
    "sestiere": "Centro",
    "latitudine": 43.8415,
    "longitudine": 10.50217,
+   "descrizione": {
+    "it": "Piazza Napoleone, conosciuta anche come Piazza Grande, è una delle principali piazze del centro storico. La sua configurazione attuale risale all'inizio dell'Ottocento, quando Elisa Bonaparte Baciocchi, principessa di Lucca e sorella di Napoleone, volle creare uno spazio monumentale davanti al Palazzo Ducale.\n\nPer realizzare il progetto furono demoliti diversi edifici preesistenti.\n\nLa piazza è oggi un importante luogo di incontro e ospita manifestazioni, concerti e appuntamenti culturali, tra cui il Lucca Summer Festival.",
+    "en": "Piazza Napoleone, also known as Piazza Grande, is one of the main squares in the historic centre. Its present layout dates from the early 19th century, when Elisa Bonaparte Baciocchi, Princess of Lucca and Napoleon's sister, wanted to create a monumental space in front of the Palazzo Ducale.\n\nSeveral existing buildings were demolished to carry out the project.\n\nToday the square is an important meeting place and hosts events, concerts and cultural happenings, including the Lucca Summer Festival.",
+    "fr": "La Piazza Napoleone, aussi appelée Piazza Grande, est l'une des principales places du centre historique. Sa configuration actuelle remonte au début du XIXe siècle, lorsque Élisa Bonaparte Baciocchi, princesse de Lucques et sœur de Napoléon, voulut créer un espace monumental devant le Palazzo Ducale.\n\nPour réaliser le projet, plusieurs édifices préexistants furent démolis.\n\nLa place est aujourd'hui un important lieu de rencontre et accueille des manifestations, des concerts et des rendez-vous culturels, dont le Lucca Summer Festival.",
+    "de": "Die Piazza Napoleone, auch Piazza Grande genannt, ist eine der wichtigsten Piazze der Altstadt. Ihre heutige Gestalt stammt vom Anfang des 19. Jahrhunderts, als Elisa Bonaparte Baciocchi, Fürstin von Lucca und Schwester Napoleons, vor dem Palazzo Ducale einen monumentalen Raum schaffen wollte.\n\nFür das Projekt wurden mehrere bestehende Gebäude abgerissen.\n\nHeute ist die Piazza ein wichtiger Treffpunkt und Schauplatz von Veranstaltungen, Konzerten und kulturellen Terminen, darunter das Lucca Summer Festival.",
+    "es": "La Piazza Napoleone, conocida también como Piazza Grande, es una de las principales plazas del centro histórico. Su configuración actual se remonta a principios del siglo XIX, cuando Elisa Bonaparte Baciocchi, princesa de Lucca y hermana de Napoleón, quiso crear un espacio monumental frente al Palazzo Ducale.\n\nPara realizar el proyecto se demolieron varios edificios preexistentes.\n\nHoy la plaza es un importante lugar de encuentro y acoge manifestaciones, conciertos y citas culturales, entre ellas el Lucca Summer Festival."
+   },
+   "lo_sapevi_che": [
+    {
+     "titolo": {
+      "it": "Maria Luisa di Borbone",
+      "en": "Maria Luisa of Bourbon",
+      "fr": "Marie-Louise de Bourbon",
+      "de": "Maria Luisa von Bourbon",
+      "es": "María Luisa de Borbón"
+     },
+     "testo": {
+      "it": "Al centro della piazza si trova il monumento a Maria Luisa di Borbone, duchessa di Lucca dal 1815 al 1824. Fu lei a proseguire il progetto di trasformazione urbana iniziato da Elisa Bonaparte.",
+      "en": "At the centre of the square stands the monument to Maria Luisa of Bourbon, Duchess of Lucca from 1815 to 1824. It was she who carried on the urban transformation begun by Elisa Bonaparte.",
+      "fr": "Au centre de la place se dresse le monument à Marie-Louise de Bourbon, duchesse de Lucques de 1815 à 1824. C'est elle qui poursuivit le projet de transformation urbaine commencé par Élisa Bonaparte.",
+      "de": "In der Mitte der Piazza steht das Denkmal für Maria Luisa von Bourbon, Herzogin von Lucca von 1815 bis 1824. Sie führte das von Elisa Bonaparte begonnene Projekt der Stadtumgestaltung fort.",
+      "es": "En el centro de la plaza se encuentra el monumento a María Luisa de Borbón, duquesa de Lucca de 1815 a 1824. Fue ella quien continuó el proyecto de transformación urbana iniciado por Elisa Bonaparte."
+     }
+    }
+   ],
+   "orari": [
+    {
+     "giorni": "tutti",
+     "ore": "sempre"
+    }
+   ],
+   "biglietto": {
+    "gratuito": true
+   },
+   "nota": {
+    "it": "Piazza pubblica, sempre accessibile. In occasione di concerti o manifestazioni possono essere previsti biglietti e limitazioni di accesso.",
+    "en": "Public square, always open. For concerts or events, tickets and access restrictions may apply.",
+    "fr": "Place publique, toujours accessible. Lors de concerts ou de manifestations, des billets et des limitations d'accès peuvent être prévus.",
+    "de": "Öffentlicher Platz, immer zugänglich. Bei Konzerten oder Veranstaltungen können Tickets und Zugangsbeschränkungen gelten.",
+    "es": "Plaza pública, siempre accesible. En conciertos o eventos pueden exigirse entradas y limitarse el acceso."
+   },
+   "sito": "https://turismo.lucca.it/le-attrazioni-di-lucca/monumenti-e-piazze/piazza-napoleone/",
+   "accessibilita": {
+    "fonte": "https://www.luccaaccessibile.it/a-ruota-libera/",
+    "verificato": "2026-12-02",
+    "voci": {
+     "motoria": {
+      "it": "La pavimentazione della piazza è mista: sul percorso accessibile del Comune è consigliato passare sull'asfalto naturale al centro della piazza.",
+      "en": "The paving of the square is mixed: the city's accessible route recommends using the natural asphalt in the middle of the square.",
+      "fr": "Le revêtement de la place est mixte : l'itinéraire accessible de la Ville recommande de passer sur l'asphalte naturel au centre de la place.",
+      "de": "Das Pflaster der Piazza ist gemischt: Die barrierefreie Route der Stadt empfiehlt, den Naturasphalt in der Mitte der Piazza zu nutzen.",
+      "es": "El pavimento de la plaza es mixto: el itinerario accesible del Ayuntamiento recomienda pasar por el asfalto natural del centro de la plaza."
+     }
+    }
+   },
    "nomi": {
     "en": "Piazza Napoleone",
     "fr": "Piazza Napoleone",
