@@ -5,7 +5,7 @@
       "id": "cattedrale-di-santa-maria-assunta",
       "nome": "Cattedrale di Santa Maria Assunta",
       "categoria": "chiese",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Città",
       "latitudine": 43.3177,
       "longitudine": 11.329,
       "descrizione": {
@@ -204,7 +204,7 @@
       "id": "libreria-piccolomini",
       "nome": "Libreria Piccolomini",
       "categoria": "musei",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Città",
       "latitudine": 43.3177,
       "longitudine": 11.328808,
       "descrizione": {
@@ -387,7 +387,8 @@
       "id": "battistero-di-san-giovanni",
       "nome": "Battistero di San Giovanni",
       "categoria": "chiese",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Città",
+      "contrada": "Contrada della Selva",
       "latitudine": 43.318071,
       "longitudine": 11.329457,
       "descrizione": {
@@ -941,7 +942,8 @@
       "id": "santa-maria-della-scala",
       "nome": "Santa Maria della Scala",
       "categoria": "musei",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Città",
+      "contrada": "Contrada dell'Aquila",
       "latitudine": 43.318372,
       "longitudine": 11.328492,
       "descrizione": {
@@ -1120,7 +1122,8 @@
       "id": "basilica-di-san-domenico",
       "nome": "Basilica di San Domenico",
       "categoria": "chiese",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Camollia",
+      "contrada": "Contrada del Drago",
       "latitudine": 43.319861,
       "longitudine": 11.326694,
       "descrizione": {
@@ -1220,7 +1223,8 @@
       "id": "basilica-di-san-francesco",
       "nome": "Basilica di San Francesco",
       "categoria": "chiese",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Camollia",
+      "contrada": "Contrada della Giraffa",
       "latitudine": 43.32222,
       "longitudine": 11.334477,
       "descrizione": {
@@ -1361,7 +1365,8 @@
       "id": "santuario-di-santa-caterina",
       "nome": "Santuario Casa di Santa Caterina",
       "categoria": "chiese",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Camollia",
+      "contrada": "Contrada dell'Oca",
       "latitudine": 43.320268,
       "longitudine": 11.329301,
       "descrizione": {
@@ -1601,7 +1606,8 @@
       "id": "fonte-nuova-d-ovile",
       "nome": "Fonte Nuova d'Ovile",
       "categoria": "altri",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Camollia",
+      "contrada": "Contrada della Lupa",
       "latitudine": 43.323181,
       "longitudine": 11.330553,
       "descrizione": {
@@ -1706,7 +1712,8 @@
       "id": "museo-di-storia-naturale-dei-fisiocritici",
       "nome": "Museo di Storia Naturale dell'Accademia dei Fisiocritici",
       "categoria": "musei",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Città",
+      "contrada": "Contrada della Tartuca",
       "latitudine": 43.31429,
       "longitudine": 11.33093,
       "descrizione": {
@@ -1881,7 +1888,8 @@
       "id": "fortezza-medicea",
       "nome": "Fortezza Medicea",
       "categoria": "altri",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Camollia",
+      "contrada": "Contrada dell'Istrice",
       "latitudine": 43.322161,
       "longitudine": 11.323389,
       "descrizione": {
@@ -2023,7 +2031,8 @@
       "id": "fontebranda",
       "nome": "Fontebranda",
       "categoria": "altri",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Camollia",
+      "contrada": "Contrada dell'Oca",
       "latitudine": 43.319167,
       "longitudine": 11.327638,
       "descrizione": {
@@ -2165,7 +2174,8 @@
       "id": "piazza-salimbeni-e-palazzo-salimbeni",
       "nome": "Piazza Salimbeni e Palazzo Salimbeni",
       "categoria": "piazze",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Camollia",
+      "contrada": "Contrada del Bruco",
       "latitudine": 43.3212,
       "longitudine": 11.3307,
       "descrizione": {
@@ -2306,7 +2316,8 @@
       "id": "palazzo-chigi-saracini",
       "nome": "Palazzo Chigi Saracini",
       "categoria": "palazzi",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Città",
+      "contrada": "Contrada dell'Aquila",
       "latitudine": 43.3171,
       "longitudine": 11.3309,
       "descrizione": {
@@ -2429,7 +2440,8 @@
       "id": "basilica-di-san-clemente-in-santa-maria-dei-servi",
       "nome": "Basilica di San Clemente in Santa Maria dei Servi",
       "categoria": "chiese",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di San Martino",
+      "contrada": "Contrada di Valdimontone",
       "latitudine": 43.315327,
       "longitudine": 11.338174,
       "descrizione": {
@@ -2551,7 +2563,8 @@
       "id": "collegiata-di-santa-maria-in-provenzano",
       "nome": "Insigne Collegiata di Santa Maria in Provenzano",
       "categoria": "chiese",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Camollia",
+      "contrada": "Contrada della Giraffa",
       "latitudine": 43.320778,
       "longitudine": 11.3325,
       "descrizione": {
@@ -2690,7 +2703,8 @@
       "id": "pinacoteca-nazionale-di-siena",
       "nome": "Pinacoteca Nazionale di Siena",
       "categoria": "musei",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Città",
+      "contrada": "Contrada dell'Aquila",
       "latitudine": 43.31568,
       "longitudine": 11.33059,
       "descrizione": {
@@ -2823,7 +2837,8 @@
       "id": "orto-botanico-universita-di-siena",
       "nome": "Orto Botanico dell'Università di Siena",
       "categoria": "giardini",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Città",
+      "contrada": "Contrada della Tartuca",
       "latitudine": 43.3135472,
       "longitudine": 11.33168944,
       "descrizione": {
@@ -2962,7 +2977,8 @@
       "id": "palazzo-piccolomini-archivio-di-stato-e-museo-delle-biccherne",
       "nome": "Palazzo Piccolomini – Archivio di Stato e Museo delle Biccherne",
       "categoria": "palazzi",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di San Martino",
+      "contrada": "Contrada della Torre",
       "latitudine": 43.319058,
       "longitudine": 11.332813,
       "descrizione": {
@@ -3098,7 +3114,8 @@
       "id": "loggia-della-mercanzia",
       "nome": "Loggia della Mercanzia",
       "categoria": "altri",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di San Martino",
+      "contrada": "Contrada della Civetta",
       "latitudine": 43.31899,
       "longitudine": 11.33124,
       "descrizione": {
@@ -3402,7 +3419,7 @@
       "id": "cripta-del-duomo-di-siena",
       "nome": "Cripta del Duomo di Siena",
       "categoria": "altri",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Città",
       "latitudine": 43.3177,
       "longitudine": 11.329,
       "descrizione": {
@@ -3706,7 +3723,8 @@
       "id": "sinagoga-e-museo-ebraico-di-siena",
       "nome": "Sinagoga e Museo Ebraico di Siena",
       "categoria": "musei",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di San Martino",
+      "contrada": "Contrada della Torre",
       "latitudine": 43.318142,
       "longitudine": 11.333047,
       "descrizione": {
@@ -4016,7 +4034,8 @@
       "id": "palazzo-sansedoni",
       "nome": "Palazzo Sansedoni",
       "categoria": "palazzi",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di San Martino",
+      "contrada": "Contrada della Civetta",
       "latitudine": 43.319,
       "longitudine": 11.3318,
       "descrizione": {
@@ -4149,7 +4168,8 @@
       "id": "porta-camollia",
       "nome": "Porta Camollia",
       "categoria": "altri",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Camollia",
+      "contrada": "Contrada dell'Istrice",
       "latitudine": 43.3277,
       "longitudine": 11.3254,
       "descrizione": {
@@ -4282,7 +4302,8 @@
       "id": "palazzo-delle-papesse",
       "nome": "Palazzo delle Papesse",
       "categoria": "palazzi",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Città",
+      "contrada": "Contrada dell'Aquila",
       "latitudine": 43.31696,
       "longitudine": 11.33055,
       "descrizione": {
@@ -4386,7 +4407,8 @@
       "id": "chiesa-di-sant-agostino",
       "nome": "Chiesa di Sant'Agostino",
       "categoria": "chiese",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Città",
+      "contrada": "Contrada della Tartuca",
       "latitudine": 43.31444,
       "longitudine": 11.33139,
       "descrizione": {
@@ -4506,7 +4528,8 @@
       "id": "orti-dei-tolomei",
       "nome": "Orti dei Tolomei",
       "categoria": "giardini",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Città",
+      "contrada": "Contrada della Tartuca",
       "latitudine": 43.3145,
       "longitudine": 11.332,
       "descrizione": {
@@ -4737,7 +4760,8 @@
       "id": "fonte-caccialupi-ninfeo-guglielmi",
       "nome": "Fonte Caccialupi – Ninfeo Guglielmi",
       "categoria": "altri",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Città",
+      "contrada": "Contrada della Tartuca",
       "latitudine": 43.315722,
       "longitudine": 11.33175,
       "descrizione": {
@@ -4868,7 +4892,8 @@
       "id": "vicolo-degli-orefici",
       "nome": "Vicolo degli Orefici",
       "categoria": "altri",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di San Martino",
+      "contrada": "Contrada del Leocorno",
       "latitudine": 43.31764,
       "longitudine": 11.33528,
       "descrizione": {
@@ -4992,7 +5017,8 @@
       "id": "archi-della-galluzza",
       "nome": "Archi della Galluzza",
       "categoria": "altri",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di Camollia",
+      "contrada": "Contrada dell'Oca",
       "latitudine": 43.3193,
       "longitudine": 11.3295,
       "descrizione": {
@@ -5257,7 +5283,8 @@
       "id": "museo-della-societa-di-esecutori-di-pie-disposizioni",
       "nome": "Museo della Società di Esecutori di Pie Disposizioni",
       "categoria": "musei",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di San Martino",
+      "contrada": "Contrada di Valdimontone",
       "latitudine": 43.315483,
       "longitudine": 11.339542,
       "descrizione": {
@@ -5396,7 +5423,8 @@
       "id": "museo-della-contrada-priora-della-civetta",
       "nome": "Museo della Contrada Priora della Civetta",
       "categoria": "musei",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di San Martino",
+      "contrada": "Contrada della Civetta",
       "latitudine": 43.319,
       "longitudine": 11.3331,
       "descrizione": {
@@ -5544,7 +5572,8 @@
       "id": "museo-della-contrada-del-leocorno",
       "nome": "Museo della Contrada del Leocorno",
       "categoria": "musei",
-      "sestiere": "Centro",
+      "sestiere": "Terzo di San Martino",
+      "contrada": "Contrada del Leocorno",
       "latitudine": 43.3165,
       "longitudine": 11.335,
       "descrizione": {

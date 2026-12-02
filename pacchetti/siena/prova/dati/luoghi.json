@@ -5,7 +5,7 @@
    "id": "cattedrale-di-santa-maria-assunta",
    "nome": "Cattedrale di Santa Maria Assunta",
    "categoria": "chiese",
-   "sestiere": "Centro",
+   "sestiere": "Terzo di Città",
    "latitudine": 43.3177,
    "longitudine": 11.329,
    "descrizione": {
@@ -204,7 +204,7 @@
    "id": "libreria-piccolomini",
    "nome": "Libreria Piccolomini",
    "categoria": "musei",
-   "sestiere": "Centro",
+   "sestiere": "Terzo di Città",
    "latitudine": 43.3177,
    "longitudine": 11.328808,
    "descrizione": {
@@ -387,7 +387,8 @@
    "id": "battistero-di-san-giovanni",
    "nome": "Battistero di San Giovanni",
    "categoria": "chiese",
-   "sestiere": "Centro",
+   "sestiere": "Terzo di Città",
+   "contrada": "Contrada della Selva",
    "latitudine": 43.318071,
    "longitudine": 11.329457,
    "descrizione": {
@@ -941,7 +942,8 @@
    "id": "santa-maria-della-scala",
    "nome": "Santa Maria della Scala",
    "categoria": "musei",
-   "sestiere": "Centro",
+   "sestiere": "Terzo di Città",
+   "contrada": "Contrada dell'Aquila",
    "latitudine": 43.318372,
    "longitudine": 11.328492,
    "descrizione": {
@@ -1120,7 +1122,8 @@
    "id": "basilica-di-san-domenico",
    "nome": "Basilica di San Domenico",
    "categoria": "chiese",
-   "sestiere": "Centro",
+   "sestiere": "Terzo di Camollia",
+   "contrada": "Contrada del Drago",
    "latitudine": 43.319861,
    "longitudine": 11.326694,
    "descrizione": {
@@ -1220,7 +1223,8 @@
    "id": "basilica-di-san-francesco",
    "nome": "Basilica di San Francesco",
    "categoria": "chiese",
-   "sestiere": "Centro",
+   "sestiere": "Terzo di Camollia",
+   "contrada": "Contrada della Giraffa",
    "latitudine": 43.32222,
    "longitudine": 11.334477,
    "descrizione": {
@@ -1361,7 +1365,8 @@
    "id": "santuario-di-santa-caterina",
    "nome": "Santuario Casa di Santa Caterina",
    "categoria": "chiese",
-   "sestiere": "Centro",
+   "sestiere": "Terzo di Camollia",
+   "contrada": "Contrada dell'Oca",
    "latitudine": 43.320268,
    "longitudine": 11.329301,
    "descrizione": {
