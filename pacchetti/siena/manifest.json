@@ -1,5 +1,5 @@
 {
- "versione": "f16bcab1f622",
+ "versione": "29b5aa15afb6",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -534,6 +534,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-della-contrada-del-leocorno_3.webp",
    "sha256": "9b02c5294284915f2e45f81df23d8fc3eef0142d6976d1a861918296d5689070",
    "byte": 141234
+  },
+  {
+   "path": "assets/luoghi/museo-della-contrada-del-leocorno_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-della-contrada-del-leocorno_4.webp",
+   "sha256": "32b03392540fd6e60948f6ab81febd051d43441bad3f78c9eb4166f6326e08ab",
+   "byte": 89194
   },
   {
    "path": "assets/luoghi/museo-della-contrada-priora-della-civetta.webp",
@@ -4588,7 +4594,7 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "2c6bf5b387fc577a39ab0dde9098d6db844a4693e417409e34e026846e3b8ae6",
+   "sha256": "45fde3ea71a9f96fea05181d69d1c9adfcdb9317e5601cdc0d6cdeec078e3b18",
    "byte": 1596
   },
   {
@@ -4600,8 +4606,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "07bc7f72cf5d77eac672fba284296d61576c4472ffe0dd4116dc361b748bba9f",
-   "byte": 510564
+   "sha256": "25856b87bd149d5e88fd54c812cb005959dcff0bcd7bb4f54843034c16e73908",
+   "byte": 510717
   },
   {
    "path": "dati/mappa.json",
@@ -4665,14 +4671,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "fa1d2409d944",
-   "da": "fb36907fd191",
-   "data": "2026-11-30",
-   "itinerari_nuovi": 1,
-   "mappa": true,
-   "byte": 380857
-  },
   {
    "versione": "bcc0ecdb3638",
    "da": "fa1d2409d944",
@@ -4857,6 +4855,17 @@
    ],
    "foto_nuove": 3,
    "byte": 989770
+  },
+  {
+   "versione": "29b5aa15afb6",
+   "da": "f16bcab1f622",
+   "data": "2026-12-02",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 1,
+   "byte": 601507
   }
  ]
 }
