@@ -1,0 +1,111 @@
+{
+ "versione": "1be058aca1db",
+ "voce": "it-IT-Chirp3-HD-Kore",
+ "luoghi": {
+  "basilica-di-san-frediano": {
+   "byte": 1191212,
+   "secondi": 199,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "basilica-di-san-frediano.mp3",
+     "byte": 1191212,
+     "secondi": 199,
+     "sha256": "f43e24096da62b3132913a429de62524237f771ede705ab97bad3dcae7b6cc30",
+     "testo": "92de1181acebc2d3"
+    }
+   ]
+  },
+  "cattedrale-di-san-martino": {
+   "byte": 1558556,
+   "secondi": 260,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "cattedrale-di-san-martino.mp3",
+     "byte": 1558556,
+     "secondi": 260,
+     "sha256": "4fa61cdc49da256258ebef104c13b66e5c79c48fb2e2869506d630bcf957bd30",
+     "testo": "ae2e6f228b8f3fc3"
+    }
+   ]
+  },
+  "mura-urbane-di-lucca": {
+   "byte": 1214828,
+   "secondi": 202,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "mura-urbane-di-lucca.mp3",
+     "byte": 1214828,
+     "secondi": 202,
+     "sha256": "5f5ced1c039b2ae23ca7539ea3a818b5dcacc89805e511162563de8f57de4885",
+     "testo": "2de60577c7ac6a2c"
+    }
+   ]
+  },
+  "palazzo-pfanner": {
+   "byte": 1289132,
+   "secondi": 215,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "palazzo-pfanner.mp3",
+     "byte": 1289132,
+     "secondi": 215,
+     "sha256": "347bf862380b2f547961c58c890c9477928bb0b699065c2dc5d042352f1aaf3e",
+     "testo": "9032873d1ed4b1fc"
+    }
+   ]
+  },
+  "piazza-dell-anfiteatro": {
+   "byte": 1211372,
+   "secondi": 202,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "piazza-dell-anfiteatro.mp3",
+     "byte": 1211372,
+     "secondi": 202,
+     "sha256": "4283276d2045fd91670263304adacbde835579ea3c6a40183ce8458a39c752c2",
+     "testo": "b46cd7785d9b0824"
+    }
+   ]
+  },
+  "puccini-museum-casa-natale": {
+   "byte": 1172492,
+   "secondi": 195,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "puccini-museum-casa-natale.mp3",
+     "byte": 1172492,
+     "secondi": 195,
+     "sha256": "22b225067d172bc851c467aeebe916cc2fe05674bfcf85db06bf230505b5e3da",
+     "testo": "6a196ff8f2dd4480"
+    }
+   ]
+  },
+  "torri-di-lucca": {
+   "byte": 1319372,
+   "secondi": 220,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "torri-di-lucca.mp3",
+     "byte": 1319372,
+     "secondi": 220,
+     "sha256": "a078bce3a81df89cd9cd392f1d58ee737149f9b37029eba2a357f0cf4fc52c8f",
+     "testo": "fe4104a16b5ea6e4"
+    }
+   ]
+  }
+ }
+}
