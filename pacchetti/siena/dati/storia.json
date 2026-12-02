@@ -204,6 +204,37 @@
     "piazza-del-campo"
    ],
    "personaggi": []
+  },
+  {
+   "id": "07",
+   "titolo": {
+    "it": "Il Palio di Siena",
+    "en": "The Palio di Siena",
+    "fr": "Le Palio de Sienne",
+    "de": "Der Palio di Siena",
+    "es": "El Palio de Siena"
+   },
+   "anni": {
+    "it": "dal XVII secolo",
+    "en": "since the 17th century",
+    "fr": "depuis le XVIIe siècle",
+    "de": "seit dem 17. Jahrhundert",
+    "es": "desde el siglo XVII"
+   },
+   "testo": {
+    "it": "Il Palio di Siena è la corsa a cavallo che si disputa in Piazza del Campo il 2 luglio e il 16 agosto tra dieci delle diciassette Contrade, le comunità storiche in cui è divisa la città. Non è una rievocazione: è una competizione viva, preparata per mesi e vissuta da ogni Contrada come parte della propria identità. L'audioguida in dieci tracce racconta la festa, dalla tratta alla vittoria. Per vedere da vicino drappelloni, monture e ricordi delle vittorie, visita i musei delle Contrade: qui trovi quelli della Civetta e del Leocorno.\n\nLe diciassette Contrade e i loro simboli:\n• Aquila: aquila bicipite coronata\n• Bruco: bruco\n• Chiocciola: chiocciola\n• Civetta: civetta\n• Drago: drago\n• Giraffa: giraffa\n• Istrice: istrice\n• Leocorno: unicorno\n• Lupa: lupa che allatta Romolo e Remo\n• Nicchio: conchiglia\n• Oca: oca\n• Onda: delfino\n• Pantera: pantera\n• Selva: rinoceronte con una quercia\n• Tartuca: tartaruga\n• Torre: elefante con una torre\n• Valdimontone: montone",
+    "en": "The Palio di Siena is the horse race run in Piazza del Campo on 2 July and 16 August between ten of the seventeen Contrade, the historic communities into which the city is divided. It is not a re-enactment: it is a living competition, prepared for months and lived by each Contrada as part of its identity. The ten-track audio guide tells the story of the festival, from the tratta to the victory. To see Drappelloni, costumes and memories of victories up close, visit the Contrada museums: here you will find those of the Civetta and the Leocorno.\n\nThe seventeen Contrade and their symbols:\n• Aquila: crowned double-headed eagle\n• Bruco: caterpillar\n• Chiocciola: snail\n• Civetta: owl\n• Drago: dragon\n• Giraffa: giraffe\n• Istrice: porcupine\n• Leocorno: unicorn\n• Lupa: she-wolf nursing Romulus and Remus\n• Nicchio: scallop shell\n• Oca: goose\n• Onda: dolphin\n• Pantera: panther\n• Selva: rhinoceros with an oak tree\n• Tartuca: tortoise\n• Torre: elephant carrying a tower\n• Valdimontone: ram",
+    "fr": "Le Palio de Sienne est la course de chevaux qui se dispute sur la Piazza del Campo le 2 juillet et le 16 août entre dix des dix-sept Contrade, les communautés historiques dans lesquelles la ville est divisée. Ce n'est pas une reconstitution : c'est une compétition vivante, préparée pendant des mois et vécue par chaque Contrada comme une part de son identité. Le guide audio en dix pistes raconte la fête, de la tratta à la victoire. Pour voir de près drappelloni, costumes et souvenirs des victoires, visite les musées des Contrade : tu trouveras ici ceux de la Civetta et du Leocorno.\n\nLes dix-sept Contrade et leurs symboles:\n• Aquila: aigle bicéphale couronné\n• Bruco: chenille\n• Chiocciola: escargot\n• Civetta: chouette\n• Drago: dragon\n• Giraffa: girafe\n• Istrice: porc-épic\n• Leocorno: licorne\n• Lupa: louve allaitant Romulus et Rémus\n• Nicchio: coquille Saint-Jacques\n• Oca: oie\n• Onda: dauphin\n• Pantera: panthère\n• Selva: rhinocéros avec un chêne\n• Tartuca: tortue\n• Torre: éléphant portant une tour\n• Valdimontone: bélier",
+    "de": "Der Palio di Siena ist das Pferderennen, das am 2. Juli und am 16. August auf der Piazza del Campo zwischen zehn der siebzehn Contrade ausgetragen wird, den historischen Gemeinschaften, in die die Stadt unterteilt ist. Er ist keine Nachstellung: Er ist ein lebendiger Wettkampf, der monatelang vorbereitet und von jeder Contrada als Teil ihrer Identität gelebt wird. Der Audioguide mit zehn Tracks erzählt das Fest, von der Tratta bis zum Sieg. Um Drappelloni, Kostüme und Erinnerungen an Siege aus der Nähe zu sehen, besuche die Museen der Contrade: Hier findest du die der Civetta und des Leocorno.\n\nDie siebzehn Contrade und ihre Symbole:\n• Aquila: gekrönter Doppeladler\n• Bruco: Raupe\n• Chiocciola: Schnecke\n• Civetta: Eule\n• Drago: Drache\n• Giraffa: Giraffe\n• Istrice: Stachelschwein\n• Leocorno: Einhorn\n• Lupa: Wölfin, die Romulus und Remus säugt\n• Nicchio: Jakobsmuschel\n• Oca: Gans\n• Onda: Delfin\n• Pantera: Panther\n• Selva: Nashorn mit einer Eiche\n• Tartuca: Schildkröte\n• Torre: Elefant mit einem Turm\n• Valdimontone: Widder",
+    "es": "El Palio de Siena es la carrera de caballos que se disputa en la Piazza del Campo el 2 de julio y el 16 de agosto entre diez de las diecisiete Contrade, las comunidades históricas en que se divide la ciudad. No es una recreación: es una competición viva, preparada durante meses y vivida por cada Contrada como parte de su identidad. La audioguía de diez pistas cuenta la fiesta, de la tratta a la victoria. Para ver de cerca drappelloni, trajes y recuerdos de las victorias, visita los museos de las Contrade: aquí encuentras los de la Civetta y del Leocorno.\n\nLas diecisiete Contrade y sus símbolos:\n• Aquila: águila bicéfala coronada\n• Bruco: oruga\n• Chiocciola: caracol\n• Civetta: lechuza\n• Drago: dragón\n• Giraffa: jirafa\n• Istrice: puercoespín\n• Leocorno: unicornio\n• Lupa: loba que amamanta a Rómulo y Remo\n• Nicchio: concha\n• Oca: oca\n• Onda: delfín\n• Pantera: pantera\n• Selva: rinoceronte con una encina\n• Tartuca: tortuga\n• Torre: elefante con una torre\n• Valdimontone: carnero"
+   },
+   "audio": "palio-di-siena",
+   "luoghi": [
+    "piazza-del-campo",
+    "museo-della-contrada-priora-della-civetta",
+    "museo-della-contrada-del-leocorno"
+   ],
+   "personaggi": []
   }
  ]
 }
