@@ -1,5 +1,5 @@
 {
- "versione": "ea4a49f96643",
+ "versione": "0e737e6e049e",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -474,6 +474,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/loggia-della-mercanzia_5.webp",
    "sha256": "d9b669448ecccbde8adddf98418809780bc2b5021b91d7cc6a0ad69a61fbd647",
    "byte": 151546
+  },
+  {
+   "path": "assets/luoghi/museo-dell-acqua.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-dell-acqua.webp",
+   "sha256": "2d47b8158d30aecfa91363939f48b70be1532af63eed0a2d21b9ec25810c36be",
+   "byte": 296752
   },
   {
    "path": "assets/luoghi/museo-dell-opera-del-duomo.webp",
@@ -4528,8 +4534,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "d2369e5fd5ae51fdfa78294a9f83c18f95ab1a1ab94f4512c7882ebbbbfb2ecb",
-   "byte": 1418
+   "sha256": "e34a749a80f6fb1ba90b07f0d5cfd010333bc4ff257301f03139668fc9b2a9c8",
+   "byte": 1443
   },
   {
    "path": "dati/itinerari.json",
@@ -4540,8 +4546,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "3fc625cf92b88171da57d2cd5dc3c4ad265b847a2db7c845ab7788b85b0a2ee0",
-   "byte": 508807
+   "sha256": "3f49168b58336005d2502962b648b353dd038ff52d07e926aa75f5952e03be9e",
+   "byte": 508967
   },
   {
    "path": "dati/mappa.json",
@@ -4605,17 +4611,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "6514846d1999",
-   "da": "5b9c3ed1a5b3",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 3,
-   "byte": 1272200
-  },
   {
    "versione": "1e5d4fdfe5c5",
    "da": "6514846d1999",
@@ -4797,6 +4792,17 @@
     "Museo della Contrada del Leocorno"
    ],
    "byte": 508807
+  },
+  {
+   "versione": "0e737e6e049e",
+   "da": "ea4a49f96643",
+   "data": "2026-12-02",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 1,
+   "byte": 807162
   }
  ]
 }
