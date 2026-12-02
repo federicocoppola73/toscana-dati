@@ -4981,7 +4981,12 @@
         "de": "Vicolo degli Orefici",
         "es": "Vicolo degli Orefici"
       },
-      "curiosita": true
+      "curiosita": true,
+      "immagine": {
+        "autore": "Alienautic",
+        "licenza": "CC BY 4.0",
+        "fonte": "https://commons.wikimedia.org/wiki/User:Alienautic"
+      }
     },
     {
       "id": "archi-della-galluzza",

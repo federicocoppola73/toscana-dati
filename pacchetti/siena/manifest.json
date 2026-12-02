@@ -1,5 +1,5 @@
 {
- "versione": "f30d91ff3731",
+ "versione": "b361e0b22d30",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -954,6 +954,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/torre-del-mangia_5.webp",
    "sha256": "dc3b243f826bb6069898b1f281c54280dd4e826c424655936fab4c5c0062bdc0",
    "byte": 165850
+  },
+  {
+   "path": "assets/luoghi/vicolo-degli-orefici.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/vicolo-degli-orefici.webp",
+   "sha256": "d70419ba3bb5d50bf1bc7efdf123cbbe31fc94aa9bd7e4780114b64d630e6fda",
+   "byte": 92932
   },
   {
    "path": "assets/mappa-siena.webp",
@@ -4498,8 +4504,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "f86f9e92f6c0046d4f129057252ea42c510f90c5ec5f2d784aeb9d48eff8974d",
-   "byte": 1360
+   "sha256": "612f737da4bcdd2adf51f041763924907f31ff953a61797640509f6312b67bbe",
+   "byte": 1389
   },
   {
    "path": "dati/itinerari.json",
@@ -4510,8 +4516,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "5813c766a85a892924d837496c5a152c0cb9162242760924d0a4322461727659",
-   "byte": 447725
+   "sha256": "d650dad52d1e2f0939d5882152cc3655f24bbd8ec1c37d50cb3f7fd69cce3679",
+   "byte": 447888
   },
   {
    "path": "dati/mappa.json",
@@ -4575,17 +4581,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "0fbd12bd8cda",
-   "da": "5a10571fd692",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1130554
-  },
   {
    "versione": "475dae5be876",
    "da": "0fbd12bd8cda",
@@ -4772,6 +4767,17 @@
    ],
    "foto_nuove": 1,
    "byte": 491937
+  },
+  {
+   "versione": "b361e0b22d30",
+   "da": "f30d91ff3731",
+   "data": "2026-12-02",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 1,
+   "byte": 542209
   }
  ]
 }
