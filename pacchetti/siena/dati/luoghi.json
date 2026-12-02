@@ -5367,6 +5367,137 @@
         "de": "Museum der Gesellschaft Pie Disposizioni (Museo della Società di Esecutori di Pie Disposizioni)",
         "es": "Museo de la Sociedad de Pie Disposizioni (Museo della Società di Esecutori di Pie Disposizioni)"
       }
+    },
+    {
+      "id": "museo-della-contrada-priora-della-civetta",
+      "nome": "Museo della Contrada Priora della Civetta",
+      "categoria": "musei",
+      "sestiere": "Centro",
+      "latitudine": 43.319,
+      "longitudine": 11.3331,
+      "descrizione": {
+        "it": "Il Museo della Contrada Priora della Civetta si trova nel Castellare degli Ugurgieri, uno degli antichi complessi medievali di Siena.\n\nConserva le testimonianze della storia e dell'identità della Contrada della Civetta, una delle diciassette comunità storiche che partecipano al Palio.\n\nNelle sue sale sono custoditi i Drappelloni vinti dalla Contrada, i Masgalani, le monture antiche e moderne del Corteo Storico, arredi sacri e numerose opere d'arte.\n\nLa visita può andare oltre il percorso museale: su richiesta, una guida della Contrada accompagna alla scoperta del Castellare, della chiesa, del museo, dell'oratorio, dell'Economato e delle cosiddette Segrete del Castellare.\n\nÈ un'occasione per capire il rapporto tra patrimonio artistico, vita di comunità e tradizione del Palio.",
+        "en": "The Museo della Contrada Priora della Civetta is housed in the Castellare degli Ugurgieri, one of Siena's ancient medieval complexes.\n\nIt preserves the history and identity of the Contrada della Civetta, one of the seventeen historic communities that take part in the Palio.\n\nIts rooms hold the Drappelloni (Palio banners) the Contrada has won, the Masgalani, antique and modern costumes of the Historical Parade, sacred furnishings and many works of art.\n\nThe visit can go beyond the museum route: on request, a guide from the Contrada takes you through the Castellare, the church, the museum, the oratory, the Economato and the so-called Segrete (dungeons) of the Castellare.\n\nIt is a chance to understand the link between artistic heritage, community life and the Palio tradition.",
+        "fr": "Le Museo della Contrada Priora della Civetta se trouve dans le Castellare degli Ugurgieri, l'un des anciens complexes médiévaux de Sienne.\n\nIl conserve les témoignages de l'histoire et de l'identité de la Contrada della Civetta, l'une des dix-sept communautés historiques qui participent au Palio.\n\nSes salles abritent les Drappelloni (bannières du Palio) remportés par la Contrada, les Masgalani, des costumes anciens et modernes du Cortège historique, du mobilier sacré et de nombreuses œuvres d'art.\n\nLa visite peut aller au-delà du parcours muséal : sur demande, un guide de la Contrada fait découvrir le Castellare, l'église, le musée, l'oratoire, l'Economato et les « Segrete » (cachots) du Castellare.\n\nC'est l'occasion de comprendre le lien entre patrimoine artistique, vie communautaire et tradition du Palio.",
+        "de": "Das Museo della Contrada Priora della Civetta befindet sich im Castellare degli Ugurgieri, einem der alten mittelalterlichen Komplexe Sienas.\n\nEs bewahrt Zeugnisse der Geschichte und Identität der Contrada della Civetta, einer der siebzehn historischen Gemeinschaften, die am Palio teilnehmen.\n\nIn den Räumen werden die von der Contrada gewonnenen Drappelloni (Palio-Banner), die Masgalani, alte und moderne Kostüme des historischen Umzugs, sakrale Ausstattung und zahlreiche Kunstwerke aufbewahrt.\n\nDer Besuch kann über den Museumsrundgang hinausgehen: Auf Anfrage führt ein Guide der Contrada durch das Castellare, die Kirche, das Museum, das Oratorium, das Economato und die sogenannten Segrete (Verliese) des Castellare.\n\nEine Gelegenheit, den Zusammenhang von Kunsterbe, Gemeinschaftsleben und Palio-Tradition zu verstehen.",
+        "es": "El Museo della Contrada Priora della Civetta se encuentra en el Castellare degli Ugurgieri, uno de los antiguos complejos medievales de Siena.\n\nConserva los testimonios de la historia y la identidad de la Contrada della Civetta, una de las diecisiete comunidades históricas que participan en el Palio.\n\nEn sus salas se custodian los Drappelloni (estandartes del Palio) ganados por la Contrada, los Masgalani, trajes antiguos y modernos del Desfile Histórico, mobiliario sacro y numerosas obras de arte.\n\nLa visita puede ir más allá del recorrido del museo: bajo petición, un guía de la Contrada acompaña por el Castellare, la iglesia, el museo, el oratorio, el Economato y las llamadas Segrete (mazmorras) del Castellare.\n\nEs una ocasión para entender la relación entre patrimonio artístico, vida comunitaria y tradición del Palio."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Una delle 17 Contrade",
+            "en": "One of the 17 Contrade",
+            "fr": "L'une des 17 Contrade",
+            "de": "Eine der 17 Contrade",
+            "es": "Una de las 17 Contrade"
+          },
+          "testo": {
+            "it": "La Civetta è una delle 17 Contrade di Siena e il suo simbolo è proprio la civetta.",
+            "en": "The Civetta is one of Siena's 17 Contrade and its symbol is, of course, the owl.",
+            "fr": "La Civetta est l'une des 17 Contrade de Sienne et son emblème est, bien sûr, la chouette.",
+            "de": "Die Civetta ist eine der 17 Contrade Sienas, ihr Symbol ist die Eule.",
+            "es": "La Civetta es una de las 17 Contrade de Siena y su símbolo es, precisamente, la lechuza."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un castellare medievale",
+            "en": "A medieval castellare",
+            "fr": "Un castellare médiéval",
+            "de": "Ein mittelalterliches Castellare",
+            "es": "Un castellare medieval"
+          },
+          "testo": {
+            "it": "Il Castellare degli Ugurgieri è un complesso medievale che conserva l'impianto delle antiche strutture fortificate cittadine.",
+            "en": "The Castellare degli Ugurgieri is a medieval complex that preserves the layout of the city's ancient fortified structures.",
+            "fr": "Le Castellare degli Ugurgieri est un complexe médiéval qui conserve le plan des anciennes structures fortifiées de la ville.",
+            "de": "Das Castellare degli Ugurgieri ist ein mittelalterlicher Komplex, der die Anlage der alten Befestigungen der Stadt bewahrt.",
+            "es": "El Castellare degli Ugurgieri es un complejo medieval que conserva la planta de las antiguas estructuras fortificadas de la ciudad."
+          }
+        },
+        {
+          "titolo": {
+            "it": "I Masgalani",
+            "en": "The Masgalani",
+            "fr": "Les Masgalani",
+            "de": "Die Masgalani",
+            "es": "Los Masgalani"
+          },
+          "testo": {
+            "it": "Il museo conserva anche i Masgalani, premi assegnati alla Contrada che realizza la migliore comparsa nel Corteo Storico.",
+            "en": "The museum also keeps the Masgalani, prizes awarded to the Contrada with the best performance in the Historical Parade.",
+            "fr": "Le musée conserve aussi les Masgalani, prix décernés à la Contrada qui réalise la meilleure prestation dans le Cortège historique.",
+            "de": "Das Museum bewahrt auch die Masgalani, Preise für die Contrada mit dem besten Auftritt im historischen Umzug.",
+            "es": "El museo conserva también los Masgalani, premios concedidos a la Contrada con la mejor comparsa en el Desfile Histórico."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Museo Tra Le Dita",
+            "en": "Museo Tra Le Dita",
+            "fr": "Museo Tra Le Dita",
+            "de": "Museo Tra Le Dita",
+            "es": "Museo Tra Le Dita"
+          },
+          "testo": {
+            "it": "La Contrada porta avanti il progetto Museo Tra Le Dita, che rende il patrimonio del museo più fruibile anche da chi ha una disabilità visiva, con tavole tattili e formazione del personale.",
+            "en": "The Contrada runs the Museo Tra Le Dita project, making the museum's heritage easier to enjoy for people with visual impairments, with tactile panels and staff training.",
+            "fr": "La Contrada porte le projet Museo Tra Le Dita, qui rend le patrimoine du musée plus accessible aux personnes malvoyantes, avec des planches tactiles et la formation du personnel.",
+            "de": "Die Contrada führt das Projekt Museo Tra Le Dita durch, das das Museumserbe auch für Menschen mit Sehbehinderung besser erlebbar macht, mit Tasttafeln und Personalschulung.",
+            "es": "La Contrada impulsa el proyecto Museo Tra Le Dita, que hace el patrimonio del museo más accesible a personas con discapacidad visual, con tablas táctiles y formación del personal."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Oltre le sale espositive",
+            "en": "Beyond the exhibition rooms",
+            "fr": "Au-delà des salles d'exposition",
+            "de": "Mehr als die Ausstellungsräume",
+            "es": "Más allá de las salas"
+          },
+          "testo": {
+            "it": "Le visite guidate possono comprendere ambienti della sede storica che non sono sale espositive.",
+            "en": "Guided tours can include parts of the historic seat that are not exhibition rooms.",
+            "fr": "Les visites guidées peuvent inclure des espaces du siège historique qui ne sont pas des salles d'exposition.",
+            "de": "Die Führungen können Räume des historischen Sitzes umfassen, die keine Ausstellungsräume sind.",
+            "es": "Las visitas guiadas pueden incluir espacios de la sede histórica que no son salas de exposición."
+          }
+        }
+      ],
+      "nota": {
+        "it": "Ingresso da Via Cecco Angiolieri. Non risulta un prezzo fisso pubblicato: chiedi informazioni sull'eventuale contributo per la visita guidata. Gli orari non sono pubblicati sul sito ufficiale e la visita guidata completa va concordata in anticipo con la Contrada, scrivendo a museo@contradadellacivetta.it.",
+        "en": "Entrance from Via Cecco Angiolieri. No fixed price is published: ask about any contribution for the guided tour. Opening hours are not published on the official website, and the full guided tour must be arranged in advance with the Contrada by writing to museo@contradadellacivetta.it.",
+        "fr": "Entrée par Via Cecco Angiolieri. Aucun tarif fixe n'est publié : renseigne-toi sur l'éventuelle contribution pour la visite guidée. Les horaires ne sont pas publiés sur le site officiel et la visite guidée complète doit être convenue à l'avance avec la Contrada, en écrivant à museo@contradadellacivetta.it.",
+        "de": "Eingang über die Via Cecco Angiolieri. Es ist kein fester Preis veröffentlicht: Frag nach einem eventuellen Beitrag für die Führung. Die Öffnungszeiten stehen nicht auf der offiziellen Website, und die vollständige Führung muss vorab mit der Contrada abgesprochen werden, per E-Mail an museo@contradadellacivetta.it.",
+        "es": "Entrada por Via Cecco Angiolieri. No hay un precio fijo publicado: pregunta por la posible contribución por la visita guiada. Los horarios no figuran en la web oficial y la visita guiada completa debe acordarse antes con la Contrada, escribiendo a museo@contradadellacivetta.it."
+      },
+      "sito": "https://contradaprioradellacivetta.it/museo/",
+      "accessibilita": {
+        "fonte": "Scheda del luogo (fonte: Contrada Priora della Civetta)",
+        "verificato": "2026-12-02",
+        "voci": {
+          "motoria": {
+            "it": "Il museo si trova in un complesso medievale con ambienti distribuiti in più spazi ed edifici. Non c'è una certificazione completa dell'accessibilità per chi ha mobilità ridotta: se usi una sedia a rotelle, concorda prima il percorso con la Contrada.",
+            "en": "The museum is in a medieval complex with rooms spread over several spaces and buildings. There is no full accessibility certification for people with reduced mobility: if you use a wheelchair, arrange the route with the Contrada beforehand.",
+            "fr": "Le musée se trouve dans un complexe médiéval dont les espaces sont répartis dans plusieurs lieux et bâtiments. Il n'existe pas de certification complète d'accessibilité pour les personnes à mobilité réduite : si tu utilises un fauteuil roulant, convenez du parcours avec la Contrada à l'avance.",
+            "de": "Das Museum liegt in einem mittelalterlichen Komplex, dessen Räume auf mehrere Bereiche und Gebäude verteilt sind. Eine vollständige Zugänglichkeitszertifizierung für Menschen mit eingeschränkter Mobilität gibt es nicht: Wenn du einen Rollstuhl nutzt, sprich den Weg vorher mit der Contrada ab.",
+            "es": "El museo está en un complejo medieval con salas repartidas en varios espacios y edificios. No hay una certificación completa de accesibilidad para personas con movilidad reducida: si usas silla de ruedas, acuerda antes el recorrido con la Contrada."
+          },
+          "tattile": {
+            "it": "Il progetto Museo Tra Le Dita rende il museo più accessibile alle persone con disabilità visiva, con opere architettoniche, tavole tattili e formazione del personale. Non equivale a una garanzia di accessibilità motoria.",
+            "en": "The Museo Tra Le Dita project makes the museum more accessible to people with visual impairments, with architectural works, tactile panels and staff training. It is not a guarantee of motor accessibility.",
+            "fr": "Le projet Museo Tra Le Dita rend le musée plus accessible aux personnes malvoyantes, avec des travaux architecturaux, des planches tactiles et la formation du personnel. Il ne garantit pas l'accessibilité motrice.",
+            "de": "Das Projekt Museo Tra Le Dita macht das Museum für Menschen mit Sehbehinderung zugänglicher, mit baulichen Maßnahmen, Tasttafeln und Personalschulung. Es ist keine Garantie für Barrierefreiheit bei Gehbehinderung.",
+            "es": "El proyecto Museo Tra Le Dita hace el museo más accesible a personas con discapacidad visual, con obras arquitectónicas, tablas táctiles y formación del personal. No equivale a una garantía de accesibilidad motora."
+          }
+        }
+      },
+      "nomi": {
+        "en": "Civetta Contrada Museum (Museo della Contrada Priora della Civetta)",
+        "fr": "Musée de la Contrada de la Civetta (Museo della Contrada Priora della Civetta)",
+        "de": "Museum der Contrada Civetta (Museo della Contrada Priora della Civetta)",
+        "es": "Museo de la Contrada de la Civetta (Museo della Contrada Priora della Civetta)"
+      }
     }
   ]
 }

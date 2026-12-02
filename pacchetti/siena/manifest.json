@@ -1,5 +1,5 @@
 {
- "versione": "96afc6592132",
+ "versione": "54313f644df2",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -4540,8 +4540,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "320e81f82110cfbfd869fab688c380486bac3aff919fd0d5f66d75e8d2ac6a65",
-   "byte": 478813
+   "sha256": "6ee9ea06bf0c166e7ea4b32cc2023fab97536607936f784800a578edb7aba12e",
+   "byte": 493373
   },
   {
    "path": "dati/mappa.json",
@@ -4605,17 +4605,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "5c307cfe689e",
-   "da": "eb3a0babd7a7",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 2,
-   "byte": 811508
-  },
   {
    "versione": "5b9c3ed1a5b3",
    "da": "5c307cfe689e",
@@ -4801,6 +4790,15 @@
     "Museo della Società di Esecutori di Pie Disposizioni"
    ],
    "byte": 478813
+  },
+  {
+   "versione": "54313f644df2",
+   "da": "96afc6592132",
+   "data": "2026-12-02",
+   "luoghi_nuovi": [
+    "Museo della Contrada Priora della Civetta"
+   ],
+   "byte": 493373
   }
  ]
 }
