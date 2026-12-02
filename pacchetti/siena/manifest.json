@@ -1,5 +1,5 @@
 {
- "versione": "b361e0b22d30",
+ "versione": "bed1381ac91f",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -18,6 +18,30 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/.gitkeep",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "byte": 0
+  },
+  {
+   "path": "assets/luoghi/archi-della-galluzza.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/archi-della-galluzza.webp",
+   "sha256": "5fd7cd405368ee4ee2ec6bdbb5b44caf5916edfb578571dc262af4919082e48d",
+   "byte": 110696
+  },
+  {
+   "path": "assets/luoghi/archi-della-galluzza_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/archi-della-galluzza_2.webp",
+   "sha256": "58517ca6cbf9bb4d17e27c3e17490d142c0f77f68d45e4c1119d80f129cacb7c",
+   "byte": 320298
+  },
+  {
+   "path": "assets/luoghi/archi-della-galluzza_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/archi-della-galluzza_3.webp",
+   "sha256": "c84d78f208b8ab757d61b0e278aaa62cf211bb3368597e8e25dcda8b4093a87b",
+   "byte": 259198
+  },
+  {
+   "path": "assets/luoghi/archi-della-galluzza_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/archi-della-galluzza_4.webp",
+   "sha256": "418c783f379d3aa904225e7c3a2bd332916062073a1268079e2efc7e50084e19",
+   "byte": 149610
   },
   {
    "path": "assets/luoghi/basilica-di-san-clemente-in-santa-maria-dei-servi.webp",
@@ -4504,8 +4528,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "612f737da4bcdd2adf51f041763924907f31ff953a61797640509f6312b67bbe",
-   "byte": 1389
+   "sha256": "d2369e5fd5ae51fdfa78294a9f83c18f95ab1a1ab94f4512c7882ebbbbfb2ecb",
+   "byte": 1418
   },
   {
    "path": "dati/itinerari.json",
@@ -4516,8 +4540,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "d650dad52d1e2f0939d5882152cc3655f24bbd8ec1c37d50cb3f7fd69cce3679",
-   "byte": 447888
+   "sha256": "2487d83c8f3c44462813f0f502763462a8ed52975c5b0daa15d84157eab86d6f",
+   "byte": 448585
   },
   {
    "path": "dati/mappa.json",
@@ -4581,17 +4605,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "475dae5be876",
-   "da": "0fbd12bd8cda",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 4,
-   "byte": 1252905
-  },
   {
    "versione": "eb3a0babd7a7",
    "da": "475dae5be876",
@@ -4778,6 +4791,17 @@
    ],
    "foto_nuove": 1,
    "byte": 542209
+  },
+  {
+   "versione": "bed1381ac91f",
+   "da": "b361e0b22d30",
+   "data": "2026-12-02",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 4,
+   "byte": 1289805
   }
  ]
 }

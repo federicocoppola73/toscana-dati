@@ -5105,7 +5105,29 @@
         "de": "Archi della Galluzza",
         "es": "Archi della Galluzza"
       },
-      "curiosita": true
+      "curiosita": true,
+      "immagine": {
+        "autore": "MarkusMark",
+        "licenza": "Pubblico dominio",
+        "fonte": "https://commons.wikimedia.org/wiki/User:MarkusMark"
+      },
+      "galleria": [
+        {
+          "autore": "Léon Auguste",
+          "licenza": "CC0 1.0",
+          "fonte": "https://commons.wikimedia.org/w/index.php?search=Siena+Italie+A+2577+Galluzza"
+        },
+        {
+          "autore": "Zairon",
+          "licenza": "CC BY 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/User:Zairon"
+        },
+        {
+          "autore": "Rokaszil",
+          "licenza": "CC BY 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/User:Rokaszil"
+        }
+      ]
     }
   ]
 }
