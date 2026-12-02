@@ -1,5 +1,5 @@
 {
- "versione": "7d1e31427102",
+ "versione": "e44d6f8cb16c",
  "voce": "en-GB-Chirp3-HD-Kore",
  "luoghi": {
   "basilica-di-san-clemente-in-santa-maria-dei-servi": {
@@ -296,6 +296,102 @@
      "secondi": 148,
      "sha256": "aa14fd89e50312b887cd39eeeeeb6cc35ae3d57be116ec9347b54b47a913172b",
      "testo": "5d74ea4dfc1e46f5"
+    }
+   ]
+  },
+  "palio-di-siena": {
+   "byte": 5251544,
+   "secondi": 873,
+   "tracce": [
+    {
+     "id": "palio",
+     "titolo": "The Palio: much more than a race",
+     "file": "palio-di-siena__palio.mp3",
+     "byte": 506204,
+     "secondi": 84,
+     "sha256": "de4a248a761ca3d5b09aa4f4111a26055544cc72b5577cd579f7df37907ba92b",
+     "testo": "0f41f94d8b62e8b3"
+    },
+    {
+     "id": "contrade",
+     "titolo": "The seventeen Contrade",
+     "file": "palio-di-siena__contrade.mp3",
+     "byte": 589004,
+     "secondi": 98,
+     "sha256": "ec0513a62ca52a2e473fb210dd8afa2262fd14f3657b6d81c657e176e0b62fb6",
+     "testo": "feda20fbd89b5f1f"
+    },
+    {
+     "id": "contrada",
+     "titolo": "The Contrada: a community that lives all year round",
+     "file": "palio-di-siena__contrada.mp3",
+     "byte": 536444,
+     "secondi": 89,
+     "sha256": "a28dc13460d889ef9b4f80bebac4068c82c9c89016bae06400002f4b4ace0e00",
+     "testo": "0f131362666d9b49"
+    },
+    {
+     "id": "drappellone",
+     "titolo": "The Drappellone: the most coveted prize",
+     "file": "palio-di-siena__drappellone.mp3",
+     "byte": 420812,
+     "secondi": 70,
+     "sha256": "9ff7d76f48e011766100b9cf40b036ca932f66bffb8d3ec4da91f77bf55bc236",
+     "testo": "56e69c9421a1ada6"
+    },
+    {
+     "id": "tratta",
+     "titolo": "The tratta: when horse meets Contrada",
+     "file": "palio-di-siena__tratta.mp3",
+     "byte": 440972,
+     "secondi": 73,
+     "sha256": "e84a5efd50efbd254d7a8e084bee3cf5f625a084be3933178dced9d3144d60c7",
+     "testo": "efd60148fd2b2b92"
+    },
+    {
+     "id": "giorni",
+     "titolo": "The days of the Palio and the trial races",
+     "file": "palio-di-siena__giorni.mp3",
+     "byte": 479564,
+     "secondi": 80,
+     "sha256": "c8629c5d74b9b8dd12bf6dfe57d0a6d6bff3e2e229b906bbfb04b5ac642fa636",
+     "testo": "814a25fbdb88e8ab"
+    },
+    {
+     "id": "corteo",
+     "titolo": "The Historical Parade",
+     "file": "palio-di-siena__corteo.mp3",
+     "byte": 594908,
+     "secondi": 99,
+     "sha256": "98d6b79c844ad7e4ad33948c8a3f330f0d7b984c8ec0eaa6667658322c19e17f",
+     "testo": "1ad9c0c39d259685"
+    },
+    {
+     "id": "carriera",
+     "titolo": "The carriera: the race in Piazza del Campo",
+     "file": "palio-di-siena__carriera.mp3",
+     "byte": 637100,
+     "secondi": 106,
+     "sha256": "75f8fd13741a461c1573f42deb948f89c3dea241573a865110348bb2d8e14307",
+     "testo": "533d7159beb8457e"
+    },
+    {
+     "id": "vittoria",
+     "titolo": "Victory and celebration",
+     "file": "palio-di-siena__vittoria.mp3",
+     "byte": 481580,
+     "secondi": 80,
+     "sha256": "ce5c5c59bb25dfc0fca207c1016bcfd6c6f7b56ee255e4154288e5b5910476c7",
+     "testo": "466daf66ffa98b08"
+    },
+    {
+     "id": "leggere-siena",
+     "titolo": "Beyond the race: how to read Siena",
+     "file": "palio-di-siena__leggere-siena.mp3",
+     "byte": 564956,
+     "secondi": 94,
+     "sha256": "5da1d1055311b03224deab9cf7d414649c61d47aefe593d57fa7414660961929",
+     "testo": "05feb4a72644a327"
     }
    ]
   },

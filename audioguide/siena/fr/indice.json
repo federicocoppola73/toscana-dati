@@ -1,5 +1,5 @@
 {
- "versione": "27138c9ab66c",
+ "versione": "1fe339f9b4ef",
  "voce": "fr-FR-Chirp3-HD-Kore",
  "luoghi": {
   "basilica-di-san-clemente-in-santa-maria-dei-servi": {
@@ -296,6 +296,102 @@
      "secondi": 158,
      "sha256": "6d71d2036716c6eb7b2aa904205e1ecc9936d606b684709ce83db7bd33286e26",
      "testo": "3e2739972d7d9fcd"
+    }
+   ]
+  },
+  "palio-di-siena": {
+   "byte": 5617736,
+   "secondi": 937,
+   "tracce": [
+    {
+     "id": "palio",
+     "titolo": "Le Palio : bien plus qu'une course",
+     "file": "palio-di-siena__palio.mp3",
+     "byte": 502892,
+     "secondi": 84,
+     "sha256": "e585d4223f22ace7766fcc9a603e4e767c81588f8f324354e5350ecdf065639b",
+     "testo": "cd1e42e23c09f31f"
+    },
+    {
+     "id": "contrade",
+     "titolo": "Les dix-sept Contrade",
+     "file": "palio-di-siena__contrade.mp3",
+     "byte": 649052,
+     "secondi": 108,
+     "sha256": "73b9a51c854b8d7127287f501999a312ff11034ac84528f812c09eddfabeef14",
+     "testo": "0336a6cabec0dd76"
+    },
+    {
+     "id": "contrada",
+     "titolo": "La Contrada : une communauté qui vit toute l'année",
+     "file": "palio-di-siena__contrada.mp3",
+     "byte": 567836,
+     "secondi": 95,
+     "sha256": "10f6bd4ac9bdd5f4e57c7ec0823c72069b48dee9747511b47f2f845c56047d62",
+     "testo": "c60fb60838c4d59a"
+    },
+    {
+     "id": "drappellone",
+     "titolo": "Le Drappellone : le prix le plus convoité",
+     "file": "palio-di-siena__drappellone.mp3",
+     "byte": 447740,
+     "secondi": 75,
+     "sha256": "60741d84fe8db6517adfd49efbd53fb4a3b6c3ce8f7afd456a1ce04da134e36a",
+     "testo": "1df685b6a427f44a"
+    },
+    {
+     "id": "tratta",
+     "titolo": "La tratta : la rencontre entre le cheval et la Contrada",
+     "file": "palio-di-siena__tratta.mp3",
+     "byte": 496412,
+     "secondi": 83,
+     "sha256": "8218964470b70254b3fec534449974c5a33f826536b585c34acf21eb0cddb86f",
+     "testo": "027b2b465297eb09"
+    },
+    {
+     "id": "giorni",
+     "titolo": "Les jours du Palio et les essais",
+     "file": "palio-di-siena__giorni.mp3",
+     "byte": 513404,
+     "secondi": 86,
+     "sha256": "e1f244b8bf627f958a9b36cbeca8625359a10fd937a7e6890f6a13043d06db6a",
+     "testo": "463c3878f890acd7"
+    },
+    {
+     "id": "corteo",
+     "titolo": "Le Cortège historique",
+     "file": "palio-di-siena__corteo.mp3",
+     "byte": 608588,
+     "secondi": 101,
+     "sha256": "28f3ae1d39cba543504beaa26bca8c997949b109373bbd2e21e426ea36aacc7b",
+     "testo": "c68f433cb8f65497"
+    },
+    {
+     "id": "carriera",
+     "titolo": "La carriera : la course sur la Piazza del Campo",
+     "file": "palio-di-siena__carriera.mp3",
+     "byte": 697148,
+     "secondi": 116,
+     "sha256": "4d3fc47a80bc98a37b96fb0e430075401f79caf9d9de273b85e6ec1fa7b55e8e",
+     "testo": "f92ecb88baf47675"
+    },
+    {
+     "id": "vittoria",
+     "titolo": "La victoire et la fête",
+     "file": "palio-di-siena__vittoria.mp3",
+     "byte": 524780,
+     "secondi": 87,
+     "sha256": "ccf395942003e668dfa4fcccc16f152dafd0db42d2b1efb26885e029af2d4e8c",
+     "testo": "cfb7810fecfeecf0"
+    },
+    {
+     "id": "leggere-siena",
+     "titolo": "Au-delà de la course : comment lire Sienne",
+     "file": "palio-di-siena__leggere-siena.mp3",
+     "byte": 609884,
+     "secondi": 102,
+     "sha256": "b3363668c8302382e4db36067da4f04f8b749696fdf337ad7d7e399a9530dc07",
+     "testo": "dd6a7e038a7dc26f"
     }
    ]
   },
