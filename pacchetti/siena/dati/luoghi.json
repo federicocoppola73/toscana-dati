@@ -4857,7 +4857,12 @@
         "de": "Fonte Caccialupi – Ninfeo Guglielmi",
         "es": "Fonte Caccialupi – Ninfeo Guglielmi"
       },
-      "curiosita": true
+      "curiosita": true,
+      "immagine": {
+        "autore": "LigaDue",
+        "licenza": "CC BY-SA 4.0",
+        "fonte": "https://commons.wikimedia.org/wiki/User:LigaDue"
+      }
     },
     {
       "id": "vicolo-degli-orefici",

@@ -1,5 +1,5 @@
 {
- "versione": "0af8dc7d6b2c",
+ "versione": "f30d91ff3731",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -276,6 +276,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/cripta-del-duomo-di-siena_5.webp",
    "sha256": "b01aeb384ff91e2399a64a775be0e748a52710f65ca217dd96d82f85fb754aac",
    "byte": 163130
+  },
+  {
+   "path": "assets/luoghi/fonte-caccialupi-ninfeo-guglielmi.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fonte-caccialupi-ninfeo-guglielmi.webp",
+   "sha256": "cab2345a2e10f79838fc82b7a080403408f91ba56bb5502209525222424ca5dd",
+   "byte": 42852
   },
   {
    "path": "assets/luoghi/fonte-delle-monache.webp",
@@ -4492,8 +4498,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "485f23ca237facdacb67eff4ea7f7d2a5243b6ce9328983842cc43c8a9fcd86c",
-   "byte": 1318
+   "sha256": "f86f9e92f6c0046d4f129057252ea42c510f90c5ec5f2d784aeb9d48eff8974d",
+   "byte": 1360
   },
   {
    "path": "dati/itinerari.json",
@@ -4504,8 +4510,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "ecbf1518829dfc4ef238e7ffe2f92a30847f1b52b4ae60d5eb72eaf86d93bea3",
-   "byte": 447565
+   "sha256": "5813c766a85a892924d837496c5a152c0cb9162242760924d0a4322461727659",
+   "byte": 447725
   },
   {
    "path": "dati/mappa.json",
@@ -4569,17 +4575,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "5a10571fd692",
-   "da": "d16aaf2323b6",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 4,
-   "byte": 1097364
-  },
   {
    "versione": "0fbd12bd8cda",
    "da": "5a10571fd692",
@@ -4766,6 +4761,17 @@
    ],
    "foto_nuove": 4,
    "byte": 1411375
+  },
+  {
+   "versione": "f30d91ff3731",
+   "da": "0af8dc7d6b2c",
+   "data": "2026-12-02",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 1,
+   "byte": 491937
   }
  ]
 }
