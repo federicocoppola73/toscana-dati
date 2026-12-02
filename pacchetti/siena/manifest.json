@@ -1,5 +1,5 @@
 {
- "versione": "d83d591ae002",
+ "versione": "8253cc16878b",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -516,6 +516,18 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-dell-opera-del-duomo_5.webp",
    "sha256": "198f1770a219d32bd7552d3af10004f96042f5f497b8624beaa759ae687ab49a",
    "byte": 201304
+  },
+  {
+   "path": "assets/luoghi/museo-della-societa-di-esecutori-di-pie-disposizioni.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-della-societa-di-esecutori-di-pie-disposizioni.webp",
+   "sha256": "6283eb802d261064effac4d0e92cc2d2d8306822e29c640319aa56d6362baf8b",
+   "byte": 306324
+  },
+  {
+   "path": "assets/luoghi/museo-della-societa-di-esecutori-di-pie-disposizioni_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-della-societa-di-esecutori-di-pie-disposizioni_2.webp",
+   "sha256": "acfd244d40f92f2fb9bec2b91c7c45d6ae7293972bb5b3643809b7e53334f054",
+   "byte": 191784
   },
   {
    "path": "assets/luoghi/museo-di-storia-naturale-dei-fisiocritici.webp",
@@ -4540,8 +4552,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "ffc97de475b7272dd9a519da9dfb7ae0c6f185b0e876bd96f312ec8a74b257e2",
-   "byte": 1443
+   "sha256": "c241ee046941053c3e1045d982bb135b3f81dff3999a229cb5427125bf97b02f",
+   "byte": 1504
   },
   {
    "path": "dati/itinerari.json",
@@ -4552,8 +4564,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "a0d130c9e6d2a662970a8121bbad429ff33a20c8d276f7e005a8954cbe783a0d",
-   "byte": 509153
+   "sha256": "d2d6e77de6047cbb7d4ce0d62bb7199f39df5d60d4f042467096d04a911db88b",
+   "byte": 509552
   },
   {
    "path": "dati/mappa.json",
@@ -4617,17 +4629,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "e870ebc8e9be",
-   "da": "1e5d4fdfe5c5",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 4,
-   "byte": 1159665
-  },
   {
    "versione": "0a13b57e073d",
    "da": "e870ebc8e9be",
@@ -4809,6 +4810,17 @@
    ],
    "foto_nuove": 1,
    "byte": 661482
+  },
+  {
+   "versione": "8253cc16878b",
+   "da": "d83d591ae002",
+   "data": "2026-12-02",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 2,
+   "byte": 1009164
   }
  ]
 }

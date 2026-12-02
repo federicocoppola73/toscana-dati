@@ -5378,7 +5378,19 @@
         "fr": "Musée de la Société des Pie Disposizioni (Museo della Società di Esecutori di Pie Disposizioni)",
         "de": "Museum der Gesellschaft Pie Disposizioni (Museo della Società di Esecutori di Pie Disposizioni)",
         "es": "Museo de la Sociedad de Pie Disposizioni (Museo della Società di Esecutori di Pie Disposizioni)"
-      }
+      },
+      "immagine": {
+        "autore": "Sailko",
+        "licenza": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/29182372"
+      },
+      "galleria": [
+        {
+          "autore": "Girolamo di Benvenuto",
+          "licenza": "Pubblico dominio",
+          "fonte": "https://commons.wikimedia.org/wiki/Special:Redirect/page/15609671"
+        }
+      ]
     },
     {
       "id": "museo-della-contrada-priora-della-civetta",
