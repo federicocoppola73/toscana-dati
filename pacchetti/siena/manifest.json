@@ -1,5 +1,5 @@
 {
- "versione": "0e737e6e049e",
+ "versione": "d83d591ae002",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -480,6 +480,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-dell-acqua.webp",
    "sha256": "2d47b8158d30aecfa91363939f48b70be1532af63eed0a2d21b9ec25810c36be",
    "byte": 296752
+  },
+  {
+   "path": "assets/luoghi/museo-dell-acqua_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-dell-acqua_2.webp",
+   "sha256": "49d118ace6d964118f511c33a116cfc5dd53f53c46a499b412c1276b0249d84d",
+   "byte": 150886
   },
   {
    "path": "assets/luoghi/museo-dell-opera-del-duomo.webp",
@@ -4534,7 +4540,7 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "e34a749a80f6fb1ba90b07f0d5cfd010333bc4ff257301f03139668fc9b2a9c8",
+   "sha256": "ffc97de475b7272dd9a519da9dfb7ae0c6f185b0e876bd96f312ec8a74b257e2",
    "byte": 1443
   },
   {
@@ -4546,8 +4552,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "3f49168b58336005d2502962b648b353dd038ff52d07e926aa75f5952e03be9e",
-   "byte": 508967
+   "sha256": "a0d130c9e6d2a662970a8121bbad429ff33a20c8d276f7e005a8954cbe783a0d",
+   "byte": 509153
   },
   {
    "path": "dati/mappa.json",
@@ -4611,17 +4617,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "1e5d4fdfe5c5",
-   "da": "6514846d1999",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 1,
-   "byte": 694042
-  },
   {
    "versione": "e870ebc8e9be",
    "da": "1e5d4fdfe5c5",
@@ -4803,6 +4798,17 @@
    ],
    "foto_nuove": 1,
    "byte": 807162
+  },
+  {
+   "versione": "d83d591ae002",
+   "da": "0e737e6e049e",
+   "data": "2026-12-02",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 1,
+   "byte": 661482
   }
  ]
 }

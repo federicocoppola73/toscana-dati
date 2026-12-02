@@ -5244,7 +5244,14 @@
         "autore": "LigaDue",
         "licenza": "CC BY-SA 4.0",
         "fonte": "https://commons.wikimedia.org/wiki/User:LigaDue"
-      }
+      },
+      "galleria": [
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/User:LigaDue"
+        }
+      ]
     },
     {
       "id": "museo-della-societa-di-esecutori-di-pie-disposizioni",
