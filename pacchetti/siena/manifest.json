@@ -1,5 +1,5 @@
 {
- "versione": "8253cc16878b",
+ "versione": "3676aeb1136b",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -516,6 +516,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-dell-opera-del-duomo_5.webp",
    "sha256": "198f1770a219d32bd7552d3af10004f96042f5f497b8624beaa759ae687ab49a",
    "byte": 201304
+  },
+  {
+   "path": "assets/luoghi/museo-della-contrada-priora-della-civetta.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-della-contrada-priora-della-civetta.webp",
+   "sha256": "7de2762b059b933cee85f0ce73b648a03f04a11f3830db5ab95bac0b0c5e1ea7",
+   "byte": 221312
+  },
+  {
+   "path": "assets/luoghi/museo-della-contrada-priora-della-civetta_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-della-contrada-priora-della-civetta_2.webp",
+   "sha256": "22d79645ee726b9b062aa87ad6f37143bca8227ee4194688cad81369dcead940",
+   "byte": 129748
+  },
+  {
+   "path": "assets/luoghi/museo-della-contrada-priora-della-civetta_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-della-contrada-priora-della-civetta_3.webp",
+   "sha256": "98da18dc16a5b82693d5269015feeb10a92a13b68fce6ef2fc5b7102329f3054",
+   "byte": 98028
   },
   {
    "path": "assets/luoghi/museo-della-societa-di-esecutori-di-pie-disposizioni.webp",
@@ -4552,8 +4570,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "c241ee046941053c3e1045d982bb135b3f81dff3999a229cb5427125bf97b02f",
-   "byte": 1504
+   "sha256": "e35c58cff60af6e10b1dbe8268f13d0d1b85b251a8b4e2b94568cea77c1ae678",
+   "byte": 1554
   },
   {
    "path": "dati/itinerari.json",
@@ -4564,8 +4582,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "d2d6e77de6047cbb7d4ce0d62bb7199f39df5d60d4f042467096d04a911db88b",
-   "byte": 509552
+   "sha256": "346c2e034a56e85973895fed5cb6cb61c0863e05405cba78dcac4dbb054e1bec",
+   "byte": 510056
   },
   {
    "path": "dati/mappa.json",
@@ -4629,17 +4647,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "0a13b57e073d",
-   "da": "e870ebc8e9be",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 1,
-   "byte": 558515
-  },
   {
    "versione": "fb36907fd191",
    "da": "0a13b57e073d",
@@ -4821,6 +4828,17 @@
    ],
    "foto_nuove": 2,
    "byte": 1009164
+  },
+  {
+   "versione": "3676aeb1136b",
+   "da": "8253cc16878b",
+   "data": "2026-12-02",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 3,
+   "byte": 960698
   }
  ]
 }

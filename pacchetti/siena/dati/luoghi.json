@@ -5521,7 +5521,24 @@
         "fr": "Musée de la Contrada de la Civetta (Museo della Contrada Priora della Civetta)",
         "de": "Museum der Contrada Civetta (Museo della Contrada Priora della Civetta)",
         "es": "Museo de la Contrada de la Civetta (Museo della Contrada Priora della Civetta)"
-      }
+      },
+      "immagine": {
+        "autore": "LigaDue",
+        "licenza": "CC BY-SA 4.0",
+        "fonte": "https://commons.wikimedia.org/wiki/User:LigaDue"
+      },
+      "galleria": [
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/User:LigaDue"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/User:LigaDue"
+        }
+      ]
     },
     {
       "id": "museo-della-contrada-del-leocorno",
