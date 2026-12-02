@@ -5128,6 +5128,245 @@
           "fonte": "https://commons.wikimedia.org/wiki/User:Rokaszil"
         }
       ]
+    },
+    {
+      "id": "museo-dell-acqua",
+      "nome": "Museo dell'Acqua",
+      "categoria": "musei",
+      "sestiere": "Centro",
+      "latitudine": 43.326378,
+      "longitudine": 11.324027,
+      "descrizione": {
+        "it": "Il Museo dell'Acqua racconta uno degli aspetti più straordinari della storia di Siena: la capacità della città medievale di procurarsi e distribuire acqua nonostante la conformazione del territorio, fatto di colline e privo di grandi corsi d'acqua.\n\nIl museo si trova negli ambienti sopra le Fonti di Pescaia e si sviluppa su tre piani, due settecenteschi e uno ottocentesco. Con installazioni multimediali, filmati, ricostruzioni e testimonianze, accompagna il visitatore alla scoperta dei Bottini, la complessa rete di gallerie sotterranee che per secoli ha portato l'acqua alle fonti pubbliche.\n\nLa visita comprende anche le Fonti di Pescaia e un tratto del relativo Bottino, così da osservare da vicino alcune delle strutture che hanno reso possibile l'approvvigionamento idrico della città.\n\nIl percorso è stato realizzato con il contributo dell'Associazione La Diana e con installazioni progettate dallo Studio Azzurro e dalla società Mizar.",
+        "en": "The Museo dell'Acqua (Water Museum) tells one of the most remarkable aspects of Siena's history: the ability of the medieval city to obtain and distribute water despite a territory of hills with no large watercourses.\n\nThe museum stands in the rooms above the Fonti di Pescaia and spreads over three floors, two from the 18th century and one from the 19th. With multimedia installations, films, reconstructions and testimonies, it takes visitors on a journey through the Bottini, the complex network of underground tunnels that for centuries carried water to the public fountains.\n\nThe visit also includes the Fonti di Pescaia and a stretch of their Bottino, so you can see up close some of the structures that made the city's water supply possible.\n\nThe itinerary was created with the help of the Associazione La Diana and with installations designed by Studio Azzurro and the company Mizar.",
+        "fr": "Le Museo dell'Acqua (musée de l'Eau) raconte l'un des aspects les plus extraordinaires de l'histoire de Sienne : la capacité de la ville médiévale à se procurer et à distribuer de l'eau malgré un territoire de collines sans grands cours d'eau.\n\nLe musée se trouve dans les salles au-dessus des Fonti di Pescaia et s'étend sur trois étages, deux du XVIIIe siècle et un du XIXe. Avec des installations multimédias, des films, des reconstitutions et des témoignages, il fait découvrir les Bottini, le complexe réseau de galeries souterraines qui, pendant des siècles, a acheminé l'eau vers les fontaines publiques.\n\nLa visite comprend aussi les Fonti di Pescaia et un tronçon de leur Bottino, ce qui permet d'observer de près certaines des structures qui ont rendu possible l'approvisionnement en eau de la ville.\n\nLe parcours a été réalisé avec le concours de l'Associazione La Diana et avec des installations conçues par le Studio Azzurro et la société Mizar.",
+        "de": "Das Museo dell'Acqua (Wassermuseum) erzählt einen der außergewöhnlichsten Aspekte der Geschichte Sienas: die Fähigkeit der mittelalterlichen Stadt, trotz eines hügeligen Geländes ohne große Wasserläufe Wasser zu beschaffen und zu verteilen.\n\nDas Museum befindet sich in den Räumen über den Fonti di Pescaia und erstreckt sich über drei Etagen, zwei aus dem 18. und eine aus dem 19. Jahrhundert. Mit Multimedia-Installationen, Filmen, Rekonstruktionen und Zeitzeugenberichten führt es durch die Bottini, das komplexe Netz unterirdischer Stollen, das jahrhundertelang das Wasser zu den öffentlichen Brunnen leitete.\n\nZum Besuch gehören auch die Fonti di Pescaia und ein Abschnitt des zugehörigen Bottino, sodass man einige der Bauwerke, die die Wasserversorgung der Stadt möglich machten, aus nächster Nähe sehen kann.\n\nDer Rundgang entstand mit Unterstützung der Associazione La Diana und mit Installationen, die vom Studio Azzurro und der Firma Mizar entworfen wurden.",
+        "es": "El Museo dell'Acqua (Museo del Agua) cuenta uno de los aspectos más extraordinarios de la historia de Siena: la capacidad de la ciudad medieval de procurarse y distribuir agua a pesar de un territorio de colinas y sin grandes cursos de agua.\n\nEl museo se encuentra en las salas situadas sobre las Fonti di Pescaia y se extiende en tres plantas, dos del siglo XVIII y una del XIX. Con instalaciones multimedia, películas, reconstrucciones y testimonios, lleva al visitante a descubrir los Bottini, la compleja red de galerías subterráneas que durante siglos llevó el agua a las fuentes públicas.\n\nLa visita incluye también las Fonti di Pescaia y un tramo de su Bottino, para observar de cerca algunas de las estructuras que hicieron posible el abastecimiento de agua de la ciudad.\n\nEl recorrido se realizó con la colaboración de la Associazione La Diana y con instalaciones diseñadas por el Studio Azzurro y la empresa Mizar."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Gallerie, non semplici tubi",
+            "en": "Tunnels, not just pipes",
+            "fr": "Des galeries, pas de simples conduites",
+            "de": "Stollen, nicht bloß Rohre",
+            "es": "Galerías, no simples tuberías"
+          },
+          "testo": {
+            "it": "I Bottini senesi non erano semplici condutture, ma vere e proprie gallerie sotterranee scavate nella roccia e nella terra.",
+            "en": "The Bottini of Siena were not simple pipes but real underground tunnels dug through rock and earth.",
+            "fr": "Les Bottini de Sienne n'étaient pas de simples conduites, mais de véritables galeries souterraines creusées dans la roche et dans la terre.",
+            "de": "Die Bottini von Siena waren keine bloßen Leitungen, sondern echte unterirdische Stollen, die in Fels und Erde getrieben wurden.",
+            "es": "Los Bottini de Siena no eran simples tuberías, sino auténticas galerías subterráneas excavadas en la roca y en la tierra."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Acqua dalla pioggia e dalle infiltrazioni",
+            "en": "Water from rain and seepage",
+            "fr": "De l'eau de pluie et d'infiltration",
+            "de": "Wasser aus Regen und Sickerwasser",
+            "es": "Agua de lluvia y de filtraciones"
+          },
+          "testo": {
+            "it": "Il sistema era alimentato anche da infiltrazioni e raccolte di acqua piovana, intercettate attraverso cunicoli sotterranei.",
+            "en": "The system was also fed by seepage and collected rainwater, intercepted through underground passages.",
+            "fr": "Le système était aussi alimenté par des infiltrations et de l'eau de pluie recueillie, interceptées par des boyaux souterrains.",
+            "de": "Das System wurde auch durch Sickerwasser und gesammeltes Regenwasser gespeist, das durch unterirdische Gänge aufgefangen wurde.",
+            "es": "El sistema se alimentaba también de filtraciones y agua de lluvia recogida, interceptadas mediante pasadizos subterráneos."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Fino ai giorni nostri",
+            "en": "Right up to our own times",
+            "fr": "Jusqu'à l'époque contemporaine",
+            "de": "Bis in die Gegenwart",
+            "es": "Hasta la época contemporánea"
+          },
+          "testo": {
+            "it": "I Bottini hanno continuato a svolgere un ruolo fondamentale nell'approvvigionamento idrico cittadino fino all'età contemporanea.",
+            "en": "The Bottini kept playing a vital role in the city's water supply right up to the contemporary age.",
+            "fr": "Les Bottini ont continué à jouer un rôle essentiel dans l'approvisionnement en eau de la ville jusqu'à l'époque contemporaine.",
+            "de": "Die Bottini spielten bis in die Gegenwart eine zentrale Rolle in der Wasserversorgung der Stadt.",
+            "es": "Los Bottini siguieron desempeñando un papel fundamental en el abastecimiento de agua de la ciudad hasta la época contemporánea."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Dieci installazioni e la voce degli anziani",
+            "en": "Ten installations and the voices of the elderly",
+            "fr": "Dix installations et la voix des anciens",
+            "de": "Zehn Installationen und die Stimmen der Älteren",
+            "es": "Diez instalaciones y la voz de los mayores"
+          },
+          "testo": {
+            "it": "Il percorso museale comprende dieci installazioni multimediali e una raccolta di testimonianze degli anziani senesi, che raccontano il rapporto quotidiano tra la popolazione e l'acqua.",
+            "en": "The museum route includes ten multimedia installations and a collection of testimonies from elderly Sienese people, who tell of the everyday relationship between the population and water.",
+            "fr": "Le parcours muséal comprend dix installations multimédias et un recueil de témoignages de Siennois âgés, qui racontent le rapport quotidien entre la population et l'eau.",
+            "de": "Der Museumsrundgang umfasst zehn Multimedia-Installationen und eine Sammlung von Zeugnissen älterer Sienesen, die vom alltäglichen Verhältnis der Bevölkerung zum Wasser erzählen.",
+            "es": "El recorrido del museo incluye diez instalaciones multimedia y una colección de testimonios de sienenses mayores, que cuentan la relación cotidiana de la población con el agua."
+          }
+        }
+      ],
+      "biglietto": {
+        "intero": 10,
+        "ridotto": 5
+      },
+      "nota": {
+        "it": "Strada delle Fonti di Pescaia 1. Temporaneamente chiuso: il sito del Comune segnala una chiusura per manutenzione fino a nuova comunicazione, quindi verifica la riapertura prima di andare. Gli orari ordinari pubblicati, non attivi fino alla riapertura, sono: da giugno a settembre dal giovedì alla domenica, con turni alle 10:00, 11:15, 16:30 e 17:45; da ottobre a maggio sabato e domenica, con turni alle 9:45, 11:15, 15:15, 16:30 e 17:45. Massimo 15 visitatori per turno. Biglietto intero 10 €, ridotto 5 € (ragazzi dagli 11 ai 19 anni, over 65, studenti universitari, residenti nel Comune di Siena). Gratuito per i bambini sotto gli 11 anni e per le persone con disabilità e il loro accompagnatore.",
+        "en": "Strada delle Fonti di Pescaia 1. Temporarily closed: the Comune's website reports a closure for maintenance until further notice, so check that it has reopened before you go. The published regular hours, not in force until reopening, are: June to September, Thursday to Sunday, with tours at 10:00, 11:15, 16:30 and 17:45; October to May, Saturday and Sunday, with tours at 9:45, 11:15, 15:15, 16:30 and 17:45. Maximum 15 visitors per tour. Full ticket €10, reduced €5 (ages 11 to 19, over 65, university students, residents of the Comune di Siena). Free for children under 11 and for people with disabilities and their companion.",
+        "fr": "Strada delle Fonti di Pescaia 1. Temporairement fermé : le site de la commune signale une fermeture pour travaux d'entretien jusqu'à nouvel ordre, vérifie donc la réouverture avant d'y aller. Les horaires ordinaires publiés, non applicables jusqu'à la réouverture, sont : de juin à septembre, du jeudi au dimanche, avec des visites à 10h00, 11h15, 16h30 et 17h45 ; d'octobre à mai, samedi et dimanche, avec des visites à 9h45, 11h15, 15h15, 16h30 et 17h45. Maximum 15 visiteurs par visite. Billet plein tarif 10 €, tarif réduit 5 € (de 11 à 19 ans, plus de 65 ans, étudiants universitaires, résidents de la commune de Sienne). Gratuit pour les enfants de moins de 11 ans et pour les personnes en situation de handicap et leur accompagnateur.",
+        "de": "Strada delle Fonti di Pescaia 1. Vorübergehend geschlossen: Die Website der Gemeinde meldet eine Schließung wegen Wartungsarbeiten bis auf Weiteres, prüfe also vor deinem Besuch, ob wieder geöffnet ist. Die veröffentlichten regulären Öffnungszeiten, die bis zur Wiedereröffnung nicht gelten, sind: Juni bis September Donnerstag bis Sonntag, mit Führungen um 10:00, 11:15, 16:30 und 17:45 Uhr; Oktober bis Mai Samstag und Sonntag, mit Führungen um 9:45, 11:15, 15:15, 16:30 und 17:45 Uhr. Höchstens 15 Besucher pro Führung. Vollpreis 10 €, ermäßigt 5 € (11 bis 19 Jahre, über 65, Studierende, Einwohner der Gemeinde Siena). Frei für Kinder unter 11 Jahren sowie für Menschen mit Behinderung und ihre Begleitperson.",
+        "es": "Strada delle Fonti di Pescaia 1. Cerrado temporalmente: la web del Ayuntamiento indica un cierre por mantenimiento hasta nuevo aviso, así que comprueba que haya reabierto antes de ir. Los horarios ordinarios publicados, no vigentes hasta la reapertura, son: de junio a septiembre, de jueves a domingo, con turnos a las 10:00, 11:15, 16:30 y 17:45; de octubre a mayo, sábado y domingo, con turnos a las 9:45, 11:15, 15:15, 16:30 y 17:45. Máximo 15 visitantes por turno. Entrada general 10 €, reducida 5 € (de 11 a 19 años, mayores de 65, estudiantes universitarios, residentes en el municipio de Siena). Gratuita para niños menores de 11 años y para personas con discapacidad y su acompañante."
+      },
+      "sito": "https://comune.siena.it/luogo/museo-dellacqua",
+      "accessibilita": {
+        "fonte": "Scheda del luogo (fonte: Comune di Siena)",
+        "verificato": "2026-12-02",
+        "voci": {
+          "motoria": {
+            "it": "Il percorso museale si sviluppa su tre piani e comprende anche un tratto sotterraneo del Bottino. Non risulta una dichiarazione ufficiale completa sull'accessibilità per sedie a rotelle: chiedi conferma al museo sulle condizioni del percorso prima di andare. L'ingresso è gratuito per le persone con disabilità e il loro accompagnatore.",
+            "en": "The museum route spreads over three floors and also includes an underground stretch of the Bottino. No complete official statement on wheelchair accessibility could be found: ask the museum to confirm the conditions of the route before you go. Entry is free for people with disabilities and their companion.",
+            "fr": "Le parcours du musée s'étend sur trois étages et comprend aussi un tronçon souterrain du Bottino. Aucune déclaration officielle complète sur l'accessibilité en fauteuil roulant n'a été trouvée : demande confirmation au musée sur les conditions du parcours avant d'y aller. L'entrée est gratuite pour les personnes en situation de handicap et leur accompagnateur.",
+            "de": "Der Museumsrundgang erstreckt sich über drei Etagen und umfasst auch einen unterirdischen Abschnitt des Bottino. Eine vollständige offizielle Aussage zur Rollstuhlzugänglichkeit wurde nicht gefunden: Lass dir die Bedingungen des Rundgangs vor dem Besuch vom Museum bestätigen. Der Eintritt ist für Menschen mit Behinderung und ihre Begleitperson frei.",
+            "es": "El recorrido del museo se extiende en tres plantas e incluye también un tramo subterráneo del Bottino. No se encontró una declaración oficial completa sobre la accesibilidad en silla de ruedas: pide confirmación al museo sobre las condiciones del recorrido antes de ir. La entrada es gratuita para las personas con discapacidad y su acompañante."
+          }
+        }
+      },
+      "nomi": {
+        "en": "Water Museum (Museo dell'Acqua)",
+        "fr": "Musée de l'Eau (Museo dell'Acqua)",
+        "de": "Wassermuseum (Museo dell'Acqua)",
+        "es": "Museo del Agua (Museo dell'Acqua)"
+      }
+    },
+    {
+      "id": "museo-della-societa-di-esecutori-di-pie-disposizioni",
+      "nome": "Museo della Società di Esecutori di Pie Disposizioni",
+      "categoria": "musei",
+      "sestiere": "Centro",
+      "latitudine": 43.315483,
+      "longitudine": 11.339542,
+      "descrizione": {
+        "it": "Il Museo della Società di Esecutori di Pie Disposizioni è una piccola raccolta d'arte custodita nell'antico convento di Santa Maria degli Angeli, conosciuto come Santuccio.\n\nIl museo occupa due ambienti di grande interesse storico: l'antico Coro delle Monache e l'ex Sagrestia della chiesa conventuale.\n\nFondato nel 1938, raccoglie opere nate dalla lunga storia della Società e della precedente Compagnia dei Disciplinati, un'antica confraternita laica senese impegnata in attività di carità e assistenza.\n\nLa collezione comprende soprattutto dipinti su tavola e opere della scuola senese del Trecento e del Quattrocento. Tra gli artisti rappresentati ci sono Duccio di Buoninsegna e la sua cerchia, Niccolò di Ser Sozzo, Andrea Vanni, Sano di Pietro e Guidoccio Cozzarelli. Ci sono anche due affreschi di Rutilio Manetti, del 1610, parte della decorazione originaria della sagrestia.\n\nIl museo è un'occasione per conoscere una parte meno nota della storia artistica senese, ma anche il ruolo che le confraternite religiose hanno avuto nella solidarietà cittadina.",
+        "en": "The Museo della Società di Esecutori di Pie Disposizioni is a small art collection housed in the old convent of Santa Maria degli Angeli, known as Santuccio.\n\nThe museum occupies two rooms of great historical interest: the old Nuns' Choir and the former sacristy of the convent church.\n\nFounded in 1938, it gathers works born from the long history of the Society and of the earlier Compagnia dei Disciplinati, an ancient Sienese lay confraternity devoted to charity and assistance.\n\nThe collection consists mainly of panel paintings and works of the Sienese school of the 14th and 15th centuries. The artists represented include Duccio di Buoninsegna and his circle, Niccolò di Ser Sozzo, Andrea Vanni, Sano di Pietro and Guidoccio Cozzarelli. There are also two frescoes by Rutilio Manetti, from 1610, part of the sacristy's original decoration.\n\nThe museum is a chance to discover a lesser-known side of Siena's artistic history, and also the role religious confraternities played in the city's solidarity.",
+        "fr": "Le Museo della Società di Esecutori di Pie Disposizioni est une petite collection d'art conservée dans l'ancien couvent de Santa Maria degli Angeli, connu sous le nom de Santuccio.\n\nLe musée occupe deux salles d'un grand intérêt historique : l'ancien Chœur des Religieuses et l'ancienne sacristie de l'église conventuelle.\n\nFondé en 1938, il rassemble des œuvres issues de la longue histoire de la Société et de la Compagnia dei Disciplinati qui l'a précédée, une ancienne confrérie laïque siennoise engagée dans des activités de charité et d'assistance.\n\nLa collection comprend surtout des peintures sur bois et des œuvres de l'école siennoise des XIVe et XVe siècles. Parmi les artistes représentés figurent Duccio di Buoninsegna et son cercle, Niccolò di Ser Sozzo, Andrea Vanni, Sano di Pietro et Guidoccio Cozzarelli. On y trouve aussi deux fresques de Rutilio Manetti, de 1610, qui font partie du décor d'origine de la sacristie.\n\nLe musée permet de découvrir une facette moins connue de l'histoire artistique siennoise, mais aussi le rôle joué par les confréries religieuses dans la solidarité de la ville.",
+        "de": "Das Museo della Società di Esecutori di Pie Disposizioni ist eine kleine Kunstsammlung im alten Kloster Santa Maria degli Angeli, bekannt als Santuccio.\n\nDas Museum nimmt zwei Räume von großem historischem Interesse ein: den alten Nonnenchor und die ehemalige Sakristei der Klosterkirche.\n\nEs wurde 1938 gegründet und vereint Werke aus der langen Geschichte der Gesellschaft und der früheren Compagnia dei Disciplinati, einer alten sienesischen Laienbruderschaft, die sich Wohltätigkeit und Fürsorge widmete.\n\nDie Sammlung umfasst vor allem Tafelbilder und Werke der sienesischen Schule des 14. und 15. Jahrhunderts. Zu den vertretenen Künstlern gehören Duccio di Buoninsegna und sein Umkreis, Niccolò di Ser Sozzo, Andrea Vanni, Sano di Pietro und Guidoccio Cozzarelli. Außerdem gibt es zwei Fresken von Rutilio Manetti aus dem Jahr 1610, die zur ursprünglichen Ausstattung der Sakristei gehören.\n\nDas Museum bietet die Gelegenheit, eine weniger bekannte Seite der sienesischen Kunstgeschichte kennenzulernen, aber auch die Rolle, die religiöse Bruderschaften für die Solidarität der Stadt spielten.",
+        "es": "El Museo della Società di Esecutori di Pie Disposizioni es una pequeña colección de arte custodiada en el antiguo convento de Santa Maria degli Angeli, conocido como Santuccio.\n\nEl museo ocupa dos salas de gran interés histórico: el antiguo Coro de las Monjas y la antigua sacristía de la iglesia conventual.\n\nFundado en 1938, reúne obras nacidas de la larga historia de la Sociedad y de la anterior Compagnia dei Disciplinati, una antigua cofradía laica sienesa dedicada a la caridad y la asistencia.\n\nLa colección incluye sobre todo pinturas sobre tabla y obras de la escuela sienesa de los siglos XIV y XV. Entre los artistas representados están Duccio di Buoninsegna y su círculo, Niccolò di Ser Sozzo, Andrea Vanni, Sano di Pietro y Guidoccio Cozzarelli. Hay también dos frescos de Rutilio Manetti, de 1610, parte de la decoración original de la sacristía.\n\nEl museo es una ocasión para conocer una parte menos conocida de la historia artística sienesa y también el papel que las cofradías religiosas tuvieron en la solidaridad de la ciudad."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Inaugurato dal re",
+            "en": "Opened by the king",
+            "fr": "Inauguré par le roi",
+            "de": "Vom König eröffnet",
+            "es": "Inaugurado por el rey"
+          },
+          "testo": {
+            "it": "Il museo fu inaugurato il 18 settembre 1938, alla presenza del re Vittorio Emanuele III.",
+            "en": "The museum was opened on 18 September 1938, in the presence of King Vittorio Emanuele III.",
+            "fr": "Le musée fut inauguré le 18 septembre 1938, en présence du roi Victor-Emmanuel III.",
+            "de": "Das Museum wurde am 18. September 1938 in Anwesenheit von König Viktor Emanuel III. eröffnet.",
+            "es": "El museo fue inaugurado el 18 de septiembre de 1938, en presencia del rey Víctor Manuel III."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Le opere dei Disciplinati",
+            "en": "The works of the Disciplinati",
+            "fr": "Les œuvres des Disciplinati",
+            "de": "Die Werke der Disciplinati",
+            "es": "Las obras de los Disciplinati"
+          },
+          "testo": {
+            "it": "Le opere della collezione provengono in buona parte dall'antica Compagnia dei Disciplinati.",
+            "en": "Many of the works in the collection come from the old Compagnia dei Disciplinati.",
+            "fr": "Une bonne partie des œuvres de la collection provient de l'ancienne Compagnia dei Disciplinati.",
+            "de": "Ein großer Teil der Werke der Sammlung stammt von der alten Compagnia dei Disciplinati.",
+            "es": "Buena parte de las obras de la colección procede de la antigua Compagnia dei Disciplinati."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Una tradizione che viene dal Medioevo",
+            "en": "A tradition from the Middle Ages",
+            "fr": "Une tradition venue du Moyen Âge",
+            "de": "Eine Tradition aus dem Mittelalter",
+            "es": "Una tradición que viene de la Edad Media"
+          },
+          "testo": {
+            "it": "La Società di Esecutori di Pie Disposizioni discende da una tradizione confraternale che risale al Medioevo.",
+            "en": "The Società di Esecutori di Pie Disposizioni descends from a confraternal tradition going back to the Middle Ages.",
+            "fr": "La Società di Esecutori di Pie Disposizioni descend d'une tradition confraternelle qui remonte au Moyen Âge.",
+            "de": "Die Società di Esecutori di Pie Disposizioni geht auf eine Bruderschaftstradition zurück, die bis ins Mittelalter reicht.",
+            "es": "La Società di Esecutori di Pie Disposizioni desciende de una tradición de cofradías que se remonta a la Edad Media."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Secoli di beneficenza",
+            "en": "Centuries of charity",
+            "fr": "Des siècles de bienfaisance",
+            "de": "Jahrhunderte der Wohltätigkeit",
+            "es": "Siglos de beneficencia"
+          },
+          "testo": {
+            "it": "La stessa istituzione ha conservato per secoli documenti, testimonianze e opere d'arte legati alla storia della beneficenza senese.",
+            "en": "The same institution has kept for centuries documents, records and works of art linked to the history of Sienese charity.",
+            "fr": "La même institution a conservé pendant des siècles des documents, des témoignages et des œuvres d'art liés à l'histoire de la bienfaisance siennoise.",
+            "de": "Dieselbe Einrichtung hat über Jahrhunderte Dokumente, Zeugnisse und Kunstwerke bewahrt, die mit der Geschichte der sienesischen Wohltätigkeit verbunden sind.",
+            "es": "La misma institución ha conservado durante siglos documentos, testimonios y obras de arte ligados a la historia de la beneficencia sienesa."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Oltre 5.000 documenti",
+            "en": "Over 5,000 documents",
+            "fr": "Plus de 5 000 documents",
+            "de": "Über 5.000 Dokumente",
+            "es": "Más de 5.000 documentos"
+          },
+          "testo": {
+            "it": "Il suo archivio storico raccoglie oltre 5.000 documenti, con materiali che vanno dal XIV al XX secolo.",
+            "en": "Its historical archive holds over 5,000 documents, with material ranging from the 14th to the 20th century.",
+            "fr": "Ses archives historiques rassemblent plus de 5 000 documents, avec des pièces allant du XIVe au XXe siècle.",
+            "de": "Sein historisches Archiv umfasst über 5.000 Dokumente, mit Material vom 14. bis zum 20. Jahrhundert.",
+            "es": "Su archivo histórico reúne más de 5.000 documentos, con material que va del siglo XIV al XX."
+          }
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Via Roma 71. Non ha orari ordinari di apertura: si visita su richiesta, concordando prima la visita con la Società (telefono 0577 284300). L'ingresso è gratuito e non c'è una biglietteria online.",
+        "en": "Via Roma 71. It has no regular opening hours: it is visited on request, arranging the visit in advance with the Society (phone +39 0577 284300). Entry is free and there is no online ticket office.",
+        "fr": "Via Roma 71. Il n'y a pas d'horaires d'ouverture réguliers : la visite se fait sur demande, en convenant à l'avance de la visite avec la Société (téléphone +39 0577 284300). L'entrée est gratuite et il n'y a pas de billetterie en ligne.",
+        "de": "Via Roma 71. Es gibt keine regulären Öffnungszeiten: Der Besuch erfolgt auf Anfrage, nach vorheriger Absprache mit der Gesellschaft (Telefon +39 0577 284300). Der Eintritt ist frei, eine Online-Ticketstelle gibt es nicht.",
+        "es": "Via Roma 71. No tiene horarios de apertura ordinarios: se visita bajo petición, acordando antes la visita con la Sociedad (teléfono +39 0577 284300). La entrada es gratuita y no hay taquilla en línea."
+      },
+      "sito": "https://www.piedisposizioni.it/musei/",
+      "accessibilita": {
+        "fonte": "Scheda del luogo (fonte: Società di Esecutori di Pie Disposizioni)",
+        "verificato": "2026-12-02",
+        "voci": {
+          "motoria": {
+            "it": "Il museo si trova in ambienti storici di un antico convento. Non risultano informazioni ufficiali sufficienti per dire se sia accessibile a chi ha difficoltà motorie: chiedi conferma al personale prima di andare, soprattutto per scale e dislivelli. La visita richiede comunque un accordo preventivo.",
+            "en": "The museum is in the historic rooms of an old convent. There is not enough official information to say whether it is accessible to people with mobility difficulties: ask the staff to confirm before you go, especially about stairs and changes of level. The visit in any case requires prior arrangement.",
+            "fr": "Le musée se trouve dans les salles historiques d'un ancien couvent. Il n'existe pas assez d'informations officielles pour dire s'il est accessible aux personnes à mobilité réduite : demande confirmation au personnel avant d'y aller, surtout pour les escaliers et les dénivelés. La visite exige de toute façon un accord préalable.",
+            "de": "Das Museum befindet sich in den historischen Räumen eines alten Klosters. Es gibt nicht genug offizielle Informationen, um zu sagen, ob es für Menschen mit Gehbehinderung zugänglich ist: Lass dir das vor dem Besuch vom Personal bestätigen, vor allem wegen Treppen und Höhenunterschieden. Der Besuch erfordert in jedem Fall eine vorherige Absprache.",
+            "es": "El museo se encuentra en las salas históricas de un antiguo convento. No hay información oficial suficiente para decir si es accesible a personas con dificultades de movilidad: pide confirmación al personal antes de ir, sobre todo por escaleras y desniveles. La visita requiere en cualquier caso un acuerdo previo."
+          }
+        }
+      },
+      "nomi": {
+        "en": "Museum of the Pie Disposizioni Society (Museo della Società di Esecutori di Pie Disposizioni)",
+        "fr": "Musée de la Société des Pie Disposizioni (Museo della Società di Esecutori di Pie Disposizioni)",
+        "de": "Museum der Gesellschaft Pie Disposizioni (Museo della Società di Esecutori di Pie Disposizioni)",
+        "es": "Museo de la Sociedad de Pie Disposizioni (Museo della Società di Esecutori di Pie Disposizioni)"
+      }
     }
   ]
 }

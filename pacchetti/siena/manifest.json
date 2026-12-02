@@ -1,5 +1,5 @@
 {
- "versione": "bed1381ac91f",
+ "versione": "96afc6592132",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -4540,8 +4540,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "2487d83c8f3c44462813f0f502763462a8ed52975c5b0daa15d84157eab86d6f",
-   "byte": 448585
+   "sha256": "320e81f82110cfbfd869fab688c380486bac3aff919fd0d5f66d75e8d2ac6a65",
+   "byte": 478813
   },
   {
    "path": "dati/mappa.json",
@@ -4605,17 +4605,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "eb3a0babd7a7",
-   "da": "475dae5be876",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 3,
-   "byte": 887029
-  },
   {
    "versione": "5c307cfe689e",
    "da": "eb3a0babd7a7",
@@ -4802,6 +4791,16 @@
    ],
    "foto_nuove": 4,
    "byte": 1289805
+  },
+  {
+   "versione": "96afc6592132",
+   "da": "bed1381ac91f",
+   "data": "2026-12-02",
+   "luoghi_nuovi": [
+    "Museo dell'Acqua",
+    "Museo della Società di Esecutori di Pie Disposizioni"
+   ],
+   "byte": 478813
   }
  ]
 }
