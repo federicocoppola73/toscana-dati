@@ -57,6 +57,82 @@
         "es": "Alojado en el antiguo monasterio camaldulense de Santa Mustiola, este museo es una de las sorpresas más interesantes de Siena."
       },
       "luogo_id": "museo-di-storia-naturale-dei-fisiocritici"
+    },
+    {
+      "id": "fonte-delle-monache",
+      "titolo": {
+        "it": "Fonte delle Monache: la fonte sotterranea delle monache di clausura",
+        "en": "Fonte delle Monache: the underground fountain of the cloistered nuns",
+        "fr": "Fonte delle Monache : la fontaine souterraine des religieuses cloîtrées",
+        "de": "Fonte delle Monache: der unterirdische Brunnen der Klausurnonnen",
+        "es": "Fonte delle Monache: la fuente subterránea de las monjas de clausura"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Nascosta nella Valle delle Sperandie, la Fonte delle Monache è un'antica struttura idrica sotterranea, scavata direttamente nell'arenaria e risalente alla prima metà del Trecento. È uno dei luoghi più suggestivi e insoliti della città.",
+        "en": "Hidden in the Valle delle Sperandie, the Fonte delle Monache (Nuns' Fountain) is an ancient underground water structure, carved straight into the sandstone and dating from the first half of the 14th century. It is one of the most evocative and unusual places in the city.",
+        "fr": "Cachée dans la Valle delle Sperandie, la Fonte delle Monache (la fontaine des Religieuses) est une ancienne structure hydraulique souterraine, creusée directement dans le grès et datant de la première moitié du XIVe siècle. C'est l'un des lieux les plus évocateurs et les plus insolites de la ville.",
+        "de": "Versteckt im Valle delle Sperandie liegt die Fonte delle Monache (Nonnenbrunnen), eine alte unterirdische Wasseranlage, die direkt in den Sandstein gehauen wurde und aus der ersten Hälfte des 14. Jahrhunderts stammt. Sie gehört zu den stimmungsvollsten und ungewöhnlichsten Orten der Stadt.",
+        "es": "Escondida en el Valle delle Sperandie, la Fonte delle Monache (la Fuente de las Monjas) es una antigua estructura hidráulica subterránea, excavada directamente en la arenisca y que se remonta a la primera mitad del siglo XIV. Es uno de los lugares más sugerentes e insólitos de la ciudad."
+      },
+      "luogo_id": "fonte-delle-monache"
+    },
+    {
+      "id": "fonte-caccialupi-ninfeo-guglielmi",
+      "titolo": {
+        "it": "Fonte Caccialupi: il ninfeo di conchiglie fossili nascosto in un giardino",
+        "en": "Fonte Caccialupi: the fossil-shell nymphaeum hidden in a garden",
+        "fr": "Fonte Caccialupi : le nymphée de coquillages fossiles caché dans un jardin",
+        "de": "Fonte Caccialupi: das Nymphäum aus fossilen Muscheln in einem versteckten Garten",
+        "es": "Fonte Caccialupi: el ninfeo de conchas fósiles escondido en un jardín"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Nascosto nel complesso di Palazzo Caccialupi, presso Porta Tufi, il Ninfeo Guglielmi è un'affascinante struttura idrica realizzata probabilmente dopo il 1623, quando il palazzo e il giardino passarono alla famiglia Guglielmi.",
+        "en": "Hidden in the Palazzo Caccialupi complex, near Porta Tufi, the Ninfeo Guglielmi (Guglielmi Nymphaeum) is a fascinating water structure built probably after 1623, when the palace and its garden passed to the Guglielmi family.",
+        "fr": "Caché dans le complexe du Palazzo Caccialupi, près de la Porta Tufi, le Ninfeo Guglielmi (nymphée Guglielmi) est une fascinante structure hydraulique réalisée probablement après 1623, lorsque le palais et le jardin passèrent à la famille Guglielmi.",
+        "de": "Versteckt im Komplex des Palazzo Caccialupi, nahe der Porta Tufi, liegt das Ninfeo Guglielmi (Guglielmi-Nymphäum), eine faszinierende Wasseranlage, die wahrscheinlich nach 1623 entstand, als der Palast und der Garten an die Familie Guglielmi übergingen.",
+        "es": "Escondido en el complejo del Palazzo Caccialupi, cerca de la Porta Tufi, el Ninfeo Guglielmi (ninfeo Guglielmi) es una fascinante estructura hidráulica construida probablemente después de 1623, cuando el palacio y el jardín pasaron a la familia Guglielmi."
+      },
+      "luogo_id": "fonte-caccialupi-ninfeo-guglielmi"
+    },
+    {
+      "id": "vicolo-degli-orefici",
+      "titolo": {
+        "it": "Vicolo degli Orefici: il vicolo appartato dove si fondevano storia e leggenda",
+        "en": "Vicolo degli Orefici: the secluded alley where history and legend meet",
+        "fr": "Vicolo degli Orefici : la ruelle retirée où se rencontrent histoire et légende",
+        "de": "Vicolo degli Orefici: die abgeschiedene Gasse, in der Geschichte und Legende zusammentreffen",
+        "es": "Vicolo degli Orefici: el callejón apartado donde se encuentran historia y leyenda"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Il Vicolo degli Orefici è uno degli angoli meno conosciuti del centro storico di Siena. Si apre a metà di Via Pagliaresi, conosciuta tradizionalmente dai senesi come Cane e Gatto, e conserva un'atmosfera appartata, lontana dai principali percorsi turistici.",
+        "en": "The Vicolo degli Orefici (Goldsmiths' Alley) is one of the least-known corners of Siena's historic centre. It opens halfway along Via Pagliaresi, traditionally known to the Sienese as Cane e Gatto (Dog and Cat), and keeps a secluded atmosphere, far from the main tourist routes.",
+        "fr": "Le Vicolo degli Orefici (la ruelle des Orfèvres) est l'un des recoins les moins connus du centre historique de Sienne. Il s'ouvre à mi-chemin de la Via Pagliaresi, que les Siennois appellent traditionnellement Cane e Gatto (Chien et Chat), et garde une atmosphère retirée, loin des principaux itinéraires touristiques.",
+        "de": "Das Vicolo degli Orefici (Goldschmiedegasse) ist einer der unbekanntesten Winkel der Altstadt von Siena. Es zweigt auf halber Höhe der Via Pagliaresi ab, die die Sienesen traditionell Cane e Gatto (Hund und Katze) nennen, und bewahrt eine abgeschiedene Atmosphäre abseits der großen Touristenrouten.",
+        "es": "El Vicolo degli Orefici (callejón de los Orfebres) es uno de los rincones menos conocidos del centro histórico de Siena. Se abre a mitad de la Via Pagliaresi, conocida tradicionalmente por los sieneses como Cane e Gatto (Perro y Gato), y conserva un ambiente apartado, lejos de los principales recorridos turísticos."
+      },
+      "luogo_id": "vicolo-degli-orefici"
+    },
+    {
+      "id": "archi-della-galluzza",
+      "titolo": {
+        "it": "Archi della Galluzza: gli archi che sembrano medievali ma nascono da un terremoto",
+        "en": "Archi della Galluzza: the arches that look medieval but were born of an earthquake",
+        "fr": "Archi della Galluzza : les arcs qui semblent médiévaux mais sont nés d'un tremblement de terre",
+        "de": "Archi della Galluzza: die Bögen, die mittelalterlich wirken, aber durch ein Erdbeben entstanden",
+        "es": "Archi della Galluzza: los arcos que parecen medievales pero nacieron de un terremoto"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Gli Archi della Galluzza sono uno degli scorci più caratteristici e fotografati della Siena meno conosciuta. Si trovano lungo Via della Galluzza, una strada stretta e molto ripida, con una successione di archi in mattoni che collegano gli edifici sui due lati.",
+        "en": "The Archi della Galluzza (Galluzza Arches) are one of the most characteristic and most photographed views of lesser-known Siena. They lie along Via della Galluzza, a narrow and very steep street, with a series of brick arches linking the buildings on both sides.",
+        "fr": "Les Archi della Galluzza (les arches de la Galluzza) sont l'un des coins les plus caractéristiques et les plus photographiés de la Sienne méconnue. Ils se trouvent le long de la Via della Galluzza, une rue étroite et très raide, avec une succession d'arcs en brique qui relient les bâtiments des deux côtés.",
+        "de": "Die Archi della Galluzza (Galluzza-Bögen) gehören zu den charakteristischsten und meistfotografierten Ansichten des weniger bekannten Siena. Sie liegen an der Via della Galluzza, einer engen und sehr steilen Straße, in der eine Reihe von Backsteinbögen die Gebäude auf beiden Seiten verbindet.",
+        "es": "Los Archi della Galluzza (arcos de la Galluzza) son uno de los rincones más característicos y fotografiados de la Siena menos conocida. Se encuentran a lo largo de la Via della Galluzza, una calle estrecha y muy empinada, con una sucesión de arcos de ladrillo que unen los edificios de ambos lados."
+      },
+      "luogo_id": "archi-della-galluzza"
     }
   ]
 }

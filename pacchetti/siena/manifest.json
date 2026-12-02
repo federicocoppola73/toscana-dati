@@ -1,5 +1,5 @@
 {
- "versione": "52c862f539b9",
+ "versione": "5677f83cf557",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -4456,8 +4456,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/curiosita.json",
-   "sha256": "4f34b6c93ca3ad4a4e30837126fa5bb3bc7b72df60e620b239eec1bf7aef8a2b",
-   "byte": 3792
+   "sha256": "5b7adbcdc5e23483e4cacd323874b1cbf77fa1ef9fc35675ae481cf26b5d4af6",
+   "byte": 12298
   },
   {
    "path": "dati/eventi.json",
@@ -4480,8 +4480,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "8d4fe1b79bfbaebc01684057ec42be7e99ca6109e30239b7cd19236273038642",
-   "byte": 395057
+   "sha256": "9b57635ee5d14414c1cf546cb1c9db0533422ed8753933f2b70ac8705f9c4f1a",
+   "byte": 446903
   },
   {
    "path": "dati/mappa.json",
@@ -4545,17 +4545,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "4683ebc1eb94",
-   "da": "c3c6f95d315b",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1200713
-  },
   {
    "versione": "d16aaf2323b6",
    "da": "4683ebc1eb94",
@@ -4740,6 +4729,19 @@
    "data": "2026-12-01",
    "eventi_nuovi": 8,
    "byte": 8661
+  },
+  {
+   "versione": "5677f83cf557",
+   "da": "52c862f539b9",
+   "data": "2026-12-02",
+   "luoghi_nuovi": [
+    "Fonte delle Monache",
+    "Fonte Caccialupi – Ninfeo Guglielmi",
+    "Vicolo degli Orefici",
+    "Archi della Galluzza"
+   ],
+   "curiosita_nuove": 4,
+   "byte": 459201
   }
  ]
 }

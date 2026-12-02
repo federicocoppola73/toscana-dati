@@ -4597,6 +4597,483 @@
           "licenza": "CC BY 3.0"
         }
       ]
+    },
+    {
+      "id": "fonte-delle-monache",
+      "nome": "Fonte delle Monache",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.311259,
+      "longitudine": 11.328048,
+      "descrizione": {
+        "it": "Nascosta nella Valle delle Sperandie, la Fonte delle Monache è un'antica struttura idrica sotterranea, scavata direttamente nell'arenaria e risalente alla prima metà del Trecento. È uno dei luoghi più suggestivi e insoliti della città.\n\nIl complesso serviva le comunità religiose femminili della zona, che avevano bisogno di un approvvigionamento idrico autonomo senza dover interrompere la clausura.\n\nAttraverso uno stretto passaggio si accede a un ambiente sotterraneo di notevoli dimensioni, con volte scavate nella roccia e una grande vasca usata anche come lavatoio. La struttura comprende più vasche e un proprio sistema di adduzione dell'acqua, indipendente dalla rete principale dei Bottini senesi.\n\nLa fonte è stata riscoperta alla fine del Novecento e poi recuperata grazie al lavoro dell'Associazione La Diana.",
+        "en": "Hidden in the Valle delle Sperandie, the Fonte delle Monache (Nuns' Fountain) is an ancient underground water structure, carved straight into the sandstone and dating from the first half of the 14th century. It is one of the most evocative and unusual places in the city.\n\nThe complex served the women's religious communities of the area, which needed a water supply of their own without having to break their enclosure.\n\nA narrow passage leads into a large underground chamber, with vaults cut into the rock and a big basin that was also used as a wash-house. The structure includes several basins and its own water-supply system, independent of the main network of the Bottini of Siena.\n\nThe fountain was rediscovered at the end of the 20th century and later restored thanks to the work of the Associazione La Diana.",
+        "fr": "Cachée dans la Valle delle Sperandie, la Fonte delle Monache (la fontaine des Religieuses) est une ancienne structure hydraulique souterraine, creusée directement dans le grès et datant de la première moitié du XIVe siècle. C'est l'un des lieux les plus évocateurs et les plus insolites de la ville.\n\nLe complexe servait les communautés religieuses féminines de la région, qui avaient besoin d'un approvisionnement en eau autonome sans devoir interrompre leur clôture.\n\nUn passage étroit mène à une vaste salle souterraine, aux voûtes creusées dans la roche, avec un grand bassin utilisé aussi comme lavoir. La structure comprend plusieurs bassins et son propre système d'adduction d'eau, indépendant du réseau principal des Bottini de Sienne.\n\nLa fontaine a été redécouverte à la fin du XXe siècle, puis restaurée grâce au travail de l'Associazione La Diana.",
+        "de": "Versteckt im Valle delle Sperandie liegt die Fonte delle Monache (Nonnenbrunnen), eine alte unterirdische Wasseranlage, die direkt in den Sandstein gehauen wurde und aus der ersten Hälfte des 14. Jahrhunderts stammt. Sie gehört zu den stimmungsvollsten und ungewöhnlichsten Orten der Stadt.\n\nDie Anlage versorgte die weiblichen Ordensgemeinschaften der Gegend, die eine eigene Wasserversorgung brauchten, ohne ihre Klausur unterbrechen zu müssen.\n\nDurch einen engen Durchgang gelangt man in einen großen unterirdischen Raum mit in den Fels gehauenen Gewölben und einem großen Becken, das auch als Waschplatz diente. Zur Anlage gehören mehrere Becken und ein eigenes Wasserzuleitungssystem, unabhängig vom Hauptnetz der Bottini von Siena.\n\nDer Brunnen wurde Ende des 20. Jahrhunderts wiederentdeckt und später dank der Arbeit der Associazione La Diana wiederhergestellt.",
+        "es": "Escondida en el Valle delle Sperandie, la Fonte delle Monache (la Fuente de las Monjas) es una antigua estructura hidráulica subterránea, excavada directamente en la arenisca y que se remonta a la primera mitad del siglo XIV. Es uno de los lugares más sugerentes e insólitos de la ciudad.\n\nEl complejo servía a las comunidades religiosas femeninas de la zona, que necesitaban un suministro de agua propio sin tener que interrumpir la clausura.\n\nA través de un paso estrecho se accede a una gran sala subterránea, con bóvedas excavadas en la roca y una gran pila que se usaba también como lavadero. La estructura incluye varias pilas y un sistema propio de conducción del agua, independiente de la red principal de los Bottini de Siena.\n\nLa fuente fue redescubierta a finales del siglo XX y después recuperada gracias al trabajo de la Associazione La Diana."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Una vasca di 16 metri quadrati",
+            "en": "A basin of 16 square metres",
+            "fr": "Un bassin de 16 mètres carrés",
+            "de": "Ein Becken von 16 Quadratmetern",
+            "es": "Una pila de 16 metros cuadrados"
+          },
+          "testo": {
+            "it": "La vasca principale misura circa 16 m² e ha una profondità di circa 70 centimetri.",
+            "en": "The main basin measures about 16 m² and is about 70 centimetres deep.",
+            "fr": "Le bassin principal mesure environ 16 m² et a une profondeur d'environ 70 centimètres.",
+            "de": "Das Hauptbecken misst etwa 16 m² und ist ungefähr 70 Zentimeter tief.",
+            "es": "La pila principal mide unos 16 m² y tiene una profundidad de unos 70 centímetros."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un bottino sotto il convento",
+            "en": "A tunnel beneath the convent",
+            "fr": "Un bottino sous le couvent",
+            "de": "Ein Bottino unter dem Kloster",
+            "es": "Un bottino bajo el convento"
+          },
+          "testo": {
+            "it": "Il bottino collegato alla fonte si sviluppa per circa 25 metri, a quasi 20 metri sotto il livello dell'ex convento.",
+            "en": "The bottino (water tunnel) linked to the fountain runs for about 25 metres, almost 20 metres below the level of the former convent.",
+            "fr": "Le bottino relié à la fontaine s'étend sur environ 25 mètres, à presque 20 mètres sous le niveau de l'ancien couvent.",
+            "de": "Der mit dem Brunnen verbundene Bottino erstreckt sich über etwa 25 Meter, fast 20 Meter unter dem Niveau des ehemaligen Klosters.",
+            "es": "El bottino conectado a la fuente se extiende unos 25 metros, a casi 20 metros por debajo del nivel del antiguo convento."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un ingresso solo per le monache",
+            "en": "An entrance for the nuns only",
+            "fr": "Une entrée réservée aux religieuses",
+            "de": "Ein Eingang nur für die Nonnen",
+            "es": "Una entrada solo para las monjas"
+          },
+          "testo": {
+            "it": "Una delle entrate era riservata alle monache e permetteva loro di raggiungere la fonte senza uscire dal complesso conventuale.",
+            "en": "One of the entrances was reserved for the nuns and let them reach the fountain without leaving the convent complex.",
+            "fr": "Une des entrées était réservée aux religieuses et leur permettait d'atteindre la fontaine sans sortir du complexe conventuel.",
+            "de": "Einer der Eingänge war den Nonnen vorbehalten und erlaubte ihnen, den Brunnen zu erreichen, ohne die Klosteranlage zu verlassen.",
+            "es": "Una de las entradas estaba reservada a las monjas y les permitía llegar a la fuente sin salir del complejo conventual."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Luce dall'alto",
+            "en": "Light from above",
+            "fr": "De la lumière venue d'en haut",
+            "de": "Licht von oben",
+            "es": "Luz desde arriba"
+          },
+          "testo": {
+            "it": "La luce naturale penetra nell'ambiente attraverso una piccola apertura superiore, creando un'atmosfera particolarmente suggestiva.",
+            "en": "Natural light enters the chamber through a small opening above, creating a particularly evocative atmosphere.",
+            "fr": "La lumière naturelle pénètre dans la salle par une petite ouverture en hauteur, créant une atmosphère particulièrement évocatrice.",
+            "de": "Natürliches Licht fällt durch eine kleine Öffnung in der Höhe in den Raum und schafft eine besonders stimmungsvolle Atmosphäre.",
+            "es": "La luz natural entra en la sala por una pequeña abertura superior y crea un ambiente especialmente sugerente."
+          }
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Non ha orari ordinari di apertura: viene resa visitabile solo in occasioni speciali, come le giornate dedicate al patrimonio storico e all'acqua. L'ultima apertura documentata è stata il 22 marzo 2026, dalle 9:30 alle 12:30 e dalle 14:30 alle 17:30. L'ingresso è gratuito nelle aperture straordinarie; non esiste un biglietto ordinario. Per visite al di fuori delle aperture pubbliche, contatta l'Associazione La Diana.",
+        "en": "It has no regular opening hours: it can be visited only on special occasions, such as days dedicated to heritage and water. The last documented opening was on 22 March 2026, from 9:30 to 12:30 and from 14:30 to 17:30. Entry is free during the special openings; there is no regular ticket. For visits outside the public openings, contact the Associazione La Diana.",
+        "fr": "Elle n'a pas d'horaires d'ouverture réguliers : elle n'est visitable que lors d'occasions spéciales, comme les journées consacrées au patrimoine et à l'eau. La dernière ouverture documentée a eu lieu le 22 mars 2026, de 9h30 à 12h30 et de 14h30 à 17h30. L'entrée est gratuite lors des ouvertures exceptionnelles ; il n'existe pas de billet ordinaire. Pour des visites en dehors des ouvertures publiques, contacte l'Associazione La Diana.",
+        "de": "Es gibt keine regulären Öffnungszeiten: Der Ort ist nur bei besonderen Anlässen zugänglich, etwa an Tagen, die dem Kulturerbe und dem Wasser gewidmet sind. Die letzte dokumentierte Öffnung fand am 22. März 2026 statt, von 9:30 bis 12:30 und von 14:30 bis 17:30 Uhr. Bei den Sonderöffnungen ist der Eintritt frei; ein reguläres Ticket gibt es nicht. Für Besuche außerhalb der öffentlichen Öffnungen wende dich an die Associazione La Diana.",
+        "es": "No tiene horarios de apertura ordinarios: solo se puede visitar en ocasiones especiales, como las jornadas dedicadas al patrimonio y al agua. La última apertura documentada fue el 22 de marzo de 2026, de 9:30 a 12:30 y de 14:30 a 17:30. La entrada es gratuita en las aperturas extraordinarias; no existe una entrada ordinaria. Para visitas fuera de las aperturas públicas, ponte en contacto con la Associazione La Diana."
+      },
+      "sito": "https://www.ladianasiena.it/i-luoghi-dellacqua/fonti-2/fonte-delle-monache/",
+      "accessibilita": {
+        "fonte": "Scheda del luogo (fonte: Associazione La Diana)",
+        "verificato": "2026-12-02",
+        "voci": {
+          "non_accessibile": {
+            "it": "L'accesso non è garantito tutti i giorni. Il percorso è sotterraneo, con passaggi stretti e scale, e le superfici possono essere umide e irregolari. Non è adatta a persone con importanti difficoltà motorie o che soffrono di claustrofobia.",
+            "en": "Access is not guaranteed every day. The route is underground, with narrow passages and stairs, and the surfaces may be damp and uneven. It is not suitable for people with significant mobility difficulties or who suffer from claustrophobia.",
+            "fr": "L'accès n'est pas garanti tous les jours. Le parcours est souterrain, avec des passages étroits et des escaliers, et les surfaces peuvent être humides et irrégulières. Le lieu ne convient pas aux personnes ayant d'importantes difficultés de mobilité ou souffrant de claustrophobie.",
+            "de": "Der Zugang ist nicht täglich gewährleistet. Der Weg verläuft unterirdisch, mit engen Durchgängen und Treppen, und die Oberflächen können feucht und uneben sein. Der Ort ist nicht geeignet für Menschen mit erheblichen Gehbehinderungen oder Platzangst.",
+            "es": "El acceso no está garantizado todos los días. El recorrido es subterráneo, con pasos estrechos y escaleras, y las superficies pueden estar húmedas y ser irregulares. No es apto para personas con dificultades importantes de movilidad o que sufran claustrofobia."
+          }
+        }
+      },
+      "nomi": {
+        "it": "Fonte delle Monache",
+        "en": "Fonte delle Monache",
+        "fr": "Fonte delle Monache",
+        "de": "Fonte delle Monache",
+        "es": "Fonte delle Monache"
+      },
+      "curiosita": true
+    },
+    {
+      "id": "fonte-caccialupi-ninfeo-guglielmi",
+      "nome": "Fonte Caccialupi – Ninfeo Guglielmi",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.3137,
+      "longitudine": 11.3316,
+      "descrizione": {
+        "it": "Nascosto nel complesso di Palazzo Caccialupi, presso Porta Tufi, il Ninfeo Guglielmi è un'affascinante struttura idrica realizzata probabilmente dopo il 1623, quando il palazzo e il giardino passarono alla famiglia Guglielmi.\n\nIl ninfeo si trova all'interno di una grotta e presenta decorazioni insolite, fatte di mosaici di conchiglie fossili, concrezioni calcaree, ciottoli e altri materiali naturali.\n\nIl complesso non è solo decorativo: comprende una fonte, una vasca di raccolta e un articolato sistema di gallerie sotterranee che raccoglievano e convogliavano l'acqua. Il bottino principale si sviluppa per circa 120 metri, con due ramificazioni laterali.\n\nIl luogo faceva parte di un più ampio sistema di approvvigionamento idrico e di un giardino storico appartenuto alla famiglia Guglielmi.",
+        "en": "Hidden in the Palazzo Caccialupi complex, near Porta Tufi, the Ninfeo Guglielmi (Guglielmi Nymphaeum) is a fascinating water structure built probably after 1623, when the palace and its garden passed to the Guglielmi family.\n\nThe nymphaeum lies inside a grotto and has unusual decorations made of mosaics of fossil shells, limestone concretions, pebbles and other natural materials.\n\nThe complex is not merely decorative: it includes a fountain, a collecting basin and an articulated system of underground galleries that gathered and channelled the water. The main bottino (water tunnel) runs for about 120 metres, with two side branches.\n\nThe place was part of a wider water-supply system and of a historic garden that belonged to the Guglielmi family.",
+        "fr": "Caché dans le complexe du Palazzo Caccialupi, près de la Porta Tufi, le Ninfeo Guglielmi (nymphée Guglielmi) est une fascinante structure hydraulique réalisée probablement après 1623, lorsque le palais et le jardin passèrent à la famille Guglielmi.\n\nLe nymphée se trouve à l'intérieur d'une grotte et présente des décors insolites, faits de mosaïques de coquillages fossiles, de concrétions calcaires, de galets et d'autres matériaux naturels.\n\nLe complexe n'est pas seulement décoratif : il comprend une fontaine, un bassin de collecte et un système articulé de galeries souterraines qui recueillaient et acheminaient l'eau. Le bottino principal s'étend sur environ 120 mètres, avec deux ramifications latérales.\n\nLe lieu faisait partie d'un système d'approvisionnement en eau plus vaste et d'un jardin historique appartenant à la famille Guglielmi.",
+        "de": "Versteckt im Komplex des Palazzo Caccialupi, nahe der Porta Tufi, liegt das Ninfeo Guglielmi (Guglielmi-Nymphäum), eine faszinierende Wasseranlage, die wahrscheinlich nach 1623 entstand, als der Palast und der Garten an die Familie Guglielmi übergingen.\n\nDas Nymphäum befindet sich in einer Grotte und zeigt ungewöhnliche Verzierungen aus Mosaiken von fossilen Muscheln, Kalksinter, Kieselsteinen und anderen Naturmaterialien.\n\nDie Anlage ist nicht nur Zierde: Sie umfasst einen Brunnen, ein Sammelbecken und ein verzweigtes System unterirdischer Gänge, die das Wasser sammelten und weiterleiteten. Der Hauptbottino erstreckt sich über etwa 120 Meter, mit zwei seitlichen Verzweigungen.\n\nDer Ort gehörte zu einem größeren Wasserversorgungssystem und zu einem historischen Garten der Familie Guglielmi.",
+        "es": "Escondido en el complejo del Palazzo Caccialupi, cerca de la Porta Tufi, el Ninfeo Guglielmi (ninfeo Guglielmi) es una fascinante estructura hidráulica construida probablemente después de 1623, cuando el palacio y el jardín pasaron a la familia Guglielmi.\n\nEl ninfeo se encuentra dentro de una gruta y presenta decoraciones insólitas, hechas de mosaicos de conchas fósiles, concreciones calcáreas, guijarros y otros materiales naturales.\n\nEl complejo no es solo decorativo: incluye una fuente, una pila de recogida y un articulado sistema de galerías subterráneas que recogían y conducían el agua. El bottino principal se extiende unos 120 metros, con dos ramificaciones laterales.\n\nEl lugar formaba parte de un sistema más amplio de abastecimiento de agua y de un jardín histórico perteneciente a la familia Guglielmi."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Due nomi per una fonte",
+            "en": "Two names for one fountain",
+            "fr": "Deux noms pour une fontaine",
+            "de": "Zwei Namen für einen Brunnen",
+            "es": "Dos nombres para una fuente"
+          },
+          "testo": {
+            "it": "Il nome Caccialupi è relativamente recente: la denominazione storica della fonte è Ninfeo Guglielmi.",
+            "en": "The name Caccialupi is relatively recent: the historic name of the fountain is Ninfeo Guglielmi.",
+            "fr": "Le nom Caccialupi est relativement récent : la dénomination historique de la fontaine est Ninfeo Guglielmi.",
+            "de": "Der Name Caccialupi ist relativ jung: Die historische Bezeichnung des Brunnens lautet Ninfeo Guglielmi.",
+            "es": "El nombre Caccialupi es relativamente reciente: la denominación histórica de la fuente es Ninfeo Guglielmi."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Conchiglie, stalattiti e geometrie",
+            "en": "Shells, stalactites and geometric patterns",
+            "fr": "Coquillages, stalactites et motifs géométriques",
+            "de": "Muscheln, Stalaktiten und geometrische Muster",
+            "es": "Conchas, estalactitas y geometrías"
+          },
+          "testo": {
+            "it": "Le decorazioni comprendono conchiglie fossili, stalattiti e motivi geometrici.",
+            "en": "The decorations include fossil shells, stalactites and geometric patterns.",
+            "fr": "Les décors comprennent des coquillages fossiles, des stalactites et des motifs géométriques.",
+            "de": "Die Verzierungen umfassen fossile Muscheln, Stalaktiten und geometrische Muster.",
+            "es": "Las decoraciones incluyen conchas fósiles, estalactitas y motivos geométricos."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Gigli e croce ottagona",
+            "en": "Lilies and the octagonal cross",
+            "fr": "Des lys et la croix octogonale",
+            "de": "Lilien und das achteckige Kreuz",
+            "es": "Lirios y cruz octogonal"
+          },
+          "testo": {
+            "it": "Nei mosaici compaiono anche elementi araldici riconducibili alla famiglia Guglielmi, come i gigli e la croce ottagona.",
+            "en": "The mosaics also include heraldic elements linked to the Guglielmi family, such as lilies and the octagonal cross.",
+            "fr": "Dans les mosaïques apparaissent aussi des éléments héraldiques liés à la famille Guglielmi, comme les lys et la croix octogonale.",
+            "de": "In den Mosaiken erscheinen auch heraldische Elemente der Familie Guglielmi, etwa Lilien und das achteckige Kreuz.",
+            "es": "En los mosaicos aparecen también elementos heráldicos de la familia Guglielmi, como los lirios y la cruz octogonal."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Una cisterna ottagonale",
+            "en": "An octagonal cistern",
+            "fr": "Une citerne octogonale",
+            "de": "Eine achteckige Zisterne",
+            "es": "Una cisterna octogonal"
+          },
+          "testo": {
+            "it": "Il sistema idrico comprende una cisterna ottagonale e altre tre piccole cisterne.",
+            "en": "The water system includes an octagonal cistern and three other small cisterns.",
+            "fr": "Le système hydraulique comprend une citerne octogonale et trois autres petites citernes.",
+            "de": "Zum Wassersystem gehören eine achteckige Zisterne und drei weitere kleine Zisternen.",
+            "es": "El sistema hidráulico incluye una cisterna octogonal y otras tres pequeñas cisternas."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un giardino con giochi d'acqua",
+            "en": "A garden with water features",
+            "fr": "Un jardin avec des jeux d'eau",
+            "de": "Ein Garten mit Wasserspielen",
+            "es": "Un jardín con juegos de agua"
+          },
+          "testo": {
+            "it": "Il complesso si trovava all'interno di un giardino con piante ornamentali e da frutto, nel quale erano probabilmente presenti anche giochi d'acqua.",
+            "en": "The complex stood inside a garden with ornamental and fruit plants, where there were probably water features too.",
+            "fr": "Le complexe se trouvait à l'intérieur d'un jardin de plantes ornementales et fruitières, où se trouvaient probablement aussi des jeux d'eau.",
+            "de": "Die Anlage lag in einem Garten mit Zier- und Obstpflanzen, in dem sich wahrscheinlich auch Wasserspiele befanden.",
+            "es": "El complejo se encontraba dentro de un jardín con plantas ornamentales y frutales, en el que probablemente había también juegos de agua."
+          }
+        }
+      ],
+      "nota": {
+        "it": "Ingresso da Via Pier Andrea Mattioli 23. Non ha orari ordinari di apertura né un biglietto ordinario: si visita solo con prenotazione obbligatoria, durante le aperture straordinarie organizzate dall'Associazione La Diana in collaborazione con ASP Città di Siena (nel 2026, per esempio, il 19 settembre e il 10 ottobre). Per organizzare una visita autonoma puoi scrivere a info@ladianasiena.it formando un gruppo di almeno 8 persone; il costo va concordato con l'associazione, perché non risulta una tariffa pubblicata.",
+        "en": "Entrance from Via Pier Andrea Mattioli 23. It has no regular opening hours and no regular ticket: it can be visited only by compulsory booking, during the special openings organised by the Associazione La Diana together with ASP Città di Siena (in 2026, for example, on 19 September and 10 October). To organise a visit on your own you can write to info@ladianasiena.it with a group of at least 8 people; the cost has to be agreed with the association, as no published rate could be found.",
+        "fr": "Entrée par la Via Pier Andrea Mattioli 23. Il n'y a ni horaires d'ouverture réguliers ni billet ordinaire : la visite se fait uniquement sur réservation obligatoire, lors des ouvertures exceptionnelles organisées par l'Associazione La Diana en collaboration avec l'ASP Città di Siena (en 2026, par exemple, le 19 septembre et le 10 octobre). Pour organiser une visite par toi-même, tu peux écrire à info@ladianasiena.it avec un groupe d'au moins 8 personnes ; le coût est à convenir avec l'association, car aucun tarif publié n'a été trouvé.",
+        "de": "Eingang von der Via Pier Andrea Mattioli 23. Es gibt weder reguläre Öffnungszeiten noch ein reguläres Ticket: Besichtigung nur mit verpflichtender Reservierung, bei den Sonderöffnungen der Associazione La Diana in Zusammenarbeit mit der ASP Città di Siena (2026 zum Beispiel am 19. September und am 10. Oktober). Für eine eigenständig organisierte Besichtigung kannst du an info@ladianasiena.it schreiben, mit einer Gruppe von mindestens 8 Personen; die Kosten sind mit dem Verein zu vereinbaren, da kein veröffentlichter Tarif gefunden wurde.",
+        "es": "Entrada por Via Pier Andrea Mattioli 23. No tiene horarios de apertura ordinarios ni una entrada ordinaria: solo se visita con reserva obligatoria, durante las aperturas extraordinarias organizadas por la Associazione La Diana en colaboración con ASP Città di Siena (en 2026, por ejemplo, el 19 de septiembre y el 10 de octubre). Para organizar una visita por tu cuenta puedes escribir a info@ladianasiena.it con un grupo de al menos 8 personas; el coste hay que acordarlo con la asociación, porque no consta una tarifa publicada."
+      },
+      "sito": "https://www.ladianasiena.it/i-luoghi-dellacqua/fonti-2/ninfeo-guglielmi/",
+      "accessibilita": {
+        "fonte": "Scheda del luogo (fonte: Associazione La Diana)",
+        "verificato": "2026-12-02",
+        "voci": {
+          "non_accessibile": {
+            "it": "L'accesso è possibile solo durante le visite organizzate. Il percorso nel bottino è sotterraneo, buio e stretto, con tratti in cui può esserci acqua sul fondo: servono scarpe antiscivolo e una torcia, e durante le visite sono previste restrizioni sui bagagli. Non è adatto a persone con difficoltà motorie, claustrofobia o difficoltà a camminare in cunicoli stretti.",
+            "en": "Access is possible only during organised visits. The route through the bottino is underground, dark and narrow, with stretches where there may be water underfoot: non-slip shoes and a torch are needed, and luggage restrictions apply during the visits. It is not suitable for people with mobility difficulties, claustrophobia or difficulty walking in narrow tunnels.",
+            "fr": "L'accès n'est possible que lors des visites organisées. Le parcours dans le bottino est souterrain, sombre et étroit, avec des tronçons où il peut y avoir de l'eau au sol : des chaussures antidérapantes et une lampe torche sont nécessaires, et des restrictions sur les bagages s'appliquent pendant les visites. Le lieu ne convient pas aux personnes ayant des difficultés de mobilité, souffrant de claustrophobie ou ayant du mal à marcher dans des boyaux étroits.",
+            "de": "Der Zugang ist nur bei organisierten Besichtigungen möglich. Der Weg durch den Bottino ist unterirdisch, dunkel und eng, mit Abschnitten, in denen Wasser am Boden stehen kann: Rutschfeste Schuhe und eine Taschenlampe sind nötig, und bei den Besichtigungen gelten Einschränkungen für Gepäck. Der Ort ist nicht geeignet für Menschen mit Gehbehinderungen, Platzangst oder Schwierigkeiten, in engen Gängen zu gehen.",
+            "es": "El acceso solo es posible durante las visitas organizadas. El recorrido por el bottino es subterráneo, oscuro y estrecho, con tramos en los que puede haber agua en el suelo: se necesitan zapatos antideslizantes y una linterna, y durante las visitas hay restricciones de equipaje. No es apto para personas con dificultades de movilidad, claustrofobia o dificultad para caminar por túneles estrechos."
+          }
+        }
+      },
+      "nomi": {
+        "it": "Fonte Caccialupi – Ninfeo Guglielmi",
+        "en": "Fonte Caccialupi – Ninfeo Guglielmi",
+        "fr": "Fonte Caccialupi – Ninfeo Guglielmi",
+        "de": "Fonte Caccialupi – Ninfeo Guglielmi",
+        "es": "Fonte Caccialupi – Ninfeo Guglielmi"
+      },
+      "curiosita": true
+    },
+    {
+      "id": "vicolo-degli-orefici",
+      "nome": "Vicolo degli Orefici",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.31764,
+      "longitudine": 11.33528,
+      "descrizione": {
+        "it": "Il Vicolo degli Orefici è uno degli angoli meno conosciuti del centro storico di Siena. Si apre a metà di Via Pagliaresi, conosciuta tradizionalmente dai senesi come Cane e Gatto, e conserva un'atmosfera appartata, lontana dai principali percorsi turistici.\n\nIl nome è probabilmente legato alla presenza di antiche botteghe artigiane dedicate alla lavorazione dei metalli preziosi: tra Duecento e Trecento l'oreficeria era una delle attività economiche più importanti della città.\n\nIl vicolo conserva tracce della Siena medievale, tra cui antiche case-torri e particolari testimonianze dell'ingegneria idraulica cittadina. Oggi termina senza uscita, ma in passato collegava Via Pagliaresi e Vicolo dei Magalotti.",
+        "en": "The Vicolo degli Orefici (Goldsmiths' Alley) is one of the least-known corners of Siena's historic centre. It opens halfway along Via Pagliaresi, traditionally known to the Sienese as Cane e Gatto (Dog and Cat), and keeps a secluded atmosphere, far from the main tourist routes.\n\nThe name is probably linked to the old craft workshops that worked precious metals: between the 13th and 14th centuries, goldsmithing was one of the city's most important economic activities.\n\nThe alley preserves traces of medieval Siena, including old tower-houses and remarkable evidence of the city's hydraulic engineering. Today it is a dead end, but in the past it linked Via Pagliaresi and Vicolo dei Magalotti.",
+        "fr": "Le Vicolo degli Orefici (la ruelle des Orfèvres) est l'un des recoins les moins connus du centre historique de Sienne. Il s'ouvre à mi-chemin de la Via Pagliaresi, que les Siennois appellent traditionnellement Cane e Gatto (Chien et Chat), et garde une atmosphère retirée, loin des principaux itinéraires touristiques.\n\nSon nom est probablement lié à la présence d'anciens ateliers d'artisans travaillant les métaux précieux : entre le XIIIe et le XIVe siècle, l'orfèvrerie était l'une des activités économiques les plus importantes de la ville.\n\nLa ruelle conserve des traces de la Sienne médiévale, dont d'anciennes maisons-tours et des témoignages remarquables de l'ingénierie hydraulique de la ville. Aujourd'hui, c'est une impasse, mais autrefois elle reliait la Via Pagliaresi et le Vicolo dei Magalotti.",
+        "de": "Das Vicolo degli Orefici (Goldschmiedegasse) ist einer der unbekanntesten Winkel der Altstadt von Siena. Es zweigt auf halber Höhe der Via Pagliaresi ab, die die Sienesen traditionell Cane e Gatto (Hund und Katze) nennen, und bewahrt eine abgeschiedene Atmosphäre abseits der großen Touristenrouten.\n\nDer Name hängt wahrscheinlich mit den alten Handwerksbetrieben zusammen, die Edelmetalle verarbeiteten: Zwischen dem 13. und 14. Jahrhundert war die Goldschmiedekunst eine der wichtigsten Wirtschaftstätigkeiten der Stadt.\n\nDie Gasse bewahrt Spuren des mittelalterlichen Siena, darunter alte Wohntürme und bemerkenswerte Zeugnisse der städtischen Wasserbaukunst. Heute ist sie eine Sackgasse, früher verband sie die Via Pagliaresi mit dem Vicolo dei Magalotti.",
+        "es": "El Vicolo degli Orefici (callejón de los Orfebres) es uno de los rincones menos conocidos del centro histórico de Siena. Se abre a mitad de la Via Pagliaresi, conocida tradicionalmente por los sieneses como Cane e Gatto (Perro y Gato), y conserva un ambiente apartado, lejos de los principales recorridos turísticos.\n\nEl nombre está probablemente ligado a la presencia de antiguos talleres artesanos que trabajaban los metales preciosos: entre los siglos XIII y XIV, la orfebrería era una de las actividades económicas más importantes de la ciudad.\n\nEl callejón conserva huellas de la Siena medieval, entre ellas antiguas casas-torre y notables testimonios de la ingeniería hidráulica de la ciudad. Hoy no tiene salida, pero en el pasado comunicaba la Via Pagliaresi con el Vicolo dei Magalotti."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Sulle tracce della Francigena?",
+            "en": "On the trail of the Via Francigena?",
+            "fr": "Sur les traces de la Via Francigena ?",
+            "de": "Auf den Spuren der Via Francigena?",
+            "es": "¿Sobre la huella de la Via Francigena?"
+          },
+          "testo": {
+            "it": "Il vicolo potrebbe conservare una traccia dell'antico percorso della Via Francigena, che secondo alcune ipotesi attraversava il crinale della città prima delle successive trasformazioni urbanistiche.",
+            "en": "The alley may preserve a trace of the old route of the Via Francigena, which according to some theories crossed the ridge of the city before later urban changes.",
+            "fr": "La ruelle pourrait conserver une trace de l'ancien tracé de la Via Francigena, qui, selon certaines hypothèses, traversait la crête de la ville avant les transformations urbaines ultérieures.",
+            "de": "Die Gasse könnte eine Spur der alten Strecke der Via Francigena bewahren, die nach einigen Hypothesen den Höhenrücken der Stadt querte, bevor sie später städtebaulich verändert wurde.",
+            "es": "El callejón podría conservar una huella del antiguo trazado de la Via Francigena, que según algunas hipótesis atravesaba la cresta de la ciudad antes de las posteriores transformaciones urbanísticas."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un pozzo nato da uno smiraglio",
+            "en": "A well born from a smiraglio",
+            "fr": "Un puits né d'un smiraglio",
+            "de": "Ein Brunnen aus einem Smiraglio",
+            "es": "Un pozo nacido de un smiraglio"
+          },
+          "testo": {
+            "it": "A metà del vicolo si trova un antico pozzo ricavato da uno smiraglio, cioè un'apertura verticale utilizzata durante lo scavo dei Bottini per consentire l'accesso alle gallerie.",
+            "en": "Halfway along the alley there is an old well made from a smiraglio, a vertical opening used during the digging of the Bottini to give access to the tunnels.",
+            "fr": "À mi-chemin de la ruelle se trouve un ancien puits aménagé dans un smiraglio, c'est-à-dire une ouverture verticale utilisée lors du creusement des Bottini pour accéder aux galeries.",
+            "de": "In der Mitte der Gasse befindet sich ein alter Brunnen, der aus einem Smiraglio entstand, einer senkrechten Öffnung, die beim Bau der Bottini den Zugang zu den Stollen ermöglichte.",
+            "es": "A mitad del callejón hay un antiguo pozo hecho a partir de un smiraglio, es decir, una abertura vertical utilizada durante la excavación de los Bottini para permitir el acceso a las galerías."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Una tubatura in cotto",
+            "en": "A terracotta pipe",
+            "fr": "Une canalisation en terre cuite",
+            "de": "Ein Rohr aus Terrakotta",
+            "es": "Una tubería de terracota"
+          },
+          "testo": {
+            "it": "Nel vicolo si può osservare anche un raro esempio di tubatura in cotto lavorato, testimonianza delle antiche tecniche idrauliche.",
+            "en": "In the alley you can also see a rare example of worked terracotta piping, evidence of old hydraulic techniques.",
+            "fr": "Dans la ruelle, on peut aussi observer un rare exemple de canalisation en terre cuite travaillée, témoignage des anciennes techniques hydrauliques.",
+            "de": "In der Gasse sieht man auch ein seltenes Beispiel eines gearbeiteten Terrakottarohrs, ein Zeugnis alter Wasserbautechniken.",
+            "es": "En el callejón se puede observar también un raro ejemplo de tubería de terracota trabajada, testimonio de las antiguas técnicas hidráulicas."
+          }
+        },
+        {
+          "titolo": {
+            "it": "La leggenda del lupo mannaro",
+            "en": "The werewolf legend",
+            "fr": "La légende du loup-garou",
+            "de": "Die Werwolf-Legende",
+            "es": "La leyenda del hombre lobo"
+          },
+          "testo": {
+            "it": "Una leggenda popolare racconta che nell'Ottocento vi abitasse un uomo che, a causa di una maledizione, si trasformava in lupo mannaro nelle notti di luna piena.",
+            "en": "A popular legend says that in the 19th century a man lived here who, because of a curse, turned into a werewolf on full-moon nights.",
+            "fr": "Une légende populaire raconte qu'au XIXe siècle y vivait un homme qui, à cause d'une malédiction, se transformait en loup-garou les nuits de pleine lune.",
+            "de": "Einer Volkslegende zufolge lebte hier im 19. Jahrhundert ein Mann, der sich wegen eines Fluchs in Vollmondnächten in einen Werwolf verwandelte.",
+            "es": "Una leyenda popular cuenta que en el siglo XIX vivía allí un hombre que, a causa de una maldición, se transformaba en hombre lobo las noches de luna llena."
+          }
+        }
+      ],
+      "orari": [
+        {
+          "giorni": "tutti",
+          "ore": "sempre"
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Si apre a metà di Via Pagliaresi (Cane e Gatto). È un vicolo pubblico, sempre visitabile, con ingresso gratuito e senza bisogno di prenotare. Oggi è un vicolo cieco.",
+        "en": "It opens halfway along Via Pagliaresi (Cane e Gatto). It is a public alley, always open to visit, with free entry and no need to book. Today it is a dead end.",
+        "fr": "Il s'ouvre à mi-chemin de la Via Pagliaresi (Cane e Gatto). C'est une ruelle publique, toujours visitable, avec entrée gratuite et sans besoin de réserver. Aujourd'hui, c'est une impasse.",
+        "de": "Sie zweigt auf halber Höhe der Via Pagliaresi (Cane e Gatto) ab. Es ist eine öffentliche Gasse, immer zugänglich, mit freiem Eintritt und ohne Reservierung. Heute ist sie eine Sackgasse.",
+        "es": "Se abre a mitad de la Via Pagliaresi (Cane e Gatto). Es un callejón público, siempre visitable, con entrada gratuita y sin necesidad de reservar. Hoy no tiene salida."
+      },
+      "sito": "https://www.visitsiena.it/vicolo-degli-orefici",
+      "accessibilita": {
+        "fonte": "Scheda del luogo (fonte: Visit Siena)",
+        "verificato": "2026-12-02",
+        "voci": {
+          "motoria": {
+            "it": "Percorso pedonale con pavimentazione storica e possibili irregolarità del fondo. Gli spazi sono stretti, tipici del tessuto medievale. Non ci sono biglietterie, cancelli o accessi regolamentati. L'accessibilità non è ottimale per le sedie a rotelle, a causa della pavimentazione e della conformazione del vicolo.",
+            "en": "Pedestrian route with historic paving and possible uneven ground. The spaces are narrow, typical of the medieval fabric. There are no ticket offices, gates or regulated access. Accessibility is not ideal for wheelchairs, because of the paving and the layout of the alley.",
+            "fr": "Parcours piétonnier avec revêtement historique et possibles irrégularités du sol. Les espaces sont étroits, typiques du tissu médiéval. Il n'y a ni billetterie, ni grilles, ni accès réglementé. L'accessibilité n'est pas optimale pour les fauteuils roulants, en raison du revêtement et de la conformation de la ruelle.",
+            "de": "Fußweg mit historischem Pflaster und möglichen Unebenheiten. Die Räume sind eng, typisch für das mittelalterliche Gefüge. Es gibt keine Kassen, Tore oder geregelten Zugänge. Die Zugänglichkeit für Rollstühle ist wegen des Pflasters und der Form der Gasse nicht optimal.",
+            "es": "Recorrido peatonal con pavimento histórico y posibles irregularidades del suelo. Los espacios son estrechos, típicos del tejido medieval. No hay taquillas, puertas ni accesos regulados. La accesibilidad no es óptima para sillas de ruedas, por el pavimento y la conformación del callejón."
+          }
+        }
+      },
+      "nomi": {
+        "it": "Vicolo degli Orefici",
+        "en": "Vicolo degli Orefici",
+        "fr": "Vicolo degli Orefici",
+        "de": "Vicolo degli Orefici",
+        "es": "Vicolo degli Orefici"
+      },
+      "curiosita": true
+    },
+    {
+      "id": "archi-della-galluzza",
+      "nome": "Archi della Galluzza",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.3193,
+      "longitudine": 11.3295,
+      "descrizione": {
+        "it": "Gli Archi della Galluzza sono uno degli scorci più caratteristici e fotografati della Siena meno conosciuta. Si trovano lungo Via della Galluzza, una strada stretta e molto ripida, con una successione di archi in mattoni che collegano gli edifici sui due lati.\n\nL'aspetto medievale è suggestivo, ma la storia degli archi è più recente di quanto si possa immaginare: la maggior parte fu costruita nei primi anni dell'Ottocento, dopo il terremoto del 1798, per consolidare gli edifici danneggiati.\n\nIl percorso si inserisce nell'antico tessuto urbano legato alle attività artigiane senesi, in particolare alla lavorazione della lana, alla tintura dei tessuti e alla concia delle pelli.",
+        "en": "The Archi della Galluzza (Galluzza Arches) are one of the most characteristic and most photographed views of lesser-known Siena. They lie along Via della Galluzza, a narrow and very steep street, with a series of brick arches linking the buildings on both sides.\n\nThe medieval look is evocative, but the history of the arches is more recent than you might imagine: most of them were built in the early 19th century, after the earthquake of 1798, to strengthen the damaged buildings.\n\nThe route runs through the old urban fabric tied to Siena's craft trades, in particular wool working, cloth dyeing and leather tanning.",
+        "fr": "Les Archi della Galluzza (les arches de la Galluzza) sont l'un des coins les plus caractéristiques et les plus photographiés de la Sienne méconnue. Ils se trouvent le long de la Via della Galluzza, une rue étroite et très raide, avec une succession d'arcs en brique qui relient les bâtiments des deux côtés.\n\nL'aspect médiéval est évocateur, mais l'histoire des arcs est plus récente qu'on ne l'imagine : la plupart furent construits au début du XIXe siècle, après le tremblement de terre de 1798, pour consolider les bâtiments endommagés.\n\nLe parcours s'inscrit dans l'ancien tissu urbain lié aux activités artisanales siennoises, en particulier le travail de la laine, la teinture des tissus et le tannage des peaux.",
+        "de": "Die Archi della Galluzza (Galluzza-Bögen) gehören zu den charakteristischsten und meistfotografierten Ansichten des weniger bekannten Siena. Sie liegen an der Via della Galluzza, einer engen und sehr steilen Straße, in der eine Reihe von Backsteinbögen die Gebäude auf beiden Seiten verbindet.\n\nDas mittelalterliche Aussehen wirkt stimmungsvoll, doch die Geschichte der Bögen ist jünger, als man denkt: Die meisten entstanden in den ersten Jahren des 19. Jahrhunderts, nach dem Erdbeben von 1798, um die beschädigten Gebäude zu stützen.\n\nDer Weg führt durch das alte Stadtgefüge, das mit den Handwerken Sienas verbunden war, insbesondere mit der Wollverarbeitung, dem Färben von Stoffen und dem Gerben von Häuten.",
+        "es": "Los Archi della Galluzza (arcos de la Galluzza) son uno de los rincones más característicos y fotografiados de la Siena menos conocida. Se encuentran a lo largo de la Via della Galluzza, una calle estrecha y muy empinada, con una sucesión de arcos de ladrillo que unen los edificios de ambos lados.\n\nEl aspecto medieval es sugerente, pero la historia de los arcos es más reciente de lo que se podría imaginar: la mayoría se construyó en los primeros años del siglo XIX, tras el terremoto de 1798, para consolidar los edificios dañados.\n\nEl recorrido se inserta en el antiguo tejido urbano ligado a las actividades artesanas sienesas, en particular el trabajo de la lana, el teñido de tejidos y el curtido de pieles."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Un solo arco medievale",
+            "en": "Only one medieval arch",
+            "fr": "Un seul arc médiéval",
+            "de": "Nur ein mittelalterlicher Bogen",
+            "es": "Un solo arco medieval"
+          },
+          "testo": {
+            "it": "Non tutti gli archi sono medievali: solo quello all'angolo con Vicolo di Costaccino è considerato di origine medievale. Gli altri furono costruiti come strutture di sostegno dopo il terremoto del 1798.",
+            "en": "Not all the arches are medieval: only the one at the corner with Vicolo di Costaccino is considered medieval in origin. The others were built as supporting structures after the earthquake of 1798.",
+            "fr": "Tous les arcs ne sont pas médiévaux : seul celui à l'angle du Vicolo di Costaccino est considéré comme d'origine médiévale. Les autres furent construits comme structures de soutien après le tremblement de terre de 1798.",
+            "de": "Nicht alle Bögen sind mittelalterlich: Nur der an der Ecke zum Vicolo di Costaccino gilt als mittelalterlichen Ursprungs. Die anderen wurden nach dem Erdbeben von 1798 als Stützkonstruktionen errichtet.",
+            "es": "No todos los arcos son medievales: solo el de la esquina con el Vicolo di Costaccino se considera de origen medieval. Los demás se construyeron como estructuras de apoyo tras el terremoto de 1798."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Il mercato del pollame",
+            "en": "The poultry market",
+            "fr": "Le marché de la volaille",
+            "de": "Der Geflügelmarkt",
+            "es": "El mercado de aves de corral"
+          },
+          "testo": {
+            "it": "Il nome Galluzza potrebbe derivare dall'antico mercato del pollame che si svolgeva nella zona.",
+            "en": "The name Galluzza may come from the old poultry market held in the area.",
+            "fr": "Le nom Galluzza pourrait venir de l'ancien marché de la volaille qui se tenait dans le quartier.",
+            "de": "Der Name Galluzza könnte vom alten Geflügelmarkt stammen, der in der Gegend stattfand.",
+            "es": "El nombre Galluzza podría derivar del antiguo mercado de aves de corral que se celebraba en la zona."
+          }
+        },
+        {
+          "titolo": {
+            "it": "O forse la galla dei tintori",
+            "en": "Or perhaps the dyers' gall",
+            "fr": "Ou peut-être la noix de galle des teinturiers",
+            "de": "Oder vielleicht die Gallapfel der Färber",
+            "es": "O quizá la agalla de los tintoreros"
+          },
+          "testo": {
+            "it": "Un'altra interpretazione collega il nome alla galla, una formazione vegetale ricca di tannini utilizzata dagli antichi tintori per la lavorazione dei tessuti e delle pelli.",
+            "en": "Another interpretation links the name to the gall, a plant growth rich in tannins that old dyers used to treat cloth and hides.",
+            "fr": "Une autre interprétation relie le nom à la noix de galle, une excroissance végétale riche en tanins que les anciens teinturiers utilisaient pour traiter les tissus et les peaux.",
+            "de": "Eine andere Deutung verbindet den Namen mit dem Gallapfel, einer an Gerbstoffen reichen Pflanzenwucherung, die die alten Färber zur Verarbeitung von Stoffen und Häuten verwendeten.",
+            "es": "Otra interpretación vincula el nombre con la agalla, una formación vegetal rica en taninos que los antiguos tintoreros usaban para trabajar tejidos y pieles."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un set cinematografico",
+            "en": "A film set",
+            "fr": "Un décor de cinéma",
+            "de": "Eine Filmkulisse",
+            "es": "Un plató de cine"
+          },
+          "testo": {
+            "it": "Alcune scene del film Six Underground sono state girate proprio lungo questa strada.",
+            "en": "Some scenes of the film Six Underground were shot right along this street.",
+            "fr": "Certaines scènes du film Six Underground ont été tournées le long de cette rue.",
+            "de": "Einige Szenen des Films Six Underground wurden genau in dieser Straße gedreht.",
+            "es": "Algunas escenas de la película Six Underground se rodaron justo a lo largo de esta calle."
+          }
+        }
+      ],
+      "orari": [
+        {
+          "giorni": "tutti",
+          "ore": "sempre"
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Si trova lungo Via della Galluzza, tra Via di Diacceto e Via Santa Caterina. È una strada pubblica, sempre visitabile, con ingresso gratuito e senza bisogno di prenotare.",
+        "en": "It lies along Via della Galluzza, between Via di Diacceto and Via Santa Caterina. It is a public street, always open to visit, with free entry and no need to book.",
+        "fr": "Il se trouve le long de la Via della Galluzza, entre la Via di Diacceto et la Via Santa Caterina. C'est une rue publique, toujours visitable, avec entrée gratuite et sans besoin de réserver.",
+        "de": "Sie liegen an der Via della Galluzza, zwischen der Via di Diacceto und der Via Santa Caterina. Es ist eine öffentliche Straße, immer zugänglich, mit freiem Eintritt und ohne Reservierung.",
+        "es": "Se encuentra a lo largo de la Via della Galluzza, entre la Via di Diacceto y la Via Santa Caterina. Es una calle pública, siempre visitable, con entrada gratuita y sin necesidad de reservar."
+      },
+      "sito": "https://www.visitsiena.it/archi-della-galluzza",
+      "accessibilita": {
+        "fonte": "Scheda del luogo (fonte: Visit Siena)",
+        "verificato": "2026-12-02",
+        "voci": {
+          "motoria": {
+            "it": "Strada pedonale con forte pendenza e pavimentazione storica, in alcuni tratti irregolare. Il percorso può risultare faticoso per persone con difficoltà motorie. Non ci sono ingressi a pagamento né accessi regolamentati. Non è particolarmente adatta alle sedie a rotelle, a causa della pendenza e del fondo stradale.",
+            "en": "Pedestrian street with a steep slope and historic paving, uneven in places. The route can be tiring for people with mobility difficulties. There are no paid entrances or regulated access. It is not particularly suitable for wheelchairs, because of the slope and the road surface.",
+            "fr": "Rue piétonne très en pente, au revêtement historique, irrégulier par endroits. Le parcours peut être fatigant pour les personnes ayant des difficultés de mobilité. Il n'y a ni entrées payantes ni accès réglementé. Elle ne convient pas particulièrement aux fauteuils roulants, en raison de la pente et du revêtement.",
+            "de": "Fußgängerstraße mit starkem Gefälle und historischem Pflaster, stellenweise uneben. Der Weg kann für Menschen mit Gehbehinderungen anstrengend sein. Es gibt keine kostenpflichtigen Eingänge und keine geregelten Zugänge. Wegen des Gefälles und des Straßenbelags ist sie für Rollstühle nicht besonders geeignet.",
+            "es": "Calle peatonal con mucha pendiente y pavimento histórico, irregular en algunos tramos. El recorrido puede resultar fatigoso para personas con dificultades de movilidad. No hay entradas de pago ni accesos regulados. No es especialmente adecuada para sillas de ruedas, por la pendiente y el firme."
+          }
+        }
+      },
+      "nomi": {
+        "it": "Archi della Galluzza",
+        "en": "Archi della Galluzza",
+        "fr": "Archi della Galluzza",
+        "de": "Archi della Galluzza",
+        "es": "Archi della Galluzza"
+      },
+      "curiosita": true
     }
   ]
 }
