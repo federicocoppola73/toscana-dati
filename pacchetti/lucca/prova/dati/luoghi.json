@@ -409,7 +409,8 @@
     "fr": "Tour Guinigi",
     "de": "Guinigi-Turm",
     "es": "Torre Guinigi"
-   }
+   },
+   "audioCollegato": "torri-di-lucca"
   },
   {
    "id": "torre-delle-ore",
@@ -469,7 +470,8 @@
     "fr": "Tour de l'Horloge",
     "de": "Uhrturm",
     "es": "Torre del Reloj"
-   }
+   },
+   "audioCollegato": "torri-di-lucca"
   },
   {
    "id": "puccini-museum-casa-natale",

@@ -160,7 +160,7 @@
         "de": "Stadtmauern, Türme und Plätze",
         "es": "Murallas, torres y plazas"
       },
-      "stato": "in_preparazione",
+      "stato": "disponibile",
       "anteprima": [
         "mura-urbane-di-lucca",
         "piazza-dell-anfiteatro",
@@ -173,7 +173,7 @@
         "palazzo-pfanner",
         "piazza-napoleone"
       ],
-      "pacchetto": null,
+      "pacchetto": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/manifest.json",
       "sku": null,
       "coordinate": {
         "latitudine": 43.843,
