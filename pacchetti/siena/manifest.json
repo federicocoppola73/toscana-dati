@@ -1,5 +1,5 @@
 {
- "versione": "3676aeb1136b",
+ "versione": "f16bcab1f622",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -516,6 +516,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-dell-opera-del-duomo_5.webp",
    "sha256": "198f1770a219d32bd7552d3af10004f96042f5f497b8624beaa759ae687ab49a",
    "byte": 201304
+  },
+  {
+   "path": "assets/luoghi/museo-della-contrada-del-leocorno.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-della-contrada-del-leocorno.webp",
+   "sha256": "de373ae7b23096284cea9d4eab4630005df660f14993dc3320f8cb9ca436c29a",
+   "byte": 119094
+  },
+  {
+   "path": "assets/luoghi/museo-della-contrada-del-leocorno_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-della-contrada-del-leocorno_2.webp",
+   "sha256": "05ff3ded26eb061a7fe4e759519f4256103387bf4602865697ad0c94de044f46",
+   "byte": 217282
+  },
+  {
+   "path": "assets/luoghi/museo-della-contrada-del-leocorno_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/museo-della-contrada-del-leocorno_3.webp",
+   "sha256": "9b02c5294284915f2e45f81df23d8fc3eef0142d6976d1a861918296d5689070",
+   "byte": 141234
   },
   {
    "path": "assets/luoghi/museo-della-contrada-priora-della-civetta.webp",
@@ -4570,8 +4588,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "e35c58cff60af6e10b1dbe8268f13d0d1b85b251a8b4e2b94568cea77c1ae678",
-   "byte": 1554
+   "sha256": "2c6bf5b387fc577a39ab0dde9098d6db844a4693e417409e34e026846e3b8ae6",
+   "byte": 1596
   },
   {
    "path": "dati/itinerari.json",
@@ -4582,8 +4600,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "346c2e034a56e85973895fed5cb6cb61c0863e05405cba78dcac4dbb054e1bec",
-   "byte": 510056
+   "sha256": "07bc7f72cf5d77eac672fba284296d61576c4472ffe0dd4116dc361b748bba9f",
+   "byte": 510564
   },
   {
    "path": "dati/mappa.json",
@@ -4647,17 +4665,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "fb36907fd191",
-   "da": "0a13b57e073d",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 2,
-   "byte": 1027837
-  },
   {
    "versione": "fa1d2409d944",
    "da": "fb36907fd191",
@@ -4839,6 +4846,17 @@
    ],
    "foto_nuove": 3,
    "byte": 960698
+  },
+  {
+   "versione": "f16bcab1f622",
+   "da": "3676aeb1136b",
+   "data": "2026-12-02",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 3,
+   "byte": 989770
   }
  ]
 }

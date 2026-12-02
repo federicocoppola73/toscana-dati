@@ -5679,7 +5679,24 @@
         "fr": "Musée de la Contrada du Leocorno (Museo della Contrada del Leocorno)",
         "de": "Museum der Contrada Leocorno (Museo della Contrada del Leocorno)",
         "es": "Museo de la Contrada del Leocorno (Museo della Contrada del Leocorno)"
-      }
+      },
+      "immagine": {
+        "autore": "Arthur Diebold",
+        "licenza": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/User:Arthur_Diebold"
+      },
+      "galleria": [
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0",
+          "fonte": "https://commons.wikimedia.org/wiki/User:Sailko"
+        },
+        {
+          "autore": "Sailko",
+          "licenza": "CC BY 3.0",
+          "fonte": "https://commons.wikimedia.org/wiki/User:Sailko"
+        }
+      ]
     }
   ]
 }
