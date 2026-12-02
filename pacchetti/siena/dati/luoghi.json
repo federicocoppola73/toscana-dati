@@ -5498,6 +5498,147 @@
         "de": "Museum der Contrada Civetta (Museo della Contrada Priora della Civetta)",
         "es": "Museo de la Contrada de la Civetta (Museo della Contrada Priora della Civetta)"
       }
+    },
+    {
+      "id": "museo-della-contrada-del-leocorno",
+      "nome": "Museo della Contrada del Leocorno",
+      "categoria": "musei",
+      "sestiere": "Centro",
+      "latitudine": 43.3165,
+      "longitudine": 11.335,
+      "descrizione": {
+        "it": "Il Museo della Contrada del Leocorno conserva oggetti e testimonianze legati alla storia della Contrada e alla tradizione del Palio.\n\nLa raccolta comprende i Drappelloni vinti dal Leocorno, i Masgalani, le monture antiche e moderne del Corteo Storico, arredi sacri e numerose opere d'arte.\n\nUna particolarità del museo è il patrimonio pittorico della Congregazione degli Artisti, un'antica associazione senese nata nel Seicento dopo la soppressione delle corporazioni delle arti.\n\nIl percorso fa quindi conoscere due aspetti della storia cittadina: la tradizione del Palio e la produzione artistica e artigianale senese.\n\nTra gli oggetti più curiosi c'è un dente di narvalo, testimonianza insolita delle antiche raccolte di oggetti naturali.\n\nLa visita permette di entrare in contatto con la memoria di una comunità che continua a custodire e tramandare le proprie tradizioni.",
+        "en": "The Museo della Contrada del Leocorno keeps objects and testimonies linked to the history of the Contrada and the Palio tradition.\n\nThe collection includes the Drappelloni (Palio banners) won by the Leocorno, the Masgalani, antique and modern costumes of the Historical Parade, sacred furnishings and many works of art.\n\nA special feature of the museum is the painting collection of the Congregazione degli Artisti, an old Sienese association born in the 17th century after the suppression of the arts guilds.\n\nThe route therefore shows two sides of the city's history: the Palio tradition and Sienese artistic and craft production.\n\nAmong the most curious objects is a narwhal tusk, an unusual relic of the old collections of natural objects.\n\nThe visit lets you meet the memory of a community that keeps guarding and handing down its traditions.",
+        "fr": "Le Museo della Contrada del Leocorno conserve des objets et des témoignages liés à l'histoire de la Contrada et à la tradition du Palio.\n\nLa collection comprend les Drappelloni (bannières du Palio) remportés par le Leocorno, les Masgalani, des costumes anciens et modernes du Cortège historique, du mobilier sacré et de nombreuses œuvres d'art.\n\nUne particularité du musée est le patrimoine pictural de la Congregazione degli Artisti, une ancienne association siennoise née au XVIIe siècle après la suppression des corporations des arts.\n\nLe parcours fait ainsi découvrir deux aspects de l'histoire de la ville : la tradition du Palio et la production artistique et artisanale siennoise.\n\nParmi les objets les plus curieux figure une défense de narval, témoignage insolite des anciennes collections d'objets naturels.\n\nLa visite permet d'entrer en contact avec la mémoire d'une communauté qui continue de garder et de transmettre ses traditions.",
+        "de": "Das Museo della Contrada del Leocorno bewahrt Objekte und Zeugnisse zur Geschichte der Contrada und zur Palio-Tradition.\n\nDie Sammlung umfasst die vom Leocorno gewonnenen Drappelloni (Palio-Banner), die Masgalani, alte und moderne Kostüme des historischen Umzugs, sakrale Ausstattung und zahlreiche Kunstwerke.\n\nEine Besonderheit des Museums ist der Gemäldebestand der Congregazione degli Artisti, einer alten sienesischen Vereinigung, die im 17. Jahrhundert nach der Auflösung der Kunstzünfte entstand.\n\nDer Rundgang zeigt so zwei Seiten der Stadtgeschichte: die Palio-Tradition und die sienesische Kunst- und Handwerksproduktion.\n\nZu den kuriosesten Objekten gehört ein Narwalzahn, ein ungewöhnliches Zeugnis der alten Sammlungen von Naturobjekten.\n\nDer Besuch bringt dich in Kontakt mit dem Gedächtnis einer Gemeinschaft, die ihre Traditionen weiter bewahrt und weitergibt.",
+        "es": "El Museo della Contrada del Leocorno conserva objetos y testimonios ligados a la historia de la Contrada y a la tradición del Palio.\n\nLa colección incluye los Drappelloni (estandartes del Palio) ganados por el Leocorno, los Masgalani, trajes antiguos y modernos del Desfile Histórico, mobiliario sacro y numerosas obras de arte.\n\nUna particularidad del museo es el patrimonio pictórico de la Congregazione degli Artisti, una antigua asociación sienesa nacida en el siglo XVII tras la supresión de los gremios de las artes.\n\nEl recorrido permite así conocer dos aspectos de la historia de la ciudad: la tradición del Palio y la producción artística y artesanal sienesa.\n\nEntre los objetos más curiosos hay un colmillo de narval, testimonio insólito de las antiguas colecciones de objetos naturales.\n\nLa visita permite entrar en contacto con la memoria de una comunidad que sigue custodiando y transmitiendo sus tradiciones."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "I Masgalani del Leocorno",
+            "en": "The Leocorno's Masgalani",
+            "fr": "Les Masgalani du Leocorno",
+            "de": "Die Masgalani des Leocorno",
+            "es": "Los Masgalani del Leocorno"
+          },
+          "testo": {
+            "it": "Il Leocorno conserva diversi Masgalani, premi assegnati alla Contrada che realizza la migliore comparsa nel Corteo Storico.",
+            "en": "The Leocorno keeps several Masgalani, prizes awarded to the Contrada with the best performance in the Historical Parade.",
+            "fr": "Le Leocorno conserve plusieurs Masgalani, prix décernés à la Contrada qui réalise la meilleure prestation dans le Cortège historique.",
+            "de": "Der Leocorno bewahrt mehrere Masgalani, Preise für die Contrada mit dem besten Auftritt im historischen Umzug.",
+            "es": "El Leocorno conserva varios Masgalani, premios concedidos a la Contrada con la mejor comparsa en el Desfile Histórico."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Costumi di epoche diverse",
+            "en": "Costumes from different eras",
+            "fr": "Des costumes de différentes époques",
+            "de": "Kostüme verschiedener Epochen",
+            "es": "Trajes de distintas épocas"
+          },
+          "testo": {
+            "it": "Il museo custodisce le monture di epoche diverse, così puoi osservare l'evoluzione dei costumi del Palio.",
+            "en": "The museum keeps costumes from different eras, so you can see how Palio costumes evolved.",
+            "fr": "Le musée conserve des costumes de différentes époques : tu peux observer l'évolution des costumes du Palio.",
+            "de": "Das Museum bewahrt Kostüme aus verschiedenen Epochen, sodass du die Entwicklung der Palio-Kostüme sehen kannst.",
+            "es": "El museo custodia trajes de distintas épocas, así puedes observar la evolución de los trajes del Palio."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Il dente di narvalo",
+            "en": "The narwhal tusk",
+            "fr": "La défense de narval",
+            "de": "Der Narwalzahn",
+            "es": "El colmillo de narval"
+          },
+          "testo": {
+            "it": "Il dente di narvalo è uno degli oggetti più curiosi della collezione: in passato questi denti erano spesso associati al mitico unicorno.",
+            "en": "The narwhal tusk is one of the most curious objects in the collection: in the past these tusks were often linked to the mythical unicorn.",
+            "fr": "La défense de narval est l'un des objets les plus curieux de la collection : autrefois, ces défenses étaient souvent associées à la mythique licorne.",
+            "de": "Der Narwalzahn ist eines der kuriosesten Objekte der Sammlung: In der Vergangenheit wurden diese Zähne oft mit dem mythischen Einhorn in Verbindung gebracht.",
+            "es": "El colmillo de narval es uno de los objetos más curiosos de la colección: en el pasado estos colmillos se asociaban a menudo con el mítico unicornio."
+          }
+        },
+        {
+          "titolo": {
+            "it": "La Congregazione degli Artisti",
+            "en": "The Congregazione degli Artisti",
+            "fr": "La Congregazione degli Artisti",
+            "de": "Die Congregazione degli Artisti",
+            "es": "La Congregazione degli Artisti"
+          },
+          "testo": {
+            "it": "Il patrimonio artistico della Contrada comprende opere della Congregazione degli Artisti, nata a Siena intorno alla metà del Seicento e diventata parte della Contrada nel 1914.",
+            "en": "The Contrada's art heritage includes works from the Congregazione degli Artisti, born in Siena around the mid-17th century and part of the Contrada since 1914.",
+            "fr": "Le patrimoine artistique de la Contrada comprend des œuvres de la Congregazione degli Artisti, née à Sienne vers le milieu du XVIIe siècle et intégrée à la Contrada en 1914.",
+            "de": "Zum Kunstbestand der Contrada gehören Werke der Congregazione degli Artisti, die um die Mitte des 17. Jahrhunderts in Siena entstand und 1914 Teil der Contrada wurde.",
+            "es": "El patrimonio artístico de la Contrada incluye obras de la Congregazione degli Artisti, nacida en Siena hacia mediados del siglo XVII e integrada en la Contrada en 1914."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Una Madonna della Pace",
+            "en": "A Madonna della Pace",
+            "fr": "Une Madonna della Pace",
+            "de": "Eine Madonna della Pace",
+            "es": "Una Madonna della Pace"
+          },
+          "testo": {
+            "it": "Il museo conserva anche una Madonna della Pace attribuita a Francesco di Balduccio, oltre ad altre opere di interesse storico e artistico.",
+            "en": "The museum also keeps a Madonna della Pace attributed to Francesco di Balduccio, along with other works of historical and artistic interest.",
+            "fr": "Le musée conserve aussi une Madonna della Pace attribuée à Francesco di Balduccio, ainsi que d'autres œuvres d'intérêt historique et artistique.",
+            "de": "Das Museum bewahrt außerdem eine Francesco di Balduccio zugeschriebene Madonna della Pace sowie weitere historisch und künstlerisch interessante Werke.",
+            "es": "El museo conserva también una Madonna della Pace atribuida a Francesco di Balduccio, además de otras obras de interés histórico y artístico."
+          }
+        }
+      ],
+      "orari": [
+        {
+          "giorni": "lun-gio",
+          "ore": "16:00–18:30"
+        },
+        {
+          "giorni": "ven",
+          "ore": "10:00–12:30, 16:00–18:30"
+        },
+        {
+          "giorni": "sab",
+          "ore": "10:00–12:30, 16:00–19:00"
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Via di Follonica 31, con accesso anche dall'Oratorio in Piazzetta Virgilio Grassi. Ingresso libero e senza prenotazione negli orari indicati; è gradito un contributo libero. La domenica e la mattina dei giorni feriali (tranne il venerdì) si visita solo su prenotazione, da richiedere almeno due giorni prima: la visita è confermata solo dopo la mail ufficiale della Contrada. Gli orari possono cambiare per le festività e nei giorni del Palio.",
+        "en": "Via di Follonica 31, with access also from the Oratory in Piazzetta Virgilio Grassi. Free entry without booking during the hours shown; a voluntary contribution is welcome. On Sundays and weekday mornings (except Friday) visits are by booking only, to be requested at least two days ahead: the visit is confirmed only after the Contrada's official email. Hours may change on holidays and during the Palio days.",
+        "fr": "Via di Follonica 31, avec accès aussi par l'Oratoire sur la Piazzetta Virgilio Grassi. Entrée libre sans réservation aux horaires indiqués ; une contribution libre est la bienvenue. Le dimanche et le matin des jours de semaine (sauf le vendredi), la visite se fait uniquement sur réservation, à demander au moins deux jours à l'avance : elle n'est confirmée qu'après l'e-mail officiel de la Contrada. Les horaires peuvent changer lors des jours fériés et des jours du Palio.",
+        "de": "Via di Follonica 31, mit Zugang auch über das Oratorium an der Piazzetta Virgilio Grassi. Freier Eintritt ohne Anmeldung zu den angegebenen Zeiten; ein freiwilliger Beitrag ist willkommen. Sonntags und an Wochentagsvormittagen (außer freitags) nur mit Anmeldung, mindestens zwei Tage im Voraus; der Besuch gilt erst nach der offiziellen E-Mail der Contrada als bestätigt. Die Zeiten können an Feiertagen und an den Palio-Tagen abweichen.",
+        "es": "Via di Follonica 31, con acceso también desde el Oratorio en la Piazzetta Virgilio Grassi. Entrada libre y sin reserva en los horarios indicados; se agradece una contribución voluntaria. Los domingos y las mañanas de los días laborables (salvo el viernes) solo se visita con reserva, a solicitar con al menos dos días de antelación: la visita se confirma solo tras el correo oficial de la Contrada. Los horarios pueden cambiar en festivos y en los días del Palio."
+      },
+      "sito": "https://www.contradaleocorno.it/museo/",
+      "accessibilita": {
+        "fonte": "Scheda del luogo (fonte: Contrada del Leocorno)",
+        "verificato": "2026-12-02",
+        "voci": {
+          "motoria": {
+            "it": "Il museo è distribuito in più ambienti del complesso della Contrada. Non risulta una dichiarazione ufficiale completa sull'accessibilità per chi ha difficoltà motorie: verifica prima scale e dislivelli e, se hai esigenze specifiche, contatta direttamente la Contrada.",
+            "en": "The museum is spread over several rooms of the Contrada's complex. There is no complete official statement on accessibility for people with mobility difficulties: check stairs and level changes beforehand and, if you have specific needs, contact the Contrada directly.",
+            "fr": "Le musée est réparti dans plusieurs espaces du complexe de la Contrada. Il n'existe pas de déclaration officielle complète sur l'accessibilité pour les personnes à mobilité réduite : vérifie à l'avance les escaliers et les dénivelés et, en cas de besoins particuliers, contacte directement la Contrada.",
+            "de": "Das Museum verteilt sich auf mehrere Räume des Komplexes der Contrada. Eine vollständige offizielle Aussage zur Zugänglichkeit für Menschen mit Gehbehinderung liegt nicht vor: Prüfe vorab Treppen und Höhenunterschiede und wende dich bei besonderen Bedürfnissen direkt an die Contrada.",
+            "es": "El museo se reparte en varias salas del complejo de la Contrada. No hay una declaración oficial completa sobre la accesibilidad para personas con dificultades de movilidad: comprueba antes escaleras y desniveles y, si tienes necesidades específicas, contacta directamente con la Contrada."
+          }
+        }
+      },
+      "nomi": {
+        "en": "Leocorno Contrada Museum (Museo della Contrada del Leocorno)",
+        "fr": "Musée de la Contrada du Leocorno (Museo della Contrada del Leocorno)",
+        "de": "Museum der Contrada Leocorno (Museo della Contrada del Leocorno)",
+        "es": "Museo de la Contrada del Leocorno (Museo della Contrada del Leocorno)"
+      }
     }
   ]
 }

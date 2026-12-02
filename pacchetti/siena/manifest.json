@@ -1,5 +1,5 @@
 {
- "versione": "54313f644df2",
+ "versione": "ea4a49f96643",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -4540,8 +4540,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "6ee9ea06bf0c166e7ea4b32cc2023fab97536607936f784800a578edb7aba12e",
-   "byte": 493373
+   "sha256": "3fc625cf92b88171da57d2cd5dc3c4ad265b847a2db7c845ab7788b85b0a2ee0",
+   "byte": 508807
   },
   {
    "path": "dati/mappa.json",
@@ -4605,17 +4605,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "5b9c3ed1a5b3",
-   "da": "5c307cfe689e",
-   "data": "2026-11-30",
-   "luoghi_nuovi": [
-    "Palazzo delle Papesse",
-    "Chiesa di Sant'Agostino",
-    "Orti dei Tolomei"
-   ],
-   "byte": 972220
-  },
   {
    "versione": "6514846d1999",
    "da": "5b9c3ed1a5b3",
@@ -4799,6 +4788,15 @@
     "Museo della Contrada Priora della Civetta"
    ],
    "byte": 493373
+  },
+  {
+   "versione": "ea4a49f96643",
+   "da": "54313f644df2",
+   "data": "2026-12-02",
+   "luoghi_nuovi": [
+    "Museo della Contrada del Leocorno"
+   ],
+   "byte": 508807
   }
  ]
 }
