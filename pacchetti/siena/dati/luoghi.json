@@ -4709,7 +4709,29 @@
         "de": "Fonte delle Monache",
         "es": "Fonte delle Monache"
       },
-      "curiosita": true
+      "curiosita": true,
+      "immagine": {
+        "autore": "LigaDue",
+        "licenza": "CC BY-SA 4.0",
+        "fonte": "https://commons.wikimedia.org/wiki/User:LigaDue"
+      },
+      "galleria": [
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/User:LigaDue"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/User:LigaDue"
+        },
+        {
+          "autore": "LigaDue",
+          "licenza": "CC BY-SA 4.0",
+          "fonte": "https://commons.wikimedia.org/wiki/User:LigaDue"
+        }
+      ]
     },
     {
       "id": "fonte-caccialupi-ninfeo-guglielmi",

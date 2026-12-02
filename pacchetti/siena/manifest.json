@@ -1,5 +1,5 @@
 {
- "versione": "5677f83cf557",
+ "versione": "0af8dc7d6b2c",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -276,6 +276,30 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/cripta-del-duomo-di-siena_5.webp",
    "sha256": "b01aeb384ff91e2399a64a775be0e748a52710f65ca217dd96d82f85fb754aac",
    "byte": 163130
+  },
+  {
+   "path": "assets/luoghi/fonte-delle-monache.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fonte-delle-monache.webp",
+   "sha256": "d3c68639ad2e66f2a21355d915f1b89cbd967241f3285267a75d0969f3168150",
+   "byte": 195660
+  },
+  {
+   "path": "assets/luoghi/fonte-delle-monache_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fonte-delle-monache_2.webp",
+   "sha256": "7dc77a60e44b9d475e95a2ad14277af9255d4c488847d75f7855e0c156855d3f",
+   "byte": 341304
+  },
+  {
+   "path": "assets/luoghi/fonte-delle-monache_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fonte-delle-monache_3.webp",
+   "sha256": "397d563b3805e45cad47a1876903f5a93105124d783723c381e084d38509a373",
+   "byte": 164410
+  },
+  {
+   "path": "assets/luoghi/fonte-delle-monache_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/assets/luoghi/fonte-delle-monache_4.webp",
+   "sha256": "d048fd9d105f9eff4f8e1f191c36865843ba2028d907cae734665fb472e32ade",
+   "byte": 261118
   },
   {
    "path": "assets/luoghi/fonte-nuova-d-ovile.webp",
@@ -4468,8 +4492,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/immagini.json",
-   "sha256": "2268e01e4cd42fccaf9d056d925a3317f27f9d53f8d889dd52fb9fb14d352279",
-   "byte": 1290
+   "sha256": "485f23ca237facdacb67eff4ea7f7d2a5243b6ce9328983842cc43c8a9fcd86c",
+   "byte": 1318
   },
   {
    "path": "dati/itinerari.json",
@@ -4480,8 +4504,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/siena/dati/luoghi.json",
-   "sha256": "9b57635ee5d14414c1cf546cb1c9db0533422ed8753933f2b70ac8705f9c4f1a",
-   "byte": 446903
+   "sha256": "ecbf1518829dfc4ef238e7ffe2f92a30847f1b52b4ae60d5eb72eaf86d93bea3",
+   "byte": 447565
   },
   {
    "path": "dati/mappa.json",
@@ -4545,17 +4569,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "d16aaf2323b6",
-   "da": "4683ebc1eb94",
-   "data": "2026-11-30",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1089862
-  },
   {
    "versione": "5a10571fd692",
    "da": "d16aaf2323b6",
@@ -4742,6 +4755,17 @@
    ],
    "curiosita_nuove": 4,
    "byte": 459201
+  },
+  {
+   "versione": "0af8dc7d6b2c",
+   "da": "5677f83cf557",
+   "data": "2026-12-02",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 4,
+   "byte": 1411375
   }
  ]
 }
