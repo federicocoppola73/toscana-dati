@@ -18,18 +18,50 @@
    "lo_sapevi_che": [
     {
      "titolo": {
-      "it": "Da difesa a passeggiata",
-      "en": "From defence to promenade",
-      "fr": "De la défense à la promenade",
-      "de": "Von der Verteidigung zur Promenade",
-      "es": "De defensa a paseo"
+      "it": "Le mura che fermarono l'acqua",
+      "en": "The walls that stopped the water",
+      "fr": "Les remparts qui arrêtèrent l'eau",
+      "de": "Die Mauern, die das Wasser aufhielten",
+      "es": "Las murallas que detuvieron el agua"
      },
      "testo": {
-      "it": "Le Mura furono trasformate in passeggiata pubblica nell'Ottocento. La loro funzione militare lasciò gradualmente spazio a quella di parco urbano, diventando uno dei luoghi più amati dai lucchesi.",
-      "en": "The Walls were turned into a public promenade in the 19th century. Their military role gradually gave way to that of an urban park, and they became one of the places the people of Lucca love most.",
-      "fr": "Les remparts furent transformés en promenade publique au XIXe siècle. Leur fonction militaire céda peu à peu la place à celle de parc urbain, et ils devinrent l'un des lieux les plus aimés des Lucquois.",
-      "de": "Die Mauern wurden im 19. Jahrhundert in eine öffentliche Promenade umgewandelt. Ihre militärische Funktion wich nach und nach der eines Stadtparks, und sie wurden zu einem der beliebtesten Orte der Lucchesen.",
-      "es": "Las murallas se convirtieron en paseo público en el siglo XIX. Su función militar fue dejando paso a la de parque urbano, y hoy son uno de los lugares más queridos por los lucenses."
+      "it": "Nel novembre 1812 il Serchio minacciò di sommergere la città. Le porte vennero sbarrate e rinforzate con materassi e pagliericci. Le fortificazioni si rivelarono preziose contro l'alluvione, più che contro un esercito.",
+      "en": "In November 1812 the Serchio threatened to flood the city. The gates were barred and reinforced with mattresses and straw beds. The fortifications proved valuable against the flood, rather than against an army.",
+      "fr": "En novembre 1812, le Serchio menaça de submerger la ville. Les portes furent barrées et renforcées avec des matelas et des paillasses. Les fortifications se révélèrent précieuses contre l'inondation, plus que contre une armée.",
+      "de": "Im November 1812 drohte der Serchio, die Stadt zu überfluten. Die Tore wurden verriegelt und mit Matratzen und Strohsäcken verstärkt. Die Befestigungen erwiesen sich als wertvoll gegen die Flut, mehr als gegen ein Heer.",
+      "es": "En noviembre de 1812 el Serchio amenazó con inundar la ciudad. Las puertas se atrancaron y se reforzaron con colchones y jergones. Las fortificaciones resultaron valiosas contra la inundación, más que contra un ejército."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Un parco nato da una fortificazione",
+      "en": "A park born from a fortification",
+      "fr": "Un parc né d'une fortification",
+      "de": "Ein Park, der aus einer Festung entstand",
+      "es": "Un parque nacido de una fortificación"
+     },
+     "testo": {
+      "it": "Per secoli gli alberi sulle mura servivano a consolidare i terrapieni. Solo nell'Ottocento il percorso divenne una passeggiata pubblica, con viali alberati e giardini.",
+      "en": "For centuries the trees on the walls served to stabilise the earthworks. Only in the 19th century did the route become a public promenade, with tree-lined avenues and gardens.",
+      "fr": "Pendant des siècles, les arbres sur les remparts servaient à consolider les terre-pleins. Ce n'est qu'au XIXe siècle que le parcours devint une promenade publique, avec des allées arborées et des jardins.",
+      "de": "Jahrhundertelang dienten die Bäume auf den Mauern dazu, die Erdwälle zu festigen. Erst im 19. Jahrhundert wurde der Weg zu einer öffentlichen Promenade mit Baumalleen und Gärten.",
+      "es": "Durante siglos los árboles de las murallas sirvieron para consolidar los terraplenes. Solo en el siglo XIX el recorrido se convirtió en un paseo público, con avenidas arboladas y jardines."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Un giardino botanico a cielo aperto",
+      "en": "An open-air botanical garden",
+      "fr": "Un jardin botanique à ciel ouvert",
+      "de": "Ein botanischer Garten unter freiem Himmel",
+      "es": "Un jardín botánico al aire libre"
+     },
+     "testo": {
+      "it": "Lungo il percorso crescono platani secolari, ippocastani, tigli, lecci, olmi e pioppi: molte delle specie sono autoctone.",
+      "en": "Along the route grow centuries-old plane trees, horse chestnuts, lime trees, holm oaks, elms and poplars: many of the species are native.",
+      "fr": "Le long du parcours poussent des platanes centenaires, des marronniers, des tilleuls, des chênes verts, des ormes et des peupliers : beaucoup d'espèces sont autochtones.",
+      "de": "Entlang des Weges wachsen jahrhundertealte Platanen, Rosskastanien, Linden, Steineichen, Ulmen und Pappeln: Viele der Arten sind heimisch.",
+      "es": "A lo largo del recorrido crecen plátanos centenarios, castaños de Indias, tilos, encinas, olmos y álamos: muchas de las especies son autóctonas."
      }
     }
    ],
@@ -74,18 +106,50 @@
    "lo_sapevi_che": [
     {
      "titolo": {
-      "it": "Un anfiteatro da 10.000 posti",
-      "en": "An amphitheatre for 10,000",
-      "fr": "Un amphithéâtre de 10 000 places",
-      "de": "Ein Amphitheater für 10.000 Zuschauer",
-      "es": "Un anfiteatro para 10.000 personas"
+      "it": "Una piazza costruita sopra un'arena",
+      "en": "A square built on top of an arena",
+      "fr": "Une place bâtie sur une arène",
+      "de": "Eine Piazza über einer Arena",
+      "es": "Una plaza construida sobre una arena"
      },
      "testo": {
-      "it": "L'antico anfiteatro poteva accogliere circa 10.000 spettatori. Le abitazioni medievali conservarono così bene il perimetro dell'edificio romano che la forma ellittica è rimasta leggibile fino a oggi.",
-      "en": "The ancient amphitheatre could hold about 10,000 spectators. The medieval houses preserved the outline of the Roman building so well that the elliptical shape can still be read today.",
-      "fr": "L'ancien amphithéâtre pouvait accueillir environ 10 000 spectateurs. Les habitations médiévales ont si bien conservé le périmètre de l'édifice romain que la forme elliptique reste lisible aujourd'hui.",
-      "de": "Das antike Amphitheater bot Platz für etwa 10.000 Zuschauer. Die mittelalterlichen Häuser bewahrten den Grundriss des römischen Baus so gut, dass die elliptische Form bis heute erkennbar ist.",
-      "es": "El antiguo anfiteatro podía acoger a unos 10.000 espectadores. Las casas medievales conservaron tan bien el perímetro del edificio romano que la forma elíptica sigue siendo legible hoy."
+      "it": "L'anfiteatro romano si trova oggi a circa tre metri sotto il livello della piazza. La forma ellittica deriva proprio dalla struttura antica.",
+      "en": "The Roman amphitheatre now lies about three metres below the level of the square. The elliptical shape comes directly from the ancient structure.",
+      "fr": "L'amphithéâtre romain se trouve aujourd'hui à environ trois mètres sous le niveau de la place. La forme elliptique vient précisément de la structure antique.",
+      "de": "Das römische Amphitheater liegt heute etwa drei Meter unter dem Niveau der Piazza. Die elliptische Form stammt unmittelbar von der antiken Struktur.",
+      "es": "El anfiteatro romano se encuentra hoy a unos tres metros por debajo del nivel de la plaza. La forma elíptica deriva precisamente de la estructura antigua."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Le antiche «grotte»",
+      "en": "The ancient \"caves\"",
+      "fr": "Les anciennes « grottes »",
+      "de": "Die alten „Grotten“",
+      "es": "Las antiguas «grutas»"
+     },
+     "testo": {
+      "it": "Nel Medioevo l'anfiteatro veniva chiamato così. Dopo essere stato abbandonato, fu utilizzato per recuperare materiali da costruzione e le sue strutture vennero inglobate nelle abitazioni.",
+      "en": "In the Middle Ages the amphitheatre was called by this name. After being abandoned, it was used as a source of building materials and its structures were absorbed into homes.",
+      "fr": "Au Moyen Âge, l'amphithéâtre était appelé ainsi. Après son abandon, il fut utilisé pour récupérer des matériaux de construction et ses structures furent englobées dans des habitations.",
+      "de": "Im Mittelalter wurde das Amphitheater so genannt. Nach seiner Aufgabe diente es dazu, Baumaterial zu gewinnen, und seine Strukturen wurden in Wohnhäuser einbezogen.",
+      "es": "En la Edad Media el anfiteatro se llamaba así. Tras ser abandonado, se utilizó para recuperar materiales de construcción y sus estructuras quedaron integradas en las viviendas."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Diecimila spettatori",
+      "en": "Ten thousand spectators",
+      "fr": "Dix mille spectateurs",
+      "de": "Zehntausend Zuschauer",
+      "es": "Diez mil espectadores"
+     },
+     "testo": {
+      "it": "L'edificio romano aveva due ordini sovrapposti di 55 arcate e una cavea capace di accogliere circa 10.000 persone.",
+      "en": "The Roman building had two superimposed orders of 55 arches and a cavea able to hold about 10,000 people.",
+      "fr": "L'édifice romain avait deux rangs superposés de 55 arcades et une cavea pouvant accueillir environ 10 000 personnes.",
+      "de": "Das römische Bauwerk hatte zwei übereinanderliegende Ordnungen mit je 55 Arkaden und eine Cavea für etwa 10.000 Personen.",
+      "es": "El edificio romano tenía dos órdenes superpuestos de 55 arcos y una cávea capaz de acoger a unas 10.000 personas."
      }
     }
    ],
@@ -143,18 +207,50 @@
    "lo_sapevi_che": [
     {
      "titolo": {
-      "it": "Il Volto Santo",
-      "en": "The Volto Santo",
-      "fr": "Le Volto Santo",
-      "de": "Der Volto Santo",
-      "es": "El Volto Santo"
+      "it": "Il labirinto dei pellegrini",
+      "en": "The pilgrims' labyrinth",
+      "fr": "Le labyrinthe des pèlerins",
+      "de": "Das Labyrinth der Pilger",
+      "es": "El laberinto de los peregrinos"
      },
      "testo": {
-      "it": "Il Volto Santo è una delle immagini sacre più importanti della tradizione lucchese. Secondo la leggenda, il crocifisso sarebbe stato scolpito da Nicodemo, che avrebbe cercato di riprodurre il vero volto di Cristo.",
-      "en": "The Volto Santo is one of the most important sacred images of Lucca's tradition. According to legend, the crucifix was carved by Nicodemus, who tried to reproduce the true face of Christ.",
-      "fr": "Le Volto Santo est l'une des images sacrées les plus importantes de la tradition lucquoise. Selon la légende, le crucifix aurait été sculpté par Nicodème, qui aurait tenté de reproduire le vrai visage du Christ.",
-      "de": "Der Volto Santo ist eines der wichtigsten heiligen Bilder der Tradition von Lucca. Der Legende nach wurde das Kruzifix von Nikodemus geschnitzt, der versucht haben soll, das wahre Gesicht Christi wiederzugeben.",
-      "es": "El Volto Santo es una de las imágenes sagradas más importantes de la tradición lucense. Según la leyenda, el crucifijo fue esculpido por Nicodemo, que habría intentado reproducir el verdadero rostro de Cristo."
+      "it": "Su un pilastro del portico trovi un labirinto scolpito nella pietra. Una tradizione lo collega al cammino spirituale dei pellegrini e al simbolismo del viaggio verso la salvezza.",
+      "en": "On a pillar of the portico you can find a labyrinth carved in stone. A tradition links it to the pilgrims' spiritual journey and to the symbolism of the road to salvation.",
+      "fr": "Sur un pilier du portique, tu trouves un labyrinthe sculpté dans la pierre. Une tradition le relie au chemin spirituel des pèlerins et au symbolisme du voyage vers le salut.",
+      "de": "An einem Pfeiler der Vorhalle findest du ein in den Stein gemeißeltes Labyrinth. Eine Überlieferung verbindet es mit dem geistlichen Weg der Pilger und mit dem Sinnbild der Reise zum Heil.",
+      "es": "En un pilar del pórtico encuentras un laberinto esculpido en la piedra. Una tradición lo vincula con el camino espiritual de los peregrinos y con el simbolismo del viaje hacia la salvación."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Un avvertimento ai cambiavalute",
+      "en": "A warning to the moneychangers",
+      "fr": "Un avertissement aux changeurs",
+      "de": "Eine Warnung an die Geldwechsler",
+      "es": "Una advertencia a los cambistas"
+     },
+     "testo": {
+      "it": "Sotto il portico si svolgevano anche attività commerciali legate ai pellegrini della Via Francigena. Un'iscrizione ricorda ai cambiavalute di non imbrogliare i clienti.",
+      "en": "Under the portico there was also trade linked to the pilgrims of the Via Francigena. An inscription reminds the moneychangers not to cheat their customers.",
+      "fr": "Sous le portique se déroulaient aussi des activités commerciales liées aux pèlerins de la Via Francigena. Une inscription rappelle aux changeurs de ne pas tromper leurs clients.",
+      "de": "Unter der Vorhalle fand auch Handel statt, der mit den Pilgern der Via Francigena zusammenhing. Eine Inschrift mahnt die Geldwechsler, ihre Kunden nicht zu betrügen.",
+      "es": "Bajo el pórtico se desarrollaban también actividades comerciales ligadas a los peregrinos de la Via Francigena. Una inscripción recuerda a los cambistas que no engañen a los clientes."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Un volto leggendario",
+      "en": "A legendary face",
+      "fr": "Un visage légendaire",
+      "de": "Ein legendäres Antlitz",
+      "es": "Un rostro legendario"
+     },
+     "testo": {
+      "it": "Il Volto Santo, custodito nella cattedrale, secondo la tradizione sarebbe stato scolpito da Nicodemo, discepolo di Gesù, che avrebbe riprodotto il suo vero volto.",
+      "en": "According to tradition, the Volto Santo kept in the cathedral was carved by Nicodemus, a disciple of Jesus, who is said to have reproduced his true face.",
+      "fr": "Selon la tradition, le Volto Santo conservé dans la cathédrale aurait été sculpté par Nicodème, disciple de Jésus, qui aurait reproduit son vrai visage.",
+      "de": "Der Überlieferung nach wurde der im Dom aufbewahrte Volto Santo von Nikodemus, einem Jünger Jesu, geschnitzt, der sein wahres Antlitz wiedergegeben haben soll.",
+      "es": "Según la tradición, el Volto Santo custodiado en la catedral habría sido esculpido por Nicodemo, discípulo de Jesús, que habría reproducido su verdadero rostro."
      }
     }
    ],
@@ -228,11 +324,43 @@
       "es": "El diamante del arcángel"
      },
      "testo": {
-      "it": "Una leggenda racconta che nell'anello al dito della statua dell'Arcangelo sia incastonato un grande diamante. In determinate condizioni di luce, dalla piazza si potrebbe scorgere un piccolo luccichio.",
-      "en": "A legend says that a large diamond is set in the ring on the finger of the Archangel's statue. In certain light, you might spot a small glint from the square.",
-      "fr": "Une légende raconte qu'un grand diamant serait serti dans la bague au doigt de la statue de l'archange. Dans certaines conditions de lumière, on pourrait apercevoir un petit scintillement depuis la place.",
-      "de": "Einer Legende nach ist in den Ring am Finger der Erzengel-Statue ein großer Diamant eingelassen. Bei bestimmtem Licht könnte man von der Piazza aus ein kleines Funkeln erkennen.",
-      "es": "Una leyenda cuenta que en el anillo del dedo de la estatua del arcángel hay engastado un gran diamante. Con determinada luz, desde la plaza podría distinguirse un pequeño destello."
+      "it": "Secondo una leggenda, nell'anello della statua di San Michele, in cima alla facciata, sarebbe incastonato un enorme diamante. Da un punto preciso della piazza, nelle ore serali, puoi provare a scorgerne il riflesso.",
+      "en": "According to a legend, an enormous diamond is set in the ring of the statue of Saint Michael at the top of the façade. From one particular spot in the square, in the evening, you can try to catch its glint.",
+      "fr": "Selon une légende, un énorme diamant serait serti dans la bague de la statue de saint Michel, au sommet de la façade. D'un point précis de la place, en soirée, tu peux essayer d'en apercevoir le reflet.",
+      "de": "Einer Legende nach ist im Ring der Statue des heiligen Michael oben an der Fassade ein riesiger Diamant eingefasst. Von einer bestimmten Stelle der Piazza aus kannst du am Abend versuchen, sein Funkeln zu erspähen.",
+      "es": "Según una leyenda, en el anillo de la estatua de San Miguel, en lo alto de la fachada, habría engastado un enorme diamante. Desde un punto preciso de la plaza, a última hora de la tarde, puedes intentar ver su destello."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Una piazza sopra il Foro romano",
+      "en": "A square on the Roman Forum",
+      "fr": "Une place sur le Forum romain",
+      "de": "Eine Piazza auf dem römischen Forum",
+      "es": "Una plaza sobre el Foro romano"
+     },
+     "testo": {
+      "it": "La chiesa sorge nell'area dell'antico centro politico e commerciale della Lucca romana. La piazza conserva quindi una funzione di centralità urbana molto antica.",
+      "en": "The church stands on the site of the ancient political and commercial centre of Roman Lucca. The square therefore keeps a very old role as the heart of the city.",
+      "fr": "L'église s'élève sur l'emplacement de l'ancien centre politique et commercial de la Lucques romaine. La place conserve donc une fonction de centralité urbaine très ancienne.",
+      "de": "Die Kirche steht auf dem Gelände des antiken politischen und wirtschaftlichen Zentrums des römischen Lucca. Die Piazza bewahrt damit eine sehr alte Rolle als Mittelpunkt der Stadt.",
+      "es": "La iglesia se alza en el área del antiguo centro político y comercial de la Lucca romana. La plaza conserva así una función de centralidad urbana muy antigua."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Un legame con Puccini",
+      "en": "A link with Puccini",
+      "fr": "Un lien avec Puccini",
+      "de": "Eine Verbindung zu Puccini",
+      "es": "Un vínculo con Puccini"
+     },
+     "testo": {
+      "it": "Il giovane Giacomo Puccini studiò musica e impartì lezioni di organo proprio nella chiesa di San Michele. Il suo unico allievo noto fu Carlo Della Nina.",
+      "en": "The young Giacomo Puccini studied music and gave organ lessons in this very church of San Michele. His only known pupil was Carlo Della Nina.",
+      "fr": "Le jeune Giacomo Puccini étudia la musique et donna des leçons d'orgue dans l'église même de San Michele. Son seul élève connu fut Carlo Della Nina.",
+      "de": "Der junge Giacomo Puccini studierte Musik und gab Orgelunterricht in eben dieser Kirche San Michele. Sein einziger bekannter Schüler war Carlo Della Nina.",
+      "es": "El joven Giacomo Puccini estudió música e impartió clases de órgano precisamente en la iglesia de San Michele. Su único alumno conocido fue Carlo Della Nina."
      }
     }
    ],
@@ -290,18 +418,50 @@
    "lo_sapevi_che": [
     {
      "titolo": {
-      "it": "Il mosaico della facciata",
-      "en": "The façade mosaic",
-      "fr": "La mosaïque de la façade",
-      "de": "Das Fassadenmosaik",
-      "es": "El mosaico de la fachada"
+      "it": "Un mosaico rarissimo",
+      "en": "A very rare mosaic",
+      "fr": "Une mosaïque très rare",
+      "de": "Ein äußerst seltenes Mosaik",
+      "es": "Un mosaico rarísimo"
      },
      "testo": {
-      "it": "Il mosaico della facciata raffigura Cristo che ascende al cielo, accompagnato dagli angeli e dagli apostoli. È una delle immagini più caratteristiche del panorama artistico lucchese.",
-      "en": "The façade mosaic shows Christ ascending to heaven, accompanied by angels and apostles. It is one of the most distinctive images in Lucca's artistic landscape.",
-      "fr": "La mosaïque de la façade représente le Christ montant au ciel, accompagné des anges et des apôtres. C'est l'une des images les plus caractéristiques du paysage artistique lucquois.",
-      "de": "Das Fassadenmosaik zeigt Christus, der in den Himmel auffährt, begleitet von Engeln und Aposteln. Es ist eines der charakteristischsten Bilder der Kunstlandschaft Luccas.",
-      "es": "El mosaico de la fachada representa a Cristo ascendiendo al cielo, acompañado de ángeles y apóstoles. Es una de las imágenes más características del panorama artístico lucense."
+      "it": "La facciata presenta un grande mosaico duecentesco con Cristo Redentore che ascende al cielo. In Toscana, un'altra facciata romanica celebre per la decorazione a mosaico è quella di San Miniato al Monte a Firenze.",
+      "en": "The façade has a large 13th-century mosaic of Christ the Redeemer ascending to heaven. In Tuscany, another Romanesque façade famous for its mosaic decoration is that of San Miniato al Monte in Florence.",
+      "fr": "La façade présente une grande mosaïque du XIIIe siècle montrant le Christ Rédempteur montant au ciel. En Toscane, une autre façade romane célèbre pour son décor en mosaïque est celle de San Miniato al Monte, à Florence.",
+      "de": "Die Fassade zeigt ein großes Mosaik aus dem 13. Jahrhundert mit Christus dem Erlöser, der in den Himmel auffährt. In der Toskana ist eine weitere romanische Fassade für ihren Mosaikschmuck berühmt: die von San Miniato al Monte in Florenz.",
+      "es": "La fachada presenta un gran mosaico del siglo XIII con Cristo Redentor ascendiendo al cielo. En la Toscana, otra fachada románica célebre por su decoración de mosaico es la de San Miniato al Monte, en Florencia."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Un dettaglio curioso nel mosaico",
+      "en": "A curious detail in the mosaic",
+      "fr": "Un détail curieux dans la mosaïque",
+      "de": "Ein kurioses Detail im Mosaik",
+      "es": "Un detalle curioso en el mosaico"
+     },
+     "testo": {
+      "it": "Tra gli apostoli manca la Vergine Maria. La sua figura venne eliminata quando fu aperta una finestra nella facciata.",
+      "en": "Among the apostles the Virgin Mary is missing. Her figure was removed when a window was opened in the façade.",
+      "fr": "Parmi les apôtres, la Vierge Marie manque. Sa figure fut supprimée lorsqu'une fenêtre fut ouverte dans la façade.",
+      "de": "Unter den Aposteln fehlt die Jungfrau Maria. Ihre Gestalt wurde entfernt, als in der Fassade ein Fenster geöffnet wurde.",
+      "es": "Entre los apóstoles falta la Virgen María. Su figura fue eliminada cuando se abrió una ventana en la fachada."
+     }
+    },
+    {
+     "titolo": {
+      "it": "La campana di Santa Zita",
+      "en": "Saint Zita's bell",
+      "fr": "La cloche de sainte Zita",
+      "de": "Die Glocke der heiligen Zita",
+      "es": "La campana de Santa Zita"
+     },
+     "testo": {
+      "it": "Una tradizione racconta che una campana della basilica, nel 1223, suonò spontaneamente per annunciare la nascita della santa, trascinando poi le altre campane in un festoso concerto.",
+      "en": "A tradition says that a bell of the basilica rang by itself in 1223 to announce the birth of the saint, then drawing the other bells into a joyful concert.",
+      "fr": "Une tradition raconte qu'une cloche de la basilique sonna spontanément en 1223 pour annoncer la naissance de la sainte, entraînant ensuite les autres cloches dans un joyeux concert.",
+      "de": "Eine Überlieferung erzählt, dass eine Glocke der Basilika 1223 von selbst läutete, um die Geburt der Heiligen zu verkünden, und dann die anderen Glocken zu einem festlichen Konzert mitriss.",
+      "es": "Una tradición cuenta que una campana de la basílica sonó espontáneamente en 1223 para anunciar el nacimiento de la santa, arrastrando luego a las demás campanas en un festivo concierto."
      }
     }
    ],
@@ -368,18 +528,50 @@
    "lo_sapevi_che": [
     {
      "titolo": {
-      "it": "Gli alberi in cima",
-      "en": "The trees at the top",
-      "fr": "Les arbres au sommet",
-      "de": "Die Bäume auf der Spitze",
-      "es": "Los árboles de la cima"
+      "it": "Un giardino in cima alla torre",
+      "en": "A garden on top of the tower",
+      "fr": "Un jardin au sommet de la tour",
+      "de": "Ein Garten auf der Turmspitze",
+      "es": "Un jardín en lo alto de la torre"
      },
      "testo": {
-      "it": "I lecci che crescono sulla sommità sono diventati un vero e proprio simbolo della città. La loro presenza rende la Torre Guinigi una delle immagini più insolite e memorabili del paesaggio urbano italiano.",
-      "en": "The holm oaks growing on the summit have become a true symbol of the city. They make the Guinigi Tower one of the most unusual and memorable sights in Italian cityscapes.",
-      "fr": "Les chênes verts qui poussent au sommet sont devenus un véritable symbole de la ville. Leur présence fait de la tour Guinigi l'une des images les plus insolites et les plus mémorables du paysage urbain italien.",
-      "de": "Die Steineichen auf der Spitze sind zu einem echten Wahrzeichen der Stadt geworden. Sie machen den Torre Guinigi zu einem der ungewöhnlichsten und einprägsamsten Bilder der italienischen Stadtlandschaft.",
-      "es": "Las encinas que crecen en la cima se han convertido en un auténtico símbolo de la ciudad. Su presencia hace de la Torre Guinigi una de las imágenes más insólitas y memorables del paisaje urbano italiano."
+      "it": "I lecci sulla sommità non sono una decorazione recente, ma un elemento storico legato all'identità della famiglia Guinigi. Da lontano, la chioma degli alberi distingueva la torre nello skyline cittadino.",
+      "en": "The holm oaks at the top are not a recent decoration, but a historic feature tied to the identity of the Guinigi family. From a distance, the crowns of the trees set the tower apart in the city skyline.",
+      "fr": "Les chênes verts du sommet ne sont pas une décoration récente, mais un élément historique lié à l'identité de la famille Guinigi. De loin, la cime des arbres distinguait la tour dans le paysage urbain.",
+      "de": "Die Steineichen auf der Spitze sind keine neue Zierde, sondern ein historisches Element, das mit der Identität der Familie Guinigi verbunden ist. Aus der Ferne hob die Baumkrone den Turm in der Stadtsilhouette hervor.",
+      "es": "Las encinas de la cima no son una decoración reciente, sino un elemento histórico ligado a la identidad de la familia Guinigi. Desde lejos, la copa de los árboles distinguía la torre en el perfil de la ciudad."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Un simbolo di potere",
+      "en": "A symbol of power",
+      "fr": "Un symbole de pouvoir",
+      "de": "Ein Zeichen der Macht",
+      "es": "Un símbolo de poder"
+     },
+     "testo": {
+      "it": "Nel Medioevo Lucca contava oltre 250 torri private. Le famiglie più ricche le costruivano per manifestare prestigio, ricchezza e influenza.",
+      "en": "In the Middle Ages Lucca had over 250 private towers. The richest families built them to show prestige, wealth and influence.",
+      "fr": "Au Moyen Âge, Lucques comptait plus de 250 tours privées. Les familles les plus riches les construisaient pour manifester prestige, richesse et influence.",
+      "de": "Im Mittelalter zählte Lucca über 250 private Türme. Die reichsten Familien errichteten sie, um Ansehen, Reichtum und Einfluss zu zeigen.",
+      "es": "En la Edad Media Lucca contaba con más de 250 torres privadas. Las familias más ricas las construían para manifestar prestigio, riqueza e influencia."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Un piccolo bosco sospeso",
+      "en": "A small hanging wood",
+      "fr": "Un petit bois suspendu",
+      "de": "Ein kleiner hängender Wald",
+      "es": "Un pequeño bosque suspendido"
+     },
+     "testo": {
+      "it": "La torre raggiunge 44,25 metri e per arrivare al giardino pensile devi salire 230 gradini.",
+      "en": "The tower reaches 44.25 metres and to get to the hanging garden you have to climb 230 steps.",
+      "fr": "La tour atteint 44,25 mètres et, pour arriver au jardin suspendu, tu dois monter 230 marches.",
+      "de": "Der Turm ist 44,25 Meter hoch, und um zum hängenden Garten zu gelangen, musst du 230 Stufen steigen.",
+      "es": "La torre alcanza 44,25 metros y para llegar al jardín colgante tienes que subir 230 escalones."
      }
     }
    ],
@@ -429,18 +621,50 @@
    "lo_sapevi_che": [
     {
      "titolo": {
-      "it": "Un orologio a carica manuale",
-      "en": "A hand-wound clock",
-      "fr": "Une horloge à remontage manuel",
-      "de": "Eine von Hand aufgezogene Uhr",
+      "it": "La Torre della Lite",
+      "en": "The Tower of the Quarrel",
+      "fr": "La tour de la Querelle",
+      "de": "Der Turm des Streits",
+      "es": "La Torre de la Disputa"
+     },
+     "testo": {
+      "it": "Prima di diventare proprietà pubblica, la torre apparteneva a privati ed era coinvolta in una controversia tra due famiglie. Da qui deriva il soprannome storico.",
+      "en": "Before becoming public property, the tower belonged to private owners and was caught up in a dispute between two families. This is where its historic nickname comes from.",
+      "fr": "Avant de devenir propriété publique, la tour appartenait à des particuliers et était au cœur d'un différend entre deux familles. De là vient son surnom historique.",
+      "de": "Bevor der Turm in öffentlichen Besitz überging, gehörte er Privatleuten und war in einen Streit zwischen zwei Familien verwickelt. Daher stammt sein historischer Beiname.",
+      "es": "Antes de ser de propiedad pública, la torre pertenecía a particulares y estaba envuelta en una disputa entre dos familias. De ahí deriva su apodo histórico."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Un orologio da caricare a mano",
+      "en": "A clock wound by hand",
+      "fr": "Une horloge à remonter à la main",
+      "de": "Eine Uhr zum Aufziehen von Hand",
       "es": "Un reloj de cuerda manual"
      },
      "testo": {
-      "it": "Il meccanismo dell'orologio è ancora a carica manuale: un sistema tradizionale che testimonia l'importanza della misurazione pubblica del tempo nella vita cittadina.",
-      "en": "The clock mechanism is still wound by hand: a traditional system that shows how important public timekeeping was in city life.",
-      "fr": "Le mécanisme de l'horloge se remonte encore à la main : un système traditionnel qui témoigne de l'importance de la mesure publique du temps dans la vie de la cité.",
-      "de": "Das Uhrwerk wird noch immer von Hand aufgezogen: ein traditionelles System, das zeigt, wie wichtig die öffentliche Zeitmessung im Leben der Stadt war.",
-      "es": "El mecanismo del reloj sigue siendo de cuerda manual: un sistema tradicional que testimonia la importancia de la medición pública del tiempo en la vida de la ciudad."
+      "it": "Il meccanismo settecentesco funziona grazie a un sistema manuale e rappresenta una testimonianza rara della storia della misurazione del tempo.",
+      "en": "The 18th-century mechanism works by a manual system and is a rare witness to the history of timekeeping.",
+      "fr": "Le mécanisme du XVIIIe siècle fonctionne grâce à un système manuel et constitue un témoignage rare de l'histoire de la mesure du temps.",
+      "de": "Das Uhrwerk aus dem 18. Jahrhundert funktioniert mit einem manuellen System und ist ein seltenes Zeugnis der Geschichte der Zeitmessung.",
+      "es": "El mecanismo del siglo XVIII funciona con un sistema manual y es un testimonio raro de la historia de la medición del tiempo."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Una sola lancetta",
+      "en": "A single hand",
+      "fr": "Une seule aiguille",
+      "de": "Nur ein Zeiger",
+      "es": "Una sola manecilla"
+     },
+     "testo": {
+      "it": "Il quadrante esterno presenta un'unica lancetta, secondo una concezione del tempo diversa da quella degli orologi moderni.",
+      "en": "The outer dial has a single hand, reflecting a different idea of time from that of modern clocks.",
+      "fr": "Le cadran extérieur n'a qu'une seule aiguille, selon une conception du temps différente de celle des horloges modernes.",
+      "de": "Das äußere Zifferblatt hat nur einen Zeiger, entsprechend einer anderen Zeitauffassung als bei modernen Uhren.",
+      "es": "La esfera exterior tiene una única manecilla, según una concepción del tiempo distinta de la de los relojes modernos."
      }
     }
    ],
@@ -490,6 +714,38 @@
    "lo_sapevi_che": [
     {
      "titolo": {
+      "it": "Il pianoforte di Turandot",
+      "en": "The Turandot piano",
+      "fr": "Le piano de Turandot",
+      "de": "Das Turandot-Klavier",
+      "es": "El piano de Turandot"
+     },
+     "testo": {
+      "it": "Nel museo trovi lo Steinway appartenuto al compositore, sul quale lavorò alla sua ultima opera, rimasta incompiuta alla sua morte.",
+      "en": "In the museum you can see the Steinway that belonged to the composer, on which he worked on his last opera, left unfinished at his death.",
+      "fr": "Dans le musée, tu trouves le Steinway ayant appartenu au compositeur, sur lequel il travailla à son dernier opéra, resté inachevé à sa mort.",
+      "de": "Im Museum findest du den Steinway des Komponisten, an dem er an seiner letzten Oper arbeitete, die bei seinem Tod unvollendet blieb.",
+      "es": "En el museo encuentras el Steinway que perteneció al compositor, en el que trabajó en su última ópera, que quedó inconclusa a su muerte."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Un costume arrivato da New York",
+      "en": "A costume from New York",
+      "fr": "Un costume venu de New York",
+      "de": "Ein Kostüm aus New York",
+      "es": "Un traje llegado de Nueva York"
+     },
+     "testo": {
+      "it": "Tra i cimeli figura il costume di Turandot indossato da Maria Jeritza nella prima rappresentazione al Metropolitan Opera di New York, nel 1926.",
+      "en": "Among the relics is the Turandot costume worn by Maria Jeritza in the first performance at the Metropolitan Opera in New York, in 1926.",
+      "fr": "Parmi les souvenirs figure le costume de Turandot porté par Maria Jeritza lors de la première représentation au Metropolitan Opera de New York, en 1926.",
+      "de": "Zu den Erinnerungsstücken gehört das Turandot-Kostüm, das Maria Jeritza 1926 in der ersten Aufführung an der Metropolitan Opera in New York trug.",
+      "es": "Entre las reliquias figura el traje de Turandot que llevó Maria Jeritza en la primera representación en el Metropolitan Opera de Nueva York, en 1926."
+     }
+    },
+    {
+     "titolo": {
       "it": "Una famiglia di musicisti",
       "en": "A family of musicians",
       "fr": "Une famille de musiciens",
@@ -497,11 +753,11 @@
       "es": "Una familia de músicos"
      },
      "testo": {
-      "it": "Puccini nacque proprio in questo appartamento e apparteneva a una famiglia di musicisti che per generazioni aveva ricoperto incarichi musicali nella città di Lucca.",
-      "en": "Puccini was born in this very apartment, into a family of musicians who for generations had held musical posts in the city of Lucca.",
-      "fr": "Puccini naquit dans cet appartement même, au sein d'une famille de musiciens qui occupait depuis des générations des charges musicales dans la ville de Lucques.",
-      "de": "Puccini wurde in dieser Wohnung geboren, in eine Musikerfamilie, die in Lucca seit Generationen musikalische Ämter innehatte.",
-      "es": "Puccini nació en este mismo apartamento, en una familia de músicos que durante generaciones había desempeñado cargos musicales en la ciudad de Lucca."
+      "it": "Puccini nacque in una famiglia con una lunga tradizione musicale. Per generazioni i suoi antenati ricoprirono incarichi musicali nella città di Lucca.",
+      "en": "Puccini was born into a family with a long musical tradition. For generations his ancestors held musical posts in the city of Lucca.",
+      "fr": "Puccini naquit dans une famille à la longue tradition musicale. Pendant des générations, ses ancêtres occupèrent des charges musicales dans la ville de Lucques.",
+      "de": "Puccini wurde in eine Familie mit langer musikalischer Tradition geboren. Über Generationen hatten seine Vorfahren in Lucca musikalische Ämter inne.",
+      "es": "Puccini nació en una familia con una larga tradición musical. Durante generaciones sus antepasados desempeñaron cargos musicales en la ciudad de Lucca."
      }
     }
    ],
@@ -603,18 +859,50 @@
    "lo_sapevi_che": [
     {
      "titolo": {
-      "it": "Set cinematografico",
-      "en": "A film set",
-      "fr": "Un décor de cinéma",
-      "de": "Filmkulisse",
-      "es": "Plató de cine"
+      "it": "Una birreria nel palazzo",
+      "en": "A brewery in the palace",
+      "fr": "Une brasserie dans le palais",
+      "de": "Eine Brauerei im Palast",
+      "es": "Una cervecería en el palacio"
      },
      "testo": {
-      "it": "Palazzo Pfanner è stato scelto come set per diversi film, tra cui Il Marchese del Grillo e Ritratto di Signora. Il giardino è uno degli scorci più fotografati della città.",
-      "en": "Palazzo Pfanner has been used as a film location several times, including for Il Marchese del Grillo and The Portrait of a Lady. The garden is one of the most photographed views in the city.",
-      "fr": "Le Palazzo Pfanner a servi de décor à plusieurs films, dont Il Marchese del Grillo et Portrait de femme. Le jardin est l'un des coins les plus photographiés de la ville.",
-      "de": "Der Palazzo Pfanner diente mehreren Filmen als Kulisse, darunter Il Marchese del Grillo und Portrait of a Lady. Der Garten gehört zu den meistfotografierten Ansichten der Stadt.",
-      "es": "El Palazzo Pfanner ha servido de escenario a varias películas, entre ellas El marqués del Grillo y Retrato de una dama. El jardín es uno de los rincones más fotografiados de la ciudad."
+      "it": "Nell'Ottocento Felix Pfanner, birraio di origine austriaca, installò qui una delle prime birrerie d'Italia. L'attività rimase aperta fino al 1929.",
+      "en": "In the 19th century Felix Pfanner, a brewer of Austrian origin, set up one of the first breweries in Italy here. The business stayed open until 1929.",
+      "fr": "Au XIXe siècle, Felix Pfanner, brasseur d'origine autrichienne, installa ici l'une des premières brasseries d'Italie. L'activité resta ouverte jusqu'en 1929.",
+      "de": "Im 19. Jahrhundert richtete hier Felix Pfanner, ein Brauer österreichischer Herkunft, eine der ersten Brauereien Italiens ein. Der Betrieb blieb bis 1929 geöffnet.",
+      "es": "En el siglo XIX Felix Pfanner, cervecero de origen austriaco, instaló aquí una de las primeras cervecerías de Italia. La actividad siguió abierta hasta 1929."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Un set cinematografico",
+      "en": "A film set",
+      "fr": "Un décor de cinéma",
+      "de": "Eine Filmkulisse",
+      "es": "Un plató de cine"
+     },
+     "testo": {
+      "it": "Il palazzo e il suo scalone sono stati scelti per alcune produzioni cinematografiche, tra cui Il Marchese del Grillo e Ritratto di signora.",
+      "en": "The palace and its staircase have been chosen for several film productions, including Il Marchese del Grillo and The Portrait of a Lady.",
+      "fr": "Le palais et son escalier ont été choisis pour plusieurs productions cinématographiques, dont Il Marchese del Grillo et Portrait de femme.",
+      "de": "Der Palast und seine Treppe wurden für mehrere Filmproduktionen ausgewählt, darunter Il Marchese del Grillo und Portrait of a Lady.",
+      "es": "El palacio y su escalera han sido elegidos para varias producciones cinematográficas, entre ellas El marqués del Grillo y Retrato de una dama."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Un giardino da corte europea",
+      "en": "A garden fit for a European court",
+      "fr": "Un jardin digne d'une cour européenne",
+      "de": "Ein Garten wie an einem europäischen Hof",
+      "es": "Un jardín de corte europea"
+     },
+     "testo": {
+      "it": "Il giardino barocco è attribuito all'architetto Filippo Juvarra e presenta statue delle divinità dell'Olimpo e delle Quattro Stagioni.",
+      "en": "The Baroque garden is attributed to the architect Filippo Juvarra and features statues of the gods of Olympus and of the Four Seasons.",
+      "fr": "Le jardin baroque est attribué à l'architecte Filippo Juvarra et présente des statues des divinités de l'Olympe et des Quatre Saisons.",
+      "de": "Der Barockgarten wird dem Architekten Filippo Juvarra zugeschrieben und zeigt Statuen der Götter des Olymp und der Vier Jahreszeiten.",
+      "es": "El jardín barroco se atribuye al arquitecto Filippo Juvarra y presenta estatuas de las divinidades del Olimpo y de las Cuatro Estaciones."
      }
     }
    ],
@@ -674,18 +962,50 @@
    "lo_sapevi_che": [
     {
      "titolo": {
-      "it": "Maria Luisa di Borbone",
-      "en": "Maria Luisa of Bourbon",
-      "fr": "Marie-Louise de Bourbon",
-      "de": "Maria Luisa von Bourbon",
-      "es": "María Luisa de Borbón"
+      "it": "Una piazza nata dalle demolizioni",
+      "en": "A square born from demolitions",
+      "fr": "Une place née de démolitions",
+      "de": "Eine Piazza, die durch Abrisse entstand",
+      "es": "Una plaza nacida de las demoliciones"
      },
      "testo": {
-      "it": "Al centro della piazza si trova il monumento a Maria Luisa di Borbone, duchessa di Lucca dal 1815 al 1824. Fu lei a proseguire il progetto di trasformazione urbana iniziato da Elisa Bonaparte.",
-      "en": "At the centre of the square stands the monument to Maria Luisa of Bourbon, Duchess of Lucca from 1815 to 1824. It was she who carried on the urban transformation begun by Elisa Bonaparte.",
-      "fr": "Au centre de la place se dresse le monument à Marie-Louise de Bourbon, duchesse de Lucques de 1815 à 1824. C'est elle qui poursuivit le projet de transformation urbaine commencé par Élisa Bonaparte.",
-      "de": "In der Mitte der Piazza steht das Denkmal für Maria Luisa von Bourbon, Herzogin von Lucca von 1815 bis 1824. Sie führte das von Elisa Bonaparte begonnene Projekt der Stadtumgestaltung fort.",
-      "es": "En el centro de la plaza se encuentra el monumento a María Luisa de Borbón, duquesa de Lucca de 1815 a 1824. Fue ella quien continuó el proyecto de transformación urbana iniciado por Elisa Bonaparte."
+      "it": "Nel 1806 Elisa Bonaparte Baciocchi, sorella di Napoleone, volle creare uno spazio monumentale davanti al Palazzo Ducale. Per realizzarlo furono demoliti case, botteghe, magazzini, una torre e persino una chiesa cinquecentesca.",
+      "en": "In 1806 Elisa Bonaparte Baciocchi, Napoleon's sister, wanted to create a monumental space in front of the Palazzo Ducale. To do so, houses, shops, warehouses, a tower and even a 16th-century church were demolished.",
+      "fr": "En 1806, Élisa Bonaparte Baciocchi, sœur de Napoléon, voulut créer un espace monumental devant le Palazzo Ducale. Pour le réaliser, on démolit des maisons, des boutiques, des entrepôts, une tour et même une église du XVIe siècle.",
+      "de": "1806 wollte Elisa Bonaparte Baciocchi, die Schwester Napoleons, vor dem Palazzo Ducale einen monumentalen Raum schaffen. Dafür wurden Häuser, Läden, Lager, ein Turm und sogar eine Kirche aus dem 16. Jahrhundert abgerissen.",
+      "es": "En 1806 Elisa Bonaparte Baciocchi, hermana de Napoleón, quiso crear un espacio monumental frente al Palazzo Ducale. Para lograrlo se demolieron casas, tiendas, almacenes, una torre e incluso una iglesia del siglo XVI."
+     }
+    },
+    {
+     "titolo": {
+      "it": "La statua non rappresenta Napoleone",
+      "en": "The statue is not of Napoleon",
+      "fr": "La statue ne représente pas Napoléon",
+      "de": "Die Statue zeigt nicht Napoleon",
+      "es": "La estatua no representa a Napoleón"
+     },
+     "testo": {
+      "it": "Al centro della piazza trovi il monumento a Maria Luisa di Borbone, duchessa di Lucca, realizzato dallo scultore Lorenzo Bartolini nel 1843.",
+      "en": "At the centre of the square stands the monument to Maria Luisa of Bourbon, Duchess of Lucca, made by the sculptor Lorenzo Bartolini in 1843.",
+      "fr": "Au centre de la place, tu trouves le monument à Marie-Louise de Bourbon, duchesse de Lucques, réalisé par le sculpteur Lorenzo Bartolini en 1843.",
+      "de": "In der Mitte der Piazza findest du das Denkmal für Maria Luisa von Bourbon, Herzogin von Lucca, geschaffen 1843 vom Bildhauer Lorenzo Bartolini.",
+      "es": "En el centro de la plaza encuentras el monumento a María Luisa de Borbón, duquesa de Lucca, realizado por el escultor Lorenzo Bartolini en 1843."
+     }
+    },
+    {
+     "titolo": {
+      "it": "Il nome popolare",
+      "en": "The popular name",
+      "fr": "Le nom populaire",
+      "de": "Der Volksname",
+      "es": "El nombre popular"
+     },
+     "testo": {
+      "it": "Ancora oggi molti lucchesi chiamano Piazza Napoleone semplicemente «Piazza Grande».",
+      "en": "Even today many people from Lucca simply call Piazza Napoleone \"Piazza Grande\".",
+      "fr": "Aujourd'hui encore, beaucoup de Lucquois appellent la Piazza Napoleone simplement « Piazza Grande ».",
+      "de": "Noch heute nennen viele Lucchesen die Piazza Napoleone einfach „Piazza Grande“.",
+      "es": "Todavía hoy muchos lucenses llaman a la Piazza Napoleone simplemente «Piazza Grande»."
      }
     }
    ],

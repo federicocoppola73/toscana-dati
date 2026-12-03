@@ -1,5 +1,5 @@
 {
- "versione": "e6f2835609bb",
+ "versione": "abb727837571",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3832,8 +3832,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "1126058d1689e58dccbe97309ecedcd132fcdb712ad83d87307f412cb82a124a",
-   "byte": 81202
+   "sha256": "ad9fd90107ab9e6a831d7d27c25c907e2bb4dd603ff8b97645730894ab1ac4fb",
+   "byte": 104593
   },
   {
    "path": "dati/mappa.json",
@@ -3937,6 +3937,16 @@
    "da": "41f76fc00602",
    "data": "2026-12-02",
    "byte": 81202
+  },
+  {
+   "versione": "abb727837571",
+   "da": "e6f2835609bb",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 10,
+   "aspetti": [
+    "descrizioni"
+   ],
+   "byte": 104593
   }
  ]
 }
