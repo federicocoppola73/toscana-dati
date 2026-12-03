@@ -535,7 +535,7 @@
   },
   {
    "id": "torre-guinigi",
-   "nome": "Torre Guinigi",
+   "nome": "Palazzo e Torre Guinigi",
    "categoria": "altri",
    "sestiere": "Centro",
    "latitudine": 43.84371,
@@ -619,10 +619,10 @@
     }
    },
    "nomi": {
-    "en": "Guinigi Tower",
-    "fr": "Tour Guinigi",
-    "de": "Guinigi-Turm",
-    "es": "Torre Guinigi"
+    "en": "Guinigi Palace and Tower",
+    "fr": "Palais et Tour Guinigi",
+    "de": "Guinigi-Palast und Guinigi-Turm",
+    "es": "Palacio y Torre Guinigi"
    },
    "audioCollegato": "torri-di-lucca",
    "personaggio": [
