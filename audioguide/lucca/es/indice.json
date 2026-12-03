@@ -1,5 +1,5 @@
 {
- "versione": "54a0f1b80657",
+ "versione": "5d8275d2cf9a",
  "voce": "es-ES-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -42,17 +42,17 @@
    ]
   },
   "cattedrale-di-san-martino": {
-   "byte": 7679264,
-   "secondi": 1280,
+   "byte": 7656080,
+   "secondi": 1276,
    "tracce": [
     {
      "id": "otto-secoli-di-storia",
      "titolo": "La Catedral de San Martino: ocho siglos de historia",
      "file": "cattedrale-di-san-martino__otto-secoli-di-storia.mp3",
-     "byte": 1833884,
-     "secondi": 306,
-     "sha256": "96b05c945fe176d319da179b09564f7454d6d97522617b630cf4cc56e68a62a8",
-     "testo": "d9fc3b49a91236fb"
+     "byte": 1810700,
+     "secondi": 302,
+     "sha256": "e68dd7cd8e37a6bb47ce9f3841db540b6c7dfbf017fa35103dbebefbe16bb865",
+     "testo": "b7547a350e75f913"
     },
     {
      "id": "il-volto-santo",
@@ -84,17 +84,17 @@
    ]
   },
   "chiesa-dei-santi-giovanni-e-reparata": {
-   "byte": 3419656,
-   "secondi": 570,
+   "byte": 3378040,
+   "secondi": 563,
    "tracce": [
     {
      "id": "la-prima-cattedrale",
      "titolo": "La primera catedral de Lucca",
      "file": "chiesa-dei-santi-giovanni-e-reparata__la-prima-cattedrale.mp3",
-     "byte": 1570652,
-     "secondi": 262,
-     "sha256": "12236bd3df7301df29ae0fdfa833e574398665a1f9baa4f3b106a7bc544b9aff",
-     "testo": "6d61eb5208e24d5a"
+     "byte": 1529036,
+     "secondi": 255,
+     "sha256": "129489c5705ed4cc0a1fe32e4e444b48a8df4bf3ea72279fd76baa9b9b48b7f7",
+     "testo": "aa32f186ada3ba30"
     },
     {
      "id": "la-citta-sotto-la-citta",
