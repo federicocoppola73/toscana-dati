@@ -131,7 +131,8 @@
         "fr": "Un petit jardin caché au cœur de la ville, protégé par de hauts murs et presque invisible depuis la rue. Il conserve des parterres, des arbres, un vieux puits et une pergola.",
         "de": "Ein kleiner, im Herzen der Stadt verborgener Garten, von hohen Mauern geschützt und von der Straße aus kaum zu sehen. Er bewahrt Beete, Bäume, einen alten Brunnen und eine Pergola.",
         "es": "Un pequeño jardín escondido en el corazón de la ciudad, protegido por altos muros y casi invisible desde la calle. Conserva parterres, árboles, un viejo pozo y una pérgola."
-      }
+      },
+      "luogo_id": "giardino-minutoli-tegrimi"
     },
     {
       "id": "sotterraneo-del-baluardo-santa-croce",

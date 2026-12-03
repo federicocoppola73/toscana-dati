@@ -1,5 +1,5 @@
 {
- "versione": "0923b5e179cb",
+ "versione": "3c6622ed827c",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -4624,8 +4624,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/curiosita.json",
-   "sha256": "52f2592e4e6cf7cead777ae9c6da635adeaa69edec27a45b84dacad51aa29476",
-   "byte": 12719
+   "sha256": "5cc46790cffea35a58633798c17e4c0d3b429e768cec0706a4e09397a31db589",
+   "byte": 12766
   },
   {
    "path": "dati/eventi.json",
@@ -4648,8 +4648,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "153fa045916dd5cd35693f5a2f2b2c46ff854100f221cc9e76cbf967f9f46497",
-   "byte": 359487
+   "sha256": "7cccfc97954cbd20c5a691b4f30bc153712b129822855d0fc872d4f46d7ebc24",
+   "byte": 374221
   },
   {
    "path": "dati/mappa.json",
@@ -4713,17 +4713,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "fbe4a484fcff",
-   "da": "f7fd5af00370",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1116734
-  },
   {
    "versione": "88fb41553cbe",
    "da": "fbe4a484fcff",
@@ -4905,6 +4894,15 @@
    ],
    "foto_nuove": 3,
    "byte": 864331
+  },
+  {
+   "versione": "3c6622ed827c",
+   "da": "0923b5e179cb",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Giardino Minutoli-Tegrimi"
+   ],
+   "byte": 386987
   }
  ]
 }
