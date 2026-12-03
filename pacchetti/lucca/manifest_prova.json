@@ -1,5 +1,5 @@
 {
- "versione": "0169f0da2edb",
+ "versione": "27b881b42579",
  "tipo": "prova",
  "file": [
   {
@@ -115,6 +115,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_5.webp",
    "sha256": "929ba9ead38e00642d6e3869a89ef68be9e08f2325e31303fe469c5621de8c87",
    "byte": 169648
+  },
+  {
+   "path": "assets/luoghi/torre-guinigi.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-guinigi.webp",
+   "sha256": "bc811077b6dc188c4fe09027d9aa48d81760f382ad7a20235751efadc8ccc152",
+   "byte": 214548
+  },
+  {
+   "path": "assets/luoghi/torre-guinigi_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-guinigi_2.webp",
+   "sha256": "705d8316323a0e5d35b7fd154ef13949d1272a4a49d9415c15ae88edc3b7ebbd",
+   "byte": 233114
+  },
+  {
+   "path": "assets/luoghi/torre-guinigi_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-guinigi_3.webp",
+   "sha256": "c0b08d7d9a8b646f526af28508d1cf5218f1221ef822799b1984ff0d61f630c1",
+   "byte": 185908
+  },
+  {
+   "path": "assets/luoghi/torre-guinigi_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-guinigi_4.webp",
+   "sha256": "33c6513a89ad6fec5012b4765db1f3f51e2b70f2dc9d0792c0692364549308d9",
+   "byte": 192934
+  },
+  {
+   "path": "assets/luoghi/torre-guinigi_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-guinigi_5.webp",
+   "sha256": "b8e6e397d1e407f6ea6ab569be2ee2afb597dcbab9bfcbb74feba284b812c2b1",
+   "byte": 224184
   },
   {
    "path": "assets/mappa-lucca.webp",
@@ -3911,8 +3941,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/immagini.json",
-   "sha256": "946b8401464524d26176cd1da8a1ee3b6e3effce8342a7c756964a0aeb68aaee",
-   "byte": 273
+   "sha256": "08055262f5fa1439cf6b55ac7215430354875ef5c15521f8634c249cacb180d4",
+   "byte": 295
   },
   {
    "path": "dati/itinerari.json",
@@ -3923,8 +3953,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/luoghi.json",
-   "sha256": "948dffed05b20bc63e16d70ab20687cb48d95f59b922c27376cedf7b859e69d0",
-   "byte": 100916
+   "sha256": "1a5b627db0218ec3e07ba80f507db13caac9c11f33048d53fb70e394bf0826b3",
+   "byte": 101024
   },
   {
    "path": "dati/mappa.json",

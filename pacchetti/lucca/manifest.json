@@ -1,5 +1,5 @@
 {
- "versione": "b99f81a61ce3",
+ "versione": "1dd314b0a720",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -384,6 +384,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/porta-elisa_3.webp",
    "sha256": "593b43c395c391efaf6859c4d6f858f575b9f87827755223145d32afd3266275",
    "byte": 50184
+  },
+  {
+   "path": "assets/luoghi/torre-guinigi.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-guinigi.webp",
+   "sha256": "bc811077b6dc188c4fe09027d9aa48d81760f382ad7a20235751efadc8ccc152",
+   "byte": 214548
+  },
+  {
+   "path": "assets/luoghi/torre-guinigi_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-guinigi_2.webp",
+   "sha256": "705d8316323a0e5d35b7fd154ef13949d1272a4a49d9415c15ae88edc3b7ebbd",
+   "byte": 233114
+  },
+  {
+   "path": "assets/luoghi/torre-guinigi_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-guinigi_3.webp",
+   "sha256": "c0b08d7d9a8b646f526af28508d1cf5218f1221ef822799b1984ff0d61f630c1",
+   "byte": 185908
+  },
+  {
+   "path": "assets/luoghi/torre-guinigi_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-guinigi_4.webp",
+   "sha256": "33c6513a89ad6fec5012b4765db1f3f51e2b70f2dc9d0792c0692364549308d9",
+   "byte": 192934
+  },
+  {
+   "path": "assets/luoghi/torre-guinigi_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-guinigi_5.webp",
+   "sha256": "b8e6e397d1e407f6ea6ab569be2ee2afb597dcbab9bfcbb74feba284b812c2b1",
+   "byte": 224184
   },
   {
    "path": "assets/mappa-lucca.webp",
@@ -4300,8 +4330,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "6d06aef4f8f7997825ebc2b2dfe9f12e16b788141ed956b2647a74d713e5cf0b",
-   "byte": 689
+   "sha256": "99879b8d4ecbc24e063a7e320151fabb396b90bb608770815409910aee4abfda",
+   "byte": 711
   },
   {
    "path": "dati/itinerari.json",
@@ -4312,8 +4342,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "e4f3cb59dc23d820edcae740a48c2c4ed6e3b48fa91de6dd6ac2f30a7b5e0039",
-   "byte": 222655
+   "sha256": "d8a62376ee0d799ad1025e3d846b5983e2504ce1ddb82ed0718cc51ef56b10f8",
+   "byte": 222777
   },
   {
    "path": "dati/mappa.json",
@@ -4377,16 +4407,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "c8196d140c33",
-   "da": "5dd9923b7c8e",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 4,
-   "aspetti": [
-    "accessibilita"
-   ],
-   "byte": 221082
-  },
   {
    "versione": "1afc68b435b3",
    "da": "c8196d140c33",
@@ -4581,6 +4601,17 @@
    ],
    "foto_nuove": 5,
    "byte": 762472
+  },
+  {
+   "versione": "1dd314b0a720",
+   "da": "b99f81a61ce3",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 1274176
   }
  ]
 }

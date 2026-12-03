@@ -644,7 +644,11 @@
    "audioCollegato": "torri-di-lucca",
    "personaggio": [
     "paolo-guinigi"
-   ]
+   ],
+   "immagine": {
+    "autore": "Ingo Mehling, Lukas Beck, Zairon, Sailko",
+    "licenza": "CC BY 3.0"
+   }
   },
   {
    "id": "torre-delle-ore",
