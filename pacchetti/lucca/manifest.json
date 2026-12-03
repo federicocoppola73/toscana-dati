@@ -1,5 +1,5 @@
 {
- "versione": "cee22052a76b",
+ "versione": "0ba313c6f536",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -18,6 +18,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/.gitkeep",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "byte": 0
+  },
+  {
+   "path": "assets/luoghi/chiesa-dei-santi-giovanni-e-reparata.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-giovanni-e-reparata.webp",
+   "sha256": "26e86d3a9f36d7f0195c7afc5c5b238d698159e7254280cb8cb25b36bbba16fa",
+   "byte": 114226
+  },
+  {
+   "path": "assets/luoghi/chiesa-dei-santi-giovanni-e-reparata_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-giovanni-e-reparata_2.webp",
+   "sha256": "76ad055dcd35aa4cb045333facd9f6fbce54f83588b4e845c2e9d01095f45bed",
+   "byte": 151950
+  },
+  {
+   "path": "assets/luoghi/chiesa-dei-santi-giovanni-e-reparata_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-giovanni-e-reparata_3.webp",
+   "sha256": "400f7d93cb5f8fc240de9d5ebb4f2c307b9a8a2defadee5c3394f839f4abe5a5",
+   "byte": 157098
+  },
+  {
+   "path": "assets/luoghi/chiesa-dei-santi-giovanni-e-reparata_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-giovanni-e-reparata_4.webp",
+   "sha256": "7573336fee006e2195854923f90d1ceafe0bf7c3ee9ab2d2a90faae3ded22aea",
+   "byte": 144738
+  },
+  {
+   "path": "assets/luoghi/chiesa-dei-santi-giovanni-e-reparata_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-giovanni-e-reparata_5.webp",
+   "sha256": "2c9d3a5031c0c827cb04ddcb1fffa712e6a5fbd77bda19f21ebcd873907f56ca",
+   "byte": 278036
   },
   {
    "path": "assets/luoghi/museo-nazionale-di-villa-guinigi.webp",
@@ -3994,8 +4024,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "3f7b28fb5320c377616658f74d71febc04abf48dd0f8ee9f5ce8163e3c582b77",
-   "byte": 192
+   "sha256": "d2540686a63481b7814474f50ba271ee654de47a11664665408a5318795ee566",
+   "byte": 237
   },
   {
    "path": "dati/itinerari.json",
@@ -4006,8 +4036,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "82a32815bd9fdb13a0c6e88d7170ba97fa1abcdf51c6f4e1f4759f9a61368846",
-   "byte": 221197
+   "sha256": "2e055b810ab41ccfc1f9afc48c970785c7dc6e20da4ee7befc5596ad63736bad",
+   "byte": 221310
   },
   {
    "path": "dati/mappa.json",
@@ -4071,12 +4101,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "e6f2835609bb",
-   "da": "41f76fc00602",
-   "data": "2026-12-02",
-   "byte": 81202
-  },
   {
    "versione": "abb727837571",
    "da": "e6f2835609bb",
@@ -4255,6 +4279,17 @@
    ],
    "foto_nuove": 5,
    "byte": 716065
+  },
+  {
+   "versione": "0ba313c6f536",
+   "da": "cee22052a76b",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 1067595
   }
  ]
 }
