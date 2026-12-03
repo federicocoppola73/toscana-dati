@@ -95,6 +95,60 @@
         "es": "Una iglesia menos conocida, con una fachada medieval muy particular y una historia que se remonta al menos a la Alta Edad Media. Su aspecto actual refleja varias fases de transformación arquitectónica."
       },
       "luogo_id": "chiesa-di-santa-giulia"
+    },
+    {
+      "id": "casa-del-boia",
+      "titolo": {
+        "it": "Casa del Boia",
+        "en": "Casa del Boia",
+        "fr": "Casa del Boia",
+        "de": "Casa del Boia",
+        "es": "Casa del Boia"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Un edificio addossato alle mura, legato alla figura del boia e alla storia della giustizia cittadina. I sotterranei e gli ambienti del bastione contribuiscono a creare un'atmosfera particolare.",
+        "en": "A building set against the walls, tied to the figure of the executioner and to the history of the city's justice. The underground rooms and the bastion's spaces help create a special atmosphere.",
+        "fr": "Un édifice adossé aux remparts, lié à la figure du bourreau et à l'histoire de la justice de la ville. Les souterrains et les salles du bastion contribuent à créer une atmosphère particulière.",
+        "de": "Ein an die Stadtmauern angebautes Gebäude, das mit der Figur des Henkers und der Geschichte der städtischen Justiz verbunden ist. Die Kellerräume und die Räume der Bastion tragen zu einer besonderen Atmosphäre bei.",
+        "es": "Un edificio adosado a las murallas, ligado a la figura del verdugo y a la historia de la justicia de la ciudad. Los subterráneos y los ambientes del baluarte contribuyen a crear una atmósfera particular."
+      }
+    },
+    {
+      "id": "giardino-minutoli-tegrimi",
+      "titolo": {
+        "it": "Giardino Minutoli-Tegrimi",
+        "en": "Minutoli-Tegrimi Garden",
+        "fr": "Jardin Minutoli-Tegrimi",
+        "de": "Garten Minutoli-Tegrimi",
+        "es": "Jardín Minutoli-Tegrimi"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Un piccolo giardino nascosto nel cuore della città, protetto da alte mura e quasi invisibile dalla strada. Conserva aiuole, alberi, un vecchio pozzo e un pergolato.",
+        "en": "A small garden hidden in the heart of the city, protected by high walls and almost invisible from the street. It keeps flowerbeds, trees, an old well and a pergola.",
+        "fr": "Un petit jardin caché au cœur de la ville, protégé par de hauts murs et presque invisible depuis la rue. Il conserve des parterres, des arbres, un vieux puits et une pergola.",
+        "de": "Ein kleiner, im Herzen der Stadt verborgener Garten, von hohen Mauern geschützt und von der Straße aus kaum zu sehen. Er bewahrt Beete, Bäume, einen alten Brunnen und eine Pergola.",
+        "es": "Un pequeño jardín escondido en el corazón de la ciudad, protegido por altos muros y casi invisible desde la calle. Conserva parterres, árboles, un viejo pozo y una pérgola."
+      }
+    },
+    {
+      "id": "sotterraneo-del-baluardo-santa-croce",
+      "titolo": {
+        "it": "Sotterraneo del Baluardo Santa Croce",
+        "en": "Underground Passage of the Santa Croce Bastion",
+        "fr": "Souterrain du bastion Santa Croce",
+        "de": "Untergeschoss der Bastion Santa Croce",
+        "es": "Subterráneo del baluarte de Santa Croce"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Un percorso nei sotterranei delle mura, fra gallerie, cannoniere e ambienti militari. Permette di scoprire come funzionava davvero la macchina difensiva della Repubblica.",
+        "en": "A route through the underground parts of the walls, among galleries, gun ports and military rooms. It lets you discover how the Republic's defensive machine really worked.",
+        "fr": "Un parcours dans les souterrains des remparts, entre galeries, embrasures de canon et salles militaires. Il permet de découvrir comment fonctionnait vraiment la machine défensive de la République.",
+        "de": "Ein Weg durch die Untergeschosse der Stadtmauern, vorbei an Gängen, Geschützscharten und Militärräumen. Er zeigt, wie die Verteidigungsmaschinerie der Republik wirklich funktionierte.",
+        "es": "Un recorrido por los subterráneos de las murallas, entre galerías, troneras y ambientes militares. Permite descubrir cómo funcionaba de verdad la máquina defensiva de la República."
+      }
     }
   ]
 }
