@@ -1,5 +1,5 @@
 {
- "versione": "471865f868ad",
+ "versione": "4c2db710ef3e",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -600,6 +600,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/puccini-museum-casa-natale_5.webp",
    "sha256": "51a139d498e03e6d7723cbe1a930064008f5967b02791750294f0f81f78ec84d",
    "byte": 33074
+  },
+  {
+   "path": "assets/luoghi/sortita-del-baluardo-san-paolino.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/sortita-del-baluardo-san-paolino.webp",
+   "sha256": "d4977c6019ee47000d173a346f54a90874860ffd8cb543c6d64c126e04a73e82",
+   "byte": 65748
+  },
+  {
+   "path": "assets/luoghi/sortita-del-baluardo-san-paolino_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/sortita-del-baluardo-san-paolino_2.webp",
+   "sha256": "5afcd27ba4e8180600cacdb9b19bba3a5309564dcca902a46a0643145cfc2a89",
+   "byte": 71262
+  },
+  {
+   "path": "assets/luoghi/sortita-del-baluardo-san-paolino_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/sortita-del-baluardo-san-paolino_3.webp",
+   "sha256": "f729c4792ce1b29c92e344e73c5213d200305e4fdd44f6ae6d99b63aed2a6c15",
+   "byte": 67412
   },
   {
    "path": "assets/luoghi/torre-delle-ore.webp",
@@ -4564,8 +4582,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/curiosita.json",
-   "sha256": "0dbd2e806631404152f0cd6a83ccaa8ecfa51f7ef51bd04058c4dd8d0b4ba483",
-   "byte": 8404
+   "sha256": "4c1f21e482784d17ee67a8b91d016fc1038977423df7512add48a907fbfb7ffc",
+   "byte": 8458
   },
   {
    "path": "dati/eventi.json",
@@ -4576,8 +4594,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "e266ace1e4f441ecb98ac3a06d13f641ef64e554b54bf2ca198ec343d87e607c",
-   "byte": 1041
+   "sha256": "5f0f23ddd2db526c85fa0389fe76773275e80a64ba0fb80ff546ffcfcc01256e",
+   "byte": 1082
   },
   {
    "path": "dati/itinerari.json",
@@ -4588,8 +4606,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "48d2dc6127bc563cea29b7556dbbade6f0bf7ee810a3ba16808b061c159bb3af",
-   "byte": 317739
+   "sha256": "7265cf65377e361f5e646235ba4340210def0128013cea9233b1e99d3c4f6861",
+   "byte": 331139
   },
   {
    "path": "dati/mappa.json",
@@ -4653,12 +4671,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "229711701610",
-   "da": "ab6d591d7033",
-   "data": "2026-12-03",
-   "byte": 244636
-  },
   {
    "versione": "b99f81a61ce3",
    "da": "229711701610",
@@ -4848,6 +4860,16 @@
    ],
    "foto_nuove": 2,
    "byte": 519688
+  },
+  {
+   "versione": "4c2db710ef3e",
+   "da": "471865f868ad",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Sortita del Baluardo San Paolino"
+   ],
+   "foto_nuove": 3,
+   "byte": 545101
   }
  ]
 }
