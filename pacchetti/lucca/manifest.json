@@ -1,5 +1,5 @@
 {
- "versione": "f7fd5af00370",
+ "versione": "fbe4a484fcff",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -288,6 +288,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/palazzo-ducale_5.webp",
    "sha256": "fa730b6f2db8c1fc639ee3ca30b336916e42cfc0a488d91433bf0b0924a4430a",
    "byte": 122990
+  },
+  {
+   "path": "assets/luoghi/palazzo-pfanner.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/palazzo-pfanner.webp",
+   "sha256": "a3256f233ee1d492e5bc74f8fff30c5f86172028510742a3d70e16275186b034",
+   "byte": 156622
+  },
+  {
+   "path": "assets/luoghi/palazzo-pfanner_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/palazzo-pfanner_2.webp",
+   "sha256": "55938d44195c2f20c6f7ca63e16f42c964c7f9e166a34cf736549e7d5da22cdc",
+   "byte": 97584
+  },
+  {
+   "path": "assets/luoghi/palazzo-pfanner_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/palazzo-pfanner_3.webp",
+   "sha256": "4bf949f306a1d83dde294dcf65a99858994714a9510712671121fb9c935ecffc",
+   "byte": 245914
+  },
+  {
+   "path": "assets/luoghi/palazzo-pfanner_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/palazzo-pfanner_4.webp",
+   "sha256": "4b5cd4b1065d1e80866b4ceadeba24c9f71eb83479dba28d1ff77b983b5f153d",
+   "byte": 148388
+  },
+  {
+   "path": "assets/luoghi/palazzo-pfanner_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/palazzo-pfanner_5.webp",
+   "sha256": "1508d056aed897503e88ac2fb3274a25e0db022d210f9d39bfc703e8ffb18f0c",
+   "byte": 244326
   },
   {
    "path": "assets/luoghi/palazzo-pretorio.webp",
@@ -4378,8 +4408,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "cebed0548ec62fd84e9baecc9d79c74458c5ad1dc5c1d6ae51736182ff0bea31",
-   "byte": 770
+   "sha256": "e385a30c651c28c065c9bec199cd96353618c18501b84094a0966ba5d052436f",
+   "byte": 794
   },
   {
    "path": "dati/itinerari.json",
@@ -4390,8 +4420,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "2a82fa3835c0a3818443c43ee45bc31b277e4d481e277cbef7b1c7971bc60dcb",
-   "byte": 223006
+   "sha256": "51e72e6bf3d7d0cd9ae19b49122ef7876b49f2e5d1bb902b0743ae8f72b796bd",
+   "byte": 223106
   },
   {
    "path": "dati/mappa.json",
@@ -4455,17 +4485,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "cee22052a76b",
-   "da": "7c074c8cc944",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 716065
-  },
   {
    "versione": "0ba313c6f536",
    "da": "cee22052a76b",
@@ -4659,6 +4678,17 @@
    ],
    "foto_nuove": 5,
    "byte": 727438
+  },
+  {
+   "versione": "fbe4a484fcff",
+   "da": "f7fd5af00370",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 1116734
   }
  ]
 }

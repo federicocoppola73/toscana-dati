@@ -1,5 +1,5 @@
 {
- "versione": "7639e7928318",
+ "versione": "3e4b94cd394b",
  "tipo": "prova",
  "file": [
   {
@@ -61,6 +61,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/cattedrale-di-san-martino_5.webp",
    "sha256": "15f3c971a0990b79177c3c0c10b9510ef6337665316c3908c80152387ddbc56e",
    "byte": 134106
+  },
+  {
+   "path": "assets/luoghi/palazzo-pfanner.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/palazzo-pfanner.webp",
+   "sha256": "a3256f233ee1d492e5bc74f8fff30c5f86172028510742a3d70e16275186b034",
+   "byte": 156622
+  },
+  {
+   "path": "assets/luoghi/palazzo-pfanner_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/palazzo-pfanner_2.webp",
+   "sha256": "55938d44195c2f20c6f7ca63e16f42c964c7f9e166a34cf736549e7d5da22cdc",
+   "byte": 97584
+  },
+  {
+   "path": "assets/luoghi/palazzo-pfanner_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/palazzo-pfanner_3.webp",
+   "sha256": "4bf949f306a1d83dde294dcf65a99858994714a9510712671121fb9c935ecffc",
+   "byte": 245914
+  },
+  {
+   "path": "assets/luoghi/palazzo-pfanner_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/palazzo-pfanner_4.webp",
+   "sha256": "4b5cd4b1065d1e80866b4ceadeba24c9f71eb83479dba28d1ff77b983b5f153d",
+   "byte": 148388
+  },
+  {
+   "path": "assets/luoghi/palazzo-pfanner_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/palazzo-pfanner_5.webp",
+   "sha256": "1508d056aed897503e88ac2fb3274a25e0db022d210f9d39bfc703e8ffb18f0c",
+   "byte": 244326
   },
   {
    "path": "assets/luoghi/piazza-dell-anfiteatro.webp",
@@ -3989,8 +4019,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/immagini.json",
-   "sha256": "1445a773e463897ef5031526d350c1b82d11b801ed498e4c1589a5f4f06562b3",
-   "byte": 354
+   "sha256": "cdca107cdaeffe451b8c9ff4737144a0dfb11123be5d76b5d322e3cd8e46a37b",
+   "byte": 378
   },
   {
    "path": "dati/itinerari.json",
@@ -4001,8 +4031,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/luoghi.json",
-   "sha256": "911123ed147ff2d7fd438e5006d9e63cd670ea00ccbcc3669952c948b195c0d0",
-   "byte": 101225
+   "sha256": "e7da4e09bd345ee3bcb7a48ec1bda09edc553a334cf1163b0e704f4ae18146b3",
+   "byte": 101311
   },
   {
    "path": "dati/mappa.json",
