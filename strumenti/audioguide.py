@@ -116,16 +116,16 @@ def richiesta(testo, voce, codice, chiave, codifica):
         'voice': {'languageCode': codice, 'name': voce},
         'audioConfig': {'audioEncoding': codifica, 'sampleRateHertz': CAMPIONI},
     }).encode()
-    for tentativo in range(4):
+    for tentativo in range(7):
         try:
             r = urllib.request.Request(API + chiave, data=corpo, headers={'Content-Type': 'application/json'})
             with urllib.request.urlopen(r, timeout=120) as risposta:
                 return base64.b64decode(json.load(risposta)['audioContent'])
         except Exception:
-            if tentativo == 3:
+            if tentativo == 6:
                 raise
             import time
-            time.sleep(3 * (tentativo + 1))
+            time.sleep(15 * (tentativo + 1))
 
 
 def pcm_di(wav):
