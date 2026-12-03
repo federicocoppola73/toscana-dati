@@ -1,5 +1,5 @@
 {
- "versione": "f8ee5f7c9144",
+ "versione": "d04cdeaf29eb",
  "voce": "fr-FR-Chirp3-HD-Kore",
  "luoghi": {
   "basilica-di-san-frediano": {
@@ -89,6 +89,111 @@
      "secondi": 180,
      "sha256": "9f15d8078ba70b58e0f803bdd96254617ebd7e5007adc0bd85dcc8fc5fe27fd3",
      "testo": "47906f0e628d02e2"
+    }
+   ]
+  },
+  "storia-00": {
+   "byte": 1053548,
+   "secondi": 176,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "storia-00.mp3",
+     "byte": 1053548,
+     "secondi": 176,
+     "sha256": "2b107f91e6329025d818db7ab87ee76a9afa8de647dfc61254ca13760c49d266",
+     "testo": "91fe3272d236c266"
+    }
+   ]
+  },
+  "storia-01": {
+   "byte": 923372,
+   "secondi": 154,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "storia-01.mp3",
+     "byte": 923372,
+     "secondi": 154,
+     "sha256": "06426050231da61d521ba44fb9f5905f8920aea7909e9f3690892f7bee14f0d7",
+     "testo": "2cc6f58d60c9b48d"
+    }
+   ]
+  },
+  "storia-02": {
+   "byte": 986732,
+   "secondi": 164,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "storia-02.mp3",
+     "byte": 986732,
+     "secondi": 164,
+     "sha256": "9272ba502de28fd31b924fc7efba8826ca980f2be813394f2cae75401ce076d8",
+     "testo": "b1b1b33241c45ee3"
+    }
+   ]
+  },
+  "storia-03": {
+   "byte": 817100,
+   "secondi": 136,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "storia-03.mp3",
+     "byte": 817100,
+     "secondi": 136,
+     "sha256": "3d643b80966334f988a02b7bbf0b2d33a3b3603d0d282e6eb988b9c03587b277",
+     "testo": "fb11f1155eadfadd"
+    }
+   ]
+  },
+  "storia-04": {
+   "byte": 782108,
+   "secondi": 130,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "storia-04.mp3",
+     "byte": 782108,
+     "secondi": 130,
+     "sha256": "d1e5e50d6c5692b108e2724d84b38051f3b5c0eb7b7845485cd99ea080288c8b",
+     "testo": "e259015d4857e553"
+    }
+   ]
+  },
+  "storia-05": {
+   "byte": 730412,
+   "secondi": 122,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "storia-05.mp3",
+     "byte": 730412,
+     "secondi": 122,
+     "sha256": "fba0179322a6fdf316da0541b4d5e4e99567174ce96d5c92ed3bb8da53f149d8",
+     "testo": "cd1df8fdbd73a7b6"
+    }
+   ]
+  },
+  "storia-06": {
+   "byte": 874124,
+   "secondi": 146,
+   "tracce": [
+    {
+     "id": null,
+     "titolo": null,
+     "file": "storia-06.mp3",
+     "byte": 874124,
+     "secondi": 146,
+     "sha256": "4f03043d411f335b77601294152f7af7f67e8560233788614f62d826da4df66a",
+     "testo": "4e9cf0e08ed648b0"
     }
    ]
   },
