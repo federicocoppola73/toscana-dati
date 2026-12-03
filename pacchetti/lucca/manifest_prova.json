@@ -1,5 +1,5 @@
 {
- "versione": "3e4b94cd394b",
+ "versione": "0641513c8353",
  "tipo": "prova",
  "file": [
   {
@@ -145,6 +145,30 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_5.webp",
    "sha256": "929ba9ead38e00642d6e3869a89ef68be9e08f2325e31303fe469c5621de8c87",
    "byte": 169648
+  },
+  {
+   "path": "assets/luoghi/piazza-napoleone.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-napoleone.webp",
+   "sha256": "86055f07dec1394f6911e09e0aadd91b68d3b1896bd0c63751249126d65fad7c",
+   "byte": 208346
+  },
+  {
+   "path": "assets/luoghi/piazza-napoleone_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-napoleone_2.webp",
+   "sha256": "20e680ca32cc59cb38bcbeedc2097f8cf40940401157bf09f975b86d9aaa83e0",
+   "byte": 127074
+  },
+  {
+   "path": "assets/luoghi/piazza-napoleone_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-napoleone_3.webp",
+   "sha256": "74cf329b0546e26a7c409b4829d035573d078107e98655c9ba9ce8069f9a921a",
+   "byte": 276774
+  },
+  {
+   "path": "assets/luoghi/piazza-napoleone_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-napoleone_4.webp",
+   "sha256": "1bef429280db0aa6830ba4d35f3b40774a46cd0842175bb07b535d354daae873",
+   "byte": 149770
   },
   {
    "path": "assets/luoghi/puccini-museum-casa-natale.webp",
@@ -4019,8 +4043,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/immagini.json",
-   "sha256": "cdca107cdaeffe451b8c9ff4737144a0dfb11123be5d76b5d322e3cd8e46a37b",
-   "byte": 378
+   "sha256": "a275f907ebafccf01e5972ea5bcf97e913afc5cd1ff39f4253ccfa1de41f7d1e",
+   "byte": 403
   },
   {
    "path": "dati/itinerari.json",
@@ -4031,8 +4055,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/luoghi.json",
-   "sha256": "e7da4e09bd345ee3bcb7a48ec1bda09edc553a334cf1163b0e704f4ae18146b3",
-   "byte": 101311
+   "sha256": "b6fbe000a6aa7c3b900a705b02559a10e9014e5387de6dbbf6a669e26ec9e8e4",
+   "byte": 101412
   },
   {
    "path": "dati/mappa.json",
