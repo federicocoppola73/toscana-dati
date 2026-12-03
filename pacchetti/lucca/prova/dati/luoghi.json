@@ -404,7 +404,11 @@
     "fr": "San Michele in Foro",
     "de": "San Michele in Foro",
     "es": "San Michele in Foro"
-   }
+   },
+   "personaggio": [
+    "castruccio-castracani",
+    "bonagiunta-orbicciani"
+   ]
   },
   {
    "id": "basilica-di-san-frediano",
@@ -516,7 +520,8 @@
     "es": "Basílica de San Frediano"
    },
    "personaggio": [
-    "san-frediano"
+    "san-frediano",
+    "uguccione-della-faggiola"
    ]
   },
   {
@@ -1052,7 +1057,10 @@
     "fr": "Piazza Napoleone",
     "de": "Piazza Napoleone",
     "es": "Piazza Napoleone"
-   }
+   },
+   "personaggio": [
+    "castruccio-castracani"
+   ]
   }
  ]
 }
