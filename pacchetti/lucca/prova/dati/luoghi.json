@@ -87,7 +87,11 @@
     "fr": "Remparts de Lucques",
     "de": "Stadtmauer von Lucca",
     "es": "Murallas de Lucca"
-   }
+   },
+   "personaggio": [
+    "elisa-bonaparte-baciocchi",
+    "lorenzo-nottolini"
+   ]
   },
   {
    "id": "piazza-dell-anfiteatro",
@@ -188,7 +192,10 @@
     "fr": "Piazza dell'Anfiteatro",
     "de": "Piazza dell'Anfiteatro",
     "es": "Piazza dell'Anfiteatro"
-   }
+   },
+   "personaggio": [
+    "lorenzo-nottolini"
+   ]
   },
   {
    "id": "cattedrale-di-san-martino",
@@ -1064,7 +1071,9 @@
     "es": "Piazza Napoleone"
    },
    "personaggio": [
-    "castruccio-castracani"
+    "castruccio-castracani",
+    "elisa-bonaparte-baciocchi",
+    "maria-luisa-di-borbone"
    ]
   }
  ]
