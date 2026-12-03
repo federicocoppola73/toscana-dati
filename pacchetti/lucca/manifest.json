@@ -1,5 +1,5 @@
 {
- "versione": "ab6d591d7033",
+ "versione": "229711701610",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -322,8 +322,8 @@
   {
    "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_3.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_3.webp",
-   "sha256": "32f361d9fdd2d5a34b9194209c082721835b1b80b8b61095c6109b8913c6eabb",
-   "byte": 234706
+   "sha256": "987e8de324dbca65a333f6002b9c98c706c64cb026f6bb36911015e9b1282035",
+   "byte": 244636
   },
   {
    "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_4.webp",
@@ -4348,16 +4348,6 @@
  ],
  "novita": [
   {
-   "versione": "3e1846172c04",
-   "da": "efeb3674c354",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "altro"
-   ],
-   "byte": 105416
-  },
-  {
    "versione": "5dd9923b7c8e",
    "da": "3e1846172c04",
    "data": "2026-12-03",
@@ -4567,6 +4557,12 @@
    "da": "2fa444b1e789",
    "data": "2026-12-03",
    "byte": 234706
+  },
+  {
+   "versione": "229711701610",
+   "da": "ab6d591d7033",
+   "data": "2026-12-03",
+   "byte": 244636
   }
  ]
 }
