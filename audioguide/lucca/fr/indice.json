@@ -1,5 +1,5 @@
 {
- "versione": "978fbd061bd3",
+ "versione": "630db85a54c3",
  "voce": "fr-FR-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -27,17 +27,26 @@
    ]
   },
   "basilica-di-san-frediano": {
-   "byte": 1032236,
-   "secondi": 172,
+   "byte": 6007912,
+   "secondi": 1001,
    "tracce": [
     {
-     "id": null,
-     "titolo": null,
-     "file": "basilica-di-san-frediano.mp3",
-     "byte": 1032236,
-     "secondi": 172,
-     "sha256": "2729d6c514a5c64cf12998b63a17c89feaa3b6a2cd93a2790533b0d726a41ff3",
-     "testo": "f7d94592c06e9625"
+     "id": "dalle-origini-alla-basilica-romanica",
+     "titolo": "San Frediano : des origines paléochrétiennes à la basilique romane",
+     "file": "basilica-di-san-frediano__dalle-origini-alla-basilica-romanica.mp3",
+     "byte": 2666348,
+     "secondi": 444,
+     "sha256": "4d2a294f4b05f27b3510b8561f343871c7fb1b763a5809b4d948ecf4f9be0e0f",
+     "testo": "cff00b743931ff29"
+    },
+    {
+     "id": "il-mosaico-il-fonte-battesimale-e-i-tesori",
+     "titolo": "La mosaïque, les fonts baptismaux et les trésors de la basilique",
+     "file": "basilica-di-san-frediano__il-mosaico-il-fonte-battesimale-e-i-tesori.mp3",
+     "byte": 3341564,
+     "secondi": 557,
+     "sha256": "023894a8f44417549e25d1ca6bef2932d554ded9d4fed0f28fc8cb5de9ab7676",
+     "testo": "896d017c45cb14d7"
     }
    ]
   },
