@@ -1,5 +1,5 @@
 {
- "versione": "dfb8523820c0",
+ "versione": "0923b5e179cb",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -84,6 +84,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/basilica-di-san-frediano_5.webp",
    "sha256": "b2151c88788416bf4070fbd43aadcb938719793897a47a7dbe59e96ae431b699",
    "byte": 108798
+  },
+  {
+   "path": "assets/luoghi/casa-del-boia.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/casa-del-boia.webp",
+   "sha256": "9c5f2ced2c8689193a48a690b467aa36a0abb212ec150d16ae8eb86445150f49",
+   "byte": 180912
+  },
+  {
+   "path": "assets/luoghi/casa-del-boia_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/casa-del-boia_2.webp",
+   "sha256": "ad2c7043fc97ebef58e0d70d1af148105c5cc5e1647eda95cd0ae87720c62787",
+   "byte": 108666
+  },
+  {
+   "path": "assets/luoghi/casa-del-boia_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/casa-del-boia_3.webp",
+   "sha256": "3194b5d9c65921cbc1edabb37bbb871c9d4fdba7eb3acb3fcea7ca6c797b5a16",
+   "byte": 201344
   },
   {
    "path": "assets/luoghi/cattedrale-di-san-martino.webp",
@@ -4606,8 +4624,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/curiosita.json",
-   "sha256": "1812d2b269f70dc5e3c757f9f105039ee0dbe32b4eda13c0c1568181a28da4f3",
-   "byte": 12684
+   "sha256": "52f2592e4e6cf7cead777ae9c6da635adeaa69edec27a45b84dacad51aa29476",
+   "byte": 12719
   },
   {
    "path": "dati/eventi.json",
@@ -4618,8 +4636,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "0210f9cb9f8a4ba4962ae43802975cfb293a506d5c68ddf35a1ee855676a264d",
-   "byte": 1181
+   "sha256": "e3e18b497275d329996872714f76b9aab3166be8ddd717582d6a100bddcfa861",
+   "byte": 1203
   },
   {
    "path": "dati/itinerari.json",
@@ -4630,8 +4648,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "0a307d73335ec4b620ec76ac7a8958802435057252917d4b7b3b75620da93e29",
-   "byte": 344035
+   "sha256": "153fa045916dd5cd35693f5a2f2b2c46ff854100f221cc9e76cbf967f9f46497",
+   "byte": 359487
   },
   {
    "path": "dati/mappa.json",
@@ -4695,17 +4713,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "f7fd5af00370",
-   "da": "723e422bccd7",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 727438
-  },
   {
    "versione": "fbe4a484fcff",
    "da": "f7fd5af00370",
@@ -4888,6 +4895,16 @@
    "data": "2026-12-03",
    "curiosita_nuove": 3,
    "byte": 12684
+  },
+  {
+   "versione": "0923b5e179cb",
+   "da": "dfb8523820c0",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Casa del Boia"
+   ],
+   "foto_nuove": 3,
+   "byte": 864331
   }
  ]
 }

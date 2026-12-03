@@ -112,7 +112,8 @@
         "fr": "Un édifice adossé aux remparts, lié à la figure du bourreau et à l'histoire de la justice de la ville. Les souterrains et les salles du bastion contribuent à créer une atmosphère particulière.",
         "de": "Ein an die Stadtmauern angebautes Gebäude, das mit der Figur des Henkers und der Geschichte der städtischen Justiz verbunden ist. Die Kellerräume und die Räume der Bastion tragen zu einer besonderen Atmosphäre bei.",
         "es": "Un edificio adosado a las murallas, ligado a la figura del verdugo y a la historia de la justicia de la ciudad. Los subterráneos y los ambientes del baluarte contribuyen a crear una atmósfera particular."
-      }
+      },
+      "luogo_id": "casa-del-boia"
     },
     {
       "id": "giardino-minutoli-tegrimi",
