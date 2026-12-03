@@ -150,7 +150,8 @@
         "fr": "Un parcours dans les souterrains des remparts, entre galeries, embrasures de canon et salles militaires. Il permet de découvrir comment fonctionnait vraiment la machine défensive de la République.",
         "de": "Ein Weg durch die Untergeschosse der Stadtmauern, vorbei an Gängen, Geschützscharten und Militärräumen. Er zeigt, wie die Verteidigungsmaschinerie der Republik wirklich funktionierte.",
         "es": "Un recorrido por los subterráneos de las murallas, entre galerías, troneras y ambientes militares. Permite descubrir cómo funcionaba de verdad la máquina defensiva de la República."
-      }
+      },
+      "luogo_id": "sotterraneo-del-baluardo-santa-croce"
     }
   ]
 }

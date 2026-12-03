@@ -1,5 +1,5 @@
 {
- "versione": "3c6622ed827c",
+ "versione": "901d17a72bb5",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -660,6 +660,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/sortita-del-baluardo-san-paolino_3.webp",
    "sha256": "f729c4792ce1b29c92e344e73c5213d200305e4fdd44f6ae6d99b63aed2a6c15",
    "byte": 67412
+  },
+  {
+   "path": "assets/luoghi/sotterraneo-del-baluardo-santa-croce.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/sotterraneo-del-baluardo-santa-croce.webp",
+   "sha256": "4b4662f25852ae621735a28fe15a141d84907193ad8c05645ba6f9c0dda42556",
+   "byte": 112636
+  },
+  {
+   "path": "assets/luoghi/sotterraneo-del-baluardo-santa-croce_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/sotterraneo-del-baluardo-santa-croce_2.webp",
+   "sha256": "12d26a5ea737b5497c8b308d0df7feb21976b54908ab571b7eb89a1673d11159",
+   "byte": 91942
+  },
+  {
+   "path": "assets/luoghi/sotterraneo-del-baluardo-santa-croce_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/sotterraneo-del-baluardo-santa-croce_3.webp",
+   "sha256": "e019e3c79e60e104164d6287fe620be86f1d19473688b1c187e2d161bf03eacf",
+   "byte": 82460
   },
   {
    "path": "assets/luoghi/torre-delle-ore.webp",
@@ -4624,8 +4642,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/curiosita.json",
-   "sha256": "5cc46790cffea35a58633798c17e4c0d3b429e768cec0706a4e09397a31db589",
-   "byte": 12766
+   "sha256": "c48f4cdfe004228209e46906b537112e46404f32f0dd8566b88cf3d1eb1c4ceb",
+   "byte": 12824
   },
   {
    "path": "dati/eventi.json",
@@ -4636,8 +4654,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "e3e18b497275d329996872714f76b9aab3166be8ddd717582d6a100bddcfa861",
-   "byte": 1203
+   "sha256": "c310228d4019ebcd26384791c7ea1396f4bf77f2e529a65cbca140ff21263293",
+   "byte": 1248
   },
   {
    "path": "dati/itinerari.json",
@@ -4648,8 +4666,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "7cccfc97954cbd20c5a691b4f30bc153712b129822855d0fc872d4f46d7ebc24",
-   "byte": 374221
+   "sha256": "ffe410d7a7ce9f9c15193105042d84672d4fc0238d822e48bc840ec2beca5e58",
+   "byte": 392384
   },
   {
    "path": "dati/mappa.json",
@@ -4713,17 +4731,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "88fb41553cbe",
-   "da": "fbe4a484fcff",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 4,
-   "byte": 986004
-  },
   {
    "versione": "594148761b3d",
    "da": "88fb41553cbe",
@@ -4903,6 +4910,16 @@
     "Giardino Minutoli-Tegrimi"
    ],
    "byte": 386987
+  },
+  {
+   "versione": "901d17a72bb5",
+   "da": "3c6622ed827c",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Sotterraneo del Baluardo Santa Croce"
+   ],
+   "foto_nuove": 3,
+   "byte": 693494
   }
  ]
 }
