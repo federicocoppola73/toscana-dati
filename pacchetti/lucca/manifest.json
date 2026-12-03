@@ -1,5 +1,5 @@
 {
- "versione": "0ba313c6f536",
+ "versione": "557680015dfa",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -48,6 +48,30 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-giovanni-e-reparata_5.webp",
    "sha256": "2c9d3a5031c0c827cb04ddcb1fffa712e6a5fbd77bda19f21ebcd873907f56ca",
    "byte": 278036
+  },
+  {
+   "path": "assets/luoghi/complesso-di-san-micheletto-fondazione-ragghianti.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/complesso-di-san-micheletto-fondazione-ragghianti.webp",
+   "sha256": "1da49f418eb4e2bb58efe88ef868708296f87c0cb2ca7d9170d25aa34422378b",
+   "byte": 64746
+  },
+  {
+   "path": "assets/luoghi/complesso-di-san-micheletto-fondazione-ragghianti_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/complesso-di-san-micheletto-fondazione-ragghianti_2.webp",
+   "sha256": "c03a935c744df38de99757dfc2d94aa1d751bd15b1e593722408d88ec7ce313f",
+   "byte": 34192
+  },
+  {
+   "path": "assets/luoghi/complesso-di-san-micheletto-fondazione-ragghianti_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/complesso-di-san-micheletto-fondazione-ragghianti_3.webp",
+   "sha256": "5efa9a5227be64c45ef14d682e62feee3d86b9a2f134e4e5b31ff21154eb74c4",
+   "byte": 60398
+  },
+  {
+   "path": "assets/luoghi/complesso-di-san-micheletto-fondazione-ragghianti_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/complesso-di-san-micheletto-fondazione-ragghianti_4.webp",
+   "sha256": "f3dc8700a8ad40d14896e9d5d775d739b3ddf64fdeec90d5131da5096463b9a2",
+   "byte": 137800
   },
   {
    "path": "assets/luoghi/museo-nazionale-di-villa-guinigi.webp",
@@ -4024,8 +4048,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "d2540686a63481b7814474f50ba271ee654de47a11664665408a5318795ee566",
-   "byte": 237
+   "sha256": "5878201cd1788a09e893df59c6ac81139cb784ebbae4732dfb63dfbc6490ad31",
+   "byte": 295
   },
   {
    "path": "dati/itinerari.json",
@@ -4036,8 +4060,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "2e055b810ab41ccfc1f9afc48c970785c7dc6e20da4ee7befc5596ad63736bad",
-   "byte": 221310
+   "sha256": "a8d7e1844e74bd4ad11770fc8ed9d9b4704ad5e8a908ee2408f8b890e2dc699c",
+   "byte": 221427
   },
   {
    "path": "dati/mappa.json",
@@ -4101,16 +4125,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "abb727837571",
-   "da": "e6f2835609bb",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 10,
-   "aspetti": [
-    "descrizioni"
-   ],
-   "byte": 104593
-  },
   {
    "versione": "3514b46bc7dd",
    "da": "abb727837571",
@@ -4290,6 +4304,17 @@
    ],
    "foto_nuove": 5,
    "byte": 1067595
+  },
+  {
+   "versione": "557680015dfa",
+   "da": "0ba313c6f536",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 4,
+   "byte": 518858
   }
  ]
 }
