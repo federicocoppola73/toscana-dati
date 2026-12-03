@@ -2165,6 +2165,492 @@
     "autore": "Autore ignoto",
     "licenza": "Pubblico dominio"
    }
+  },
+  {
+   "id": "giacomo-puccini",
+   "nome": "Giacomo Puccini",
+   "ordine": 1858,
+   "nascita": 1858,
+   "morte": 1924,
+   "professione": {
+    "it": "Compositore, tra i massimi protagonisti dell'opera lirica italiana",
+    "en": "Composer, one of the greatest figures of Italian opera",
+    "fr": "Compositeur, l'un des plus grands protagonistes de l'opéra italien",
+    "de": "Komponist, einer der größten Gestalten der italienischen Oper",
+    "es": "Compositor, uno de los mayores protagonistas de la ópera italiana"
+   },
+   "luogoNascita": {
+    "it": "Lucca",
+    "en": "Lucca",
+    "fr": "Lucques",
+    "de": "Lucca",
+    "es": "Lucca"
+   },
+   "dataNascita": {
+    "it": "22 dicembre 1858",
+    "en": "22 December 1858",
+    "fr": "22 décembre 1858",
+    "de": "22. Dezember 1858",
+    "es": "22 de diciembre de 1858"
+   },
+   "luogoMorte": {
+    "it": "Bruxelles",
+    "en": "Brussels",
+    "fr": "Bruxelles",
+    "de": "Brüssel",
+    "es": "Bruselas"
+   },
+   "dataMorte": {
+    "it": "29 novembre 1924",
+    "en": "29 November 1924",
+    "fr": "29 novembre 1924",
+    "de": "29. November 1924",
+    "es": "29 de noviembre de 1924"
+   },
+   "biografia": {
+    "it": "Giacomo Puccini nacque a Lucca in una famiglia di musicisti che da generazioni ricopriva incarichi musicali presso la cattedrale e le principali istituzioni cittadine. Il padre, Michele Puccini, era compositore e insegnante. Alla sua morte, nel 1864, Giacomo era ancora bambino e la famiglia si trovò in difficoltà economiche.\n\nStudiò musica a Lucca, frequentando l'Istituto musicale cittadino, dove ebbe tra i suoi insegnanti Carlo Angeloni. Nel 1880 si trasferì a Milano per proseguire gli studi al Conservatorio. La sua carriera teatrale decollò con Le Villi e si consolidò con opere come Manon Lescaut, La bohème, Tosca e Madama Butterfly.\n\nPuccini mantenne sempre un rapporto profondo con la terra d'origine. La sua formazione lucchese, la tradizione musicale familiare e i primi anni di studio furono fondamentali per la sua identità artistica. Morì a Bruxelles nel 1924, mentre lavorava a Turandot, rimasta incompiuta e completata dopo la sua morte da Franco Alfano. Le sue spoglie riposano nella villa di famiglia a Torre del Lago.",
+    "en": "Giacomo Puccini was born in Lucca into a family of musicians who for generations had held musical posts at the cathedral and the city's main institutions. His father, Michele Puccini, was a composer and teacher. When he died in 1864, Giacomo was still a child and the family fell into financial difficulty.\n\nHe studied music in Lucca, attending the city's music institute, where his teachers included Carlo Angeloni. In 1880 he moved to Milan to continue his studies at the Conservatory. His theatrical career took off with Le Villi and was consolidated with operas such as Manon Lescaut, La bohème, Tosca and Madama Butterfly.\n\nPuccini always kept a deep bond with his homeland. His Lucchese training, the family musical tradition and his first years of study were fundamental to his artistic identity. He died in Brussels in 1924 while working on Turandot, which was left unfinished and completed after his death by Franco Alfano. His remains rest in the family villa at Torre del Lago.",
+    "fr": "Giacomo Puccini naquit à Lucques dans une famille de musiciens qui, depuis des générations, occupait des charges musicales à la cathédrale et dans les principales institutions de la ville. Son père, Michele Puccini, était compositeur et enseignant. À sa mort, en 1864, Giacomo était encore un enfant et la famille se trouva en difficulté économique.\n\nIl étudia la musique à Lucques, fréquentant l'institut musical de la ville, où il eut parmi ses professeurs Carlo Angeloni. En 1880, il s'installa à Milan pour poursuivre ses études au Conservatoire. Sa carrière théâtrale décolla avec Le Villi et se consolida avec des opéras comme Manon Lescaut, La bohème, Tosca et Madama Butterfly.\n\nPuccini garda toujours un rapport profond avec sa terre d'origine. Sa formation lucquoise, la tradition musicale familiale et ses premières années d'étude furent fondamentales pour son identité artistique. Il mourut à Bruxelles en 1924, alors qu'il travaillait à Turandot, restée inachevée et complétée après sa mort par Franco Alfano. Ses restes reposent dans la villa familiale de Torre del Lago.",
+    "de": "Giacomo Puccini wurde in Lucca in eine Musikerfamilie geboren, die seit Generationen musikalische Ämter am Dom und in den wichtigsten Einrichtungen der Stadt innehatte. Sein Vater Michele Puccini war Komponist und Lehrer. Als er 1864 starb, war Giacomo noch ein Kind, und die Familie geriet in wirtschaftliche Schwierigkeiten.\n\nEr studierte Musik in Lucca am städtischen Musikinstitut, wo zu seinen Lehrern Carlo Angeloni zählte. 1880 zog er nach Mailand, um am Konservatorium weiterzustudieren. Seine Theaterkarriere begann mit Le Villi und festigte sich mit Opern wie Manon Lescaut, La bohème, Tosca und Madama Butterfly.\n\nPuccini bewahrte stets eine tiefe Verbundenheit mit seiner Heimat. Seine lucchesische Ausbildung, die musikalische Familientradition und die ersten Studienjahre waren grundlegend für seine künstlerische Identität. Er starb 1924 in Brüssel, während er an Turandot arbeitete, die unvollendet blieb und nach seinem Tod von Franco Alfano vollendet wurde. Seine sterblichen Überreste ruhen in der Familienvilla in Torre del Lago.",
+    "es": "Giacomo Puccini nació en Lucca en una familia de músicos que desde hacía generaciones ocupaba cargos musicales en la catedral y en las principales instituciones de la ciudad. Su padre, Michele Puccini, era compositor y profesor. Cuando murió, en 1864, Giacomo era aún un niño y la familia se vio en dificultades económicas.\n\nEstudió música en Lucca, en el instituto musical de la ciudad, donde tuvo entre sus profesores a Carlo Angeloni. En 1880 se trasladó a Milán para proseguir sus estudios en el Conservatorio. Su carrera teatral despegó con Le Villi y se consolidó con óperas como Manon Lescaut, La bohème, Tosca y Madama Butterfly.\n\nPuccini mantuvo siempre una relación profunda con su tierra de origen. Su formación lucense, la tradición musical familiar y los primeros años de estudio fueron fundamentales para su identidad artística. Murió en Bruselas en 1924, mientras trabajaba en Turandot, que quedó inacabada y fue completada tras su muerte por Franco Alfano. Sus restos descansan en la villa familiar de Torre del Lago."
+   },
+   "curiosita": {
+    "it": [
+     "Fu battezzato con cinque nomi, in omaggio agli antenati della famiglia.",
+     "Apparteneva alla quinta generazione di una dinastia di musicisti attivi a Lucca.",
+     "Nel 1876 assistette a una rappresentazione dell'Aida di Verdi a Pisa: secondo il racconto biografico, il viaggio a piedi fino alla città vicina contribuì a rafforzare la sua vocazione teatrale.",
+     "La bohème debuttò a Torino nel 1896, Tosca a Roma nel 1900 e Madama Butterfly a Milano nel 1904.",
+     "La sua ultima opera, Turandot, si interrompe con la morte di Liù: il finale venne completato da Alfano utilizzando gli appunti lasciati dal compositore."
+    ],
+    "en": [
+     "He was baptised with five names, in homage to the family's ancestors.",
+     "He belonged to the fifth generation of a dynasty of musicians active in Lucca.",
+     "In 1876 he saw a performance of Verdi's Aida in Pisa: according to the biographical account, the journey on foot to the nearby city helped strengthen his theatrical vocation.",
+     "La bohème premiered in Turin in 1896, Tosca in Rome in 1900 and Madama Butterfly in Milan in 1904.",
+     "His last opera, Turandot, breaks off with the death of Liù: the ending was completed by Alfano using the composer's notes."
+    ],
+    "fr": [
+     "Il fut baptisé avec cinq prénoms, en hommage aux ancêtres de la famille.",
+     "Il appartenait à la cinquième génération d'une dynastie de musiciens actifs à Lucques.",
+     "En 1876, il assista à une représentation de l'Aïda de Verdi à Pise : selon le récit biographique, le voyage à pied jusqu'à la ville voisine contribua à renforcer sa vocation théâtrale.",
+     "La bohème fut créée à Turin en 1896, Tosca à Rome en 1900 et Madama Butterfly à Milan en 1904.",
+     "Son dernier opéra, Turandot, s'interrompt avec la mort de Liù : la fin fut achevée par Alfano à partir des notes laissées par le compositeur."
+    ],
+    "de": [
+     "Er wurde auf fünf Namen getauft, zu Ehren der Vorfahren der Familie.",
+     "Er gehörte zur fünften Generation einer in Lucca wirkenden Musikerdynastie.",
+     "Im Jahr 1876 sah er in Pisa eine Aufführung von Verdis Aida: Nach der biografischen Überlieferung stärkte der Fußmarsch in die Nachbarstadt seine Berufung zum Theater.",
+     "La bohème wurde 1896 in Turin uraufgeführt, Tosca 1900 in Rom und Madama Butterfly 1904 in Mailand.",
+     "Seine letzte Oper, Turandot, bricht mit dem Tod Liùs ab: Das Finale vervollständigte Alfano anhand der Notizen des Komponisten."
+    ],
+    "es": [
+     "Fue bautizado con cinco nombres, en homenaje a los antepasados de la familia.",
+     "Pertenecía a la quinta generación de una dinastía de músicos activos en Lucca.",
+     "En 1876 asistió a una representación de la Aida de Verdi en Pisa: según el relato biográfico, el viaje a pie hasta la ciudad vecina contribuyó a reforzar su vocación teatral.",
+     "La bohème se estrenó en Turín en 1896, Tosca en Roma en 1900 y Madama Butterfly en Milán en 1904.",
+     "Su última ópera, Turandot, se interrumpe con la muerte de Liù: el final fue completado por Alfano a partir de los apuntes dejados por el compositor."
+    ]
+   },
+   "luoghi": [
+    "puccini-museum-casa-natale"
+   ],
+   "luoghiNote": {
+    "puccini-museum-casa-natale": {
+     "tipo": {
+      "it": "Casa natale",
+      "en": "Birthplace",
+      "fr": "Maison natale",
+      "de": "Geburtshaus",
+      "es": "Casa natal"
+     },
+     "testo": {
+      "it": "È il luogo della sua nascita, oggi museo dedicato alla sua vita.",
+      "en": "It is the place of his birth, today a museum dedicated to his life.",
+      "fr": "C'est le lieu de sa naissance, aujourd'hui musée consacré à sa vie.",
+      "de": "Es ist sein Geburtsort, heute ein seinem Leben gewidmetes Museum.",
+      "es": "Es el lugar de su nacimiento, hoy museo dedicado a su vida."
+     }
+    }
+   },
+   "collegati": [
+    {
+     "id": "alfredo-catalani",
+     "testo": {
+      "it": "Compositore lucchese e amico di Puccini durante gli anni milanesi.",
+      "en": "Lucchese composer and friend of Puccini during his Milan years.",
+      "fr": "Compositeur lucquois et ami de Puccini pendant les années milanaises.",
+      "de": "Lucchesischer Komponist und Freund Puccinis in den Mailänder Jahren.",
+      "es": "Compositor lucense y amigo de Puccini durante los años milaneses."
+     }
+    }
+   ]
+  },
+  {
+   "id": "alfredo-catalani",
+   "nome": "Alfredo Catalani",
+   "ordine": 1854,
+   "nascita": 1854,
+   "morte": 1893,
+   "professione": {
+    "it": "Compositore operistico, figura di rilievo della musica italiana di fine Ottocento",
+    "en": "Opera composer, a leading figure of late 19th-century Italian music",
+    "fr": "Compositeur d'opéra, figure de premier plan de la musique italienne de la fin du XIXe siècle",
+    "de": "Opernkomponist, bedeutende Gestalt der italienischen Musik des späten 19. Jahrhunderts",
+    "es": "Compositor de ópera, figura destacada de la música italiana de finales del siglo XIX"
+   },
+   "luogoNascita": {
+    "it": "Lucca",
+    "en": "Lucca",
+    "fr": "Lucques",
+    "de": "Lucca",
+    "es": "Lucca"
+   },
+   "dataNascita": {
+    "it": "19 giugno 1854",
+    "en": "19 June 1854",
+    "fr": "19 juin 1854",
+    "de": "19. Juni 1854",
+    "es": "19 de junio de 1854"
+   },
+   "luogoMorte": {
+    "it": "Milano",
+    "en": "Milan",
+    "fr": "Milan",
+    "de": "Mailand",
+    "es": "Milán"
+   },
+   "dataMorte": {
+    "it": "7 agosto 1893",
+    "en": "7 August 1893",
+    "fr": "7 août 1893",
+    "de": "7. August 1893",
+    "es": "7 de agosto de 1893"
+   },
+   "biografia": {
+    "it": "Alfredo Catalani nacque a Lucca in una famiglia legata alla musica. Il padre Eugenio era pianista e insegnante; la madre, Giuseppina Picconi, aveva fondato un istituto di educazione femminile tra i più stimati della città.\n\nStudiò con Fortunato Magi e proseguì la propria formazione al Conservatorio di Parigi e successivamente a Milano, dove ebbe come maestro Antonio Bazzini. Entrò in contatto con l'ambiente musicale milanese e con compositori come Amilcare Ponchielli e Arrigo Boito.\n\nLa sua produzione comprende opere come La falce, Elda, Dejanice, Edmea, Loreley e La Wally. Quest'ultima, rappresentata nel 1892, è considerata il suo capolavoro. La sua musica mostra l'interesse per il teatro romantico e per le atmosfere nordiche, con una sensibilità diversa da quella del verismo allora emergente.\n\nMorì a Milano a soli 39 anni, dopo una lunga malattia. La sua carriera, pur breve, gli assicurò un posto importante nella storia dell'opera italiana.",
+    "en": "Alfredo Catalani was born in Lucca into a family tied to music. His father Eugenio was a pianist and teacher; his mother, Giuseppina Picconi, had founded one of the city's most esteemed girls' educational institutes.\n\nHe studied with Fortunato Magi and continued his training at the Paris Conservatoire and later in Milan, where his teacher was Antonio Bazzini. He came into contact with the Milanese musical world and with composers such as Amilcare Ponchielli and Arrigo Boito.\n\nHis output includes operas such as La falce, Elda, Dejanice, Edmea, Loreley and La Wally. The latter, performed in 1892, is considered his masterpiece. His music shows an interest in Romantic theatre and Nordic atmospheres, with a sensibility different from the verismo then emerging.\n\nHe died in Milan at only 39, after a long illness. His career, though short, secured him an important place in the history of Italian opera.",
+    "fr": "Alfredo Catalani naquit à Lucques dans une famille liée à la musique. Son père Eugenio était pianiste et enseignant ; sa mère, Giuseppina Picconi, avait fondé un institut d'éducation féminine parmi les plus estimés de la ville.\n\nIl étudia avec Fortunato Magi et poursuivit sa formation au Conservatoire de Paris puis à Milan, où il eut pour maître Antonio Bazzini. Il entra en contact avec le milieu musical milanais et avec des compositeurs comme Amilcare Ponchielli et Arrigo Boito.\n\nSa production comprend des opéras comme La falce, Elda, Dejanice, Edmea, Loreley et La Wally. Cette dernière, représentée en 1892, est considérée comme son chef-d'œuvre. Sa musique montre un intérêt pour le théâtre romantique et les atmosphères nordiques, avec une sensibilité différente de celle du vérisme alors émergent.\n\nIl mourut à Milan à seulement 39 ans, après une longue maladie. Sa carrière, bien que brève, lui assura une place importante dans l'histoire de l'opéra italien.",
+    "de": "Alfredo Catalani wurde in Lucca in eine der Musik verbundene Familie geboren. Sein Vater Eugenio war Pianist und Lehrer; seine Mutter Giuseppina Picconi hatte eines der angesehensten Mädcheninstitute der Stadt gegründet.\n\nEr studierte bei Fortunato Magi und setzte seine Ausbildung am Pariser Konservatorium und später in Mailand fort, wo Antonio Bazzini sein Lehrer war. Er kam in Kontakt mit dem Mailänder Musikleben und mit Komponisten wie Amilcare Ponchielli und Arrigo Boito.\n\nZu seinem Werk zählen Opern wie La falce, Elda, Dejanice, Edmea, Loreley und La Wally. Letztere, 1892 aufgeführt, gilt als sein Meisterwerk. Seine Musik zeigt Interesse am romantischen Theater und an nordischen Stimmungen, mit einer anderen Sensibilität als der damals aufkommende Verismo.\n\nEr starb mit nur 39 Jahren in Mailand nach langer Krankheit. Seine Laufbahn sicherte ihm, wenn auch kurz, einen wichtigen Platz in der Geschichte der italienischen Oper.",
+    "es": "Alfredo Catalani nació en Lucca en una familia ligada a la música. Su padre Eugenio era pianista y profesor; su madre, Giuseppina Picconi, había fundado uno de los institutos de educación femenina más estimados de la ciudad.\n\nEstudió con Fortunato Magi y prosiguió su formación en el Conservatorio de París y después en Milán, donde tuvo como maestro a Antonio Bazzini. Entró en contacto con el ambiente musical milanés y con compositores como Amilcare Ponchielli y Arrigo Boito.\n\nSu producción incluye óperas como La falce, Elda, Dejanice, Edmea, Loreley y La Wally. Esta última, representada en 1892, se considera su obra maestra. Su música muestra interés por el teatro romántico y por las atmósferas nórdicas, con una sensibilidad distinta de la del verismo entonces emergente.\n\nMurió en Milán con solo 39 años, tras una larga enfermedad. Su carrera, aunque breve, le aseguró un lugar importante en la historia de la ópera italiana."
+   },
+   "curiosita": {
+    "it": [
+     "La sua famiglia era profondamente inserita nella vita musicale lucchese: il nonno Domenico era musicista e accordatore di pianoforti.",
+     "La prima importante composizione eseguita pubblicamente fu una messa a quattro voci con orchestra nella chiesa di San Paolino.",
+     "Il soggiorno parigino gli permise di confrontarsi con un ambiente musicale internazionale.",
+     "La Wally è tratta dal romanzo Die Geier-Wally di Wilhelmine von Hillern.",
+     "Puccini gli fu vicino negli anni della formazione milanese; i due compositori ebbero un rapporto di amicizia e stima, pur seguendo strade artistiche differenti."
+    ],
+    "en": [
+     "His family was deeply rooted in Lucca's musical life: his grandfather Domenico was a musician and piano tuner.",
+     "His first important composition performed in public was a four-voice mass with orchestra in the church of San Paolino.",
+     "His stay in Paris let him engage with an international musical environment.",
+     "La Wally is based on the novel Die Geier-Wally by Wilhelmine von Hillern.",
+     "Puccini was close to him during his Milan years of training; the two composers shared friendship and esteem, though following different artistic paths."
+    ],
+    "fr": [
+     "Sa famille était profondément insérée dans la vie musicale lucquoise : son grand-père Domenico était musicien et accordeur de pianos.",
+     "Sa première composition importante exécutée en public fut une messe à quatre voix avec orchestre dans l'église San Paolino.",
+     "Son séjour parisien lui permit de se confronter à un milieu musical international.",
+     "La Wally est tirée du roman Die Geier-Wally de Wilhelmine von Hillern.",
+     "Puccini fut proche de lui pendant ses années de formation milanaises ; les deux compositeurs eurent un rapport d'amitié et d'estime, tout en suivant des voies artistiques différentes."
+    ],
+    "de": [
+     "Seine Familie war tief im lucchesischen Musikleben verwurzelt: Sein Großvater Domenico war Musiker und Klavierstimmer.",
+     "Seine erste bedeutende öffentlich aufgeführte Komposition war eine vierstimmige Messe mit Orchester in der Kirche San Paolino.",
+     "Der Pariser Aufenthalt erlaubte ihm die Auseinandersetzung mit einem internationalen Musikumfeld.",
+     "La Wally beruht auf dem Roman Die Geier-Wally von Wilhelmine von Hillern.",
+     "Puccini stand ihm in seinen Mailänder Ausbildungsjahren nahe; die beiden Komponisten verband Freundschaft und Wertschätzung, auch wenn sie unterschiedliche künstlerische Wege gingen."
+    ],
+    "es": [
+     "Su familia estaba profundamente inserta en la vida musical lucense: su abuelo Domenico era músico y afinador de pianos.",
+     "Su primera composición importante ejecutada en público fue una misa a cuatro voces con orquesta en la iglesia de San Paolino.",
+     "La estancia parisina le permitió confrontarse con un ambiente musical internacional.",
+     "La Wally está basada en la novela Die Geier-Wally de Wilhelmine von Hillern.",
+     "Puccini estuvo cerca de él durante los años de formación milaneses; los dos compositores tuvieron una relación de amistad y estima, aunque siguieron caminos artísticos distintos."
+    ]
+   },
+   "luoghi": [],
+   "luoghiNote": {},
+   "collegati": [
+    {
+     "id": "giacomo-puccini",
+     "testo": {
+      "it": "Amico e collega, entrambi esponenti della tradizione musicale lucchese.",
+      "en": "Friend and colleague, both representatives of Lucca's musical tradition.",
+      "fr": "Ami et collègue, tous deux représentants de la tradition musicale lucquoise.",
+      "de": "Freund und Kollege, beide Vertreter der lucchesischen Musiktradition.",
+      "es": "Amigo y colega, ambos exponentes de la tradición musical lucense."
+     }
+    }
+   ]
+  },
+  {
+   "id": "carlo-del-prete",
+   "nome": "Carlo Del Prete",
+   "ordine": 1897,
+   "nascita": 1897,
+   "morte": 1928,
+   "professione": {
+    "it": "Ufficiale della Regia Aeronautica e aviatore, protagonista di importanti imprese transatlantiche",
+    "en": "Officer of the Regia Aeronautica and aviator, protagonist of major transatlantic flights",
+    "fr": "Officier de la Regia Aeronautica et aviateur, protagoniste d'importantes traversées transatlantiques",
+    "de": "Offizier der Regia Aeronautica und Pilot, Protagonist bedeutender Transatlantikflüge",
+    "es": "Oficial de la Regia Aeronautica y aviador, protagonista de importantes hazañas transatlánticas"
+   },
+   "luogoNascita": {
+    "it": "Lucca",
+    "en": "Lucca",
+    "fr": "Lucques",
+    "de": "Lucca",
+    "es": "Lucca"
+   },
+   "dataNascita": {
+    "it": "21 agosto 1897",
+    "en": "21 August 1897",
+    "fr": "21 août 1897",
+    "de": "21. August 1897",
+    "es": "21 de agosto de 1897"
+   },
+   "luogoMorte": {
+    "it": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "fr": "Rio de Janeiro",
+    "de": "Rio de Janeiro",
+    "es": "Río de Janeiro"
+   },
+   "dataMorte": {
+    "it": "16 agosto 1928",
+    "en": "16 August 1928",
+    "fr": "16 août 1928",
+    "de": "16. August 1928",
+    "es": "16 de agosto de 1928"
+   },
+   "biografia": {
+    "it": "Carlo Del Prete nacque a Lucca e compì i primi studi nella città natale. Nel 1912 entrò all'Accademia Navale di Livorno e partecipò, ancora allievo, alla guerra italo-turca. Durante la Prima guerra mondiale prestò servizio nella Regia Marina, anche a bordo di sommergibili.\n\nLa passione per il volo maturò durante il conflitto. Dopo aver conseguito il brevetto di pilota di idrovolante nel 1922, passò all'aviazione e si distinse per abilità tecnica e coraggio.\n\nNel 1927 partecipò con Francesco De Pinedo alla grande impresa aerea attraverso l'Atlantico e le Americhe. L'anno successivo, insieme ad Arturo Ferrarin, stabilì un primato mondiale di durata e distanza in circuito chiuso e prese parte alla trasvolata senza scalo da Roma al Brasile, compiuta con un aereo terrestre.\n\nPoco dopo l'impresa, un incidente aereo a Rio de Janeiro gli provocò ferite gravissime. Morì il 16 agosto 1928, pochi giorni prima del suo trentunesimo compleanno. Ricevette la medaglia d'oro al valore aeronautico.",
+    "en": "Carlo Del Prete was born in Lucca and did his first studies in his home city. In 1912 he entered the Naval Academy in Livorno and, still a cadet, took part in the Italo-Turkish War. During the First World War he served in the Regia Marina, including aboard submarines.\n\nHis passion for flight matured during the conflict. After earning his seaplane pilot's licence in 1922, he moved to aviation and stood out for technical skill and courage.\n\nIn 1927 he took part with Francesco De Pinedo in the great aerial expedition across the Atlantic and the Americas. The following year, together with Arturo Ferrarin, he set a world record for duration and distance in a closed circuit and took part in the non-stop flight from Rome to Brazil, made with a landplane.\n\nShortly after the feat, an air accident in Rio de Janeiro left him gravely injured. He died on 16 August 1928, a few days before his thirty-first birthday. He was awarded the gold medal for aeronautical valour.",
+    "fr": "Carlo Del Prete naquit à Lucques et fit ses premières études dans sa ville natale. En 1912, il entra à l'Académie navale de Livourne et participa, encore élève, à la guerre italo-turque. Pendant la Première Guerre mondiale, il servit dans la Regia Marina, y compris à bord de sous-marins.\n\nLa passion du vol mûrit pendant le conflit. Après avoir obtenu en 1922 le brevet de pilote d'hydravion, il passa à l'aviation et se distingua par son habileté technique et son courage.\n\nEn 1927, il participa avec Francesco De Pinedo à la grande entreprise aérienne à travers l'Atlantique et les Amériques. L'année suivante, avec Arturo Ferrarin, il établit un record mondial de durée et de distance en circuit fermé et prit part à la traversée sans escale de Rome au Brésil, accomplie avec un avion terrestre.\n\nPeu après l'exploit, un accident d'avion à Rio de Janeiro lui causa de très graves blessures. Il mourut le 16 août 1928, quelques jours avant son trente et unième anniversaire. Il reçut la médaille d'or de la valeur aéronautique.",
+    "de": "Carlo Del Prete wurde in Lucca geboren und absolvierte seine ersten Studien in der Heimatstadt. 1912 trat er in die Marineakademie von Livorno ein und nahm noch als Zögling am Italienisch-Türkischen Krieg teil. Im Ersten Weltkrieg diente er in der Regia Marina, auch an Bord von U-Booten.\n\nDie Leidenschaft für das Fliegen reifte während des Krieges. Nachdem er 1922 den Pilotenschein für Wasserflugzeuge erworben hatte, wechselte er zur Luftfahrt und zeichnete sich durch technisches Können und Mut aus.\n\nIm Jahr 1927 nahm er mit Francesco De Pinedo an der großen Flugunternehmung über den Atlantik und die Amerikas teil. Im folgenden Jahr stellte er zusammen mit Arturo Ferrarin einen Weltrekord für Dauer und Distanz auf geschlossener Strecke auf und beteiligte sich am Nonstop-Flug von Rom nach Brasilien, der mit einem Landflugzeug durchgeführt wurde.\n\nKurz nach der Unternehmung verletzte ihn ein Flugunfall in Rio de Janeiro schwer. Er starb am 16. August 1928, wenige Tage vor seinem einunddreißigsten Geburtstag. Er erhielt die Goldmedaille für fliegerische Tapferkeit.",
+    "es": "Carlo Del Prete nació en Lucca y realizó sus primeros estudios en su ciudad natal. En 1912 ingresó en la Academia Naval de Livorno y participó, aún como alumno, en la guerra ítalo-turca. Durante la Primera Guerra Mundial sirvió en la Regia Marina, también a bordo de submarinos.\n\nLa pasión por el vuelo maduró durante el conflicto. Tras obtener en 1922 el título de piloto de hidroavión, pasó a la aviación y se distinguió por su habilidad técnica y su valor.\n\nEn 1927 participó con Francesco De Pinedo en la gran hazaña aérea a través del Atlántico y las Américas. Al año siguiente, junto con Arturo Ferrarin, estableció un récord mundial de duración y distancia en circuito cerrado y participó en la travesía sin escalas de Roma a Brasil, realizada con un avión terrestre.\n\nPoco después de la hazaña, un accidente aéreo en Río de Janeiro le causó gravísimas heridas. Murió el 16 de agosto de 1928, pocos días antes de cumplir treinta y un años. Recibió la medalla de oro al valor aeronáutico."
+   },
+   "curiosita": {
+    "it": [
+     "Prima di diventare aviatore fu ufficiale della Marina e partecipò alla Prima guerra mondiale.",
+     "Nel febbraio 1918 prese parte alla missione di scorta dei MAS coinvolti nella cosiddetta beffa di Buccari.",
+     "Nel 1927 fu secondo pilota e ufficiale di rotta nell'impresa aerea di Francesco De Pinedo.",
+     "La trasvolata Roma-Brasile del 1928 fu una delle grandi imprese dell'aviazione italiana del periodo.",
+     "La sua morte avvenne in Brasile, dove era giunto dopo il successo della trasvolata."
+    ],
+    "en": [
+     "Before becoming an aviator he was a Navy officer and took part in the First World War.",
+     "In February 1918 he took part in the escort mission for the MAS boats involved in the so-called Beffa di Buccari (Bakar mockery).",
+     "In 1927 he was second pilot and navigation officer in Francesco De Pinedo's aerial expedition.",
+     "The 1928 Rome–Brazil flight was one of the great feats of Italian aviation of the period.",
+     "His death occurred in Brazil, where he had arrived after the success of the flight."
+    ],
+    "fr": [
+     "Avant de devenir aviateur, il fut officier de marine et participa à la Première Guerre mondiale.",
+     "En février 1918, il prit part à la mission d'escorte des MAS impliqués dans la célèbre « beffa di Buccari » (raid de Bakar).",
+     "En 1927, il fut second pilote et officier de route dans l'entreprise aérienne de Francesco De Pinedo.",
+     "La traversée Rome-Brésil de 1928 fut l'un des grands exploits de l'aviation italienne de l'époque.",
+     "Sa mort survint au Brésil, où il était arrivé après le succès de la traversée."
+    ],
+    "de": [
+     "Bevor er Pilot wurde, war er Marineoffizier und nahm am Ersten Weltkrieg teil.",
+     "Im Februar 1918 nahm er an der Begleitmission der MAS-Boote teil, die an der sogenannten Beffa di Buccari beteiligt waren.",
+     "Im Jahr 1927 war er zweiter Pilot und Navigationsoffizier bei der Flugunternehmung von Francesco De Pinedo.",
+     "Der Flug Rom–Brasilien von 1928 war eine der großen Taten der italienischen Luftfahrt jener Zeit.",
+     "Sein Tod ereignete sich in Brasilien, wohin er nach dem Erfolg des Fluges gekommen war."
+    ],
+    "es": [
+     "Antes de ser aviador fue oficial de la Marina y participó en la Primera Guerra Mundial.",
+     "En febrero de 1918 participó en la misión de escolta de los MAS implicados en la llamada beffa di Buccari.",
+     "En 1927 fue segundo piloto y oficial de ruta en la hazaña aérea de Francesco De Pinedo.",
+     "La travesía Roma-Brasil de 1928 fue una de las grandes hazañas de la aviación italiana de la época.",
+     "Su muerte ocurrió en Brasil, adonde había llegado tras el éxito de la travesía."
+    ]
+   },
+   "luoghi": [],
+   "luoghiNote": {},
+   "collegati": []
+  },
+  {
+   "id": "carlo-ludovico-ragghianti",
+   "nome": "Carlo Ludovico Ragghianti",
+   "ordine": 1910,
+   "nascita": 1910,
+   "morte": 1987,
+   "professione": {
+    "it": "Storico e critico d'arte, docente universitario, antifascista e uomo politico",
+    "en": "Art historian and critic, university professor, anti-fascist and politician",
+    "fr": "Historien et critique d'art, professeur d'université, antifasciste et homme politique",
+    "de": "Kunsthistoriker und Kritiker, Universitätsprofessor, Antifaschist und Politiker",
+    "es": "Historiador y crítico de arte, profesor universitario, antifascista y político"
+   },
+   "luogoNascita": {
+    "it": "Lucca",
+    "en": "Lucca",
+    "fr": "Lucques",
+    "de": "Lucca",
+    "es": "Lucca"
+   },
+   "dataNascita": {
+    "it": "18 marzo 1910",
+    "en": "18 March 1910",
+    "fr": "18 mars 1910",
+    "de": "18. März 1910",
+    "es": "18 de marzo de 1910"
+   },
+   "luogoMorte": {
+    "it": "Firenze",
+    "en": "Florence",
+    "fr": "Florence",
+    "de": "Florenz",
+    "es": "Florencia"
+   },
+   "dataMorte": {
+    "it": "3 agosto 1987",
+    "en": "3 August 1987",
+    "fr": "3 août 1987",
+    "de": "3. August 1987",
+    "es": "3 de agosto de 1987"
+   },
+   "biografia": {
+    "it": "Carlo Ludovico Ragghianti nacque a Lucca e vi trascorse gli anni della formazione. Fin da giovane si interessò alla storia dell'arte, alla letteratura e alla cultura europea. Nel 1928 entrò alla Scuola Normale Superiore di Pisa, dove approfondì gli studi storico-artistici e sviluppò un metodo critico originale, influenzato soprattutto da Benedetto Croce.\n\nNel 1935 fondò con Roberto Longhi la rivista Critica d'Arte. La sua attività scientifica si accompagnò presto all'impegno politico: antifascista, fu tra i fondatori del Partito d'Azione e partecipò alla Resistenza. Dopo la Liberazione ricoprì incarichi di governo e contribuì alla ricostruzione delle istituzioni culturali italiane.\n\nFu anche un innovatore nel rapporto tra cinema e arti visive. Ideò i cosiddetti critofilm, documentari nei quali il linguaggio cinematografico diventava strumento di interpretazione e analisi delle opere d'arte.\n\nIl suo legame con Lucca si concretizzò soprattutto nel 1981, quando, insieme alla moglie Licia Collobi, donò la propria biblioteca, la fototeca e l'archivio per creare un centro permanente di studi sull'arte. Da questa iniziativa nacque la Fondazione Ragghianti, ancora oggi attiva nel Complesso monumentale di San Micheletto.",
+    "en": "Carlo Ludovico Ragghianti was born in Lucca and spent his formative years there. From a young age he was interested in art history, literature and European culture. In 1928 he entered the Scuola Normale Superiore in Pisa, where he deepened his art-historical studies and developed an original critical method, influenced above all by Benedetto Croce.\n\nIn 1935 he founded the journal Critica d'Arte with Roberto Longhi. His scholarly work was soon joined by political commitment: an anti-fascist, he was among the founders of the Partito d'Azione and took part in the Resistance. After the Liberation he held government posts and contributed to rebuilding Italy's cultural institutions.\n\nHe was also an innovator in the relationship between cinema and the visual arts. He devised the so-called critofilm, documentaries in which cinematic language became a tool for interpreting and analysing works of art.\n\nHis link with Lucca took concrete form above all in 1981, when, together with his wife Licia Collobi, he donated his library, photographic archive and papers to create a permanent centre for the study of art. From this initiative came the Ragghianti Foundation, still active today in the monumental complex of San Micheletto.",
+    "fr": "Carlo Ludovico Ragghianti naquit à Lucques et y passa ses années de formation. Dès sa jeunesse, il s'intéressa à l'histoire de l'art, à la littérature et à la culture européenne. En 1928, il entra à l'École normale supérieure de Pise, où il approfondit les études historico-artistiques et développa une méthode critique originale, influencée surtout par Benedetto Croce.\n\nEn 1935, il fonda avec Roberto Longhi la revue Critica d'Arte. Son activité scientifique s'accompagna bientôt d'un engagement politique : antifasciste, il fut parmi les fondateurs du Partito d'Azione et participa à la Résistance. Après la Libération, il occupa des fonctions gouvernementales et contribua à la reconstruction des institutions culturelles italiennes.\n\nIl fut aussi un innovateur dans le rapport entre cinéma et arts visuels. Il imagina les « critofilm », documentaires dans lesquels le langage cinématographique devenait instrument d'interprétation et d'analyse des œuvres d'art.\n\nSon lien avec Lucques se concrétisa surtout en 1981, quand, avec son épouse Licia Collobi, il fit don de sa bibliothèque, de sa photothèque et de ses archives pour créer un centre permanent d'études sur l'art. De cette initiative naquit la Fondation Ragghianti, toujours active dans l'ensemble monumental de San Micheletto.",
+    "de": "Carlo Ludovico Ragghianti wurde in Lucca geboren und verbrachte dort seine Bildungsjahre. Schon früh interessierte er sich für Kunstgeschichte, Literatur und europäische Kultur. 1928 trat er in die Scuola Normale Superiore in Pisa ein, wo er die kunstgeschichtlichen Studien vertiefte und eine eigene kritische Methode entwickelte, vor allem beeinflusst von Benedetto Croce.\n\nIm Jahr 1935 gründete er mit Roberto Longhi die Zeitschrift Critica d'Arte. Der wissenschaftlichen Tätigkeit folgte bald das politische Engagement: Als Antifaschist gehörte er zu den Gründern des Partito d'Azione und nahm am Widerstand teil. Nach der Befreiung bekleidete er Regierungsämter und trug zum Wiederaufbau der italienischen Kulturinstitutionen bei.\n\nEr war auch ein Neuerer im Verhältnis von Film und bildender Kunst. Er schuf die sogenannten Critofilm, Dokumentarfilme, in denen die Filmsprache zum Instrument der Deutung und Analyse von Kunstwerken wurde.\n\nSeine Verbindung zu Lucca wurde vor allem 1981 konkret, als er gemeinsam mit seiner Frau Licia Collobi seine Bibliothek, sein Fotoarchiv und sein Archiv stiftete, um ein dauerhaftes Zentrum für Kunststudien zu schaffen. Aus dieser Initiative entstand die Fondazione Ragghianti, die noch heute im Denkmalkomplex San Micheletto wirkt.",
+    "es": "Carlo Ludovico Ragghianti nació en Lucca y pasó allí sus años de formación. Desde joven se interesó por la historia del arte, la literatura y la cultura europea. En 1928 ingresó en la Scuola Normale Superiore de Pisa, donde profundizó en los estudios histórico-artísticos y desarrolló un método crítico original, influido sobre todo por Benedetto Croce.\n\nEn 1935 fundó con Roberto Longhi la revista Critica d'Arte. Su actividad científica se acompañó pronto de compromiso político: antifascista, fue uno de los fundadores del Partito d'Azione y participó en la Resistencia. Tras la Liberación ocupó cargos de gobierno y contribuyó a la reconstrucción de las instituciones culturales italianas.\n\nFue también un innovador en la relación entre cine y artes visuales. Ideó los llamados critofilm, documentales en los que el lenguaje cinematográfico se convertía en instrumento de interpretación y análisis de las obras de arte.\n\nSu vínculo con Lucca se concretó sobre todo en 1981, cuando, junto con su esposa Licia Collobi, donó su biblioteca, su fototeca y su archivo para crear un centro permanente de estudios sobre el arte. De esta iniciativa nació la Fundación Ragghianti, aún hoy activa en el complejo monumental de San Micheletto."
+   },
+   "curiosita": {
+    "it": [
+     "Nel 1927 subì un'aggressione da parte di fascisti a causa delle sue posizioni antifasciste.",
+     "Fu tra i protagonisti della Resistenza in Toscana e presiedette il Comitato di Liberazione Nazionale regionale.",
+     "Nel 1945 ricoprì l'incarico di sottosegretario alla Pubblica Istruzione nel governo Parri.",
+     "Fu tra i primi studiosi italiani a esplorare sistematicamente il rapporto tra cinema e arti figurative.",
+     "La Fondazione che porta il suo nome nacque grazie alla donazione di un patrimonio librario, fotografico e documentario di grande valore."
+    ],
+    "en": [
+     "In 1927 he was attacked by fascists because of his anti-fascist positions.",
+     "He was among the protagonists of the Resistance in Tuscany and chaired the regional National Liberation Committee.",
+     "In 1945 he served as undersecretary for Public Education in the Parri government.",
+     "He was among the first Italian scholars to systematically explore the relationship between cinema and the figurative arts.",
+     "The Foundation that bears his name arose thanks to the donation of a library, photographic and documentary heritage of great value."
+    ],
+    "fr": [
+     "En 1927, il subit une agression de la part de fascistes à cause de ses positions antifascistes.",
+     "Il fut l'un des protagonistes de la Résistance en Toscane et présida le Comité de libération nationale régional.",
+     "En 1945, il occupa la charge de sous-secrétaire à l'Instruction publique dans le gouvernement Parri.",
+     "Il fut parmi les premiers chercheurs italiens à explorer systématiquement le rapport entre cinéma et arts figuratifs.",
+     "La Fondation qui porte son nom naquit grâce au don d'un patrimoine de livres, de photographies et de documents d'une grande valeur."
+    ],
+    "de": [
+     "Im Jahr 1927 wurde er wegen seiner antifaschistischen Haltung von Faschisten angegriffen.",
+     "Er gehörte zu den Protagonisten des Widerstands in der Toskana und leitete das regionale Nationale Befreiungskomitee.",
+     "Im Jahr 1945 war er Unterstaatssekretär für den öffentlichen Unterricht in der Regierung Parri.",
+     "Er gehörte zu den ersten italienischen Gelehrten, die das Verhältnis zwischen Film und bildender Kunst systematisch erforschten.",
+     "Die nach ihm benannte Stiftung entstand dank der Schenkung eines Bestands an Büchern, Fotos und Dokumenten von hohem Wert."
+    ],
+    "es": [
+     "En 1927 sufrió una agresión por parte de fascistas a causa de sus posiciones antifascistas.",
+     "Fue uno de los protagonistas de la Resistencia en Toscana y presidió el Comité de Liberación Nacional regional.",
+     "En 1945 ocupó el cargo de subsecretario de Instrucción Pública en el gobierno Parri.",
+     "Fue uno de los primeros estudiosos italianos en explorar sistemáticamente la relación entre cine y artes figurativas.",
+     "La Fundación que lleva su nombre nació gracias a la donación de un patrimonio de libros, fotografías y documentos de gran valor."
+    ]
+   },
+   "luoghi": [],
+   "luoghiNote": {},
+   "collegati": []
+  },
+  {
+   "id": "mario-tobino",
+   "nome": "Mario Tobino",
+   "ordine": 1910,
+   "nascita": 1910,
+   "morte": 1991,
+   "professione": {
+    "it": "Medico psichiatra e scrittore",
+    "en": "Psychiatrist and writer",
+    "fr": "Médecin psychiatre et écrivain",
+    "de": "Psychiater und Schriftsteller",
+    "es": "Médico psiquiatra y escritor"
+   },
+   "luogoNascita": {
+    "it": "Viareggio",
+    "en": "Viareggio",
+    "fr": "Viareggio",
+    "de": "Viareggio",
+    "es": "Viareggio"
+   },
+   "dataNascita": {
+    "it": "16 gennaio 1910",
+    "en": "16 January 1910",
+    "fr": "16 janvier 1910",
+    "de": "16. Januar 1910",
+    "es": "16 de enero de 1910"
+   },
+   "luogoMorte": {
+    "it": "Agrigento",
+    "en": "Agrigento",
+    "fr": "Agrigente",
+    "de": "Agrigent",
+    "es": "Agrigento"
+   },
+   "dataMorte": {
+    "it": "11 dicembre 1991",
+    "en": "11 December 1991",
+    "fr": "11 décembre 1991",
+    "de": "11. Dezember 1991",
+    "es": "11 de diciembre de 1991"
+   },
+   "biografia": {
+    "it": "Mario Tobino nacque a Viareggio, allora in provincia di Lucca. Dopo gli studi di medicina e la specializzazione in neurologia e psichiatria, lavorò in diversi ospedali italiani. Il suo legame più importante con il territorio lucchese iniziò nel 1942, quando venne assegnato all'ospedale psichiatrico di Maggiano, nei pressi di Lucca.\n\nQui trascorse gran parte della propria vita professionale, fino al pensionamento nel 1980. L'esperienza quotidiana con i pazienti e con l'istituzione manicomiale divenne una materia centrale della sua narrativa. Nei suoi libri raccontò la vita degli internati, le contraddizioni dell'assistenza psichiatrica e il rapporto tra malattia, libertà e dignità umana.\n\nTra le sue opere più note figurano Le libere donne di Magliano (1953), Per le antiche scale (1972) e Gli ultimi giorni di Magliano (1982). La sua scrittura contribuì a portare all'attenzione del grande pubblico la realtà degli ospedali psichiatrici.\n\nMorì ad Agrigento nel 1991, durante un viaggio per ritirare il Premio Pirandello. Fu sepolto a Viareggio.",
+    "en": "Mario Tobino was born in Viareggio, then in the province of Lucca. After studying medicine and specialising in neurology and psychiatry, he worked in several Italian hospitals. His most important link with the Lucca area began in 1942, when he was assigned to the psychiatric hospital of Maggiano, near Lucca.\n\nHere he spent most of his professional life, until retiring in 1980. The daily experience with patients and with the asylum institution became a central subject of his fiction. In his books he told of the lives of the inmates, the contradictions of psychiatric care and the relationship between illness, freedom and human dignity.\n\nAmong his best-known works are Le libere donne di Magliano (1953), Per le antiche scale (1972) and Gli ultimi giorni di Magliano (1982). His writing helped bring the reality of psychiatric hospitals to the attention of the general public.\n\nHe died in Agrigento in 1991, during a trip to collect the Pirandello Prize. He was buried in Viareggio.",
+    "fr": "Mario Tobino naquit à Viareggio, alors dans la province de Lucques. Après des études de médecine et une spécialisation en neurologie et psychiatrie, il travailla dans plusieurs hôpitaux italiens. Son lien le plus important avec le territoire lucquois commença en 1942, quand il fut affecté à l'hôpital psychiatrique de Maggiano, près de Lucques.\n\nIl y passa une grande partie de sa vie professionnelle, jusqu'à sa retraite en 1980. L'expérience quotidienne avec les patients et l'institution asilaire devint une matière centrale de sa narration. Dans ses livres, il raconta la vie des internés, les contradictions de l'assistance psychiatrique et le rapport entre maladie, liberté et dignité humaine.\n\nParmi ses œuvres les plus connues figurent Le libere donne di Magliano (1953), Per le antiche scale (1972) et Gli ultimi giorni di Magliano (1982). Son écriture contribua à porter à l'attention du grand public la réalité des hôpitaux psychiatriques.\n\nIl mourut à Agrigente en 1991, lors d'un voyage pour recevoir le prix Pirandello. Il fut enterré à Viareggio.",
+    "de": "Mario Tobino wurde in Viareggio geboren, damals in der Provinz Lucca. Nach dem Medizinstudium und der Spezialisierung in Neurologie und Psychiatrie arbeitete er in mehreren italienischen Krankenhäusern. Seine wichtigste Verbindung zum Gebiet von Lucca begann 1942, als er der psychiatrischen Klinik von Maggiano bei Lucca zugewiesen wurde.\n\nDort verbrachte er den größten Teil seines Berufslebens bis zur Pensionierung 1980. Die tägliche Erfahrung mit den Patienten und mit der Anstalt wurde zu einem zentralen Stoff seiner Erzählkunst. In seinen Büchern erzählte er vom Leben der Insassen, von den Widersprüchen der psychiatrischen Versorgung und vom Verhältnis zwischen Krankheit, Freiheit und Menschenwürde.\n\nZu seinen bekanntesten Werken zählen Le libere donne di Magliano (1953), Per le antiche scale (1972) und Gli ultimi giorni di Magliano (1982). Sein Schreiben trug dazu bei, die Wirklichkeit der psychiatrischen Anstalten ins Bewusstsein der breiten Öffentlichkeit zu rücken.\n\nEr starb 1991 in Agrigent auf einer Reise, um den Pirandello-Preis entgegenzunehmen. Er wurde in Viareggio beigesetzt.",
+    "es": "Mario Tobino nació en Viareggio, entonces en la provincia de Lucca. Tras estudiar medicina y especializarse en neurología y psiquiatría, trabajó en varios hospitales italianos. Su vínculo más importante con el territorio lucense comenzó en 1942, cuando fue destinado al hospital psiquiátrico de Maggiano, cerca de Lucca.\n\nAllí pasó gran parte de su vida profesional, hasta su jubilación en 1980. La experiencia diaria con los pacientes y con la institución manicomial se convirtió en materia central de su narrativa. En sus libros contó la vida de los internados, las contradicciones de la asistencia psiquiátrica y la relación entre enfermedad, libertad y dignidad humana.\n\nEntre sus obras más conocidas figuran Le libere donne di Magliano (1953), Per le antiche scale (1972) y Gli ultimi giorni di Magliano (1982). Su escritura contribuyó a llevar a la atención del gran público la realidad de los hospitales psiquiátricos.\n\nMurió en Agrigento en 1991, durante un viaje para recoger el Premio Pirandello. Fue sepultado en Viareggio."
+   },
+   "curiosita": {
+    "it": [
+     "Il padre era farmacista a Viareggio: la sua infanzia e il rapporto con la città natale riemergono in diversi testi autobiografici.",
+     "Lavorò a Maggiano dal 1942 al 1980, diventando una figura centrale nella storia dell'ospedale psichiatrico.",
+     "Le libere donne di Magliano nacque dall'esperienza diretta con le pazienti dell'ospedale.",
+     "La sua produzione letteraria intreccia autobiografia, osservazione clinica e riflessione sociale.",
+     "Ricevette il Premio Strega nel 1962 per Il clandestino e il Premio Campiello nel 1972 per Per le antiche scale."
+    ],
+    "en": [
+     "His father was a pharmacist in Viareggio: his childhood and relationship with his home town resurface in several autobiographical texts.",
+     "He worked at Maggiano from 1942 to 1980, becoming a central figure in the history of the psychiatric hospital.",
+     "Le libere donne di Magliano grew out of direct experience with the hospital's female patients.",
+     "His literary output intertwines autobiography, clinical observation and social reflection.",
+     "He received the Strega Prize in 1962 for Il clandestino and the Campiello Prize in 1972 for Per le antiche scale."
+    ],
+    "fr": [
+     "Son père était pharmacien à Viareggio : son enfance et son rapport à sa ville natale réapparaissent dans plusieurs textes autobiographiques.",
+     "Il travailla à Maggiano de 1942 à 1980, devenant une figure centrale de l'histoire de l'hôpital psychiatrique.",
+     "Le libere donne di Magliano naquit de l'expérience directe avec les patientes de l'hôpital.",
+     "Sa production littéraire entremêle autobiographie, observation clinique et réflexion sociale.",
+     "Il reçut le prix Strega en 1962 pour Il clandestino et le prix Campiello en 1972 pour Per le antiche scale."
+    ],
+    "de": [
+     "Sein Vater war Apotheker in Viareggio: Seine Kindheit und das Verhältnis zur Heimatstadt tauchen in mehreren autobiografischen Texten wieder auf.",
+     "Er arbeitete von 1942 bis 1980 in Maggiano und wurde zu einer zentralen Gestalt in der Geschichte der psychiatrischen Klinik.",
+     "Le libere donne di Magliano entstand aus der unmittelbaren Erfahrung mit den Patientinnen der Klinik.",
+     "Sein literarisches Werk verbindet Autobiografie, klinische Beobachtung und gesellschaftliche Reflexion.",
+     "Er erhielt 1962 den Premio Strega für Il clandestino und 1972 den Premio Campiello für Per le antiche scale."
+    ],
+    "es": [
+     "Su padre era farmacéutico en Viareggio: su infancia y su relación con la ciudad natal reaparecen en varios textos autobiográficos.",
+     "Trabajó en Maggiano de 1942 a 1980, convirtiéndose en una figura central en la historia del hospital psiquiátrico.",
+     "Le libere donne di Magliano nació de la experiencia directa con las pacientes del hospital.",
+     "Su producción literaria entrelaza autobiografía, observación clínica y reflexión social.",
+     "Recibió el Premio Strega en 1962 por Il clandestino y el Premio Campiello en 1972 por Per le antiche scale."
+    ]
+   },
+   "luoghi": [],
+   "luoghiNote": {},
+   "collegati": []
   }
  ]
 }

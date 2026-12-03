@@ -865,7 +865,10 @@
         "fr": "Musée Puccini – Maison natale",
         "de": "Puccini-Museum – Geburtshaus",
         "es": "Museo Puccini – Casa natal"
-      }
+      },
+      "personaggio": [
+        "giacomo-puccini"
+      ]
     },
     {
       "id": "palazzo-pfanner",
