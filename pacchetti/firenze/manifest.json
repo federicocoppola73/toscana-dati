@@ -1,5 +1,5 @@
 {
- "versione": "1b08b362fe06",
+ "versione": "113dfffed902",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -6280,8 +6280,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/luoghi.json",
-   "sha256": "736279a9840d572d77e06c4aa58ba1e9ca4709bb0dee47200ca5fb85a8099f77",
-   "byte": 1853186
+   "sha256": "f39b73e044b58cdf010db51d2c8b4fe761df373b173688ece8579a69c6cc70fd",
+   "byte": 1865389
   },
   {
    "path": "dati/mappa.json",
@@ -6345,17 +6345,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "1340f88e6020",
-   "da": "3962120d96c5",
-   "data": "2026-11-26",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 4,
-   "byte": 2316833
-  },
   {
    "versione": "7679ad4cbacd",
    "da": "1340f88e6020",
@@ -6519,6 +6508,15 @@
    ],
    "curiosita_nuove": 1,
    "byte": 1867753
+  },
+  {
+   "versione": "113dfffed902",
+   "da": "1b08b362fe06",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Museo Stefano Bardini"
+   ],
+   "byte": 1865389
   }
  ]
 }

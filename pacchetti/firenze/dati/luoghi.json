@@ -12275,6 +12275,81 @@
     "es": "Officina Profumo-Farmaceutica di Santa Maria Novella"
    },
    "curiosita": true
+  },
+  {
+   "id": "museo-stefano-bardini",
+   "nome": "Museo Stefano Bardini",
+   "categoria": "musei",
+   "sestiere": "Oltrarno",
+   "latitudine": 43.76497,
+   "longitudine": 11.25826,
+   "descrizione": {
+    "it": "Scopri uno dei musei più affascinanti e meno convenzionali di Firenze, nato dalla collezione di Stefano Bardini (1836–1922), celebre antiquario conosciuto come il «Principe degli Antiquari». Il museo conserva l'atmosfera del grande palazzo-raccolta voluto da Bardini: un percorso ricco di dipinti, sculture, arredi, ceramiche, tappeti, cassoni rinascimentali e oggetti d'arte di epoche diverse.\n\nLasciati guidare dal particolare allestimento, nel quale le opere dialogano con pareti dalle tonalità intense, spesso associate al cosiddetto «blu Bardini». Tra i pezzi più significativi osserva la Carità di Tino di Camaino, le opere attribuite a Donatello, il San Michele Arcangelo di Antonio del Pollaiolo e l'Atlante del Guercino. Dedica attenzione anche alla raccolta di armi e alla varietà degli oggetti: il museo racconta non soltanto la storia dell'arte, ma anche il gusto e il metodo di un collezionista fuori dal comune.",
+    "en": "Discover one of Florence's most fascinating and least conventional museums, born from the collection of Stefano Bardini (1836–1922), a celebrated antiques dealer known as the \"Prince of Antiquarians\". The museum keeps the atmosphere of the great palace-collection Bardini created: a route rich in paintings, sculptures, furnishings, ceramics, carpets, Renaissance chests and works of art from different eras.\n\nLet yourself be guided by the distinctive display, in which the works are set against walls in intense shades, often linked to the so-called \"Bardini blue\". Among the most significant pieces, look for the Charity by Tino di Camaino, the works attributed to Donatello, the Archangel Michael by Antonio del Pollaiolo and the Atlas by Guercino. Pay attention too to the collection of arms and to the variety of objects: the museum tells not only the history of art, but also the taste and method of an extraordinary collector.",
+    "fr": "Découvre l'un des musées les plus fascinants et les moins conventionnels de Florence, né de la collection de Stefano Bardini (1836–1922), célèbre antiquaire surnommé le « Prince des antiquaires ». Le musée conserve l'atmosphère du grand palais-collection voulu par Bardini : un parcours riche en peintures, sculptures, meubles, céramiques, tapis, coffres de la Renaissance et objets d'art de différentes époques.\n\nLaisse-toi guider par la mise en scène particulière, dans laquelle les œuvres dialoguent avec des murs aux tons intenses, souvent associés au fameux « bleu Bardini ». Parmi les pièces les plus significatives, observe la Charité de Tino di Camaino, les œuvres attribuées à Donatello, le Saint Michel Archange d'Antonio del Pollaiolo et l'Atlas du Guerchin. Prête attention aussi à la collection d'armes et à la variété des objets : le musée raconte non seulement l'histoire de l'art, mais aussi le goût et la méthode d'un collectionneur hors du commun.",
+    "de": "Entdecke eines der faszinierendsten und unkonventionellsten Museen von Florenz, entstanden aus der Sammlung von Stefano Bardini (1836–1922), dem berühmten Antiquitätenhändler, der als „Fürst der Antiquare“ galt. Das Museum bewahrt die Atmosphäre des großen Sammlungspalastes, den Bardini geschaffen hat: ein Rundgang voller Gemälde, Skulpturen, Möbel, Keramiken, Teppiche, Renaissance-Truhen und Kunstgegenstände aus verschiedenen Epochen.\n\nLass dich von der besonderen Präsentation leiten, bei der die Werke mit Wänden in kräftigen Farbtönen in Dialog treten, die oft mit dem sogenannten „Bardini-Blau“ verbunden werden. Zu den bedeutendsten Stücken gehören die Caritas von Tino di Camaino, die Donatello zugeschriebenen Werke, der Erzengel Michael von Antonio del Pollaiolo und der Atlas von Guercino. Widme auch der Waffensammlung und der Vielfalt der Objekte Aufmerksamkeit: Das Museum erzählt nicht nur Kunstgeschichte, sondern auch den Geschmack und die Methode eines außergewöhnlichen Sammlers.",
+    "es": "Descubre uno de los museos más fascinantes y menos convencionales de Florencia, nacido de la colección de Stefano Bardini (1836–1922), célebre anticuario conocido como el «Príncipe de los Anticuarios». El museo conserva la atmósfera del gran palacio-colección que quiso Bardini: un recorrido rico en pinturas, esculturas, muebles, cerámicas, alfombras, arcones renacentistas y objetos de arte de distintas épocas.\n\nDéjate guiar por el peculiar montaje, en el que las obras dialogan con paredes de tonos intensos, a menudo asociadas al llamado «azul Bardini». Entre las piezas más significativas, observa la Caridad de Tino di Camaino, las obras atribuidas a Donatello, el San Miguel Arcángel de Antonio del Pollaiolo y el Atlas del Guercino. Presta atención también a la colección de armas y a la variedad de los objetos: el museo cuenta no solo la historia del arte, sino también el gusto y el método de un coleccionista fuera de lo común."
+   },
+   "lo_sapevi_che": [
+    {
+     "titolo": {
+      "it": "Un antiquario con un'idea di museo",
+      "en": "An antiques dealer with an idea of a museum",
+      "fr": "Un antiquaire avec une idée de musée",
+      "de": "Ein Antiquar mit einer Vorstellung von Museum",
+      "es": "Un anticuario con una idea de museo"
+     },
+     "testo": {
+      "it": "Stefano Bardini non si limitava ad acquistare opere: era un antiquario abilissimo nel riconoscere, restaurare e valorizzare gli oggetti. Il suo allestimento rifletteva una precisa idea di museo, nella quale opere di epoche e provenienze differenti potevano convivere in un ambiente scenografico. Alla sua morte, nel 1922, la collezione venne donata al Comune di Firenze.",
+      "en": "Stefano Bardini did not just buy works: he was an antiques dealer highly skilled at recognising, restoring and showing off objects. His display reflected a precise idea of a museum, in which works of different eras and origins could live together in a theatrical setting. When he died in 1922, the collection was left to the City of Florence.",
+      "fr": "Stefano Bardini ne se contentait pas d'acheter des œuvres : c'était un antiquaire extrêmement habile à reconnaître, restaurer et mettre en valeur les objets. Sa mise en scène reflétait une idée précise du musée, dans laquelle des œuvres d'époques et de provenances différentes pouvaient coexister dans un cadre scénographique. À sa mort, en 1922, la collection fut léguée à la Ville de Florence.",
+      "de": "Stefano Bardini kaufte nicht nur Werke: Er war ein Antiquar mit großem Geschick darin, Objekte zu erkennen, zu restaurieren und zur Geltung zu bringen. Seine Präsentation spiegelte eine klare Vorstellung von Museum wider, in der Werke verschiedener Epochen und Herkunft in einer inszenierten Umgebung nebeneinander bestehen konnten. Nach seinem Tod 1922 wurde die Sammlung der Stadt Florenz vermacht.",
+      "es": "Stefano Bardini no se limitaba a comprar obras: era un anticuario habilísimo para reconocer, restaurar y poner en valor los objetos. Su montaje reflejaba una idea precisa de museo, en la que obras de épocas y procedencias distintas podían convivir en un ambiente escenográfico. A su muerte, en 1922, la colección fue legada al Ayuntamiento de Florencia."
+     }
+    }
+   ],
+   "orari": [
+    {
+     "giorni": "ven-lun",
+     "ore": "11:00–17:00"
+    }
+   ],
+   "chiuso": [
+    "mar",
+    "mer",
+    "gio"
+   ],
+   "biglietto": {
+    "intero": 10,
+    "ridotto": 7
+   },
+   "nota": {
+    "it": "Via dei Renai 37. Chiuso da martedì a giovedì e il 1° gennaio, a Pasqua, il 1° maggio, il 15 agosto e il 25 dicembre. L'ultimo ingresso e la chiusura della biglietteria sono un'ora prima della chiusura. Biglietto ridotto (7 €) per giovani tra 18 e 25 anni e studenti universitari; gratuito per i minori di 18 anni e per le altre categorie previste dal regolamento. Biglietti online su bigliettimusei.comune.fi.it.",
+    "en": "Via dei Renai 37. Closed Tuesday to Thursday and on 1 January, Easter, 1 May, 15 August and 25 December. Last entry and ticket-office closing are one hour before closing time. Reduced ticket (€7) for young people aged 18 to 25 and university students; free for under-18s and for the other categories set out in the rules. Tickets online at bigliettimusei.comune.fi.it.",
+    "fr": "Via dei Renai 37. Fermé du mardi au jeudi et le 1er janvier, à Pâques, le 1er mai, le 15 août et le 25 décembre. Dernière entrée et fermeture de la billetterie une heure avant la fermeture. Billet réduit (7 €) pour les jeunes de 18 à 25 ans et les étudiants universitaires ; gratuit pour les moins de 18 ans et pour les autres catégories prévues par le règlement. Billets en ligne sur bigliettimusei.comune.fi.it.",
+    "de": "Via dei Renai 37. Von Dienstag bis Donnerstag sowie am 1. Januar, an Ostern, am 1. Mai, am 15. August und am 25. Dezember geschlossen. Letzter Einlass und Schließung der Kasse eine Stunde vor Schließung. Ermäßigtes Ticket (7 €) für junge Menschen von 18 bis 25 Jahren und Universitätsstudierende; frei für unter 18-Jährige und für weitere in der Ordnung vorgesehene Kategorien. Tickets online unter bigliettimusei.comune.fi.it.",
+    "es": "Via dei Renai 37. Cerrado de martes a jueves y el 1 de enero, Pascua, el 1 de mayo, el 15 de agosto y el 25 de diciembre. La última entrada y el cierre de la taquilla son una hora antes del cierre. Entrada reducida (7 €) para jóvenes de 18 a 25 años y estudiantes universitarios; gratuita para menores de 18 años y para las demás categorías previstas por el reglamento. Entradas en línea en bigliettimusei.comune.fi.it."
+   },
+   "sito": "https://cultura.comune.fi.it/pagina/musei-civici-fiorentini/museo-stefano-bardini",
+   "accessibilita": {
+    "fonte": "https://cultura.comune.fi.it/pagina/musei-civici-fiorentini/museo-stefano-bardini",
+    "verificato": "2026-12-03",
+    "voci": {
+     "motoria": {
+      "it": "Avvisa il personale all'ingresso principale (Via dei Renai 37) per farti aprire l'ingresso laterale, in Piazza de' Mozzi 1. La soglia del portone è rialzata di 2 cm in entrata. Il museo è in gran parte accessibile con ascensore; la Sala d'Armi e la sala dei della Robbia non sono accessibili. Al piano terra c'è un bagno per persone con disabilità.",
+      "en": "Tell the staff at the main entrance (Via dei Renai 37) so they open the side entrance in Piazza de' Mozzi 1 for you. The threshold of the door is raised by 2 cm on entry. The museum is largely accessible by lift; the Sala d'Armi (Arms Room) and the della Robbia room are not accessible. There is an accessible toilet on the ground floor.",
+      "fr": "Préviens le personnel à l'entrée principale (Via dei Renai 37) pour qu'il t'ouvre l'entrée latérale, Piazza de' Mozzi 1. Le seuil du portail est surélevé de 2 cm à l'entrée. Le musée est en grande partie accessible par ascenseur ; la Sala d'Armi (salle des armes) et la salle des della Robbia ne sont pas accessibles. Au rez-de-chaussée se trouvent des toilettes pour personnes handicapées.",
+      "de": "Sag dem Personal am Haupteingang (Via dei Renai 37) Bescheid, damit es dir den Seiteneingang an der Piazza de' Mozzi 1 öffnet. Die Türschwelle ist beim Eintreten 2 cm erhöht. Das Museum ist großteils per Aufzug zugänglich; die Sala d'Armi (Waffensaal) und der Saal der della Robbia sind nicht zugänglich. Im Erdgeschoss gibt es eine behindertengerechte Toilette.",
+      "es": "Avisa al personal de la entrada principal (Via dei Renai 37) para que te abra la entrada lateral, en Piazza de' Mozzi 1. El umbral de la puerta está elevado 2 cm en la entrada. El museo es en gran parte accesible con ascensor; la Sala d'Armi (sala de armas) y la sala de los della Robbia no son accesibles. En la planta baja hay un baño para personas con discapacidad."
+     }
+    }
+   },
+   "nomi": {
+    "en": "Bardini Museum",
+    "fr": "Musée Bardini",
+    "de": "Museo Bardini (Bardini-Museum)",
+    "es": "Museo Bardini"
+   }
   }
  ]
 }
