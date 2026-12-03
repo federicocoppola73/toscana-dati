@@ -1,5 +1,5 @@
 {
- "versione": "8383d95f033e",
+ "versione": "3e10e4523bb5",
  "tipo": "prova",
  "file": [
   {
@@ -71,8 +71,8 @@
   {
    "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_3.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_3.webp",
-   "sha256": "2dfdf7c393da920414e4bffa7e18735b742cead6166859924a93b25534130112",
-   "byte": 232480
+   "sha256": "32f361d9fdd2d5a34b9194209c082721835b1b80b8b61095c6109b8913c6eabb",
+   "byte": 234706
   },
   {
    "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_4.webp",
