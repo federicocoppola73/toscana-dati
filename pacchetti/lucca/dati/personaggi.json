@@ -1176,7 +1176,11 @@
       "es": "Fue el anterior gran señor de Lucca. Ambos pertenecen a dos experiencias señoriales distintas, separadas por el regreso de la República."
      }
     }
-   ]
+   ],
+   "ritratto": {
+    "autore": "Sailko",
+    "licenza": "CC BY-SA 3.0"
+   }
   },
   {
    "id": "matteo-civitali",
@@ -1279,7 +1283,11 @@
      }
     }
    },
-   "collegati": []
+   "collegati": [],
+   "ritratto": {
+    "autore": "Sailko",
+    "licenza": "CC BY-SA 4.0"
+   }
   },
   {
    "id": "francesco-burlamacchi",
@@ -1363,7 +1371,11 @@
    },
    "luoghi": [],
    "luoghiNote": {},
-   "collegati": []
+   "collegati": [],
+   "ritratto": {
+    "autore": "Statua in piazza San Michele, Lucca; foto da Wikimedia Commons",
+    "licenza": "GFDL 1.2 o successive"
+   }
   },
   {
    "id": "luigi-boccherini",
@@ -1447,7 +1459,11 @@
    },
    "luoghi": [],
    "luoghiNote": {},
-   "collegati": []
+   "collegati": [],
+   "ritratto": {
+    "autore": "Pompeo Batoni (dettaglio)",
+    "licenza": "Pubblico dominio"
+   }
   }
  ]
 }

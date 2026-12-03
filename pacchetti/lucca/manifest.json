@@ -1,5 +1,5 @@
 {
- "versione": "773f9a72041c",
+ "versione": "9cbd58586637",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3788,6 +3788,30 @@
    "byte": 92284
   },
   {
+   "path": "assets/personaggi/francesco-burlamacchi.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/francesco-burlamacchi.webp",
+   "sha256": "10b35504805ea3255d39d824e177b45642c1608733e0ae3ea2691d4cd3005e03",
+   "byte": 14432
+  },
+  {
+   "path": "assets/personaggi/luigi-boccherini.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/luigi-boccherini.webp",
+   "sha256": "b1ea9e617b7d70a57756597142ffba4e9b5f409d5e615fc795e526d1e7dac2d4",
+   "byte": 45392
+  },
+  {
+   "path": "assets/personaggi/matteo-civitali.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/matteo-civitali.webp",
+   "sha256": "4bc47b1c0c06352d18514780eee0a9e6d71ad5b79111826a164703c3e7d5916a",
+   "byte": 6810
+  },
+  {
+   "path": "assets/personaggi/paolo-guinigi.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/paolo-guinigi.webp",
+   "sha256": "94b46ea981c25c3e6dc39be7c98b27c49d8ad54e6a75c2b4268d110d4531692d",
+   "byte": 76840
+  },
+  {
    "path": "assets/personaggi/san-frediano.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/san-frediano.webp",
    "sha256": "f1cd2d7a2bf5d9fd688dd1e543c76d1c1aefab6a5317661f5f6ec66167484643",
@@ -3886,8 +3910,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/personaggi.json",
-   "sha256": "64b09c4b19dc983c23956801227449b007d53383d11e13227fba5b9063b18017",
-   "byte": 216631
+   "sha256": "90007a507151615e42119eb1e33c461736a3a7cebb7d247e9804db56b1063ccf",
+   "byte": 217027
   },
   {
    "path": "dati/principali.json",
@@ -4031,6 +4055,12 @@
     "altro"
    ],
    "byte": 371855
+  },
+  {
+   "versione": "9cbd58586637",
+   "da": "773f9a72041c",
+   "data": "2026-12-03",
+   "byte": 360501
   }
  ]
 }
