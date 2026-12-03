@@ -1,5 +1,5 @@
 {
- "versione": "8d27d9656494",
+ "versione": "78d242591e8b",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -1608,6 +1608,30 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/museo-novecento_5.webp",
    "sha256": "402dedf71d843eb38e161e1cbd8db8908fa2199fd3dcf326dcbdda4d202e5a76",
    "byte": 129792
+  },
+  {
+   "path": "assets/luoghi/museo-stefano-bardini.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/museo-stefano-bardini.webp",
+   "sha256": "11ac997ed8b573ae1f311b30ce3ff8cc1546ad21aa6f81e2fac5d8235f9e4e7e",
+   "byte": 125404
+  },
+  {
+   "path": "assets/luoghi/museo-stefano-bardini_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/museo-stefano-bardini_2.webp",
+   "sha256": "4294bce0b2245bc3fea39fd24c368706513073a2c714fff79430f2e7e6bc662a",
+   "byte": 203586
+  },
+  {
+   "path": "assets/luoghi/museo-stefano-bardini_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/museo-stefano-bardini_3.webp",
+   "sha256": "dc1fbf1f7a095f437656549624d7783bc8b41b20804b5c061328caba8d14cd1d",
+   "byte": 43174
+  },
+  {
+   "path": "assets/luoghi/museo-stefano-bardini_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/museo-stefano-bardini_4.webp",
+   "sha256": "4eb3c14ae71e700e82526a3ced0d416b98ab19fd767716e08405bb7dc650d2a8",
+   "byte": 70536
   },
   {
    "path": "assets/luoghi/museo-stibbert.webp",
@@ -6292,8 +6316,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/immagini.json",
-   "sha256": "49d813148a53689f8911f7d6c479a2a279b7e9be2e415af90d2332c73ac96274",
-   "byte": 3356
+   "sha256": "9db35280bd89e1bed01c24b0df0458c392c53ba107ddee4399219a8689b4659a",
+   "byte": 3386
   },
   {
    "path": "dati/itinerari.json",
@@ -6304,8 +6328,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/luoghi.json",
-   "sha256": "b6f5dff7e86119c0e3e5d787fb2cd8b89027249f3c96c9034e605dc80bcf0c2a",
-   "byte": 1866036
+   "sha256": "116bcf0e2934e96fcae00f8ca5eb11c447ba4de00801080df9b5cb26319e3e28",
+   "byte": 1866656
   },
   {
    "path": "dati/mappa.json",
@@ -6369,18 +6393,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "749fb1fb0598",
-   "da": "7679ad4cbacd",
-   "data": "2026-11-26",
-   "luoghi_nuovi": [
-    "Chiostro dello Scalzo",
-    "Palazzo Rucellai",
-    "Basilica di San Marco",
-    "Museo Casa di Dante"
-   ],
-   "byte": 1835907
-  },
   {
    "versione": "429743aa09e4",
    "da": "749fb1fb0598",
@@ -6541,6 +6553,17 @@
    ],
    "foto_nuove": 4,
    "byte": 2622444
+  },
+  {
+   "versione": "78d242591e8b",
+   "da": "8d27d9656494",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 4,
+   "byte": 2312742
   }
  ]
 }
