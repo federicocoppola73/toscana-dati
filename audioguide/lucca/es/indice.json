@@ -1,5 +1,5 @@
 {
- "versione": "ed5599c55499",
+ "versione": "f73fdc3f6389",
  "voce": "es-ES-Chirp3-HD-Kore",
  "luoghi": {
   "basilica-di-san-frediano": {
@@ -44,6 +44,39 @@
      "secondi": 191,
      "sha256": "8db44f6e6d890beb4693bca9eabfba0e8a0c41591b5d58d9903ab2d4eae0e526",
      "testo": "437046d22353a749"
+    }
+   ]
+  },
+  "palazzo-ducale": {
+   "byte": 5392068,
+   "secondi": 898,
+   "tracce": [
+    {
+     "id": "storia-del-palazzo",
+     "titolo": "Ocho siglos de poder y de historia",
+     "file": "palazzo-ducale__storia-del-palazzo.mp3",
+     "byte": 1962476,
+     "secondi": 327,
+     "sha256": "415ff4c9c7b0afdd51c532a7111cec87c4fe3381e30ceb7d80a9620f387e4b1d",
+     "testo": "f193b36bc8ea84ba"
+    },
+    {
+     "id": "da-elisa-a-maria-luisa",
+     "titolo": "De Elisa Baciocchi a Maria Luisa",
+     "file": "palazzo-ducale__da-elisa-a-maria-luisa.mp3",
+     "byte": 1819916,
+     "secondi": 303,
+     "sha256": "23da0a3fe1626881da0bb7b6b7bfaa67e5bc561eb366eaef84c40111f1791957",
+     "testo": "4042a5e0406ba42f"
+    },
+    {
+     "id": "cappellina-della-rotonda",
+     "titolo": "La capilla de la Rotonda",
+     "file": "palazzo-ducale__cappellina-della-rotonda.mp3",
+     "byte": 1609676,
+     "secondi": 268,
+     "sha256": "43b6f7880f91a7aeff38e0606912c27c451c6aca52af5e9979b48b55afd51c1b",
+     "testo": "75792f7419b606c8"
     }
    ]
   },
