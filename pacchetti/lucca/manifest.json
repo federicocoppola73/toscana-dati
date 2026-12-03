@@ -1,5 +1,5 @@
 {
- "versione": "99d75da4abc3",
+ "versione": "471865f868ad",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -192,6 +192,18 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-di-san-francesco_3.webp",
    "sha256": "ddb390cf917c364b267364b841b3f470a76a0b9db0e4e2fe2ebac684f1f2c123",
    "byte": 102838
+  },
+  {
+   "path": "assets/luoghi/chiesa-di-santa-giulia.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-di-santa-giulia.webp",
+   "sha256": "e88eaeaca4546869448d0f7030b25188b0ebff59442b51975ecf037a41acb394",
+   "byte": 93980
+  },
+  {
+   "path": "assets/luoghi/chiesa-di-santa-giulia_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-di-santa-giulia_2.webp",
+   "sha256": "63845834651f1da69a188e0ddfa6b7c948be191c8bec358cfb19112dcc90b13c",
+   "byte": 98524
   },
   {
    "path": "assets/luoghi/complesso-di-san-micheletto-fondazione-ragghianti.webp",
@@ -4552,8 +4564,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/curiosita.json",
-   "sha256": "1b29d7218eb1cc3f2b43107bbff17cea531f712455c19d4a882a614fb2191799",
-   "byte": 8360
+   "sha256": "0dbd2e806631404152f0cd6a83ccaa8ecfa51f7ef51bd04058c4dd8d0b4ba483",
+   "byte": 8404
   },
   {
    "path": "dati/eventi.json",
@@ -4564,8 +4576,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "0a5a2b6ed653adbb9eeb8f2b51275fbe2cf441b4b668e09c28a7e14c568a0fe4",
-   "byte": 1010
+   "sha256": "e266ace1e4f441ecb98ac3a06d13f641ef64e554b54bf2ca198ec343d87e607c",
+   "byte": 1041
   },
   {
    "path": "dati/itinerari.json",
@@ -4576,8 +4588,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "d1de54f6074f7a8ec83a1f6251762df311eae1a19ec5905d644f395b636516d1",
-   "byte": 303652
+   "sha256": "48d2dc6127bc563cea29b7556dbbade6f0bf7ee810a3ba16808b061c159bb3af",
+   "byte": 317739
   },
   {
    "path": "dati/mappa.json",
@@ -4641,12 +4653,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "ab6d591d7033",
-   "da": "2fa444b1e789",
-   "data": "2026-12-03",
-   "byte": 234706
-  },
   {
    "versione": "229711701610",
    "da": "ab6d591d7033",
@@ -4828,6 +4834,20 @@
    ],
    "foto_nuove": 3,
    "byte": 607378
+  },
+  {
+   "versione": "471865f868ad",
+   "da": "99d75da4abc3",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Chiesa di Santa Giulia"
+   ],
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "descrizioni"
+   ],
+   "foto_nuove": 2,
+   "byte": 519688
   }
  ]
 }

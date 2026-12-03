@@ -2590,22 +2590,6 @@
       "lo_sapevi_che": [
         {
           "titolo": {
-            "it": "Un esterno sobrio, un interno sorprendente",
-            "en": "A sober exterior, a surprising interior",
-            "fr": "Un extérieur sobre, un intérieur surprenant",
-            "de": "Ein nüchternes Äußeres, ein überraschendes Inneres",
-            "es": "Un exterior sobrio, un interior sorprendente"
-          },
-          "testo": {
-            "it": "Il contrasto fra la facciata sobria e l'interno riccamente decorato rappresenta una delle caratteristiche più sorprendenti dell'oratorio.",
-            "en": "The contrast between the sober facade and the richly decorated interior is one of the oratory's most surprising features.",
-            "fr": "Le contraste entre la façade sobre et l'intérieur richement décoré est l'une des caractéristiques les plus surprenantes de l'oratoire.",
-            "de": "Der Kontrast zwischen der nüchternen Fassade und dem reich geschmückten Inneren ist eines der überraschendsten Merkmale des Oratoriums.",
-            "es": "El contraste entre la fachada sobria y el interior ricamente decorado es una de las características más sorprendentes del oratorio."
-          }
-        },
-        {
-          "titolo": {
             "it": "La Congregazione soppressa da Napoleone",
             "en": "The Congregation suppressed under Napoleon",
             "fr": "La Congrégation supprimée sous Napoléon",
@@ -2688,6 +2672,130 @@
       },
       "immagine": {
         "autore": "Sailko",
+        "licenza": "CC BY 3.0"
+      }
+    },
+    {
+      "id": "chiesa-di-santa-giulia",
+      "nome": "Chiesa di Santa Giulia",
+      "categoria": "chiese",
+      "sestiere": "Centro",
+      "latitudine": 43.84286,
+      "longitudine": 10.50667,
+      "descrizione": {
+        "it": "La Chiesa di Santa Giulia è una delle testimonianze meno conosciute delle origini medievali di Lucca. La sua storia risale almeno all'Alto Medioevo e il luogo conserva tracce di una frequentazione ancora più antica.\n\nLe origini dell'edificio sono collegate a una fondazione religiosa privata. Le sepolture longobarde rinvenute nell'area circostante dimostrano l'importanza di questa zona già nei primi secoli del Medioevo. La chiesa risulta documentata nel X secolo e venne donata al vescovado dalla famiglia degli Allucingoli.\n\nL'edificio fu ricostruito nel XIII secolo utilizzando il laterizio. La facciata marmorea, completata intorno alla metà del Trecento, è attribuita a Coluccio di Collo, architetto e scultore lucchese.\n\nLa composizione presenta tre grandi arcate cieche, con un portale centrale profondamente strombato e una bifora nella parte superiore. La struttura riprende elementi dell'architettura romanica, reinterpretandoli secondo il linguaggio gotico del Trecento.\n\nUno degli aspetti più curiosi della facciata è rappresentato dalle piccole teste femminili scolpite negli archi. Alcune presentano colli particolarmente allungati e acconciature elaborate. Questi dettagli sono stati messi in relazione con le rappresentazioni della figura di Santa Giulia nella tradizione artistica longobarda.\n\nLa chiesa è inoltre legata alla storia del culto della martire Santa Giulia, originaria secondo la tradizione di Cartagine. Il suo culto si diffuse in Toscana durante l'età longobarda e fu sostenuto dalla devozione della regina Ansa, moglie del re Desiderio.",
+        "en": "The Church of Santa Giulia is one of the least known testimonies to Lucca's medieval origins. Its history goes back at least to the early Middle Ages, and the site preserves traces of even earlier use.\n\nThe origins of the building are linked to a private religious foundation. The Lombard burials found in the surrounding area show the importance of this zone already in the first centuries of the Middle Ages. The church is documented in the 10th century and was donated to the bishopric by the Allucingoli family.\n\nThe building was rebuilt in the 13th century using brick. The marble facade, completed around the middle of the 14th century, is attributed to Coluccio di Collo, a Lucchese architect and sculptor.\n\nThe composition has three large blind arches, with a deeply splayed central portal and a two-light window in the upper part. The structure takes up elements of Romanesque architecture, reinterpreting them in the Gothic language of the 14th century.\n\nOne of the most curious aspects of the facade is the small female heads carved into the arches. Some have particularly elongated necks and elaborate hairstyles. These details have been linked to the depictions of Saint Julia in the Lombard artistic tradition.\n\nThe church is also tied to the history of the cult of the martyr Saint Julia, who according to tradition came from Carthage. Her cult spread in Tuscany during the Lombard age and was supported by the devotion of Queen Ansa, wife of King Desiderius.",
+        "fr": "L'église Santa Giulia est l'un des témoignages les moins connus des origines médiévales de Lucques. Son histoire remonte au moins au haut Moyen Âge et le lieu conserve des traces d'une fréquentation encore plus ancienne.\n\nLes origines de l'édifice sont liées à une fondation religieuse privée. Les sépultures lombardes découvertes dans les environs montrent l'importance de ce secteur dès les premiers siècles du Moyen Âge. L'église est documentée au Xe siècle et fut donnée à l'évêché par la famille des Allucingoli.\n\nL'édifice fut reconstruit au XIIIe siècle en brique. La façade en marbre, achevée vers le milieu du XIVe siècle, est attribuée à Coluccio di Collo, architecte et sculpteur lucquois.\n\nLa composition présente trois grandes arcades aveugles, avec un portail central profondément ébrasé et une baie géminée dans la partie haute. La structure reprend des éléments de l'architecture romane, en les réinterprétant selon le langage gothique du XIVe siècle.\n\nL'un des aspects les plus curieux de la façade est constitué par les petites têtes féminines sculptées dans les arcs. Certaines ont des cous particulièrement allongés et des coiffures élaborées. Ces détails ont été mis en relation avec les représentations de sainte Julie dans la tradition artistique lombarde.\n\nL'église est aussi liée à l'histoire du culte de la martyre sainte Julie, originaire de Carthage selon la tradition. Son culte se diffusa en Toscane à l'époque lombarde et fut soutenu par la dévotion de la reine Ansa, épouse du roi Didier.",
+        "de": "Die Kirche Santa Giulia ist eines der am wenigsten bekannten Zeugnisse der mittelalterlichen Ursprünge Luccas. Ihre Geschichte reicht mindestens bis ins Frühmittelalter zurück, und der Ort bewahrt Spuren einer noch älteren Nutzung.\n\nDie Ursprünge des Gebäudes sind mit einer privaten religiösen Stiftung verbunden. Die in der Umgebung gefundenen langobardischen Gräber zeigen die Bedeutung dieses Gebiets bereits in den ersten Jahrhunderten des Mittelalters. Die Kirche ist im 10. Jahrhundert belegt und wurde von der Familie der Allucingoli dem Bistum geschenkt.\n\nDas Gebäude wurde im 13. Jahrhundert aus Backstein wiedererrichtet. Die Marmorfassade, um die Mitte des 14. Jahrhunderts vollendet, wird Coluccio di Collo zugeschrieben, einem Lucceser Architekten und Bildhauer.\n\nDie Komposition zeigt drei große Blendbögen, ein tief abgetrepptes Mittelportal und ein Zwillingsfenster im oberen Teil. Die Struktur greift Elemente der romanischen Architektur auf und deutet sie in der gotischen Formensprache des 14. Jahrhunderts neu.\n\nEiner der kuriosesten Aspekte der Fassade sind die kleinen weiblichen Köpfe, die in die Bögen gemeißelt sind. Einige haben besonders lange Hälse und kunstvolle Frisuren. Diese Details wurden mit den Darstellungen der heiligen Julia in der langobardischen Kunsttradition in Verbindung gebracht.\n\nDie Kirche ist außerdem mit der Geschichte des Kults der Märtyrerin heilige Julia verbunden, die der Überlieferung nach aus Karthago stammte. Ihr Kult verbreitete sich in der Langobardenzeit in der Toskana und wurde von der Frömmigkeit der Königin Ansa, der Frau von König Desiderius, gefördert.",
+        "es": "La iglesia de Santa Giulia es uno de los testimonios menos conocidos de los orígenes medievales de Lucca. Su historia se remonta al menos a la Alta Edad Media y el lugar conserva huellas de una frecuentación aún más antigua.\n\nLos orígenes del edificio están ligados a una fundación religiosa privada. Las sepulturas longobardas halladas en la zona circundante demuestran la importancia de esta área ya en los primeros siglos de la Edad Media. La iglesia está documentada en el siglo X y fue donada al obispado por la familia de los Allucingoli.\n\nEl edificio fue reconstruido en el siglo XIII con ladrillo. La fachada de mármol, terminada hacia mediados del siglo XIV, se atribuye a Coluccio di Collo, arquitecto y escultor lucense.\n\nLa composición presenta tres grandes arcadas ciegas, con un portal central profundamente abocinado y una ventana geminada en la parte superior. La estructura retoma elementos de la arquitectura románica, reinterpretándolos según el lenguaje gótico del siglo XIV.\n\nUno de los aspectos más curiosos de la fachada son las pequeñas cabezas femeninas esculpidas en los arcos. Algunas tienen cuellos especialmente alargados y peinados elaborados. Estos detalles se han relacionado con las representaciones de Santa Julia en la tradición artística longobarda.\n\nLa iglesia está ligada además a la historia del culto de la mártir Santa Julia, originaria, según la tradición, de Cartago. Su culto se difundió por la Toscana durante la época longobarda y fue apoyado por la devoción de la reina Ansa, esposa del rey Desiderio."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Le sepolture longobarde",
+            "en": "The Lombard burials",
+            "fr": "Les sépultures lombardes",
+            "de": "Die langobardischen Gräber",
+            "es": "Las sepulturas longobardas"
+          },
+          "testo": {
+            "it": "L'area antistante la chiesa ha restituito corredi funerari longobardi, importanti per ricostruire la presenza di questa popolazione a Lucca.",
+            "en": "The area in front of the church has yielded Lombard grave goods, important for reconstructing the presence of this people in Lucca.",
+            "fr": "La zone devant l'église a livré des mobiliers funéraires lombards, importants pour reconstituer la présence de ce peuple à Lucques.",
+            "de": "Im Bereich vor der Kirche wurden langobardische Grabbeigaben gefunden, die wichtig sind, um die Anwesenheit dieses Volkes in Lucca zu rekonstruieren.",
+            "es": "La zona frente a la iglesia ha restituido ajuares funerarios longobardos, importantes para reconstruir la presencia de este pueblo en Lucca."
+          }
+        },
+        {
+          "titolo": {
+            "it": "La facciata di Coluccio di Collo",
+            "en": "Coluccio di Collo's facade",
+            "fr": "La façade de Coluccio di Collo",
+            "de": "Die Fassade von Coluccio di Collo",
+            "es": "La fachada de Coluccio di Collo"
+          },
+          "testo": {
+            "it": "La facciata fu realizzata da Coluccio di Collo nella metà del XIV secolo.",
+            "en": "The facade was built by Coluccio di Collo in the middle of the 14th century.",
+            "fr": "La façade fut réalisée par Coluccio di Collo au milieu du XIVe siècle.",
+            "de": "Die Fassade wurde um die Mitte des 14. Jahrhunderts von Coluccio di Collo geschaffen.",
+            "es": "La fachada fue realizada por Coluccio di Collo a mediados del siglo XIV."
+          }
+        },
+        {
+          "titolo": {
+            "it": "La croce del XII secolo",
+            "en": "The 12th-century cross",
+            "fr": "La croix du XIIe siècle",
+            "de": "Das Kreuz aus dem 12. Jahrhundert",
+            "es": "La cruz del siglo XII"
+          },
+          "testo": {
+            "it": "La preziosa croce del XII secolo storicamente associata alla chiesa si trova temporaneamente nella Cattedrale di San Martino.",
+            "en": "The precious 12th-century cross historically associated with the church is temporarily in the Cathedral of San Martino.",
+            "fr": "La précieuse croix du XIIe siècle historiquement associée à l'église se trouve temporairement dans la cathédrale Saint-Martin.",
+            "de": "Das kostbare Kreuz aus dem 12. Jahrhundert, das historisch mit der Kirche verbunden ist, befindet sich vorübergehend im Dom San Martino.",
+            "es": "La preciosa cruz del siglo XII asociada históricamente a la iglesia se encuentra temporalmente en la catedral de San Martino."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Il Cammino di Santa Giulia",
+            "en": "The Way of Santa Giulia",
+            "fr": "Le Chemin de Sainte-Julie",
+            "de": "Der Weg der heiligen Julia",
+            "es": "El Camino de Santa Giulia"
+          },
+          "testo": {
+            "it": "Santa Giulia è collegata al Cammino di Santa Giulia, itinerario storico e spirituale che ripercorre il viaggio delle reliquie della santa dall'isola di Gorgona verso Brescia.",
+            "en": "Saint Julia is linked to the Cammino di Santa Giulia, a historical and spiritual route retracing the journey of the saint's relics from the island of Gorgona to Brescia.",
+            "fr": "Sainte Julie est liée au Cammino di Santa Giulia, itinéraire historique et spirituel qui retrace le voyage des reliques de la sainte depuis l'île de Gorgone vers Brescia.",
+            "de": "Die heilige Julia ist mit dem Cammino di Santa Giulia verbunden, einem historischen und spirituellen Weg, der die Reise der Reliquien der Heiligen von der Insel Gorgona nach Brescia nachzeichnet.",
+            "es": "Santa Julia está vinculada al Cammino di Santa Giulia, un itinerario histórico y espiritual que recorre el viaje de las reliquias de la santa desde la isla de Gorgona hacia Brescia."
+          }
+        }
+      ],
+      "orari": [
+        {
+          "giorni": "mar",
+          "ore": "14:30–16:00"
+        },
+        {
+          "giorni": "mer-gio",
+          "ore": "14:30–17:00"
+        },
+        {
+          "giorni": "ven",
+          "ore": "14:00–16:00"
+        },
+        {
+          "giorni": "sab",
+          "ore": "09:30–12:00 · 14:30–16:00"
+        },
+        {
+          "giorni": "dom",
+          "ore": "08:45–11:00 · 12:00–14:00 · 15:30–17:00"
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Piazza del Suffragio. Gli orari pubblicati dal Comune prevedono aperture in diversi giorni della settimana, prevalentemente nel pomeriggio; possono variare, quindi verifica prima della visita. L'ingresso è gratuito, salvo iniziative o manifestazioni particolari. La chiesa ospita eventi culturali, mostre e concerti.",
+        "en": "Piazza del Suffragio. The hours published by the Municipality cover openings on several days of the week, mostly in the afternoon; they may change, so check before your visit. Admission is free, except for special initiatives or events. The church hosts cultural events, exhibitions and concerts.",
+        "fr": "Piazza del Suffragio. Les horaires publiés par la Commune prévoient des ouvertures plusieurs jours par semaine, surtout l'après-midi ; ils peuvent varier, vérifie donc avant ta visite. L'entrée est gratuite, sauf initiatives ou manifestations particulières. L'église accueille des événements culturels, des expositions et des concerts.",
+        "de": "Piazza del Suffragio. Die von der Gemeinde veröffentlichten Öffnungszeiten sehen Öffnungen an mehreren Wochentagen vor, überwiegend nachmittags; sie können sich ändern, prüfe sie also vor deinem Besuch. Der Eintritt ist frei, außer bei besonderen Veranstaltungen. In der Kirche finden Kulturveranstaltungen, Ausstellungen und Konzerte statt.",
+        "es": "Piazza del Suffragio. Los horarios publicados por el Ayuntamiento prevén aperturas varios días a la semana, sobre todo por la tarde; pueden variar, así que compruébalos antes de la visita. La entrada es gratuita, salvo iniciativas o eventos particulares. La iglesia acoge eventos culturales, exposiciones y conciertos."
+      },
+      "sito": "https://www.comune.lucca.it/vivere-il-comune/luoghi/chiesa-di-santa-giulia/",
+      "nomi": {
+        "en": "Church of Santa Giulia",
+        "fr": "Église Santa Giulia",
+        "de": "Kirche Santa Giulia",
+        "es": "Iglesia de Santa Giulia"
+      },
+      "immagine": {
+        "autore": "Sailko, Dr Korom János",
         "licenza": "CC BY 3.0"
       }
     }
