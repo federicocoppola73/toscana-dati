@@ -1,5 +1,5 @@
 {
- "versione": "338ce4edae50",
+ "versione": "184c52aeb4f3",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -84,6 +84,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-giovanni-e-reparata_5.webp",
    "sha256": "2c9d3a5031c0c827cb04ddcb1fffa712e6a5fbd77bda19f21ebcd873907f56ca",
    "byte": 278036
+  },
+  {
+   "path": "assets/luoghi/chiesa-dei-santi-paolino-e-donato.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-paolino-e-donato.webp",
+   "sha256": "1ae704ab5c9b01ac377a0af8de610ff0317a5e333fbcf1b2109a9788933039b5",
+   "byte": 90718
+  },
+  {
+   "path": "assets/luoghi/chiesa-dei-santi-paolino-e-donato_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-paolino-e-donato_2.webp",
+   "sha256": "4b0b4ad1569b7dbafe02c70a264526615eaa2967d98263f8f8e5927583ad498c",
+   "byte": 113890
+  },
+  {
+   "path": "assets/luoghi/chiesa-dei-santi-paolino-e-donato_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-paolino-e-donato_3.webp",
+   "sha256": "d6e45aad50bfebdb905052cd9b68259f01016d08e744255635f0dbf4941fcaf0",
+   "byte": 126254
+  },
+  {
+   "path": "assets/luoghi/chiesa-dei-santi-paolino-e-donato_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-paolino-e-donato_4.webp",
+   "sha256": "32058c04dc1bc45ab26b246ef5deb45941fddb39ab3417ef3420146ec1267d1d",
+   "byte": 153408
+  },
+  {
+   "path": "assets/luoghi/chiesa-dei-santi-paolino-e-donato_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-paolino-e-donato_5.webp",
+   "sha256": "780a17acab824f5cc51ff96c26dc56ef6c382184e0b825833a62e98acdff9845",
+   "byte": 97392
   },
   {
    "path": "assets/luoghi/chiesa-di-san-francesco.webp",
@@ -4144,8 +4174,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "57318865c08e7a516b2b729c8128e5eaae06149894eba858ee75f026fa28111f",
-   "byte": 440
+   "sha256": "475e040cf8556e259d9d536ff4a9d02310f937f6d01b85f905410e566603c410",
+   "byte": 482
   },
   {
    "path": "dati/itinerari.json",
@@ -4156,8 +4186,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "73fe5f7c304e4e2e3b52714da7c6be14e2c18c9f03c774b975a4cbda3d3bc4a1",
-   "byte": 221985
+   "sha256": "9ee53bc2f041b9f73031239bad1eb50481d3a9a13206c39f3ff1375fe09aa797",
+   "byte": 222081
   },
   {
    "path": "dati/mappa.json",
@@ -4221,12 +4251,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "bc5183f93a22",
-   "da": "b1d1dfbc07a9",
-   "data": "2026-12-03",
-   "byte": 307722
-  },
   {
    "versione": "773f9a72041c",
    "da": "bc5183f93a22",
@@ -4428,6 +4452,17 @@
    ],
    "foto_nuove": 3,
    "byte": 641185
+  },
+  {
+   "versione": "184c52aeb4f3",
+   "da": "338ce4edae50",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 804225
   }
  ]
 }

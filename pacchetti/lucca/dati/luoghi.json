@@ -1979,7 +1979,11 @@
       "personaggio": [
         "giacomo-puccini",
         "alfredo-catalani"
-      ]
+      ],
+      "immagine": {
+        "autore": "Sailko, Mattis",
+        "licenza": "CC BY 3.0"
+      }
     },
     {
       "id": "istituto-superiore-di-studi-musicali-luigi-boccherini",
