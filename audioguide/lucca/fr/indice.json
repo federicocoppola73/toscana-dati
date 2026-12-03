@@ -1,5 +1,5 @@
 {
- "versione": "c90beb2005fa",
+ "versione": "88f33c359e7f",
  "voce": "fr-FR-Chirp3-HD-Kore",
  "luoghi": {
   "basilica-di-san-frediano": {
@@ -29,6 +29,30 @@
      "secondi": 238,
      "sha256": "b8a107b7ac95d848bf51b98d195565047fd18d56ae7410d3f562075fd6d51357",
      "testo": "332e08b75578158b"
+    }
+   ]
+  },
+  "chiesa-dei-santi-giovanni-e-reparata": {
+   "byte": 3236488,
+   "secondi": 539,
+   "tracce": [
+    {
+     "id": "la-prima-cattedrale",
+     "titolo": "La première cathédrale de Lucques",
+     "file": "chiesa-dei-santi-giovanni-e-reparata__la-prima-cattedrale.mp3",
+     "byte": 1458044,
+     "secondi": 243,
+     "sha256": "ef208c63678a8dda67da613af9d4a8173394c84893679b01200d3f9d4a8c4d46",
+     "testo": "27aaeac2e7c0e0af"
+    },
+    {
+     "id": "la-citta-sotto-la-citta",
+     "titolo": "La ville sous la ville",
+     "file": "chiesa-dei-santi-giovanni-e-reparata__la-citta-sotto-la-citta.mp3",
+     "byte": 1778444,
+     "secondi": 296,
+     "sha256": "757c628e2022068759119ce1ce9577c963fb5b01f31783c8d88df3e19d40a889",
+     "testo": "f07bcfe655f476f9"
     }
    ]
   },
