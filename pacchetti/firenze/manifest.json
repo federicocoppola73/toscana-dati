@@ -1,5 +1,5 @@
 {
- "versione": "78d242591e8b",
+ "versione": "a697d66c99f6",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -6304,8 +6304,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/curiosita.json",
-   "sha256": "11879d65a3eaf97646a89ea3aec1cf2c443361bed60002307d3b397aec5a87eb",
-   "byte": 14567
+   "sha256": "4a917deebedb2a982955bea483ac86f66d240fd3356e4c6e6aeaeb9ed91a4276",
+   "byte": 17456
   },
   {
    "path": "dati/eventi.json",
@@ -6328,8 +6328,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/luoghi.json",
-   "sha256": "116bcf0e2934e96fcae00f8ca5eb11c447ba4de00801080df9b5cb26319e3e28",
-   "byte": 1866656
+   "sha256": "f4c34cd9208d46e1df251944dc799c594a475c7ca1420b86ec83c05c4ffc41c5",
+   "byte": 1900018
   },
   {
    "path": "dati/mappa.json",
@@ -6393,17 +6393,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "429743aa09e4",
-   "da": "749fb1fb0598",
-   "data": "2026-11-26",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 4,
-   "byte": 2228501
-  },
   {
    "versione": "94b3ea01cd28",
    "da": "429743aa09e4",
@@ -6564,6 +6553,17 @@
    ],
    "foto_nuove": 4,
    "byte": 2312742
+  },
+  {
+   "versione": "a697d66c99f6",
+   "da": "78d242591e8b",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Biblioteca delle Oblate",
+    "Cenacolo di Santo Spirito"
+   ],
+   "curiosita_nuove": 2,
+   "byte": 1917474
   }
  ]
 }

@@ -114,6 +114,44 @@
     "es": "Una de las realidades históricas más singulares de la ciudad: tradición farmacéutica, perfumería, herboristería y ambientes históricos. No es simplemente una tienda, sino un pedazo de la historia comercial y científica florentina."
    },
    "luogo_id": "officina-profumo-farmaceutica-di-santa-maria-novella"
+  },
+  {
+   "id": "biblioteca-delle-oblate",
+   "titolo": {
+    "it": "Biblioteca delle Oblate: la terrazza sulla cupola",
+    "en": "Biblioteca delle Oblate: the terrace on the dome",
+    "fr": "Biblioteca delle Oblate : la terrasse sur la coupole",
+    "de": "Biblioteca delle Oblate: die Terrasse mit Blick auf die Kuppel",
+    "es": "Biblioteca delle Oblate: la terraza sobre la cúpula"
+   },
+   "sestiere": "San Giovanni",
+   "testo": {
+    "it": "Un punto di osservazione particolare sulla Cupola del Brunelleschi, all'interno di una biblioteca storica. Interessante perché unisce cultura, architettura e panorama.",
+    "en": "A special viewpoint on Brunelleschi's Dome, inside a historic library. Interesting because it combines culture, architecture and panorama.",
+    "fr": "Un point d'observation particulier sur la coupole de Brunelleschi, à l'intérieur d'une bibliothèque historique. Intéressant car il réunit culture, architecture et panorama.",
+    "de": "Ein besonderer Aussichtspunkt auf die Kuppel von Brunelleschi, in einer historischen Bibliothek. Interessant, weil er Kultur, Architektur und Panorama verbindet.",
+    "es": "Un punto de observación especial sobre la cúpula de Brunelleschi, dentro de una biblioteca histórica. Interesante porque une cultura, arquitectura y panorama."
+   },
+   "luogo_id": "biblioteca-delle-oblate"
+  },
+  {
+   "id": "cenacolo-di-santo-spirito",
+   "titolo": {
+    "it": "Cenacolo di Santo Spirito: il refettorio di Orcagna",
+    "en": "Cenacolo di Santo Spirito: Orcagna's refectory",
+    "fr": "Cenacolo di Santo Spirito : le réfectoire de l'Orcagna",
+    "de": "Cenacolo di Santo Spirito: das Refektorium Orcagnas",
+    "es": "Cenacolo di Santo Spirito: el refectorio de Orcagna"
+   },
+   "sestiere": "Oltrarno",
+   "testo": {
+    "it": "Un antico refettorio con una Crocifissione e un'Ultima Cena trecentesche, oltre alla collezione del Museo Salvatore Romano. Molto interessante e meno conosciuto rispetto alle attrazioni principali.",
+    "en": "An old refectory with a fourteenth-century Crucifixion and Last Supper, plus the collection of the Salvatore Romano Museum. Very interesting and less well known than the main attractions.",
+    "fr": "Un ancien réfectoire avec une Crucifixion et une Cène du XIVe siècle, ainsi que la collection du musée Salvatore Romano. Très intéressant et moins connu que les attractions principales.",
+    "de": "Ein altes Refektorium mit einer Kreuzigung und einem Letzten Abendmahl aus dem 14. Jahrhundert sowie der Sammlung des Museo Salvatore Romano. Sehr interessant und weniger bekannt als die Hauptattraktionen.",
+    "es": "Un antiguo refectorio con una Crucifixión y una Última Cena del siglo XIV, además de la colección del Museo Salvatore Romano. Muy interesante y menos conocido que las atracciones principales."
+   },
+   "luogo_id": "cenacolo-di-santo-spirito"
   }
  ]
 }
