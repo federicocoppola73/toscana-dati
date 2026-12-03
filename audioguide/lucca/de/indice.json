@@ -1,5 +1,5 @@
 {
- "versione": "42b56103e892",
+ "versione": "89dbe1eac5a9",
  "voce": "de-DE-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -42,17 +42,44 @@
    ]
   },
   "cattedrale-di-san-martino": {
-   "byte": 1480796,
-   "secondi": 247,
+   "byte": 8005424,
+   "secondi": 1335,
    "tracce": [
     {
-     "id": null,
-     "titolo": null,
-     "file": "cattedrale-di-san-martino.mp3",
-     "byte": 1480796,
-     "secondi": 247,
-     "sha256": "835ddefabde189338559927b571b39591ad64d72871d0007d9d4ff5ea3eecf57",
-     "testo": "2f907b1480fb9ad2"
+     "id": "otto-secoli-di-storia",
+     "titolo": "Der Dom San Martino: acht Jahrhunderte Geschichte",
+     "file": "cattedrale-di-san-martino__otto-secoli-di-storia.mp3",
+     "byte": 1899260,
+     "secondi": 317,
+     "sha256": "86dbdf3108e29640b67ce9baa99a5e08ec38a52d5a772905404e7db36f6310c6",
+     "testo": "0ca7ad9446894aa1"
+    },
+    {
+     "id": "il-volto-santo",
+     "titolo": "Das Volto Santo: religiöses und bürgerliches Symbol Luccas",
+     "file": "cattedrale-di-san-martino__il-volto-santo.mp3",
+     "byte": 2250044,
+     "secondi": 375,
+     "sha256": "023e629f46415da67aa6612f4cdec4cce3613ad6cfd513697c1d3ad48f2c8b30",
+     "testo": "f88a7d8ec532233e"
+    },
+    {
+     "id": "ilaria-del-carretto-e-i-capolavori",
+     "titolo": "Ilaria del Carretto und die Meisterwerke des Doms",
+     "file": "cattedrale-di-san-martino__ilaria-del-carretto-e-i-capolavori.mp3",
+     "byte": 2007836,
+     "secondi": 335,
+     "sha256": "5fc489588631487b61673df86431fb9e7b85b7dd6e422342942b3b5e5d902a31",
+     "testo": "da8263a532dd8800"
+    },
+    {
+     "id": "architettura-e-tesori-del-duomo",
+     "titolo": "Architektur und Schätze des Doms",
+     "file": "cattedrale-di-san-martino__architettura-e-tesori-del-duomo.mp3",
+     "byte": 1848284,
+     "secondi": 308,
+     "sha256": "5ca1a07d9ab29fbc754ada68d67b4451e9b43566839639e0db2c5bfc3467438d",
+     "testo": "e4639537ee31979c"
     }
    ]
   },

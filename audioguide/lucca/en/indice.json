@@ -1,5 +1,5 @@
 {
- "versione": "3dfc3171e2cc",
+ "versione": "5efe982d8d1d",
  "voce": "en-GB-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -42,17 +42,44 @@
    ]
   },
   "cattedrale-di-san-martino": {
-   "byte": 1256732,
-   "secondi": 209,
+   "byte": 6866960,
+   "secondi": 1145,
    "tracce": [
     {
-     "id": null,
-     "titolo": null,
-     "file": "cattedrale-di-san-martino.mp3",
-     "byte": 1256732,
-     "secondi": 209,
-     "sha256": "d0a689e6f1c3a49ebc652b2768d9a841211c1d206b74f51b4f93a447e1e6b9c4",
-     "testo": "33fe48298c47ab25"
+     "id": "otto-secoli-di-storia",
+     "titolo": "The Cathedral of San Martino: eight centuries of history",
+     "file": "cattedrale-di-san-martino__otto-secoli-di-storia.mp3",
+     "byte": 1660364,
+     "secondi": 277,
+     "sha256": "fb72dc00f05bd7266d57fcc96b77a291738cff7a3995fad71a07e11e51a354d7",
+     "testo": "6025c874ff34fc61"
+    },
+    {
+     "id": "il-volto-santo",
+     "titolo": "The Holy Face: Lucca's religious and civic symbol",
+     "file": "cattedrale-di-san-martino__il-volto-santo.mp3",
+     "byte": 1878236,
+     "secondi": 313,
+     "sha256": "a24a9185a55af2519c6dee691b968f9828409b4834781bfc2fb2494314ef2dbe",
+     "testo": "f966e0b73db62319"
+    },
+    {
+     "id": "ilaria-del-carretto-e-i-capolavori",
+     "titolo": "Ilaria del Carretto and the masterpieces of the Cathedral",
+     "file": "cattedrale-di-san-martino__ilaria-del-carretto-e-i-capolavori.mp3",
+     "byte": 1734524,
+     "secondi": 289,
+     "sha256": "305ce7cf35f5863ce4d8365ec791959d3e7052d3a9118acfa07f2b4ba5a1765f",
+     "testo": "3dd271e040abb291"
+    },
+    {
+     "id": "architettura-e-tesori-del-duomo",
+     "titolo": "Architecture and treasures of the Duomo",
+     "file": "cattedrale-di-san-martino__architettura-e-tesori-del-duomo.mp3",
+     "byte": 1593836,
+     "secondi": 266,
+     "sha256": "e0698c9c5f059d76bd15ad4ec1415247fa635accf6506f77211cbc42c6b9fb4f",
+     "testo": "547fb00f1b78ee03"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "versione": "6420f7ab5c22",
+ "versione": "8fbb47bd86e0",
  "voce": "it-IT-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -42,17 +42,44 @@
    ]
   },
   "cattedrale-di-san-martino": {
-   "byte": 1558556,
-   "secondi": 260,
+   "byte": 8242592,
+   "secondi": 1374,
    "tracce": [
     {
-     "id": null,
-     "titolo": null,
-     "file": "cattedrale-di-san-martino.mp3",
-     "byte": 1558556,
-     "secondi": 260,
-     "sha256": "4fa61cdc49da256258ebef104c13b66e5c79c48fb2e2869506d630bcf957bd30",
-     "testo": "ae2e6f228b8f3fc3"
+     "id": "otto-secoli-di-storia",
+     "titolo": "La Cattedrale di San Martino: otto secoli di storia",
+     "file": "cattedrale-di-san-martino__otto-secoli-di-storia.mp3",
+     "byte": 1968524,
+     "secondi": 328,
+     "sha256": "3e86e566b74720273b24d243acee22c73082d787ebfa406722284a8ef0aca3f1",
+     "testo": "29c9da6429b3def4"
+    },
+    {
+     "id": "il-volto-santo",
+     "titolo": "Il Volto Santo: il simbolo religioso e civico di Lucca",
+     "file": "cattedrale-di-san-martino__il-volto-santo.mp3",
+     "byte": 2324492,
+     "secondi": 387,
+     "sha256": "cdb144f8313e7b055ecc07412e32b522bf005696de3fae2658a10573a0185595",
+     "testo": "339105942656cf71"
+    },
+    {
+     "id": "ilaria-del-carretto-e-i-capolavori",
+     "titolo": "Ilaria del Carretto e i capolavori della Cattedrale",
+     "file": "cattedrale-di-san-martino__ilaria-del-carretto-e-i-capolavori.mp3",
+     "byte": 2044412,
+     "secondi": 341,
+     "sha256": "7fccdb516da7b726ca8fd339e9d40a0ae3e7eb23efdf646abd4b2c6c0ff112ee",
+     "testo": "ab8d1ea5615c3312"
+    },
+    {
+     "id": "architettura-e-tesori-del-duomo",
+     "titolo": "Architettura e tesori del Duomo",
+     "file": "cattedrale-di-san-martino__architettura-e-tesori-del-duomo.mp3",
+     "byte": 1905164,
+     "secondi": 318,
+     "sha256": "b6b014128e17059f6ed942c2e7a6d6d85272fddea43700a0ea6694b01294d46c",
+     "testo": "4711576d52f85426"
     }
    ]
   },
