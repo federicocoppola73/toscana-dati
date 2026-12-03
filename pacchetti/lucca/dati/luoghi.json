@@ -2897,6 +2897,57 @@
         "autore": "János Korom Dr",
         "licenza": "CC BY-SA 2.0"
       }
+    },
+    {
+      "id": "pietra-del-diavolo-di-palazzo-bernardini",
+      "nome": "Pietra del Diavolo di Palazzo Bernardini",
+      "categoria": "palazzi",
+      "sestiere": "Centro",
+      "latitudine": 43.84258,
+      "longitudine": 10.50563,
+      "descrizione": {
+        "it": "Sulla facciata rinascimentale di Palazzo Bernardini si trova un particolare architettonico che attira l'attenzione di chi conosce la sua storia: una pietra dello stipite di una finestra, incurvata in modo insolito.\n\nIl palazzo fu costruito a partire dal 1517 per volontà di Martino Bernardini, appartenente a una delle famiglie mercantili più importanti della città.",
+        "en": "On the Renaissance facade of Palazzo Bernardini there is an architectural detail that catches the eye of anyone who knows its story: a stone of a window jamb, curved in an unusual way.\n\nThe palace was begun in 1517 at the wish of Martino Bernardini, a member of one of the city's most important merchant families.",
+        "fr": "Sur la façade Renaissance du Palazzo Bernardini se trouve un détail architectural qui attire l'attention de ceux qui connaissent son histoire : une pierre du montant d'une fenêtre, incurvée de façon insolite.\n\nLe palais fut construit à partir de 1517 à la demande de Martino Bernardini, membre de l'une des plus importantes familles de marchands de la ville.",
+        "de": "An der Renaissancefassade des Palazzo Bernardini befindet sich ein architektonisches Detail, das die Aufmerksamkeit derer auf sich zieht, die seine Geschichte kennen: ein Stein des Fenstergewändes, der auf ungewöhnliche Weise gekrümmt ist.\n\nDer Palast wurde ab 1517 auf Wunsch von Martino Bernardini errichtet, der einer der bedeutendsten Kaufmannsfamilien der Stadt angehörte.",
+        "es": "En la fachada renacentista del Palazzo Bernardini hay un detalle arquitectónico que llama la atención de quien conoce su historia: una piedra de la jamba de una ventana, curvada de forma insólita.\n\nEl palacio se construyó a partir de 1517 por voluntad de Martino Bernardini, miembro de una de las familias de comerciantes más importantes de la ciudad."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "La leggenda della pietra",
+            "en": "The legend of the stone",
+            "fr": "La légende de la pierre",
+            "de": "Die Legende vom Stein",
+            "es": "La leyenda de la piedra"
+          },
+          "testo": {
+            "it": "La tradizione popolare racconta che la pietra si sarebbe incurvata per protesta dopo la demolizione di una piccola edicola sacra dedicata alla Madonna, abbattuta per costruire il palazzo. Secondo la leggenda, il Diavolo avrebbe avuto un ruolo nella vicenda e la pietra non avrebbe mai accettato di rimanere al suo posto. La storia appartiene alla tradizione popolare e non costituisce una spiegazione storica documentata, ma proprio per questo è una delle piccole leggende più caratteristiche del centro storico.",
+            "en": "Popular tradition says the stone bent in protest after the demolition of a small shrine dedicated to the Madonna, torn down to build the palace. According to the legend, the Devil played a part in the affair and the stone never agreed to stay in its place. The story belongs to popular tradition and is not a documented historical explanation, but that is exactly why it is one of the most characteristic little legends of the historic center.",
+            "fr": "La tradition populaire raconte que la pierre se serait incurvée en signe de protestation après la démolition d'un petit édicule sacré dédié à la Vierge, abattu pour construire le palais. Selon la légende, le Diable aurait joué un rôle dans l'affaire et la pierre n'aurait jamais accepté de rester à sa place. Cette histoire relève de la tradition populaire et n'est pas une explication historique documentée, mais c'est justement pour cela qu'elle est l'une des petites légendes les plus caractéristiques du centre historique.",
+            "de": "Der Volksüberlieferung zufolge soll sich der Stein aus Protest gekrümmt haben, nachdem ein kleiner, der Madonna gewidmeter Bildstock abgerissen worden war, um den Palast zu bauen. Der Legende nach hatte der Teufel bei der Sache seine Hand im Spiel, und der Stein wollte sich nie wieder an seinen Platz fügen. Die Geschichte gehört zur Volkstradition und ist keine historisch belegte Erklärung, doch gerade deshalb ist sie eine der charakteristischsten kleinen Legenden der Altstadt.",
+            "es": "La tradición popular cuenta que la piedra se curvó en señal de protesta tras la demolición de una pequeña hornacina sagrada dedicada a la Virgen, derribada para construir el palacio. Según la leyenda, el Diablo habría tenido un papel en el asunto y la piedra nunca habría aceptado quedarse en su sitio. La historia pertenece a la tradición popular y no es una explicación histórica documentada, pero precisamente por eso es una de las pequeñas leyendas más características del centro histórico."
+          }
+        }
+      ],
+      "nota": {
+        "it": "Piazza Bernardini. La pietra si vede dall'esterno, sulla facciata del palazzo, ed è sempre osservabile dalla strada.",
+        "en": "Piazza Bernardini. The stone can be seen from outside, on the palace facade, and can always be viewed from the street.",
+        "fr": "Piazza Bernardini. La pierre se voit de l'extérieur, sur la façade du palais, et peut toujours être observée depuis la rue.",
+        "de": "Piazza Bernardini. Der Stein ist von außen an der Fassade des Palastes zu sehen und von der Straße aus jederzeit zu betrachten.",
+        "es": "Piazza Bernardini. La piedra se ve desde el exterior, en la fachada del palacio, y puede observarse siempre desde la calle."
+      },
+      "sito": "https://turismo.lucca.it/",
+      "nomi": {
+        "en": "Devil's Stone of Palazzo Bernardini",
+        "fr": "Pierre du Diable du Palazzo Bernardini",
+        "de": "Teufelsstein des Palazzo Bernardini",
+        "es": "Piedra del Diablo del Palazzo Bernardini"
+      },
+      "immagine": {
+        "autore": "Sailko",
+        "licenza": "CC BY 3.0"
+      }
     }
   ]
 }

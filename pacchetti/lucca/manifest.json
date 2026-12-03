@@ -1,5 +1,5 @@
 {
- "versione": "4c2db710ef3e",
+ "versione": "8865299b404c",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -552,6 +552,18 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-napoleone_4.webp",
    "sha256": "1bef429280db0aa6830ba4d35f3b40774a46cd0842175bb07b535d354daae873",
    "byte": 149770
+  },
+  {
+   "path": "assets/luoghi/pietra-del-diavolo-di-palazzo-bernardini.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/pietra-del-diavolo-di-palazzo-bernardini.webp",
+   "sha256": "5038b92b760126418599ae08fef1c86e173c5f503f4efc842db2a0fd7ded3a82",
+   "byte": 155910
+  },
+  {
+   "path": "assets/luoghi/pietra-del-diavolo-di-palazzo-bernardini_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/pietra-del-diavolo-di-palazzo-bernardini_2.webp",
+   "sha256": "37252336055b6380091db92db509d70af0507be5f6b6f109f3a2e31fdc5a8392",
+   "byte": 136266
   },
   {
    "path": "assets/luoghi/porta-elisa.webp",
@@ -4582,8 +4594,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/curiosita.json",
-   "sha256": "4c1f21e482784d17ee67a8b91d016fc1038977423df7512add48a907fbfb7ffc",
-   "byte": 8458
+   "sha256": "0a27cc57014e3dcffe4fd1723e10a16d5f5cee95e707fb6ac09469a7932f3d7c",
+   "byte": 8520
   },
   {
    "path": "dati/eventi.json",
@@ -4594,8 +4606,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "5f0f23ddd2db526c85fa0389fe76773275e80a64ba0fb80ff546ffcfcc01256e",
-   "byte": 1082
+   "sha256": "f684e7b2cb3ab42cf01fba98cc93eab0d4a39ed678d7495cc0f945b6cfa7fea1",
+   "byte": 1131
   },
   {
    "path": "dati/itinerari.json",
@@ -4606,8 +4618,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "7265cf65377e361f5e646235ba4340210def0128013cea9233b1e99d3c4f6861",
-   "byte": 331139
+   "sha256": "6c7917339474660464b521dd06a8758bedde0b5a16f9918bc507d2867fbc75b0",
+   "byte": 337353
   },
   {
    "path": "dati/mappa.json",
@@ -4671,17 +4683,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "b99f81a61ce3",
-   "da": "229711701610",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 762472
-  },
   {
    "versione": "1dd314b0a720",
    "da": "b99f81a61ce3",
@@ -4870,6 +4871,16 @@
    ],
    "foto_nuove": 3,
    "byte": 545101
+  },
+  {
+   "versione": "8865299b404c",
+   "da": "4c2db710ef3e",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Pietra del Diavolo di Palazzo Bernardini"
+   ],
+   "foto_nuove": 2,
+   "byte": 639180
   }
  ]
 }
