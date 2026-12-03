@@ -195,7 +195,11 @@
       },
       "personaggio": [
         "lorenzo-nottolini"
-      ]
+      ],
+      "immagine": {
+        "autore": "Kasa Fue, Maarten Heerlien, Sergio Spolti, Mongolo1984",
+        "licenza": "CC BY 3.0"
+      }
     },
     {
       "id": "cattedrale-di-san-martino",

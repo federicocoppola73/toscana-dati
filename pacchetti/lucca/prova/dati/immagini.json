@@ -1,6 +1,8 @@
 {
  "_nota": "Generato da strumenti/prepara_pacchetto.py: foto presenti in assets/",
- "luoghi": {},
+ "luoghi": {
+  "piazza-dell-anfiteatro": 3
+ },
  "cibi": [],
  "aguzza": []
 }

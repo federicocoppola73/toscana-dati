@@ -1,7 +1,31 @@
 {
- "versione": "d5b954626ce6",
+ "versione": "d6c22f59cc9b",
  "tipo": "prova",
  "file": [
+  {
+   "path": "assets/luoghi/piazza-dell-anfiteatro.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-dell-anfiteatro.webp",
+   "sha256": "e4fe8fd96e4d8498957f0026d08122efa521caf4afbd96e34b5799659f4ddfca",
+   "byte": 294114
+  },
+  {
+   "path": "assets/luoghi/piazza-dell-anfiteatro_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-dell-anfiteatro_2.webp",
+   "sha256": "9b60df3898d71dfddafb52737ee9caede19e01ad10d006b7546a4784c90df425",
+   "byte": 76768
+  },
+  {
+   "path": "assets/luoghi/piazza-dell-anfiteatro_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-dell-anfiteatro_3.webp",
+   "sha256": "82205ec0ec8da37a879348d5ca14ba2dfc80398e12eac852868427140a48c114",
+   "byte": 198164
+  },
+  {
+   "path": "assets/luoghi/piazza-dell-anfiteatro_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-dell-anfiteatro_4.webp",
+   "sha256": "e5360944bafc7ab9953bfd4baedc5b91fbbc05289447b5642fde4fa04cd4bbb3",
+   "byte": 89394
+  },
   {
    "path": "assets/mappa-lucca.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/mappa-lucca.webp",
@@ -3797,8 +3821,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/immagini.json",
-   "sha256": "6d3b3fb0f741623249ab28058056f567e6ddc83d31262ff035e9953e420654bd",
-   "byte": 127
+   "sha256": "69fa78355289f684b179ee20fb5b11b7e809e9ba1dbb6b61ecda6c521d3b715d",
+   "byte": 159
   },
   {
    "path": "dati/itinerari.json",
@@ -3809,8 +3833,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/luoghi.json",
-   "sha256": "6e0d4bd53a2866beb0566f2ad83e18da03025901cd3b9c01c2981e83f174c9b3",
-   "byte": 100500
+   "sha256": "12bc540e0045f253be41c7be2ce73707e711eb9c3e6bfc4338e3af53da367285",
+   "byte": 100622
   },
   {
    "path": "dati/mappa.json",
