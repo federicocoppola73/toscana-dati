@@ -1211,12 +1211,334 @@
       "de": "Er war der vorige große Herr von Lucca. Die beiden gehören zu zwei verschiedenen Signoria-Erfahrungen, getrennt durch die Rückkehr der Republik.",
       "es": "Fue el anterior gran señor de Lucca. Ambos pertenecen a dos experiencias señoriales distintas, separadas por el regreso de la República."
      }
+    },
+    {
+     "id": "ilaria-del-carretto",
+     "testo": {
+      "it": "Fu la sua seconda moglie, morta nel 1405: per lei fece realizzare il celebre monumento funebre.",
+      "en": "She was his second wife, who died in 1405: he had the celebrated funerary monument made for her.",
+      "fr": "Elle fut sa seconde épouse, morte en 1405 : il fit réaliser pour elle le célèbre monument funéraire.",
+      "de": "Sie war seine zweite Frau, die 1405 starb: Für sie ließ er das berühmte Grabmal schaffen.",
+      "es": "Fue su segunda esposa, fallecida en 1405: para ella hizo realizar el célebre monumento funerario."
+     }
+    },
+    {
+     "id": "jacopo-della-quercia",
+     "testo": {
+      "it": "Lo scultore senese a cui affidò il monumento funebre di Ilaria.",
+      "en": "The Sienese sculptor to whom he entrusted Ilaria's funerary monument.",
+      "fr": "Le sculpteur siennois auquel il confia le monument funéraire d'Ilaria.",
+      "de": "Der sienesische Bildhauer, dem er das Grabmal der Ilaria anvertraute.",
+      "es": "El escultor sienés al que confió el monumento funerario de Ilaria."
+     }
     }
    ],
    "ritratto": {
     "autore": "Sailko",
     "licenza": "CC BY-SA 3.0"
    }
+  },
+  {
+   "id": "ilaria-del-carretto",
+   "nome": "Ilaria del Carretto",
+   "ordine": 1379,
+   "nascita": 1379,
+   "morte": 1405,
+   "professione": {
+    "it": "Nobildonna ligure, seconda moglie di Paolo Guinigi",
+    "en": "Ligurian noblewoman, second wife of Paolo Guinigi",
+    "fr": "Noble ligure, seconde épouse de Paolo Guinigi",
+    "de": "Ligurische Adlige, zweite Frau von Paolo Guinigi",
+    "es": "Noble ligur, segunda esposa de Paolo Guinigi"
+   },
+   "luogoNascita": {
+    "it": "Zuccarello (Liguria)",
+    "en": "Zuccarello (Liguria)",
+    "fr": "Zuccarello (Ligurie)",
+    "de": "Zuccarello (Ligurien)",
+    "es": "Zuccarello (Liguria)"
+   },
+   "dataNascita": {
+    "it": "1379",
+    "en": "1379",
+    "fr": "1379",
+    "de": "1379",
+    "es": "1379"
+   },
+   "luogoMorte": {
+    "it": "Lucca",
+    "en": "Lucca",
+    "fr": "Lucques",
+    "de": "Lucca",
+    "es": "Lucca"
+   },
+   "dataMorte": {
+    "it": "8 dicembre 1405",
+    "en": "8 December 1405",
+    "fr": "8 décembre 1405",
+    "de": "8. Dezember 1405",
+    "es": "8 de diciembre de 1405"
+   },
+   "biografia": {
+    "it": "Ilaria del Carretto nacque nel 1379 a Zuccarello, nell'entroterra ligure, in una famiglia di antica nobiltà. Era figlia di Carlo I del Carretto, esponente di una delle principali casate feudali della Liguria occidentale. Nel 1397 il padre aveva ottenuto formalmente il titolo di primo marchese di Zuccarello, consolidando il prestigio e il potere territoriale della famiglia.\n\nLa posizione dei Del Carretto aveva un'importante dimensione politica. I loro domini si trovavano in un'area strategica, contesa tra le ambizioni della Repubblica di Genova e gli interessi delle grandi potenze dell'Italia settentrionale. Carlo I era infatti legato al duca di Milano Gian Galeazzo Visconti, una delle figure politiche più influenti del suo tempo.\n\nFu proprio nell'ambito di queste relazioni che maturò il matrimonio tra Ilaria e Paolo Guinigi, signore di Lucca. Secondo il profilo biografico pubblicato dal Comitato Nazionale dedicato al monumento, il Visconti ebbe un ruolo nelle trattative e suggerì a Paolo di chiedere Ilaria in sposa. L'unione aveva dunque un significato che andava oltre la dimensione familiare: rafforzava i rapporti tra la signoria lucchese e una potente casata ligure, inserendosi nella rete di alleanze politiche costruita attorno al Ducato di Milano.\n\nIl matrimonio venne annunciato nel gennaio del 1403. Ilaria lasciò Zuccarello il 23 gennaio, accompagnata dal proprio seguito, e raggiunse Lucca dopo un viaggio di diversi giorni. Il 3 febbraio 1403 le nozze furono celebrate nella chiesa di San Romano, con una cerimonia solenne alla presenza delle principali famiglie cittadine. Paolo Guinigi, che aveva assunto il potere a Lucca nel 1400, vedeva in questo matrimonio un'importante occasione per consolidare la propria posizione.\n\nIlaria entrò così nella corte di una città ricca e culturalmente vivace, caratterizzata da una lunga tradizione mercantile e dalla produzione di tessuti di seta. Il suo ruolo era anche quello di assicurare una discendenza alla famiglia Guinigi. In una società nella quale la continuità dinastica rappresentava una questione fondamentale per la stabilità del potere, la nascita di un erede maschio aveva un'importanza particolare.\n\nIl 24 settembre 1404 nacque il primo figlio, Ladislao. La nascita del bambino assicurava a Paolo un possibile successore e rafforzava le prospettive della signoria. Nel 1405 Ilaria rimase nuovamente incinta e, l'8 dicembre dello stesso anno, diede alla luce una bambina, chiamata Ilaria in ricordo della madre. La giovane nobildonna morì in quella stessa giornata, probabilmente per le complicazioni legate al parto, come riferisce la cronaca di Giovanni Sercambi.\n\nAveva soltanto ventisei anni. La sua morte interruppe bruscamente una vicenda personale e dinastica appena iniziata. La figlia, conosciuta come Ilaria Minor per distinguerla dalla madre, sarebbe stata in seguito data in sposa a Battista da Campofregoso, appartenente a una delle principali famiglie politiche genovesi.\n\nIlaria è ricordata soprattutto per il monumento funebre commissionato da Paolo Guinigi allo scultore senese Jacopo della Quercia. L'opera, realizzata tra il 1406 e il 1410 circa, è oggi conservata nella sacrestia della Cattedrale di San Martino.\n\nLa scultura raffigura Ilaria distesa, con il capo appoggiato su due cuscini, le mani raccolte sul ventre e un abito elegante, caratterizzato da un raffinato panneggio. Ai suoi piedi riposa un cagnolino, tradizionalmente interpretato come simbolo di fedeltà coniugale.\n\nIl monumento rappresenta un passaggio significativo tra la sensibilità tardogotica e le nuove forme espressive del Rinascimento. La delicatezza delle vesti e la cura dei dettagli convivono con il naturalismo del volto e con i putti che decorano i lati del sarcofago.\n\nDopo la caduta di Paolo Guinigi nel 1430, il monumento venne smontato e le sue parti furono separate. Nel corso dei secoli subì diversi spostamenti, fino alla ricomposizione e alla collocazione attuale.\n\nIl monumento avrebbe superato di molti secoli la memoria della sua breve vita, rendendo Ilaria una delle figure femminili più riconoscibili della storia artistica lucchese.",
+    "en": "Ilaria del Carretto was born in 1379 in Zuccarello, in the Ligurian hinterland, into a family of ancient nobility. She was the daughter of Carlo I del Carretto, a member of one of the main feudal houses of western Liguria. In 1397 her father had formally obtained the title of first marquis of Zuccarello, consolidating the family's prestige and territorial power.\n\nThe position of the Del Carretto family had an important political dimension. Their lands lay in a strategic area, contested between the ambitions of the Republic of Genoa and the interests of the great powers of northern Italy. Carlo I was in fact tied to the Duke of Milan, Gian Galeazzo Visconti, one of the most influential political figures of his time.\n\nIt was within these relationships that the marriage between Ilaria and Paolo Guinigi, lord of Lucca, took shape. According to the biographical profile published by the National Committee dedicated to the monument, Visconti played a part in the negotiations and suggested that Paolo ask for Ilaria's hand. The union therefore had a meaning that went beyond the family sphere: it strengthened relations between the Lucchese signoria and a powerful Ligurian house, fitting into the network of political alliances built around the Duchy of Milan.\n\nThe marriage was announced in January 1403. Ilaria left Zuccarello on 23 January, accompanied by her retinue, and reached Lucca after a journey of several days. On 3 February 1403 the wedding was celebrated in the church of San Romano, with a solemn ceremony in the presence of the city's leading families. Paolo Guinigi, who had taken power in Lucca in 1400, saw in this marriage an important opportunity to consolidate his position.\n\nIlaria thus entered the court of a rich and culturally lively city, marked by a long mercantile tradition and by the production of silk fabrics. Her role was also to ensure descendants for the Guinigi family. In a society in which dynastic continuity was a fundamental matter for the stability of power, the birth of a male heir had particular importance.\n\nOn 24 September 1404 her first child, Ladislao, was born. The birth gave Paolo a possible successor and strengthened the prospects of the signoria. In 1405 Ilaria became pregnant again and, on 8 December of the same year, gave birth to a girl, named Ilaria in memory of her mother. The young noblewoman died that same day, probably from complications linked to the birth, as the chronicle of Giovanni Sercambi reports.\n\nShe was only twenty-six. Her death abruptly interrupted a personal and dynastic story that had only just begun. Her daughter, known as Ilaria Minor to distinguish her from her mother, was later given in marriage to Battista da Campofregoso, of one of the main political families of Genoa.\n\nIlaria is remembered above all for the funerary monument commissioned by Paolo Guinigi from the Sienese sculptor Jacopo della Quercia. The work, made between about 1406 and 1410, is today kept in the sacristy of the Cathedral of San Martino.\n\nThe sculpture shows Ilaria lying down, her head resting on two cushions, her hands gathered on her belly and an elegant dress with refined drapery. At her feet rests a small dog, traditionally interpreted as a symbol of marital fidelity.\n\nThe monument marks a significant step between late Gothic sensibility and the new expressive forms of the Renaissance. The delicacy of the garments and the care for detail coexist with the naturalism of the face and with the putti that decorate the sides of the sarcophagus.\n\nAfter the fall of Paolo Guinigi in 1430, the monument was dismantled and its parts were separated. Over the centuries it was moved several times, until its reassembly and present location.\n\nThe monument would outlast, by many centuries, the memory of her short life, making Ilaria one of the most recognisable female figures in Lucchese art history.",
+    "fr": "Ilaria del Carretto naquit en 1379 à Zuccarello, dans l'arrière-pays ligure, au sein d'une famille de noblesse ancienne. Elle était la fille de Carlo Ier del Carretto, membre de l'une des principales maisons féodales de la Ligurie occidentale. En 1397, son père avait obtenu officiellement le titre de premier marquis de Zuccarello, consolidant le prestige et le pouvoir territorial de la famille.\n\nLa position des Del Carretto avait une importante dimension politique. Leurs domaines se trouvaient dans une zone stratégique, disputée entre les ambitions de la République de Gênes et les intérêts des grandes puissances de l'Italie du Nord. Carlo Ier était en effet lié au duc de Milan Gian Galeazzo Visconti, l'une des figures politiques les plus influentes de son temps.\n\nC'est dans le cadre de ces relations que mûrit le mariage entre Ilaria et Paolo Guinigi, seigneur de Lucques. Selon le profil biographique publié par le Comité national dédié au monument, Visconti joua un rôle dans les négociations et suggéra à Paolo de demander la main d'Ilaria. L'union avait donc une signification qui dépassait la dimension familiale : elle renforçait les liens entre la seigneurie lucquoise et une puissante maison ligure, s'inscrivant dans le réseau d'alliances politiques construit autour du duché de Milan.\n\nLe mariage fut annoncé en janvier 1403. Ilaria quitta Zuccarello le 23 janvier, accompagnée de sa suite, et rejoignit Lucques après un voyage de plusieurs jours. Le 3 février 1403, les noces furent célébrées dans l'église San Romano, lors d'une cérémonie solennelle en présence des principales familles de la ville. Paolo Guinigi, qui avait pris le pouvoir à Lucques en 1400, voyait dans ce mariage une occasion importante de consolider sa position.\n\nIlaria entra ainsi à la cour d'une ville riche et culturellement vivante, marquée par une longue tradition marchande et par la production de tissus de soie. Son rôle était aussi d'assurer une descendance à la famille Guinigi. Dans une société où la continuité dynastique était une question fondamentale pour la stabilité du pouvoir, la naissance d'un héritier mâle avait une importance particulière.\n\nLe 24 septembre 1404 naquit le premier fils, Ladislao. Cette naissance assurait à Paolo un possible successeur et renforçait les perspectives de la seigneurie. En 1405, Ilaria fut de nouveau enceinte et, le 8 décembre de la même année, mit au monde une fille, prénommée Ilaria en souvenir de sa mère. La jeune noble mourut le jour même, probablement des suites de complications liées à l'accouchement, comme le rapporte la chronique de Giovanni Sercambi.\n\nElle n'avait que vingt-six ans. Sa mort interrompit brusquement une histoire personnelle et dynastique à peine commencée. Sa fille, connue sous le nom d'Ilaria Minor pour la distinguer de sa mère, serait plus tard donnée en mariage à Battista da Campofregoso, d'une des principales familles politiques génoises.\n\nIlaria est surtout connue pour le monument funéraire commandé par Paolo Guinigi au sculpteur siennois Jacopo della Quercia. L'œuvre, réalisée entre 1406 et 1410 environ, est aujourd'hui conservée dans la sacristie de la cathédrale San Martino.\n\nLa sculpture représente Ilaria allongée, la tête appuyée sur deux coussins, les mains jointes sur le ventre et vêtue d'une robe élégante au drapé raffiné. À ses pieds repose un petit chien, traditionnellement interprété comme un symbole de fidélité conjugale.\n\nLe monument représente un passage significatif entre la sensibilité gothique tardive et les nouvelles formes d'expression de la Renaissance. La délicatesse des vêtements et le soin des détails cohabitent avec le naturalisme du visage et avec les putti qui décorent les côtés du sarcophage.\n\nAprès la chute de Paolo Guinigi en 1430, le monument fut démonté et ses éléments furent séparés. Au fil des siècles, il connut plusieurs déplacements, jusqu'à sa recomposition et à son emplacement actuel.\n\nLe monument allait survivre de plusieurs siècles à la mémoire de sa brève vie, faisant d'Ilaria l'une des figures féminines les plus reconnaissables de l'histoire artistique lucquoise.",
+    "de": "Ilaria del Carretto wurde 1379 in Zuccarello im ligurischen Hinterland in eine Familie alten Adels geboren. Sie war die Tochter von Carlo I. del Carretto, einem Vertreter eines der wichtigsten Lehnshäuser Westliguriens. 1397 hatte der Vater offiziell den Titel des ersten Markgrafen von Zuccarello erhalten und damit das Ansehen und die territoriale Macht der Familie gefestigt.\n\nDie Stellung der Del Carretto hatte eine wichtige politische Dimension. Ihre Herrschaftsgebiete lagen in einem strategischen Gebiet, um das sich die Ambitionen der Republik Genua und die Interessen der großen Mächte Norditaliens stritten. Carlo I. war nämlich mit dem Herzog von Mailand, Gian Galeazzo Visconti, verbunden, einer der einflussreichsten politischen Gestalten seiner Zeit.\n\nIm Rahmen dieser Beziehungen reifte die Ehe zwischen Ilaria und Paolo Guinigi, dem Herrn von Lucca. Nach dem biografischen Profil, das das dem Grabmal gewidmete Nationalkomitee veröffentlicht hat, spielte Visconti bei den Verhandlungen eine Rolle und schlug Paolo vor, um Ilarias Hand anzuhalten. Die Verbindung hatte daher eine Bedeutung, die über die Familie hinausging: Sie stärkte die Beziehungen zwischen der Signoria von Lucca und einem mächtigen ligurischen Haus und fügte sich in das Netz politischer Bündnisse um das Herzogtum Mailand ein.\n\nDie Ehe wurde im Januar 1403 angekündigt. Ilaria verließ Zuccarello am 23. Januar in Begleitung ihres Gefolges und erreichte Lucca nach einer mehrtägigen Reise. Am 3. Februar 1403 wurde die Hochzeit in der Kirche San Romano gefeiert, in einer feierlichen Zeremonie im Beisein der führenden Familien der Stadt. Paolo Guinigi, der 1400 in Lucca die Macht übernommen hatte, sah in dieser Ehe eine wichtige Gelegenheit, seine Stellung zu festigen.\n\nIlaria trat so in den Hof einer reichen und kulturell lebendigen Stadt ein, die von einer langen Handelstradition und der Herstellung von Seidenstoffen geprägt war. Ihre Rolle war es auch, der Familie Guinigi Nachkommen zu sichern. In einer Gesellschaft, in der die dynastische Kontinuität eine grundlegende Frage für die Stabilität der Macht war, hatte die Geburt eines männlichen Erben besondere Bedeutung.\n\nAm 24. September 1404 wurde der erste Sohn, Ladislao, geboren. Die Geburt sicherte Paolo einen möglichen Nachfolger und stärkte die Aussichten der Signoria. 1405 wurde Ilaria erneut schwanger und brachte am 8. Dezember desselben Jahres ein Mädchen zur Welt, das zum Gedenken an die Mutter Ilaria genannt wurde. Die junge Adlige starb noch am selben Tag, wahrscheinlich an Komplikationen der Geburt, wie die Chronik von Giovanni Sercambi berichtet.\n\nSie war erst sechsundzwanzig Jahre alt. Ihr Tod unterbrach abrupt eine persönliche und dynastische Geschichte, die gerade erst begonnen hatte. Die Tochter, bekannt als Ilaria Minor, um sie von der Mutter zu unterscheiden, wurde später mit Battista da Campofregoso verheiratet, der einer der wichtigsten politischen Familien Genuas angehörte.\n\nIlaria ist vor allem durch das Grabmal in Erinnerung geblieben, das Paolo Guinigi bei dem sienesischen Bildhauer Jacopo della Quercia in Auftrag gab. Das Werk, zwischen etwa 1406 und 1410 geschaffen, wird heute in der Sakristei des Doms San Martino bewahrt.\n\nDie Skulptur zeigt Ilaria liegend, den Kopf auf zwei Kissen gebettet, die Hände auf dem Bauch gefaltet, in einem eleganten Kleid mit feinem Faltenwurf. Zu ihren Füßen ruht ein kleiner Hund, der traditionell als Symbol der ehelichen Treue gedeutet wird.\n\nDas Grabmal bildet einen bedeutenden Übergang zwischen der spätgotischen Empfindsamkeit und den neuen Ausdrucksformen der Renaissance. Die Zartheit der Gewänder und die Sorgfalt im Detail bestehen neben dem Naturalismus des Gesichts und den Putten, die die Seiten des Sarkophags schmücken.\n\nNach dem Sturz Paolo Guinigis 1430 wurde das Grabmal abgebaut und seine Teile wurden getrennt. Im Lauf der Jahrhunderte wurde es mehrmals versetzt, bis zur Wiederzusammensetzung und zum heutigen Standort.\n\nDas Grabmal sollte die Erinnerung an ihr kurzes Leben um viele Jahrhunderte überdauern und machte Ilaria zu einer der erkennbarsten weiblichen Gestalten der Kunstgeschichte Luccas.",
+    "es": "Ilaria del Carretto nació en 1379 en Zuccarello, en el interior de Liguria, en una familia de antigua nobleza. Era hija de Carlo I del Carretto, miembro de una de las principales casas feudales de la Liguria occidental. En 1397 su padre había obtenido formalmente el título de primer marqués de Zuccarello, consolidando el prestigio y el poder territorial de la familia.\n\nLa posición de los Del Carretto tenía una importante dimensión política. Sus dominios se encontraban en un área estratégica, disputada entre las ambiciones de la República de Génova y los intereses de las grandes potencias de la Italia septentrional. Carlo I estaba, en efecto, vinculado al duque de Milán Gian Galeazzo Visconti, una de las figuras políticas más influyentes de su tiempo.\n\nFue en el marco de estas relaciones donde maduró el matrimonio entre Ilaria y Paolo Guinigi, señor de Lucca. Según el perfil biográfico publicado por el Comité Nacional dedicado al monumento, Visconti tuvo un papel en las negociaciones y sugirió a Paolo que pidiera la mano de Ilaria. La unión tenía, pues, un significado que iba más allá de la dimensión familiar: reforzaba las relaciones entre la señoría lucense y una poderosa casa ligur, insertándose en la red de alianzas políticas construida en torno al Ducado de Milán.\n\nEl matrimonio se anunció en enero de 1403. Ilaria salió de Zuccarello el 23 de enero, acompañada de su séquito, y llegó a Lucca tras un viaje de varios días. El 3 de febrero de 1403 se celebraron las nupcias en la iglesia de San Romano, con una ceremonia solemne en presencia de las principales familias de la ciudad. Paolo Guinigi, que había asumido el poder en Lucca en 1400, veía en este matrimonio una importante ocasión para consolidar su posición.\n\nIlaria entró así en la corte de una ciudad rica y culturalmente viva, caracterizada por una larga tradición mercantil y por la producción de tejidos de seda. Su papel era también el de asegurar una descendencia a la familia Guinigi. En una sociedad en la que la continuidad dinástica era una cuestión fundamental para la estabilidad del poder, el nacimiento de un heredero varón tenía una importancia particular.\n\nEl 24 de septiembre de 1404 nació el primer hijo, Ladislao. El nacimiento aseguraba a Paolo un posible sucesor y reforzaba las perspectivas de la señoría. En 1405 Ilaria volvió a quedar embarazada y, el 8 de diciembre del mismo año, dio a luz a una niña, llamada Ilaria en recuerdo de su madre. La joven noble murió ese mismo día, probablemente por complicaciones del parto, como refiere la crónica de Giovanni Sercambi.\n\nTenía solo veintiséis años. Su muerte interrumpió bruscamente una historia personal y dinástica apenas iniciada. La hija, conocida como Ilaria Minor para distinguirla de la madre, sería después dada en matrimonio a Battista da Campofregoso, perteneciente a una de las principales familias políticas genovesas.\n\nIlaria es recordada sobre todo por el monumento funerario encargado por Paolo Guinigi al escultor sienés Jacopo della Quercia. La obra, realizada entre 1406 y 1410 aproximadamente, se conserva hoy en la sacristía de la Catedral de San Martino.\n\nLa escultura representa a Ilaria tendida, con la cabeza apoyada en dos cojines, las manos recogidas sobre el vientre y un elegante vestido de refinado drapeado. A sus pies reposa un pequeño perro, tradicionalmente interpretado como símbolo de fidelidad conyugal.\n\nEl monumento representa un paso significativo entre la sensibilidad tardogótica y las nuevas formas expresivas del Renacimiento. La delicadeza de las vestiduras y el cuidado de los detalles conviven con el naturalismo del rostro y con los putti que decoran los lados del sarcófago.\n\nTras la caída de Paolo Guinigi en 1430, el monumento fue desmontado y sus partes se separaron. A lo largo de los siglos sufrió varios traslados, hasta su recomposición y su ubicación actual.\n\nEl monumento superaría en muchos siglos la memoria de su breve vida, convirtiendo a Ilaria en una de las figuras femeninas más reconocibles de la historia artística lucense."
+   },
+   "curiosita": {
+    "it": [
+     "Il monumento non contiene il corpo di Ilaria: la sua sepoltura è tradizionalmente individuata nella chiesa di San Francesco.",
+     "Il cagnolino ai suoi piedi è diventato uno degli elementi più riconoscibili dell'opera.",
+     "La scultura ha ispirato poeti e scrittori di epoche successive, tra cui Gabriele D'Annunzio, Salvatore Quasimodo e Pier Paolo Pasolini.",
+     "Il monumento è composto da più elementi marmorei e la sua struttura originaria è stata oggetto di studi e discussioni storico-artistiche."
+    ],
+    "en": [
+     "The monument does not contain Ilaria's body: her burial is traditionally placed in the church of San Francesco.",
+     "The little dog at her feet has become one of the most recognisable elements of the work.",
+     "The sculpture has inspired poets and writers of later ages, including Gabriele D'Annunzio, Salvatore Quasimodo and Pier Paolo Pasolini.",
+     "The monument is made up of several marble elements, and its original structure has been the subject of art-historical study and debate."
+    ],
+    "fr": [
+     "Le monument ne contient pas le corps d'Ilaria : sa sépulture est traditionnellement située dans l'église San Francesco.",
+     "Le petit chien à ses pieds est devenu l'un des éléments les plus reconnaissables de l'œuvre.",
+     "La sculpture a inspiré des poètes et des écrivains d'époques ultérieures, parmi lesquels Gabriele D'Annunzio, Salvatore Quasimodo et Pier Paolo Pasolini.",
+     "Le monument est composé de plusieurs éléments en marbre et sa structure d'origine a fait l'objet d'études et de discussions historico-artistiques."
+    ],
+    "de": [
+     "Das Grabmal enthält nicht den Leichnam Ilarias: Ihre Grablege wird der Überlieferung nach in der Kirche San Francesco verortet.",
+     "Der kleine Hund zu ihren Füßen ist zu einem der erkennbarsten Elemente des Werks geworden.",
+     "Die Skulptur hat Dichter und Schriftsteller späterer Epochen inspiriert, darunter Gabriele D'Annunzio, Salvatore Quasimodo und Pier Paolo Pasolini.",
+     "Das Grabmal besteht aus mehreren Marmorelementen, und seine ursprüngliche Struktur war Gegenstand kunsthistorischer Studien und Diskussionen."
+    ],
+    "es": [
+     "El monumento no contiene el cuerpo de Ilaria: su sepultura se sitúa tradicionalmente en la iglesia de San Francesco.",
+     "El perrito a sus pies se ha convertido en uno de los elementos más reconocibles de la obra.",
+     "La escultura ha inspirado a poetas y escritores de épocas posteriores, entre ellos Gabriele D'Annunzio, Salvatore Quasimodo y Pier Paolo Pasolini.",
+     "El monumento está compuesto por varios elementos marmóreos y su estructura original ha sido objeto de estudios y debates histórico-artísticos."
+    ]
+   },
+   "luoghi": [
+    "cattedrale-di-san-martino",
+    "chiesa-di-san-francesco"
+   ],
+   "luoghiNote": {
+    "cattedrale-di-san-martino": {
+     "tipo": {
+      "it": "Il monumento funebre",
+      "en": "The funerary monument",
+      "fr": "Le monument funéraire",
+      "de": "Das Grabmal",
+      "es": "El monumento funerario"
+     },
+     "testo": {
+      "it": "La Cattedrale conserva il monumento funebre di Ilaria, opera di Jacopo della Quercia, nella sacrestia.",
+      "en": "The Cathedral keeps Ilaria's funerary monument, the work of Jacopo della Quercia, in the sacristy.",
+      "fr": "La cathédrale conserve le monument funéraire d'Ilaria, œuvre de Jacopo della Quercia, dans la sacristie.",
+      "de": "Der Dom bewahrt in der Sakristei das Grabmal der Ilaria, ein Werk von Jacopo della Quercia.",
+      "es": "La Catedral conserva en la sacristía el monumento funerario de Ilaria, obra de Jacopo della Quercia."
+     }
+    },
+    "chiesa-di-san-francesco": {
+     "tipo": {
+      "it": "La tradizione della sepoltura",
+      "en": "The burial tradition",
+      "fr": "La tradition de la sépulture",
+      "de": "Die Überlieferung der Grablege",
+      "es": "La tradición de la sepultura"
+     },
+     "testo": {
+      "it": "La chiesa è legata alla tradizione secondo cui Ilaria sarebbe stata sepolta qui.",
+      "en": "The church is linked to the tradition that Ilaria was buried here.",
+      "fr": "L'église est liée à la tradition selon laquelle Ilaria y aurait été enterrée.",
+      "de": "Die Kirche ist mit der Überlieferung verbunden, dass Ilaria hier bestattet wurde.",
+      "es": "La iglesia está ligada a la tradición según la cual Ilaria habría sido sepultada aquí."
+     }
+    }
+   },
+   "collegati": [
+    {
+     "id": "paolo-guinigi",
+     "testo": {
+      "it": "Era suo marito e signore di Lucca: commissionò il monumento funebre dopo la sua morte.",
+      "en": "He was her husband and lord of Lucca: he commissioned the funerary monument after her death.",
+      "fr": "Il était son mari et seigneur de Lucques : il commanda le monument funéraire après sa mort.",
+      "de": "Er war ihr Ehemann und Herr von Lucca: Nach ihrem Tod gab er das Grabmal in Auftrag.",
+      "es": "Era su marido y señor de Lucca: encargó el monumento funerario tras su muerte."
+     }
+    },
+    {
+     "id": "jacopo-della-quercia",
+     "testo": {
+      "it": "Lo scultore senese che realizzò il suo monumento funebre.",
+      "en": "The Sienese sculptor who made her funerary monument.",
+      "fr": "Le sculpteur siennois qui réalisa son monument funéraire.",
+      "de": "Der sienesische Bildhauer, der ihr Grabmal schuf.",
+      "es": "El escultor sienés que realizó su monumento funerario."
+     }
+    },
+    {
+     "id": "giovanni-sercambi",
+     "testo": {
+      "it": "Il cronista lucchese che riferisce le circostanze della sua morte.",
+      "en": "The Lucchese chronicler who reports the circumstances of her death.",
+      "fr": "Le chroniqueur lucquois qui rapporte les circonstances de sa mort.",
+      "de": "Der Chronist aus Lucca, der die Umstände ihres Todes berichtet.",
+      "es": "El cronista lucense que refiere las circunstancias de su muerte."
+     }
+    }
+   ]
+  },
+  {
+   "id": "jacopo-della-quercia",
+   "nome": "Jacopo della Quercia",
+   "ordine": 1374,
+   "nascita": 1374,
+   "morte": 1438,
+   "professione": {
+    "it": "Scultore",
+    "en": "Sculptor",
+    "fr": "Sculpteur",
+    "de": "Bildhauer",
+    "es": "Escultor"
+   },
+   "luogoNascita": {
+    "it": "Quercegrossa (presso Siena)",
+    "en": "Quercegrossa (near Siena)",
+    "fr": "Quercegrossa (près de Sienne)",
+    "de": "Quercegrossa (bei Siena)",
+    "es": "Quercegrossa (cerca de Siena)"
+   },
+   "dataNascita": {
+    "it": "Circa 1374",
+    "en": "Around 1374",
+    "fr": "Vers 1374",
+    "de": "Um 1374",
+    "es": "Hacia 1374"
+   },
+   "luogoMorte": {
+    "it": "Siena",
+    "en": "Siena",
+    "fr": "Sienne",
+    "de": "Siena",
+    "es": "Siena"
+   },
+   "dataMorte": {
+    "it": "1438",
+    "en": "1438",
+    "fr": "1438",
+    "de": "1438",
+    "es": "1438"
+   },
+   "biografia": {
+    "it": "Jacopo di Pietro d'Agnolo di Guarnieri, conosciuto come Jacopo della Quercia, nacque intorno al 1374 a Quercegrossa, nei pressi di Siena. Il soprannome con cui è passato alla storia deriva probabilmente dal luogo d'origine della sua famiglia.\n\nFiglio di un orafo e intagliatore, crebbe in un ambiente nel quale la lavorazione dei metalli, del legno e della pietra rappresentava una tradizione artigianale importante. Fin da giovane si avvicinò alla scultura, sviluppando uno stile personale che avrebbe unito la ricchezza decorativa del Gotico alla ricerca di volume e naturalezza tipica della nuova sensibilità rinascimentale.\n\nIl suo rapporto con Lucca iniziò presto. Intorno al 1386 si trasferì in città con la famiglia e qui avrebbe frequentato la bottega dello scultore Antonio Pardini. Alcune fonti raccontano anche un episodio movimentato della sua giovinezza: Jacopo sarebbe stato costretto a lasciare Lucca dopo una violenta lite con un cittadino. Il racconto va considerato con cautela, ma testimonia la presenza dell'artista nell'ambiente lucchese già prima delle sue grandi commissioni.\n\nNel 1401 partecipò a Firenze al celebre concorso per la seconda porta del Battistero, al quale presero parte anche Lorenzo Ghiberti e Filippo Brunelleschi. Il concorso fu vinto da Ghiberti e la formella presentata da Jacopo non è giunta fino a noi. L'episodio dimostra comunque quanto fosse già inserito nel panorama artistico toscano.\n\nPochi anni dopo arrivò la commissione che avrebbe segnato la sua carriera: il monumento funebre di Ilaria del Carretto, moglie di Paolo Guinigi, signore di Lucca. Tra il 1406 e il 1407 Jacopo lavorò nella Cattedrale di San Martino alla realizzazione della scultura, destinata a diventare uno dei capolavori della sua produzione.\n\nL'opera mostra già la maturità dell'artista. La figura di Ilaria, distesa sul sarcofago, conserva l'eleganza e la raffinatezza del linguaggio tardogotico, ma il volto e il corpo rivelano una nuova attenzione alla naturalezza e alla presenza fisica della figura umana. La scultura contribuì a rendere celebre Jacopo ben oltre i confini di Lucca.\n\nIl suo rapporto con la città non si esaurì con questo incarico. Tra il 1413 e il 1422 lavorò per la famiglia Trenta nella Basilica di San Frediano, realizzando il polittico marmoreo destinato alla cappella familiare. L'opera, con la Madonna col Bambino e i santi, rappresenta un'altra testimonianza fondamentale della sua attività lucchese.\n\nParallelamente portò avanti importanti commissioni in altre città. A Siena realizzò la celebre Fonte Gaia, destinata a Piazza del Campo e completata nel 1419. La fontana era decorata con figure allegoriche, rilievi biblici e rappresentazioni della Vergine. L'originale, oggi sostituito da una copia nella piazza, è conservato nel complesso museale di Santa Maria della Scala.\n\nNel 1425 ricevette un incarico ancora più ambizioso: la decorazione del portale centrale della Basilica di San Petronio a Bologna. Lavorò a questo progetto per molti anni, realizzando grandi rilievi con episodi della Genesi e della vita di Cristo. Le figure, caratterizzate da una straordinaria forza plastica, mostrano una concezione della scultura ormai pienamente orientata verso il Rinascimento. Michelangelo avrebbe studiato e ammirato queste opere durante il suo soggiorno bolognese.\n\nJacopo della Quercia morì a Siena nel 1438. La sua produzione non fu vastissima, soprattutto se confrontata con quella di altri grandi artisti del Quattrocento, ma ebbe un'importanza decisiva nello sviluppo della scultura italiana. La capacità di fondere la tradizione gotica con una nuova concezione monumentale della figura umana lo rende uno degli scultori più originali della sua generazione.\n\nAltre opere principali: la Fonte Gaia in Piazza del Campo a Siena, la Madonna della Melagrana nel Museo della Cattedrale di Ferrara, la decorazione della Porta Magna della Basilica di San Petronio a Bologna e i rilievi del fonte battesimale del Battistero di Siena.",
+    "en": "Jacopo di Pietro d'Agnolo di Guarnieri, known as Jacopo della Quercia, was born around 1374 in Quercegrossa, near Siena. The nickname by which he entered history probably derives from the place of origin of his family.\n\nThe son of a goldsmith and carver, he grew up in an environment in which the working of metal, wood and stone was an important craft tradition. From a young age he approached sculpture, developing a personal style that would unite the decorative richness of the Gothic with the search for volume and naturalness typical of the new Renaissance sensibility.\n\nHis relationship with Lucca began early. Around 1386 he moved to the city with his family and is said to have frequented the workshop of the sculptor Antonio Pardini here. Some sources also tell of an eventful episode of his youth: Jacopo is said to have been forced to leave Lucca after a violent quarrel with a citizen. The story should be treated with caution, but it testifies to the artist's presence in the Lucchese milieu even before his great commissions.\n\nIn 1401 he took part in Florence in the famous competition for the second door of the Baptistery, in which Lorenzo Ghiberti and Filippo Brunelleschi also took part. The competition was won by Ghiberti, and the panel presented by Jacopo has not come down to us. The episode nevertheless shows how well established he already was in the Tuscan artistic scene.\n\nA few years later came the commission that would mark his career: the funerary monument of Ilaria del Carretto, wife of Paolo Guinigi, lord of Lucca. Between 1406 and 1407 Jacopo worked in the Cathedral of San Martino on the making of the sculpture, destined to become one of the masterpieces of his output.\n\nThe work already shows the artist's maturity. The figure of Ilaria, lying on the sarcophagus, keeps the elegance and refinement of the late Gothic language, but the face and body reveal a new attention to naturalness and to the physical presence of the human figure. The sculpture helped make Jacopo famous well beyond the borders of Lucca.\n\nHis relationship with the city did not end with this commission. Between 1413 and 1422 he worked for the Trenta family in the Basilica of San Frediano, making the marble polyptych for the family chapel. The work, with the Madonna and Child and saints, is another fundamental testimony of his activity in Lucca.\n\nIn parallel he carried out important commissions in other cities. In Siena he made the celebrated Fonte Gaia, intended for Piazza del Campo and completed in 1419. The fountain was decorated with allegorical figures, biblical reliefs and representations of the Virgin. The original, now replaced by a copy in the square, is kept in the museum complex of Santa Maria della Scala.\n\nIn 1425 he received an even more ambitious commission: the decoration of the central portal of the Basilica of San Petronio in Bologna. He worked on this project for many years, making large reliefs with episodes from Genesis and the life of Christ. The figures, marked by extraordinary sculptural force, show a conception of sculpture now fully oriented towards the Renaissance. Michelangelo is said to have studied and admired these works during his stay in Bologna.\n\nJacopo della Quercia died in Siena in 1438. His output was not vast, especially compared with that of other great fifteenth-century artists, but it had a decisive importance for the development of Italian sculpture. His ability to fuse the Gothic tradition with a new monumental conception of the human figure makes him one of the most original sculptors of his generation.\n\nOther major works: the Fonte Gaia in Piazza del Campo in Siena, the Madonna of the Pomegranate in the Cathedral Museum of Ferrara, the decoration of the Porta Magna of the Basilica of San Petronio in Bologna and the reliefs of the baptismal font in the Baptistery of Siena.",
+    "fr": "Jacopo di Pietro d'Agnolo di Guarnieri, connu sous le nom de Jacopo della Quercia, naquit vers 1374 à Quercegrossa, près de Sienne. Le surnom sous lequel il est entré dans l'histoire vient probablement du lieu d'origine de sa famille.\n\nFils d'un orfèvre et sculpteur sur bois, il grandit dans un milieu où le travail des métaux, du bois et de la pierre représentait une importante tradition artisanale. Dès sa jeunesse, il s'approcha de la sculpture, développant un style personnel qui allait unir la richesse décorative du gothique à la recherche de volume et de naturel propre à la nouvelle sensibilité de la Renaissance.\n\nSa relation avec Lucques commença tôt. Vers 1386, il s'installa en ville avec sa famille et y aurait fréquenté l'atelier du sculpteur Antonio Pardini. Certaines sources racontent aussi un épisode mouvementé de sa jeunesse : Jacopo aurait été contraint de quitter Lucques après une violente dispute avec un citoyen. Le récit doit être considéré avec prudence, mais il témoigne de la présence de l'artiste dans le milieu lucquois dès avant ses grandes commandes.\n\nEn 1401, il participa à Florence au célèbre concours pour la seconde porte du Baptistère, auquel prirent part aussi Lorenzo Ghiberti et Filippo Brunelleschi. Le concours fut remporté par Ghiberti et le panneau présenté par Jacopo ne nous est pas parvenu. L'épisode montre toutefois à quel point il était déjà inséré dans le paysage artistique toscan.\n\nQuelques années plus tard arriva la commande qui allait marquer sa carrière : le monument funéraire d'Ilaria del Carretto, épouse de Paolo Guinigi, seigneur de Lucques. Entre 1406 et 1407, Jacopo travailla dans la cathédrale San Martino à la réalisation de la sculpture, destinée à devenir l'un des chefs-d'œuvre de sa production.\n\nL'œuvre montre déjà la maturité de l'artiste. La figure d'Ilaria, allongée sur le sarcophage, conserve l'élégance et le raffinement du langage gothique tardif, mais le visage et le corps révèlent une attention nouvelle au naturel et à la présence physique de la figure humaine. La sculpture contribua à rendre Jacopo célèbre bien au-delà des frontières de Lucques.\n\nSa relation avec la ville ne s'arrêta pas à cette commande. Entre 1413 et 1422, il travailla pour la famille Trenta dans la basilique San Frediano, réalisant le polyptyque de marbre destiné à la chapelle familiale. L'œuvre, avec la Vierge à l'Enfant et des saints, représente un autre témoignage fondamental de son activité lucquoise.\n\nParallèlement, il mena d'importantes commandes dans d'autres villes. À Sienne, il réalisa la célèbre Fonte Gaia, destinée à la Piazza del Campo et achevée en 1419. La fontaine était décorée de figures allégoriques, de reliefs bibliques et de représentations de la Vierge. L'original, aujourd'hui remplacé sur la place par une copie, est conservé dans le complexe muséal de Santa Maria della Scala.\n\nEn 1425, il reçut une commande plus ambitieuse encore : la décoration du portail central de la basilique San Petronio à Bologne. Il travailla à ce projet pendant de nombreuses années, réalisant de grands reliefs avec des épisodes de la Genèse et de la vie du Christ. Les figures, caractérisées par une extraordinaire force plastique, montrent une conception de la sculpture désormais pleinement tournée vers la Renaissance. Michel-Ange aurait étudié et admiré ces œuvres lors de son séjour bolonais.\n\nJacopo della Quercia mourut à Sienne en 1438. Sa production ne fut pas très vaste, surtout comparée à celle d'autres grands artistes du XVe siècle, mais elle eut une importance décisive dans le développement de la sculpture italienne. Sa capacité à fondre la tradition gothique avec une conception monumentale nouvelle de la figure humaine fait de lui l'un des sculpteurs les plus originaux de sa génération.\n\nAutres œuvres principales : la Fonte Gaia sur la Piazza del Campo à Sienne, la Madone à la grenade au Musée de la cathédrale de Ferrare, la décoration de la Porta Magna de la basilique San Petronio à Bologne et les reliefs des fonts baptismaux du Baptistère de Sienne.",
+    "de": "Jacopo di Pietro d'Agnolo di Guarnieri, bekannt als Jacopo della Quercia, wurde um 1374 in Quercegrossa bei Siena geboren. Der Beiname, unter dem er in die Geschichte einging, geht wahrscheinlich auf den Herkunftsort seiner Familie zurück.\n\nAls Sohn eines Goldschmieds und Schnitzers wuchs er in einem Umfeld auf, in dem die Bearbeitung von Metall, Holz und Stein eine wichtige handwerkliche Tradition war. Schon in jungen Jahren näherte er sich der Bildhauerei und entwickelte einen persönlichen Stil, der den dekorativen Reichtum der Gotik mit der für die neue Empfindsamkeit der Renaissance typischen Suche nach Volumen und Natürlichkeit verband.\n\nSeine Beziehung zu Lucca begann früh. Um 1386 zog er mit der Familie in die Stadt und soll hier die Werkstatt des Bildhauers Antonio Pardini besucht haben. Einige Quellen berichten auch von einer bewegten Episode seiner Jugend: Jacopo soll Lucca nach einem heftigen Streit mit einem Bürger verlassen haben müssen. Die Erzählung ist mit Vorsicht zu betrachten, bezeugt aber die Anwesenheit des Künstlers im Umfeld Luccas schon vor seinen großen Aufträgen.\n\n1401 nahm er in Florenz an dem berühmten Wettbewerb für die zweite Tür des Baptisteriums teil, an dem auch Lorenzo Ghiberti und Filippo Brunelleschi beteiligt waren. Den Wettbewerb gewann Ghiberti, und die von Jacopo eingereichte Tafel ist nicht auf uns gekommen. Die Episode zeigt dennoch, wie fest er bereits in der toskanischen Kunstszene verankert war.\n\nWenige Jahre später kam der Auftrag, der seine Laufbahn prägen sollte: das Grabmal der Ilaria del Carretto, Frau von Paolo Guinigi, dem Herrn von Lucca. Zwischen 1406 und 1407 arbeitete Jacopo im Dom San Martino an der Ausführung der Skulptur, die zu einem der Meisterwerke seines Schaffens werden sollte.\n\nDas Werk zeigt bereits die Reife des Künstlers. Die Gestalt der Ilaria, auf dem Sarkophag liegend, bewahrt die Eleganz und Feinheit der spätgotischen Formensprache, doch Gesicht und Körper verraten eine neue Aufmerksamkeit für Natürlichkeit und körperliche Gegenwart der menschlichen Gestalt. Die Skulptur trug dazu bei, Jacopo weit über die Grenzen Luccas hinaus berühmt zu machen.\n\nSeine Beziehung zur Stadt endete nicht mit diesem Auftrag. Zwischen 1413 und 1422 arbeitete er für die Familie Trenta in der Basilika San Frediano und schuf das marmorne Polyptychon für die Familienkapelle. Das Werk mit der Madonna mit Kind und Heiligen ist ein weiteres grundlegendes Zeugnis seines Wirkens in Lucca.\n\nParallel dazu führte er bedeutende Aufträge in anderen Städten aus. In Siena schuf er den berühmten Fonte Gaia, bestimmt für die Piazza del Campo und 1419 vollendet. Der Brunnen war mit allegorischen Figuren, biblischen Reliefs und Darstellungen der Jungfrau geschmückt. Das Original, heute auf dem Platz durch eine Kopie ersetzt, wird im Museumskomplex Santa Maria della Scala bewahrt.\n\n1425 erhielt er einen noch ehrgeizigeren Auftrag: die Ausschmückung des Hauptportals der Basilika San Petronio in Bologna. Er arbeitete viele Jahre an diesem Projekt und schuf große Reliefs mit Episoden aus der Genesis und dem Leben Christi. Die Gestalten, geprägt von außerordentlicher plastischer Kraft, zeigen eine Auffassung der Skulptur, die nun ganz auf die Renaissance ausgerichtet ist. Michelangelo soll diese Werke während seines Aufenthalts in Bologna studiert und bewundert haben.\n\nJacopo della Quercia starb 1438 in Siena. Sein Werk war nicht sehr umfangreich, vor allem im Vergleich zu dem anderer großer Künstler des fünfzehnten Jahrhunderts, doch es war von entscheidender Bedeutung für die Entwicklung der italienischen Skulptur. Seine Fähigkeit, die gotische Tradition mit einer neuen monumentalen Auffassung der menschlichen Gestalt zu verschmelzen, macht ihn zu einem der originellsten Bildhauer seiner Generation.\n\nWeitere Hauptwerke: der Fonte Gaia auf der Piazza del Campo in Siena, die Madonna mit dem Granatapfel im Dommuseum von Ferrara, die Ausschmückung der Porta Magna der Basilika San Petronio in Bologna und die Reliefs des Taufbeckens im Baptisterium von Siena.",
+    "es": "Jacopo di Pietro d'Agnolo di Guarnieri, conocido como Jacopo della Quercia, nació hacia 1374 en Quercegrossa, cerca de Siena. El apodo con el que pasó a la historia deriva probablemente del lugar de origen de su familia.\n\nHijo de un orfebre y tallista, creció en un ambiente en el que el trabajo de los metales, la madera y la piedra era una importante tradición artesanal. Desde joven se acercó a la escultura, desarrollando un estilo personal que uniría la riqueza decorativa del Gótico con la búsqueda de volumen y naturalidad propia de la nueva sensibilidad renacentista.\n\nSu relación con Lucca comenzó pronto. Hacia 1386 se trasladó a la ciudad con su familia y aquí habría frecuentado el taller del escultor Antonio Pardini. Algunas fuentes cuentan también un episodio agitado de su juventud: Jacopo habría tenido que abandonar Lucca tras una violenta disputa con un ciudadano. El relato debe tomarse con cautela, pero testimonia la presencia del artista en el ambiente lucense ya antes de sus grandes encargos.\n\nEn 1401 participó en Florencia en el célebre concurso para la segunda puerta del Baptisterio, en el que tomaron parte también Lorenzo Ghiberti y Filippo Brunelleschi. El concurso lo ganó Ghiberti y la formella presentada por Jacopo no ha llegado hasta nosotros. El episodio demuestra, en todo caso, lo inserto que estaba ya en el panorama artístico toscano.\n\nPocos años después llegó el encargo que marcaría su carrera: el monumento funerario de Ilaria del Carretto, esposa de Paolo Guinigi, señor de Lucca. Entre 1406 y 1407 Jacopo trabajó en la Catedral de San Martino en la realización de la escultura, destinada a convertirse en una de las obras maestras de su producción.\n\nLa obra muestra ya la madurez del artista. La figura de Ilaria, tendida sobre el sarcófago, conserva la elegancia y el refinamiento del lenguaje tardogótico, pero el rostro y el cuerpo revelan una nueva atención a la naturalidad y a la presencia física de la figura humana. La escultura contribuyó a hacer célebre a Jacopo mucho más allá de los confines de Lucca.\n\nSu relación con la ciudad no se agotó con este encargo. Entre 1413 y 1422 trabajó para la familia Trenta en la Basílica de San Frediano, realizando el políptico marmóreo destinado a la capilla familiar. La obra, con la Virgen con el Niño y santos, representa otro testimonio fundamental de su actividad lucense.\n\nParalelamente llevó adelante importantes encargos en otras ciudades. En Siena realizó la célebre Fonte Gaia, destinada a la Piazza del Campo y completada en 1419. La fuente estaba decorada con figuras alegóricas, relieves bíblicos y representaciones de la Virgen. El original, hoy sustituido por una copia en la plaza, se conserva en el complejo museístico de Santa Maria della Scala.\n\nEn 1425 recibió un encargo aún más ambicioso: la decoración del portal central de la Basílica de San Petronio en Bolonia. Trabajó en este proyecto durante muchos años, realizando grandes relieves con episodios del Génesis y de la vida de Cristo. Las figuras, caracterizadas por una extraordinaria fuerza plástica, muestran una concepción de la escultura ya plenamente orientada hacia el Renacimiento. Miguel Ángel habría estudiado y admirado estas obras durante su estancia boloñesa.\n\nJacopo della Quercia murió en Siena en 1438. Su producción no fue vastísima, sobre todo comparada con la de otros grandes artistas del siglo XV, pero tuvo una importancia decisiva en el desarrollo de la escultura italiana. La capacidad de fundir la tradición gótica con una nueva concepción monumental de la figura humana lo convierte en uno de los escultores más originales de su generación.\n\nOtras obras principales: la Fonte Gaia en la Piazza del Campo de Siena, la Madonna de la Granada en el Museo de la Catedral de Ferrara, la decoración de la Porta Magna de la Basílica de San Petronio en Bolonia y los relieves de la pila bautismal del Baptisterio de Siena."
+   },
+   "curiosita": {
+    "it": [
+     "La sua carriera si sviluppò tra Siena, Lucca, Firenze, Ferrara e Bologna.",
+     "A Siena fu anche coinvolto nella vita pubblica cittadina, ricoprendo incarichi politici.",
+     "La sua scultura influenzò profondamente gli artisti successivi, soprattutto per la forza plastica delle figure.",
+     "La decorazione della Porta Magna di San Petronio è considerata una delle anticipazioni più importanti della monumentalità michelangiolesca."
+    ],
+    "en": [
+     "His career unfolded between Siena, Lucca, Florence, Ferrara and Bologna.",
+     "In Siena he was also involved in the city's public life, holding political offices.",
+     "His sculpture deeply influenced later artists, above all for the sculptural force of its figures.",
+     "The decoration of the Porta Magna of San Petronio is considered one of the most important anticipations of Michelangelo's monumentality."
+    ],
+    "fr": [
+     "Sa carrière se développa entre Sienne, Lucques, Florence, Ferrare et Bologne.",
+     "À Sienne, il fut aussi impliqué dans la vie publique de la cité, exerçant des charges politiques.",
+     "Sa sculpture influença profondément les artistes suivants, surtout par la force plastique de ses figures.",
+     "La décoration de la Porta Magna de San Petronio est considérée comme l'une des plus importantes annonces de la monumentalité michelangélesque."
+    ],
+    "de": [
+     "Seine Laufbahn spielte sich zwischen Siena, Lucca, Florenz, Ferrara und Bologna ab.",
+     "In Siena war er auch am öffentlichen Leben der Stadt beteiligt und bekleidete politische Ämter.",
+     "Seine Skulptur beeinflusste die nachfolgenden Künstler tiefgreifend, vor allem durch die plastische Kraft der Gestalten.",
+     "Die Ausschmückung der Porta Magna von San Petronio gilt als eine der wichtigsten Vorwegnahmen der Monumentalität Michelangelos."
+    ],
+    "es": [
+     "Su carrera se desarrolló entre Siena, Lucca, Florencia, Ferrara y Bolonia.",
+     "En Siena participó también en la vida pública de la ciudad, desempeñando cargos políticos.",
+     "Su escultura influyó profundamente en los artistas posteriores, sobre todo por la fuerza plástica de sus figuras.",
+     "La decoración de la Porta Magna de San Petronio se considera una de las anticipaciones más importantes de la monumentalidad miguelangelesca."
+    ]
+   },
+   "luoghi": [
+    "cattedrale-di-san-martino",
+    "basilica-di-san-frediano"
+   ],
+   "luoghiNote": {
+    "cattedrale-di-san-martino": {
+     "tipo": {
+      "it": "Il monumento di Ilaria",
+      "en": "Ilaria's monument",
+      "fr": "Le monument d'Ilaria",
+      "de": "Das Grabmal der Ilaria",
+      "es": "El monumento de Ilaria"
+     },
+     "testo": {
+      "it": "Qui Jacopo lavorò tra il 1406 e il 1407 al monumento funebre di Ilaria del Carretto, una delle sue opere più celebri.",
+      "en": "Here Jacopo worked between 1406 and 1407 on the funerary monument of Ilaria del Carretto, one of his most celebrated works.",
+      "fr": "Ici, Jacopo travailla entre 1406 et 1407 au monument funéraire d'Ilaria del Carretto, l'une de ses œuvres les plus célèbres.",
+      "de": "Hier arbeitete Jacopo zwischen 1406 und 1407 am Grabmal der Ilaria del Carretto, einem seiner berühmtesten Werke.",
+      "es": "Aquí trabajó Jacopo entre 1406 y 1407 en el monumento funerario de Ilaria del Carretto, una de sus obras más célebres."
+     }
+    },
+    "basilica-di-san-frediano": {
+     "tipo": {
+      "it": "Il polittico Trenta",
+      "en": "The Trenta polyptych",
+      "fr": "Le polyptyque Trenta",
+      "de": "Das Trenta-Polyptychon",
+      "es": "El políptico Trenta"
+     },
+     "testo": {
+      "it": "Per la famiglia Trenta realizzò il polittico marmoreo della cappella familiare, tra il 1413 e il 1422.",
+      "en": "For the Trenta family he made the marble polyptych of the family chapel, between 1413 and 1422.",
+      "fr": "Pour la famille Trenta, il réalisa le polyptyque de marbre de la chapelle familiale, entre 1413 et 1422.",
+      "de": "Für die Familie Trenta schuf er zwischen 1413 und 1422 das marmorne Polyptychon der Familienkapelle.",
+      "es": "Para la familia Trenta realizó el políptico marmóreo de la capilla familiar, entre 1413 y 1422."
+     }
+    }
+   },
+   "collegati": [
+    {
+     "id": "ilaria-del-carretto",
+     "testo": {
+      "it": "Il suo monumento funebre è uno dei capolavori di Jacopo.",
+      "en": "Her funerary monument is one of Jacopo's masterpieces.",
+      "fr": "Son monument funéraire est l'un des chefs-d'œuvre de Jacopo.",
+      "de": "Ihr Grabmal ist eines der Meisterwerke Jacopos.",
+      "es": "Su monumento funerario es una de las obras maestras de Jacopo."
+     }
+    },
+    {
+     "id": "paolo-guinigi",
+     "testo": {
+      "it": "Il signore di Lucca che gli commissionò il monumento funebre della moglie.",
+      "en": "The lord of Lucca who commissioned from him his wife's funerary monument.",
+      "fr": "Le seigneur de Lucques qui lui commanda le monument funéraire de son épouse.",
+      "de": "Der Herr von Lucca, der bei ihm das Grabmal seiner Frau in Auftrag gab.",
+      "es": "El señor de Lucca que le encargó el monumento funerario de su esposa."
+     }
+    },
+    {
+     "id": "matteo-civitali",
+     "testo": {
+      "it": "Altro grande scultore attivo a Lucca, di una generazione successiva.",
+      "en": "Another great sculptor active in Lucca, of a later generation.",
+      "fr": "Autre grand sculpteur actif à Lucques, d'une génération postérieure.",
+      "de": "Ein weiterer großer in Lucca tätiger Bildhauer, einer späteren Generation angehörig.",
+      "es": "Otro gran escultor activo en Lucca, de una generación posterior."
+     }
+    }
+   ]
   },
   {
    "id": "matteo-civitali",

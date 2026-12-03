@@ -319,7 +319,9 @@
         "alessandro-ii",
         "sant-anselmo-ii-da-baggio",
         "paolo-guinigi",
-        "matteo-civitali"
+        "matteo-civitali",
+        "ilaria-del-carretto",
+        "jacopo-della-quercia"
       ],
       "immagine": {
         "autore": "Zairon, Ingo Mehling",
@@ -547,7 +549,8 @@
       },
       "personaggio": [
         "san-frediano",
-        "uguccione-della-faggiola"
+        "uguccione-della-faggiola",
+        "jacopo-della-quercia"
       ],
       "immagine": {
         "autore": "Myrabella, Zairon, Ingo Mehling",
@@ -1937,7 +1940,8 @@
       },
       "audioCollegato": null,
       "personaggio": [
-        "luigi-boccherini"
+        "luigi-boccherini",
+        "ilaria-del-carretto"
       ],
       "immagine": {
         "autore": "Zairon, Mongolo1984, Geobia",
