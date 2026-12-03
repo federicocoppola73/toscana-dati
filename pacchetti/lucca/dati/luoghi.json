@@ -298,7 +298,12 @@
         "fr": "Cathédrale Saint-Martin",
         "de": "Kathedrale San Martino",
         "es": "Catedral de San Martín"
-      }
+      },
+      "personaggio": [
+        "san-frediano",
+        "alessandro-ii",
+        "sant-anselmo-ii-da-baggio"
+      ]
     },
     {
       "id": "piazza-e-chiesa-di-san-michele-in-foro",
@@ -509,7 +514,10 @@
         "fr": "Basilique San Frediano",
         "de": "Basilika San Frediano",
         "es": "Basílica de San Frediano"
-      }
+      },
+      "personaggio": [
+        "san-frediano"
+      ]
     },
     {
       "id": "torre-guinigi",

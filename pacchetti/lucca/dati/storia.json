@@ -82,7 +82,12 @@
     "cattedrale-di-san-martino",
     "basilica-di-san-frediano"
    ],
-   "personaggi": []
+   "personaggi": [
+    "san-frediano",
+    "adalberto-i-di-toscana",
+    "alessandro-ii",
+    "sant-anselmo-ii-da-baggio"
+   ]
   },
   {
    "id": "03",

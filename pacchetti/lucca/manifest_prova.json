@@ -1,5 +1,5 @@
 {
- "versione": "e32eeafb0603",
+ "versione": "c37dcf0ce4d8",
  "tipo": "prova",
  "file": [
   {
@@ -3809,8 +3809,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/luoghi.json",
-   "sha256": "c3c614c7cce549a1bf7beec4aadfaea807badaebf2a0be14c39ad1330f94b649",
-   "byte": 99764
+   "sha256": "c5ae818fc3466cb9f3fbe201294dc4bd30f2ddf8ab3c3a4fc5904918cd4c4dae",
+   "byte": 99908
   },
   {
    "path": "dati/mappa.json",
@@ -3857,8 +3857,8 @@
   {
    "path": "dati/storia.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/storia.json",
-   "sha256": "490d577620b62b6c7cc696eff2469d10253704c511813bc0d8f77ed102e72a06",
-   "byte": 49809
+   "sha256": "152d3b5bed928e0b84da35bca0390ab7ed86c6ad0ee75b31e2eb4e1f79d0dc2a",
+   "byte": 49916
   },
   {
    "path": "dati/tessere.json",

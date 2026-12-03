@@ -1,5 +1,5 @@
 {
- "versione": "de76589b33c1",
+ "versione": "6bd69f4c05c3",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3832,8 +3832,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "ad9fd90107ab9e6a831d7d27c25c907e2bb4dd603ff8b97645730894ab1ac4fb",
-   "byte": 104593
+   "sha256": "0f1a4d0e901ef715b5aeaaf8e72d06140e6bf9e6e8132879ec1778c2d29d2453",
+   "byte": 104765
   },
   {
    "path": "dati/mappa.json",
@@ -3856,8 +3856,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/personaggi.json",
-   "sha256": "eaa4a16774319c6e3b2c7c3bd9e3f8ebfb982cf9dd584983a07d572ade096650",
-   "byte": 22
+   "sha256": "ef1acffa2755807f8f2eedd14bf92cd453494bfd264b0a03453b5be251d8d782",
+   "byte": 64102
   },
   {
    "path": "dati/principali.json",
@@ -3880,8 +3880,8 @@
   {
    "path": "dati/storia.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/storia.json",
-   "sha256": "490d577620b62b6c7cc696eff2469d10253704c511813bc0d8f77ed102e72a06",
-   "byte": 49809
+   "sha256": "152d3b5bed928e0b84da35bca0390ab7ed86c6ad0ee75b31e2eb4e1f79d0dc2a",
+   "byte": 49916
   },
   {
    "path": "dati/tessere.json",
@@ -3959,6 +3959,16 @@
    "da": "3514b46bc7dd",
    "data": "2026-12-03",
    "byte": 49809
+  },
+  {
+   "versione": "6bd69f4c05c3",
+   "da": "de76589b33c1",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 2,
+   "aspetti": [
+    "altro"
+   ],
+   "byte": 218783
   }
  ]
 }

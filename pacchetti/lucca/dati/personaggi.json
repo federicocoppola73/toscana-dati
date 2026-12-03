@@ -1,3 +1,438 @@
 {
- "personaggi": []
+ "personaggi": [
+  {
+   "id": "san-frediano",
+   "nome": "San Frediano",
+   "ordine": 560,
+   "morte": 588,
+   "professione": {
+    "it": "Vescovo di Lucca",
+    "en": "Bishop of Lucca",
+    "fr": "Évêque de Lucques",
+    "de": "Bischof von Lucca",
+    "es": "Obispo de Lucca"
+   },
+   "luogoNascita": {
+    "it": "Irlanda (secondo la tradizione)",
+    "en": "Ireland (according to tradition)",
+    "fr": "Irlande (selon la tradition)",
+    "de": "Irland (der Überlieferung nach)",
+    "es": "Irlanda (según la tradición)"
+   },
+   "dataNascita": {
+    "it": "VI secolo (data precisa sconosciuta)",
+    "en": "6th century (exact date unknown)",
+    "fr": "VIe siècle (date précise inconnue)",
+    "de": "6. Jahrhundert (genaues Datum unbekannt)",
+    "es": "Siglo VI (fecha exacta desconocida)"
+   },
+   "luogoMorte": {
+    "it": "Lucca",
+    "en": "Lucca",
+    "fr": "Lucques",
+    "de": "Lucca",
+    "es": "Lucca"
+   },
+   "dataMorte": {
+    "it": "18 marzo 588 (secondo la tradizione; data non documentata con certezza)",
+    "en": "18 March 588 (according to tradition; date not documented with certainty)",
+    "fr": "18 mars 588 (selon la tradition ; date non documentée avec certitude)",
+    "de": "18. März 588 (der Überlieferung nach; Datum nicht sicher belegt)",
+    "es": "18 de marzo de 588 (según la tradición; fecha no documentada con certeza)"
+   },
+   "biografia": {
+    "it": "San Frediano rappresenta una delle figure più importanti della storia religiosa della Lucca altomedievale. La sua vicenda si colloca in un periodo di profonda trasformazione, quando l'Italia stava passando dall'assetto politico dell'età romana e gotica a quello dei nuovi regni romano-barbarici.\n\nSecondo la tradizione, Frediano nacque in Irlanda e intraprese un viaggio verso Roma. Durante il suo ritorno si fermò nel territorio lucchese, dove scelse di vivere come eremita sulle pendici dei Monti Pisani. La sua reputazione di uomo religioso e la stima del clero locale lo portarono successivamente a essere eletto vescovo di Lucca, intorno al 560.\n\nDurante il suo episcopato si dedicò all'organizzazione della vita cristiana, sia all'interno della città sia nelle campagne circostanti. Il suo ministero attraversò anche l'arrivo dei Longobardi in Italia, nel 568: una fase delicata, caratterizzata dall'incontro tra la popolazione romanizzata e i nuovi dominatori.\n\nLa tradizione gli attribuisce un ruolo importante nella costruzione e nell'organizzazione di edifici religiosi lucchesi. La sua memoria è legata soprattutto alla chiesa di San Vincenzo, che in seguito avrebbe assunto il nome di San Frediano.\n\nLa sua fama superò presto i confini della diocesi. Una testimonianza particolarmente significativa compare nei Dialoghi di papa Gregorio Magno, che racconta un episodio miracoloso attribuito al vescovo lucchese.",
+    "en": "Saint Frigidian, known in Lucca as San Frediano, is one of the most important figures in the religious history of early medieval Lucca. His story belongs to a period of profound change, when Italy was moving from the political order of the Roman and Gothic age to that of the new Roman-barbarian kingdoms.\n\nAccording to tradition, Frigidian was born in Ireland and set out on a journey to Rome. On his way back he stopped in the territory of Lucca, where he chose to live as a hermit on the slopes of the Pisan Mountains. His reputation as a religious man and the esteem of the local clergy later led to his election as bishop of Lucca, around 560.\n\nDuring his episcopate he devoted himself to organising Christian life, both inside the city and in the surrounding countryside. His ministry also spanned the arrival of the Lombards in Italy, in 568: a delicate phase, marked by the meeting between the Romanised population and the new rulers.\n\nTradition attributes to him an important role in the building and organisation of religious buildings in Lucca. His memory is linked above all to the church of San Vincenzo, which would later take the name of San Frediano.\n\nHis fame soon crossed the borders of the diocese. A particularly significant testimony appears in the Dialogues of Pope Gregory the Great, which recounts a miraculous episode attributed to the bishop of Lucca.",
+    "fr": "Saint Frigidien, appelé à Lucques San Frediano, est l'une des figures les plus importantes de l'histoire religieuse de la Lucques du haut Moyen Âge. Son histoire se situe dans une période de profonde transformation, quand l'Italie passait de l'ordre politique de l'époque romaine et gothique à celui des nouveaux royaumes romano-barbares.\n\nSelon la tradition, Frediano naquit en Irlande et entreprit un voyage vers Rome. Pendant son retour, il s'arrêta sur le territoire de Lucques, où il choisit de vivre en ermite sur les pentes des monts Pisans. Sa réputation d'homme religieux et l'estime du clergé local le conduisirent ensuite à être élu évêque de Lucques, vers 560.\n\nPendant son épiscopat, il se consacra à l'organisation de la vie chrétienne, aussi bien dans la ville que dans les campagnes environnantes. Son ministère traversa aussi l'arrivée des Lombards en Italie, en 568 : une phase délicate, marquée par la rencontre entre la population romanisée et les nouveaux maîtres.\n\nLa tradition lui attribue un rôle important dans la construction et l'organisation des édifices religieux de Lucques. Sa mémoire est liée surtout à l'église San Vincenzo, qui prendrait plus tard le nom de San Frediano.\n\nSa renommée dépassa vite les limites du diocèse. Un témoignage particulièrement significatif figure dans les Dialogues du pape Grégoire le Grand, qui raconte un épisode miraculeux attribué à l'évêque de Lucques.",
+    "de": "Der heilige Frigidian, in Lucca San Frediano genannt, ist eine der wichtigsten Gestalten der Religionsgeschichte des frühmittelalterlichen Lucca. Seine Geschichte fällt in eine Zeit tiefgreifenden Wandels, als Italien von der politischen Ordnung der römischen und gotischen Zeit zu der der neuen römisch-barbarischen Reiche überging.\n\nDer Überlieferung nach wurde Frediano in Irland geboren und trat eine Reise nach Rom an. Auf der Rückreise hielt er sich im Gebiet von Lucca auf, wo er als Einsiedler an den Hängen der Pisaner Berge leben wollte. Sein Ruf als frommer Mann und die Wertschätzung des örtlichen Klerus führten dazu, dass er um 560 zum Bischof von Lucca gewählt wurde.\n\nWährend seines Episkopats widmete er sich der Organisation des christlichen Lebens, sowohl in der Stadt als auch auf dem umliegenden Land. Sein Wirken umfasste auch die Ankunft der Langobarden in Italien im Jahr 568: eine heikle Phase, geprägt von der Begegnung zwischen der romanisierten Bevölkerung und den neuen Herrschern.\n\nDie Überlieferung schreibt ihm eine wichtige Rolle beim Bau und bei der Organisation der religiösen Gebäude Luccas zu. Sein Andenken ist vor allem mit der Kirche San Vincenzo verbunden, die später den Namen San Frediano annehmen sollte.\n\nSein Ruhm überschritt bald die Grenzen der Diözese. Ein besonders bedeutsames Zeugnis findet sich in den Dialogen Papst Gregors des Großen, der von einer dem Bischof von Lucca zugeschriebenen Wundertat berichtet.",
+    "es": "San Frediano (Frigidiano) es una de las figuras más importantes de la historia religiosa de la Lucca altomedieval. Su historia se sitúa en un periodo de profunda transformación, cuando Italia pasaba del orden político de la época romana y gótica al de los nuevos reinos romano-bárbaros.\n\nSegún la tradición, Frediano nació en Irlanda y emprendió un viaje hacia Roma. A su regreso se detuvo en el territorio de Lucca, donde eligió vivir como ermitaño en las laderas de los Montes Pisanos. Su reputación de hombre religioso y la estima del clero local lo llevaron después a ser elegido obispo de Lucca, hacia el año 560.\n\nDurante su episcopado se dedicó a organizar la vida cristiana, tanto dentro de la ciudad como en el campo circundante. Su ministerio atravesó también la llegada de los lombardos a Italia, en 568: una fase delicada, caracterizada por el encuentro entre la población romanizada y los nuevos dominadores.\n\nLa tradición le atribuye un papel importante en la construcción y organización de los edificios religiosos de Lucca. Su memoria está ligada sobre todo a la iglesia de San Vincenzo, que más tarde tomaría el nombre de San Frediano.\n\nSu fama superó pronto los límites de la diócesis. Un testimonio especialmente significativo aparece en los Diálogos del papa Gregorio Magno, que cuenta un episodio milagroso atribuido al obispo de Lucca."
+   },
+   "curiosita": {
+    "it": [
+     "Il miracolo del rastrello: secondo Gregorio Magno, il fiume Auser, identificato con il Serchio, provocava frequenti allagamenti nelle campagne lucchesi. Gli abitanti avevano tentato invano di modificarne il corso. Frediano avrebbe tracciato con un piccolo rastrello un nuovo percorso, ordinando al fiume di seguirlo. Le acque avrebbero abbandonato il vecchio alveo.",
+     "Una testimonianza di papa Gregorio Magno: il miracolo compare nel terzo libro dei Dialoghi di Gregorio Magno. Il papa dichiara di aver ricevuto il racconto da Venanzio, vescovo di Luni. È una testimonianza importante perché dimostra quanto la fama di Frediano fosse già diffusa al di fuori di Lucca.",
+     "Il santo del rastrello: nelle rappresentazioni artistiche riconosci Frediano proprio grazie al rastrello, diventato il suo attributo iconografico. È un caso particolare in cui uno strumento agricolo è diventato il simbolo di un santo.",
+     "Due ricorrenze religiose: la tradizione associa il 18 marzo alla morte del santo, mentre il 18 novembre ricorda la traslazione delle reliquie. Quest'ultima data è particolarmente importante per la devozione cittadina."
+    ],
+    "en": [
+     "The miracle of the rake: according to Gregory the Great, the river Auser, identified with the Serchio, often flooded the countryside around Lucca. The inhabitants had tried in vain to change its course. Frigidian is said to have drawn a new path with a small rake, ordering the river to follow it. The waters then left the old riverbed.",
+     "A testimony from Pope Gregory the Great: the miracle appears in the third book of Gregory the Great's Dialogues. The pope states that he received the story from Venantius, bishop of Luni. It is an important testimony because it shows how widely Frigidian's fame had already spread beyond Lucca.",
+     "The saint of the rake: in works of art you recognise Frigidian precisely by the rake, which became his iconographic attribute. It is a peculiar case in which a farming tool became the symbol of a saint.",
+     "Two religious feast days: tradition associates 18 March with the saint's death, while 18 November commemorates the translation of his relics. The latter date is particularly important for the city's devotion."
+    ],
+    "fr": [
+     "Le miracle du râteau : selon Grégoire le Grand, le fleuve Auser, identifié au Serchio, provoquait de fréquentes inondations dans les campagnes de Lucques. Les habitants avaient tenté en vain d'en modifier le cours. Frediano aurait tracé avec un petit râteau un nouveau chemin, en ordonnant au fleuve de le suivre. Les eaux auraient alors abandonné l'ancien lit.",
+     "Un témoignage du pape Grégoire le Grand : le miracle figure dans le troisième livre des Dialogues de Grégoire le Grand. Le pape déclare avoir reçu le récit de Venance, évêque de Luni. C'est un témoignage important, car il montre que la renommée de Frediano était déjà répandue hors de Lucques.",
+     "Le saint du râteau : dans les représentations artistiques, tu reconnais Frediano justement grâce au râteau, devenu son attribut iconographique. C'est un cas particulier où un outil agricole est devenu le symbole d'un saint.",
+     "Deux fêtes religieuses : la tradition associe le 18 mars à la mort du saint, tandis que le 18 novembre rappelle la translation des reliques. Cette dernière date est particulièrement importante pour la dévotion de la ville."
+    ],
+    "de": [
+     "Das Wunder des Rechens: Nach Gregor dem Großen verursachte der Fluss Auser, mit dem Serchio gleichgesetzt, häufige Überschwemmungen auf dem Land um Lucca. Die Bewohner hatten vergeblich versucht, seinen Lauf zu ändern. Frediano soll mit einem kleinen Rechen einen neuen Weg gezogen und dem Fluss befohlen haben, ihm zu folgen. Die Wasser hätten daraufhin das alte Bett verlassen.",
+     "Ein Zeugnis von Papst Gregor dem Großen: Das Wunder erscheint im dritten Buch der Dialoge Gregors des Großen. Der Papst erklärt, die Erzählung von Venantius, Bischof von Luni, erhalten zu haben. Das ist ein wichtiges Zeugnis, denn es zeigt, wie weit Fredianos Ruhm schon über Lucca hinaus verbreitet war.",
+     "Der Heilige mit dem Rechen: In Kunstdarstellungen erkennst du Frediano gerade am Rechen, der zu seinem ikonografischen Attribut wurde. Es ist ein besonderer Fall, in dem ein landwirtschaftliches Gerät zum Symbol eines Heiligen wurde.",
+     "Zwei religiöse Gedenktage: Die Überlieferung verbindet den 18. März mit dem Tod des Heiligen, während der 18. November an die Überführung der Reliquien erinnert. Dieses Datum ist für die Frömmigkeit der Stadt besonders wichtig."
+    ],
+    "es": [
+     "El milagro del rastrillo: según Gregorio Magno, el río Auser, identificado con el Serchio, provocaba frecuentes inundaciones en el campo de Lucca. Los habitantes habían intentado en vano modificar su curso. Frediano habría trazado con un pequeño rastrillo un nuevo camino, ordenando al río que lo siguiera. Las aguas habrían abandonado el viejo cauce.",
+     "Un testimonio del papa Gregorio Magno: el milagro aparece en el tercer libro de los Diálogos de Gregorio Magno. El papa declara haber recibido el relato de Venancio, obispo de Luni. Es un testimonio importante porque demuestra hasta qué punto la fama de Frediano estaba ya difundida fuera de Lucca.",
+     "El santo del rastrillo: en las representaciones artísticas reconoces a Frediano precisamente por el rastrillo, que se convirtió en su atributo iconográfico. Es un caso particular en el que una herramienta agrícola se convirtió en el símbolo de un santo.",
+     "Dos festividades religiosas: la tradición asocia el 18 de marzo con la muerte del santo, mientras que el 18 de noviembre recuerda la traslación de las reliquias. Esta última fecha es especialmente importante para la devoción de la ciudad."
+    ]
+   },
+   "luoghi": [
+    "basilica-di-san-frediano",
+    "cattedrale-di-san-martino"
+   ],
+   "luoghiNote": {
+    "basilica-di-san-frediano": {
+     "tipo": {
+      "it": "Legame diretto",
+      "en": "Direct link",
+      "fr": "Lien direct",
+      "de": "Direkter Bezug",
+      "es": "Vínculo directo"
+     },
+     "testo": {
+      "it": "Secondo la tradizione, Frediano fondò la chiesa, inizialmente dedicata a San Vincenzo. Un documento del 685 la menziona come Basilica Longobardorum. Il luogo conserva dunque una memoria antichissima del culto del vescovo.",
+      "en": "According to tradition, Frigidian founded the church, originally dedicated to San Vincenzo. A document of 685 mentions it as Basilica Longobardorum. The place therefore preserves a very ancient memory of the bishop's cult.",
+      "fr": "Selon la tradition, Frediano fonda l'église, d'abord dédiée à San Vincenzo. Un document de 685 la mentionne comme Basilica Longobardorum. Le lieu conserve donc un très ancien souvenir du culte de l'évêque.",
+      "de": "Der Überlieferung nach gründete Frediano die Kirche, die zunächst San Vincenzo geweiht war. Ein Dokument von 685 erwähnt sie als Basilica Longobardorum. Der Ort bewahrt also eine sehr alte Erinnerung an den Kult des Bischofs.",
+      "es": "Según la tradición, Frediano fundó la iglesia, dedicada inicialmente a San Vincenzo. Un documento del año 685 la menciona como Basilica Longobardorum. El lugar conserva, por tanto, una memoria antiquísima del culto al obispo."
+     }
+    },
+    "cattedrale-di-san-martino": {
+     "tipo": {
+      "it": "Legame storico",
+      "en": "Historical link",
+      "fr": "Lien historique",
+      "de": "Historischer Bezug",
+      "es": "Vínculo histórico"
+     },
+     "testo": {
+      "it": "La tradizione ecclesiastica lucchese attribuisce all'episcopato di Frediano anche la costruzione di un precedente edificio religioso nel luogo della cattedrale attuale. L'edificio venne successivamente ricostruito e consacrato nell'XI secolo.",
+      "en": "Lucca's ecclesiastical tradition also attributes to Frigidian's episcopate the construction of an earlier religious building on the site of the present cathedral. The building was later rebuilt and consecrated in the 11th century.",
+      "fr": "La tradition ecclésiastique lucquoise attribue aussi à l'épiscopat de Frediano la construction d'un édifice religieux antérieur à l'emplacement de l'actuelle cathédrale. L'édifice fut ensuite reconstruit et consacré au XIe siècle.",
+      "de": "Die kirchliche Überlieferung Luccas schreibt dem Episkopat Fredianos auch den Bau eines früheren Gotteshauses an der Stelle des heutigen Doms zu. Das Gebäude wurde später wiederaufgebaut und im 11. Jahrhundert geweiht.",
+      "es": "La tradición eclesiástica lucense atribuye también al episcopado de Frediano la construcción de un edificio religioso anterior en el lugar de la catedral actual. El edificio fue reconstruido más tarde y consagrado en el siglo XI."
+     }
+    }
+   },
+   "collegati": []
+  },
+  {
+   "id": "adalberto-i-di-toscana",
+   "nome": "Adalberto I di Toscana",
+   "ordine": 846,
+   "morte": 884,
+   "professione": {
+    "it": "Marchese di Toscana",
+    "en": "Margrave of Tuscany",
+    "fr": "Marquis de Toscane",
+    "de": "Markgraf von Tuszien",
+    "es": "Marqués de Toscana"
+   },
+   "luogoNascita": {
+    "it": "Sconosciuto",
+    "en": "Unknown",
+    "fr": "Inconnu",
+    "de": "Unbekannt",
+    "es": "Desconocido"
+   },
+   "dataNascita": {
+    "it": "Sconosciuta",
+    "en": "Unknown",
+    "fr": "Inconnue",
+    "de": "Unbekannt",
+    "es": "Desconocida"
+   },
+   "luogoMorte": {
+    "it": "Luogo non identificato",
+    "en": "Place not identified",
+    "fr": "Lieu non identifié",
+    "de": "Ort nicht bekannt",
+    "es": "Lugar no identificado"
+   },
+   "dataMorte": {
+    "it": "Circa 884 (alcune fonti indicano l'886)",
+    "en": "Around 884 (some sources give 886)",
+    "fr": "Vers 884 (certaines sources indiquent 886)",
+    "de": "Um 884 (einige Quellen nennen 886)",
+    "es": "Hacia 884 (algunas fuentes indican 886)"
+   },
+   "biografia": {
+    "it": "Adalberto I fu uno dei principali protagonisti della politica toscana del IX secolo. Figlio di Bonifacio II, conte di Lucca, ereditò una posizione di grande prestigio all'interno dell'aristocrazia dell'Italia centro-settentrionale.\n\nLa sua famiglia, i Bonifaci, aveva costruito il proprio potere attraverso incarichi pubblici, possedimenti fondiari e rapporti con la monarchia carolingia. Lucca rappresentava uno dei principali centri di questo sistema territoriale e politico.\n\nAdalberto è documentato come marchese di Toscana dall'846. Il suo incarico non consisteva soltanto nell'amministrare un territorio: aveva anche importanti responsabilità militari, soprattutto per la difesa della Corsica dalle incursioni saracene.\n\nLa sua attività si svolse durante il regno di diversi sovrani carolingi. Fu quindi coinvolto nelle complesse relazioni tra Impero, aristocrazia territoriale e Chiesa.\n\nNel corso della sua carriera dimostrò una notevole capacità di adattamento politico. Partecipò alle contese per il controllo del papato, cambiando alleanze quando mutavano gli equilibri tra i diversi schieramenti.\n\nLa sua importanza per la storia di Lucca risiede soprattutto nel consolidamento di una dinastia aristocratica che contribuì a fare della città un centro politico di primo piano nella Toscana altomedievale.",
+    "en": "Adalbert I was one of the leading figures of Tuscan politics in the 9th century. The son of Boniface II, count of Lucca, he inherited a position of great prestige within the aristocracy of north-central Italy.\n\nHis family, the Bonifacii, had built its power through public offices, landed estates and ties with the Carolingian monarchy. Lucca was one of the main centres of this territorial and political system.\n\nAdalbert is documented as margrave of Tuscany from 846. His office was not only to administer a territory: he also had important military responsibilities, above all the defence of Corsica against Saracen raids.\n\nHis career spanned the reigns of several Carolingian rulers. He was therefore involved in the complex relations between the Empire, the territorial aristocracy and the Church.\n\nOver the course of his career he showed a remarkable capacity for political adaptation. He took part in the disputes over control of the papacy, changing alliances as the balance between the different sides shifted.\n\nHis importance for the history of Lucca lies above all in the consolidation of an aristocratic dynasty that helped make the city a leading political centre in early medieval Tuscany.",
+    "fr": "Adalbert Ier fut l'un des principaux protagonistes de la politique toscane du IXe siècle. Fils de Boniface II, comte de Lucques, il hérita d'une position de grand prestige au sein de l'aristocratie de l'Italie centrale et septentrionale.\n\nSa famille, les Boniface, avait bâti son pouvoir grâce à des charges publiques, des possessions foncières et des liens avec la monarchie carolingienne. Lucques était l'un des principaux centres de ce système territorial et politique.\n\nAdalbert est attesté comme marquis de Toscane à partir de 846. Sa charge ne consistait pas seulement à administrer un territoire : il avait aussi d'importantes responsabilités militaires, surtout pour la défense de la Corse contre les incursions sarrasines.\n\nSon activité se déroula sous le règne de plusieurs souverains carolingiens. Il fut donc impliqué dans les relations complexes entre l'Empire, l'aristocratie territoriale et l'Église.\n\nAu cours de sa carrière, il montra une remarquable capacité d'adaptation politique. Il participa aux querelles pour le contrôle de la papauté, changeant d'alliances quand les équilibres entre les différents camps évoluaient.\n\nSon importance pour l'histoire de Lucques tient surtout à la consolidation d'une dynastie aristocratique qui contribua à faire de la ville un centre politique de premier plan dans la Toscane du haut Moyen Âge.",
+    "de": "Adalbert I. war einer der wichtigsten Akteure der toskanischen Politik des 9. Jahrhunderts. Als Sohn Bonifatius' II., des Grafen von Lucca, erbte er eine Stellung von hohem Ansehen innerhalb der Aristokratie Nord- und Mittelitaliens.\n\nSeine Familie, die Bonifatier, hatte ihre Macht durch öffentliche Ämter, Grundbesitz und Beziehungen zur karolingischen Monarchie aufgebaut. Lucca war eines der wichtigsten Zentren dieses territorialen und politischen Systems.\n\nAdalbert ist ab 846 als Markgraf von Tuszien belegt. Sein Amt bestand nicht nur in der Verwaltung eines Gebiets: Er trug auch wichtige militärische Verantwortung, vor allem für die Verteidigung Korsikas gegen sarazenische Überfälle.\n\nSein Wirken fiel in die Regierungszeit mehrerer karolingischer Herrscher. So war er in die komplexen Beziehungen zwischen Reich, regionalem Adel und Kirche eingebunden.\n\nIm Lauf seiner Laufbahn bewies er eine bemerkenswerte politische Anpassungsfähigkeit. Er beteiligte sich an den Auseinandersetzungen um die Kontrolle des Papsttums und wechselte die Bündnisse, wenn sich die Kräfteverhältnisse zwischen den Lagern verschoben.\n\nSeine Bedeutung für die Geschichte Luccas liegt vor allem in der Festigung einer Adelsdynastie, die dazu beitrug, die Stadt zu einem führenden politischen Zentrum der frühmittelalterlichen Toskana zu machen.",
+    "es": "Adalberto I fue uno de los principales protagonistas de la política toscana del siglo IX. Hijo de Bonifacio II, conde de Lucca, heredó una posición de gran prestigio dentro de la aristocracia de la Italia centro-septentrional.\n\nSu familia, los Bonifacios, había construido su poder mediante cargos públicos, posesiones de tierras y relaciones con la monarquía carolingia. Lucca era uno de los principales centros de este sistema territorial y político.\n\nAdalberto está documentado como marqués de Toscana desde 846. Su cargo no consistía solo en administrar un territorio: tenía también importantes responsabilidades militares, sobre todo en la defensa de Córcega frente a las incursiones sarracenas.\n\nSu actividad se desarrolló durante el reinado de varios soberanos carolingios. Estuvo, pues, implicado en las complejas relaciones entre el Imperio, la aristocracia territorial y la Iglesia.\n\nA lo largo de su carrera demostró una notable capacidad de adaptación política. Participó en las disputas por el control del papado, cambiando de alianzas cuando se modificaban los equilibrios entre los distintos bandos.\n\nSu importancia para la historia de Lucca reside sobre todo en la consolidación de una dinastía aristocrática que contribuyó a hacer de la ciudad un centro político de primer orden en la Toscana altomedieval."
+   },
+   "curiosita": {
+    "it": [
+     "La difesa della Corsica: Adalberto aveva il compito di coordinare la difesa dell'isola dalle incursioni saracene. Il suo titolo di tutor Corsicae testimonia il ruolo strategico che gli era stato affidato.",
+     "Un allarme inviato a Roma: nell'846 informò papa Sergio II dell'imminenza di un attacco saraceno contro Roma. Questa comunicazione mostra quanto fosse importante il suo ruolo nella rete di informazione e difesa del territorio.",
+     "Una politica fatta di alleanze mutevoli: Adalberto sostenne inizialmente l'antipapa Anastasio contro Benedetto III, ma successivamente si schierò con quest'ultimo. Le sue scelte riflettono il peso politico dell'aristocrazia toscana nelle controversie ecclesiastiche.",
+     "Una dinastia destinata a durare: suo figlio Adalberto II gli succedette nel marchesato. La continuità familiare contribuì a mantenere il controllo di importanti territori e proprietà anche nella generazione successiva."
+    ],
+    "en": [
+     "The defence of Corsica: Adalbert was responsible for coordinating the island's defence against Saracen raids. His title of tutor Corsicae reflects the strategic role entrusted to him.",
+     "A warning sent to Rome: in 846 he informed Pope Sergius II that a Saracen attack on Rome was imminent. This message shows how important his role was in the territory's network of information and defence.",
+     "A policy of shifting alliances: Adalbert at first backed the antipope Anastasius against Benedict III, but later sided with Benedict. His choices reflect the political weight of the Tuscan aristocracy in ecclesiastical disputes.",
+     "A dynasty built to last: his son Adalbert II succeeded him as margrave. Family continuity helped keep control of important lands and properties in the next generation as well."
+    ],
+    "fr": [
+     "La défense de la Corse : Adalbert avait pour mission de coordonner la défense de l'île contre les incursions sarrasines. Son titre de tutor Corsicae témoigne du rôle stratégique qui lui avait été confié.",
+     "Une alerte envoyée à Rome : en 846, il informa le pape Serge II de l'imminence d'une attaque sarrasine contre Rome. Cette communication montre l'importance de son rôle dans le réseau d'information et de défense du territoire.",
+     "Une politique d'alliances changeantes : Adalbert soutint d'abord l'antipape Anastase contre Benoît III, puis se rangea de son côté. Ses choix reflètent le poids politique de l'aristocratie toscane dans les controverses ecclésiastiques.",
+     "Une dynastie faite pour durer : son fils Adalbert II lui succéda dans le marquisat. La continuité familiale contribua à garder le contrôle de territoires et de biens importants aussi à la génération suivante."
+    ],
+    "de": [
+     "Die Verteidigung Korsikas: Adalbert hatte die Aufgabe, die Verteidigung der Insel gegen sarazenische Überfälle zu koordinieren. Sein Titel tutor Corsicae zeugt von der strategischen Rolle, die ihm anvertraut war.",
+     "Ein Alarm nach Rom: Im Jahr 846 informierte er Papst Sergius II. über einen unmittelbar bevorstehenden sarazenischen Angriff auf Rom. Diese Mitteilung zeigt, wie wichtig seine Rolle im Informations- und Verteidigungsnetz des Gebiets war.",
+     "Eine Politik wechselnder Bündnisse: Adalbert unterstützte zunächst den Gegenpapst Anastasius gegen Benedikt III., stellte sich später aber auf dessen Seite. Seine Entscheidungen spiegeln das politische Gewicht des toskanischen Adels in den kirchlichen Streitigkeiten wider.",
+     "Eine Dynastie für die Dauer: Sein Sohn Adalbert II. folgte ihm als Markgraf nach. Die familiäre Kontinuität half, wichtige Gebiete und Besitztümer auch in der nächsten Generation zu halten."
+    ],
+    "es": [
+     "La defensa de Córcega: Adalberto tenía la misión de coordinar la defensa de la isla frente a las incursiones sarracenas. Su título de tutor Corsicae atestigua el papel estratégico que se le había confiado.",
+     "Una alarma enviada a Roma: en 846 informó al papa Sergio II de la inminencia de un ataque sarraceno contra Roma. Esta comunicación muestra la importancia de su papel en la red de información y defensa del territorio.",
+     "Una política de alianzas cambiantes: Adalberto apoyó al principio al antipapa Anastasio contra Benedicto III, pero después se puso de parte de este último. Sus decisiones reflejan el peso político de la aristocracia toscana en las controversias eclesiásticas.",
+     "Una dinastía destinada a durar: su hijo Adalberto II le sucedió en el marquesado. La continuidad familiar contribuyó a mantener el control de importantes territorios y propiedades también en la generación siguiente."
+    ]
+   },
+   "luoghi": [],
+   "luoghiNote": {},
+   "collegati": []
+  },
+  {
+   "id": "alessandro-ii",
+   "nome": "Alessandro II (Anselmo da Baggio)",
+   "ordine": 1010,
+   "morte": 1073,
+   "professione": {
+    "it": "Vescovo di Lucca e papa",
+    "en": "Bishop of Lucca and pope",
+    "fr": "Évêque de Lucques et pape",
+    "de": "Bischof von Lucca und Papst",
+    "es": "Obispo de Lucca y papa"
+   },
+   "luogoNascita": {
+    "it": "Baggio, presso Milano",
+    "en": "Baggio, near Milan",
+    "fr": "Baggio, près de Milan",
+    "de": "Baggio bei Mailand",
+    "es": "Baggio, cerca de Milán"
+   },
+   "dataNascita": {
+    "it": "Sconosciuta",
+    "en": "Unknown",
+    "fr": "Inconnue",
+    "de": "Unbekannt",
+    "es": "Desconocida"
+   },
+   "luogoMorte": {
+    "it": "Roma",
+    "en": "Rome",
+    "fr": "Rome",
+    "de": "Rom",
+    "es": "Roma"
+   },
+   "dataMorte": {
+    "it": "21 aprile 1073",
+    "en": "21 April 1073",
+    "fr": "21 avril 1073",
+    "de": "21. April 1073",
+    "es": "21 de abril de 1073"
+   },
+   "biografia": {
+    "it": "Anselmo da Baggio nacque in una famiglia aristocratica dell'area milanese. Fin dai primi anni della sua attività ecclesiastica si distinse per il sostegno alla riforma della Chiesa, un movimento che intendeva contrastare la simonia, il concubinato del clero e l'eccessiva ingerenza dei poteri laici nelle nomine ecclesiastiche.\n\nNel 1057 venne nominato vescovo di Lucca da Enrico III. La scelta della città aveva un significato strategico: la diocesi lucchese era una delle più importanti della Toscana e si trovava al centro di delicati equilibri politici e religiosi.\n\nAnselmo svolse un'intensa attività pastorale e diplomatica. Fu anche legato al movimento riformatore milanese della Pataria e collaborò con figure come Ildebrando di Soana, il futuro Gregorio VII, e Pier Damiani.\n\nIl 30 settembre 1061 venne eletto papa con il nome di Alessandro II. La sua elezione fu sostenuta dai riformatori e contestata dall'Impero, che appoggiò un candidato rivale, Cadalo di Parma, con il nome di Onorio II.\n\nNonostante la sua elezione al pontificato, Alessandro II mantenne il legame con la diocesi lucchese. La sua figura rimase quindi profondamente associata alla città.\n\nUno degli episodi più importanti del suo rapporto con Lucca fu la consacrazione della Cattedrale di San Martino nel 1070, alla presenza di Matilde di Canossa. L'evento segnò una tappa fondamentale nella storia religiosa della città.",
+    "en": "Anselm of Baggio was born into an aristocratic family of the Milan area. From the earliest years of his ecclesiastical career he stood out for his support of Church reform, a movement that aimed to fight simony, clerical concubinage and the excessive interference of lay powers in church appointments.\n\nIn 1057 he was appointed bishop of Lucca by Henry III. The choice of the city had a strategic meaning: the diocese of Lucca was one of the most important in Tuscany and stood at the centre of delicate political and religious balances.\n\nAnselm carried out intense pastoral and diplomatic activity. He was also close to the Milanese reform movement of the Pataria and worked with figures such as Hildebrand of Soana, the future Gregory VII, and Peter Damian.\n\nOn 30 September 1061 he was elected pope with the name Alexander II. His election was backed by the reformers and contested by the Empire, which supported a rival candidate, Cadalus of Parma, under the name Honorius II.\n\nDespite his election to the papacy, Alexander II kept his bond with the diocese of Lucca. His figure therefore remained deeply associated with the city.\n\nOne of the most important episodes of his relationship with Lucca was the consecration of the Cathedral of San Martino in 1070, in the presence of Matilda of Canossa. The event marked a key stage in the city's religious history.",
+    "fr": "Anselme de Baggio naquit dans une famille aristocratique de la région milanaise. Dès les premières années de son activité ecclésiastique, il se distingua par son soutien à la réforme de l'Église, un mouvement qui visait à combattre la simonie, le concubinage du clergé et l'ingérence excessive des pouvoirs laïcs dans les nominations ecclésiastiques.\n\nEn 1057, il fut nommé évêque de Lucques par Henri III. Le choix de la ville avait une signification stratégique : le diocèse de Lucques était l'un des plus importants de Toscane et se trouvait au centre de délicats équilibres politiques et religieux.\n\nAnselme déploya une intense activité pastorale et diplomatique. Il fut aussi lié au mouvement réformateur milanais de la Pataria et collabora avec des personnalités comme Hildebrand de Soana, le futur Grégoire VII, et Pierre Damien.\n\nLe 30 septembre 1061, il fut élu pape sous le nom d'Alexandre II. Son élection fut soutenue par les réformateurs et contestée par l'Empire, qui appuya un candidat rival, Cadalus de Parme, sous le nom d'Honorius II.\n\nMalgré son élection au pontificat, Alexandre II garda le lien avec le diocèse de Lucques. Sa figure resta donc profondément associée à la ville.\n\nL'un des épisodes les plus importants de sa relation avec Lucques fut la consécration de la cathédrale San Martino en 1070, en présence de Mathilde de Canossa. L'événement marqua une étape fondamentale de l'histoire religieuse de la ville.",
+    "de": "Anselm von Baggio wurde in eine Adelsfamilie im Mailänder Raum geboren. Schon in den ersten Jahren seiner kirchlichen Laufbahn zeichnete er sich durch seine Unterstützung der Kirchenreform aus, einer Bewegung, die Simonie, das Konkubinat des Klerus und die übermäßige Einmischung weltlicher Mächte in kirchliche Ernennungen bekämpfen wollte.\n\nIm Jahr 1057 wurde er von Heinrich III. zum Bischof von Lucca ernannt. Die Wahl der Stadt hatte eine strategische Bedeutung: Das Bistum Lucca war eines der wichtigsten der Toskana und lag im Zentrum heikler politischer und religiöser Gleichgewichte.\n\nAnselm entfaltete eine intensive seelsorgerische und diplomatische Tätigkeit. Er stand auch der Mailänder Reformbewegung der Pataria nahe und arbeitete mit Persönlichkeiten wie Hildebrand von Soana, dem späteren Gregor VII., und Petrus Damiani zusammen.\n\nAm 30. September 1061 wurde er unter dem Namen Alexander II. zum Papst gewählt. Seine Wahl wurde von den Reformern unterstützt und vom Reich bestritten, das einen Gegenkandidaten, Cadalus von Parma, unter dem Namen Honorius II. unterstützte.\n\nTrotz seiner Wahl zum Papst hielt Alexander II. die Verbindung zum Bistum Lucca aufrecht. Seine Gestalt blieb daher eng mit der Stadt verbunden.\n\nEine der wichtigsten Episoden seiner Beziehung zu Lucca war die Weihe des Doms San Martino im Jahr 1070 in Anwesenheit Mathildes von Canossa. Das Ereignis markierte eine entscheidende Etappe in der Religionsgeschichte der Stadt.",
+    "es": "Anselmo de Baggio nació en una familia aristocrática del área milanesa. Desde los primeros años de su actividad eclesiástica se distinguió por su apoyo a la reforma de la Iglesia, un movimiento que pretendía combatir la simonía, el concubinato del clero y la excesiva injerencia de los poderes laicos en los nombramientos eclesiásticos.\n\nEn 1057 fue nombrado obispo de Lucca por Enrique III. La elección de la ciudad tenía un significado estratégico: la diócesis de Lucca era una de las más importantes de Toscana y se hallaba en el centro de delicados equilibrios políticos y religiosos.\n\nAnselmo desarrolló una intensa actividad pastoral y diplomática. Estuvo también vinculado al movimiento reformador milanés de la Pataria y colaboró con figuras como Hildebrando de Soana, el futuro Gregorio VII, y Pedro Damián.\n\nEl 30 de septiembre de 1061 fue elegido papa con el nombre de Alejandro II. Su elección fue apoyada por los reformadores y cuestionada por el Imperio, que respaldó a un candidato rival, Cadalo de Parma, con el nombre de Honorio II.\n\nA pesar de su elección al pontificado, Alejandro II mantuvo el vínculo con la diócesis de Lucca. Su figura quedó, por tanto, profundamente asociada a la ciudad.\n\nUno de los episodios más importantes de su relación con Lucca fue la consagración de la catedral de San Martino en 1070, en presencia de Matilde de Canossa. El acontecimiento marcó una etapa fundamental en la historia religiosa de la ciudad."
+   },
+   "curiosita": {
+    "it": [
+     "Un papa eletto mentre era legato a Lucca: secondo la ricostruzione dell'Arcidiocesi, Anselmo apprese la notizia della propria elezione al soglio pontificio proprio a Lucca. La città fu quindi parte concreta della sua vicenda personale e istituzionale.",
+     "Il nome Alessandro II: assunse questo nome dopo l'elezione del 1061, succedendo a Niccolò II. Il suo pontificato durò fino al 21 aprile 1073.",
+     "Il conflitto con l'Impero: la sua elezione fu contestata dalla corte imperiale. Il sostegno dell'Impero a Cadalo di Parma, l'antipapa Onorio II, contribuì ad alimentare lo scontro tra autorità religiosa e potere politico.",
+     "Il rapporto con il Volto Santo: durante il suo legame con la diocesi lucchese, Alessandro II promosse la valorizzazione del Volto Santo, il celebre crocifisso ligneo custodito nella Cattedrale. La tradizione gli attribuisce la sistemazione dell'immagine in uno spazio più decoroso."
+    ],
+    "en": [
+     "A pope elected while tied to Lucca: according to the Archdiocese's account, Anselm learned of his election to the papal throne in Lucca itself. The city was therefore a concrete part of his personal and institutional story.",
+     "The name Alexander II: he took this name after his election in 1061, succeeding Nicholas II. His pontificate lasted until 21 April 1073.",
+     "The conflict with the Empire: his election was contested by the imperial court. The Empire's support for Cadalus of Parma, the antipope Honorius II, helped fuel the clash between religious authority and political power.",
+     "The link with the Holy Face: during his tie to the diocese of Lucca, Alexander II promoted the Holy Face, the famous wooden crucifix kept in the Cathedral. Tradition credits him with placing the image in a more dignified setting."
+    ],
+    "fr": [
+     "Un pape élu alors qu'il était lié à Lucques : selon la reconstitution de l'archidiocèse, Anselme apprit la nouvelle de son élection au trône pontifical à Lucques même. La ville fut donc partie concrète de son parcours personnel et institutionnel.",
+     "Le nom d'Alexandre II : il prit ce nom après l'élection de 1061, succédant à Nicolas II. Son pontificat dura jusqu'au 21 avril 1073.",
+     "Le conflit avec l'Empire : son élection fut contestée par la cour impériale. Le soutien de l'Empire à Cadalus de Parme, l'antipape Honorius II, contribua à nourrir l'affrontement entre autorité religieuse et pouvoir politique.",
+     "Le lien avec le Volto Santo : pendant son attache au diocèse de Lucques, Alexandre II favorisa la mise en valeur du Volto Santo, le célèbre crucifix de bois conservé dans la cathédrale. La tradition lui attribue l'installation de l'image dans un espace plus digne."
+    ],
+    "de": [
+     "Ein Papst, gewählt während seiner Bindung an Lucca: Nach der Darstellung des Erzbistums erfuhr Anselm von seiner Wahl auf den Papstthron gerade in Lucca. Die Stadt war somit ein konkreter Teil seiner persönlichen und institutionellen Geschichte.",
+     "Der Name Alexander II.: Er nahm diesen Namen nach der Wahl von 1061 an und folgte Nikolaus II. nach. Sein Pontifikat dauerte bis zum 21. April 1073.",
+     "Der Konflikt mit dem Reich: Seine Wahl wurde vom kaiserlichen Hof bestritten. Die Unterstützung des Reichs für Cadalus von Parma, den Gegenpapst Honorius II., trug zur Verschärfung des Konflikts zwischen geistlicher Autorität und politischer Macht bei.",
+     "Die Beziehung zum Volto Santo: Während seiner Bindung an das Bistum Lucca förderte Alexander II. den Volto Santo, das berühmte hölzerne Kruzifix im Dom. Die Überlieferung schreibt ihm die Unterbringung des Bildes in einem würdigeren Raum zu."
+    ],
+    "es": [
+     "Un papa elegido mientras estaba ligado a Lucca: según la reconstrucción de la Archidiócesis, Anselmo supo de su elección al solio pontificio precisamente en Lucca. La ciudad fue, por tanto, parte concreta de su historia personal e institucional.",
+     "El nombre de Alejandro II: adoptó este nombre tras la elección de 1061, sucediendo a Nicolás II. Su pontificado duró hasta el 21 de abril de 1073.",
+     "El conflicto con el Imperio: su elección fue impugnada por la corte imperial. El apoyo del Imperio a Cadalo de Parma, el antipapa Honorio II, contribuyó a alimentar el enfrentamiento entre autoridad religiosa y poder político.",
+     "La relación con el Volto Santo: durante su vínculo con la diócesis de Lucca, Alejandro II promovió la valorización del Volto Santo, el célebre crucifijo de madera custodiado en la catedral. La tradición le atribuye la colocación de la imagen en un espacio más digno."
+    ]
+   },
+   "luoghi": [
+    "cattedrale-di-san-martino"
+   ],
+   "luoghiNote": {
+    "cattedrale-di-san-martino": {
+     "tipo": {
+      "it": "Legame diretto – consacrazione",
+      "en": "Direct link – consecration",
+      "fr": "Lien direct – consécration",
+      "de": "Direkter Bezug – Weihe",
+      "es": "Vínculo directo – consagración"
+     },
+     "testo": {
+      "it": "Alessandro II, ancora legato alla diocesi lucchese, consacrò la cattedrale nel 1070. L'evento ebbe grande rilevanza religiosa e politica. La tradizione lo associa anche alla valorizzazione del Volto Santo, custodito nella cattedrale: non va però confuso il suo intervento con la realizzazione dell'opera, che è molto più antica.",
+      "en": "Alexander II, still tied to the diocese of Lucca, consecrated the cathedral in 1070. The event had great religious and political importance. Tradition also associates him with the promotion of the Holy Face, kept in the cathedral; his intervention should not, however, be confused with the making of the work, which is much older.",
+      "fr": "Alexandre II, encore lié au diocèse de Lucques, consacra la cathédrale en 1070. L'événement eut une grande portée religieuse et politique. La tradition l'associe aussi à la mise en valeur du Volto Santo, conservé dans la cathédrale ; son intervention ne doit toutefois pas être confondue avec la réalisation de l'œuvre, bien plus ancienne.",
+      "de": "Alexander II., damals noch an das Bistum Lucca gebunden, weihte den Dom im Jahr 1070. Das Ereignis hatte große religiöse und politische Bedeutung. Die Überlieferung verbindet ihn auch mit der Förderung des im Dom aufbewahrten Volto Santo; sein Eingreifen darf jedoch nicht mit der Schaffung des Werks verwechselt werden, das viel älter ist.",
+      "es": "Alejandro II, aún ligado a la diócesis de Lucca, consagró la catedral en 1070. El acontecimiento tuvo gran relevancia religiosa y política. La tradición lo asocia también con la valorización del Volto Santo, custodiado en la catedral; sin embargo, su intervención no debe confundirse con la realización de la obra, que es mucho más antigua."
+     }
+    }
+   },
+   "collegati": [
+    {
+     "id": "sant-anselmo-ii-da-baggio",
+     "testo": {
+      "it": "È suo nipote: Alessandro II gli affidò la successione nella diocesi lucchese nel 1073. Il rapporto è familiare e istituzionale.",
+      "en": "He is his nephew: in 1073 Alexander II entrusted him with the succession in the diocese of Lucca. The relationship is both familial and institutional.",
+      "fr": "C'est son neveu : en 1073, Alexandre II lui confia la succession dans le diocèse de Lucques. Le lien est à la fois familial et institutionnel.",
+      "de": "Er ist sein Neffe: Alexander II. vertraute ihm 1073 die Nachfolge im Bistum Lucca an. Die Beziehung ist familiär und institutionell.",
+      "es": "Es su sobrino: en 1073 Alejandro II le encomendó la sucesión en la diócesis de Lucca. La relación es familiar e institucional."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sant-anselmo-ii-da-baggio",
+   "nome": "Sant'Anselmo II da Baggio",
+   "ordine": 1036,
+   "nascita": 1036,
+   "morte": 1086,
+   "professione": {
+    "it": "Vescovo di Lucca e riformatore",
+    "en": "Bishop of Lucca and reformer",
+    "fr": "Évêque de Lucques et réformateur",
+    "de": "Bischof von Lucca und Reformer",
+    "es": "Obispo de Lucca y reformador"
+   },
+   "luogoNascita": {
+    "it": "Baggio, presso Milano",
+    "en": "Baggio, near Milan",
+    "fr": "Baggio, près de Milan",
+    "de": "Baggio bei Mailand",
+    "es": "Baggio, cerca de Milán"
+   },
+   "dataNascita": {
+    "it": "1036 secondo l'Arcidiocesi di Lucca (Treccani: probabilmente Milano, circa 1035)",
+    "en": "1036 according to the Archdiocese of Lucca (Treccani: probably Milan, around 1035)",
+    "fr": "1036 selon l'archidiocèse de Lucques (Treccani : probablement Milan, vers 1035)",
+    "de": "1036 laut Erzbistum Lucca (Treccani: wahrscheinlich Mailand, um 1035)",
+    "es": "1036 según la Archidiócesis de Lucca (Treccani: probablemente Milán, hacia 1035)"
+   },
+   "luogoMorte": {
+    "it": "Mantova",
+    "en": "Mantua",
+    "fr": "Mantoue",
+    "de": "Mantua",
+    "es": "Mantua"
+   },
+   "dataMorte": {
+    "it": "18 marzo 1086",
+    "en": "18 March 1086",
+    "fr": "18 mars 1086",
+    "de": "18. März 1086",
+    "es": "18 de marzo de 1086"
+   },
+   "biografia": {
+    "it": "Anselmo II apparteneva alla famiglia aristocratica dei Da Baggio ed era nipote di Anselmo da Baggio, diventato papa con il nome di Alessandro II.\n\nLa sua carriera ecclesiastica fu strettamente legata alla diocesi lucchese. Nel 1073, durante gli ultimi mesi del pontificato di Alessandro II, venne designato come suo successore alla guida della diocesi. La consacrazione episcopale avvenne successivamente, tra la fine del 1074 e l'inizio del 1075.\n\nIl suo episcopato coincise con uno dei momenti più difficili della storia della Chiesa medievale: la lotta per le investiture, lo scontro tra papato e Impero per stabilire chi avesse il diritto di nominare e investire i vescovi.\n\nAnselmo fu un convinto sostenitore della riforma promossa da papa Gregorio VII. Si impegnò per contrastare la simonia, rafforzare la disciplina ecclesiastica e ridurre il controllo dei poteri laici sulle istituzioni religiose.\n\nLa sua posizione provocò forti opposizioni nella stessa Lucca. Una parte del clero e della popolazione sosteneva infatti l'imperatore Enrico IV e contestava le riforme volute dal vescovo.\n\nNel 1081 Anselmo fu costretto ad abbandonare la città. Trovò inizialmente rifugio nel territorio lucchese, quindi raggiunse Mantova, dove continuò a svolgere un ruolo importante come vicario apostolico in Lombardia.\n\nLa sua collaborazione con Matilde di Canossa fu particolarmente significativa. La contessa divenne una sua protettrice e Anselmo assunse il ruolo di consigliere spirituale.\n\nMorì a Mantova nel 1086 e venne canonizzato nel 1087 da papa Vittore III.",
+    "en": "Anselm II belonged to the aristocratic Da Baggio family and was the nephew of Anselm of Baggio, who became pope under the name Alexander II.\n\nHis ecclesiastical career was closely tied to the diocese of Lucca. In 1073, during the last months of Alexander II's pontificate, he was designated as his successor at the head of the diocese. His episcopal consecration followed later, between the end of 1074 and the beginning of 1075.\n\nHis episcopate coincided with one of the most difficult moments in the history of the medieval Church: the Investiture Controversy, the clash between papacy and Empire over who had the right to appoint and invest bishops.\n\nAnselm was a firm supporter of the reform promoted by Pope Gregory VII. He worked to fight simony, strengthen church discipline and reduce the control of lay powers over religious institutions.\n\nHis stance provoked strong opposition in Lucca itself. Part of the clergy and the population in fact supported Emperor Henry IV and contested the reforms the bishop wanted.\n\nIn 1081 Anselm was forced to leave the city. He first found refuge in the territory of Lucca, then reached Mantua, where he continued to play an important role as apostolic vicar in Lombardy.\n\nHis collaboration with Matilda of Canossa was particularly significant. The countess became his protector and Anselm took on the role of spiritual adviser.\n\nHe died in Mantua in 1086 and was canonised in 1087 by Pope Victor III.",
+    "fr": "Anselme II appartenait à la famille aristocratique des Da Baggio et était le neveu d'Anselme de Baggio, devenu pape sous le nom d'Alexandre II.\n\nSa carrière ecclésiastique fut étroitement liée au diocèse de Lucques. En 1073, pendant les derniers mois du pontificat d'Alexandre II, il fut désigné comme son successeur à la tête du diocèse. La consécration épiscopale eut lieu ensuite, entre la fin de 1074 et le début de 1075.\n\nSon épiscopat coïncida avec l'un des moments les plus difficiles de l'histoire de l'Église médiévale : la querelle des Investitures, l'affrontement entre papauté et Empire pour établir qui avait le droit de nommer et d'investir les évêques.\n\nAnselme fut un partisan convaincu de la réforme promue par le pape Grégoire VII. Il s'employa à combattre la simonie, à renforcer la discipline ecclésiastique et à réduire le contrôle des pouvoirs laïcs sur les institutions religieuses.\n\nSa position provoqua de fortes oppositions à Lucques même. Une partie du clergé et de la population soutenait en effet l'empereur Henri IV et contestait les réformes voulues par l'évêque.\n\nEn 1081, Anselme fut contraint de quitter la ville. Il trouva d'abord refuge sur le territoire de Lucques, puis gagna Mantoue, où il continua à jouer un rôle important comme vicaire apostolique en Lombardie.\n\nSa collaboration avec Mathilde de Canossa fut particulièrement significative. La comtesse devint sa protectrice et Anselme assuma le rôle de conseiller spirituel.\n\nIl mourut à Mantoue en 1086 et fut canonisé en 1087 par le pape Victor III.",
+    "de": "Anselm II. gehörte der Adelsfamilie Da Baggio an und war der Neffe Anselms von Baggio, der unter dem Namen Alexander II. Papst wurde.\n\nSeine kirchliche Laufbahn war eng mit dem Bistum Lucca verbunden. Im Jahr 1073, in den letzten Monaten des Pontifikats Alexanders II., wurde er zu seinem Nachfolger an der Spitze des Bistums bestimmt. Die Bischofsweihe folgte später, zwischen Ende 1074 und Anfang 1075.\n\nSein Episkopat fiel in einen der schwierigsten Momente der Geschichte der mittelalterlichen Kirche: den Investiturstreit, den Konflikt zwischen Papsttum und Reich darüber, wer das Recht hatte, Bischöfe zu ernennen und einzusetzen.\n\nAnselm war ein überzeugter Anhänger der von Papst Gregor VII. betriebenen Reform. Er setzte sich dafür ein, die Simonie zu bekämpfen, die kirchliche Disziplin zu stärken und die Kontrolle weltlicher Mächte über die religiösen Einrichtungen zu verringern.\n\nSeine Haltung rief in Lucca selbst heftigen Widerstand hervor. Ein Teil des Klerus und der Bevölkerung unterstützte nämlich Kaiser Heinrich IV. und bestritt die vom Bischof gewollten Reformen.\n\nIm Jahr 1081 musste Anselm die Stadt verlassen. Zunächst fand er im Gebiet von Lucca Zuflucht, dann erreichte er Mantua, wo er weiterhin eine wichtige Rolle als apostolischer Vikar in der Lombardei spielte.\n\nSeine Zusammenarbeit mit Mathilde von Canossa war besonders bedeutsam. Die Gräfin wurde seine Beschützerin, und Anselm übernahm die Rolle des geistlichen Beraters.\n\nEr starb 1086 in Mantua und wurde 1087 von Papst Viktor III. heiliggesprochen.",
+    "es": "Anselmo II pertenecía a la familia aristocrática de los Da Baggio y era sobrino de Anselmo de Baggio, que llegó a ser papa con el nombre de Alejandro II.\n\nSu carrera eclesiástica estuvo estrechamente ligada a la diócesis de Lucca. En 1073, durante los últimos meses del pontificado de Alejandro II, fue designado su sucesor al frente de la diócesis. La consagración episcopal tuvo lugar después, entre finales de 1074 y principios de 1075.\n\nSu episcopado coincidió con uno de los momentos más difíciles de la historia de la Iglesia medieval: la querella de las Investiduras, el enfrentamiento entre papado e Imperio para establecer quién tenía derecho a nombrar e investir a los obispos.\n\nAnselmo fue un convencido partidario de la reforma promovida por el papa Gregorio VII. Se esforzó por combatir la simonía, reforzar la disciplina eclesiástica y reducir el control de los poderes laicos sobre las instituciones religiosas.\n\nSu postura provocó fuertes oposiciones en la propia Lucca. Una parte del clero y de la población apoyaba, en efecto, al emperador Enrique IV y cuestionaba las reformas que quería el obispo.\n\nEn 1081 Anselmo se vio obligado a abandonar la ciudad. Encontró primero refugio en el territorio lucense y después llegó a Mantua, donde siguió desempeñando un papel importante como vicario apostólico en Lombardía.\n\nSu colaboración con Matilde de Canossa fue especialmente significativa. La condesa se convirtió en su protectora y Anselmo asumió el papel de consejero espiritual.\n\nMurió en Mantua en 1086 y fue canonizado en 1087 por el papa Víctor III."
+   },
+   "curiosita": {
+    "it": [
+     "Un vescovo costretto a lasciare la propria città: la sua vicenda dimostra quanto fossero profonde le divisioni politiche e religiose nella Lucca dell'XI secolo. Il conflitto tra sostenitori del papa e sostenitori dell'imperatore coinvolse direttamente la popolazione e il clero cittadino.",
+     "Il rifugio nel Castello di Moriano: la tradizione storica ecclesiastica lucchese ricorda che Anselmo trovò inizialmente rifugio nel Castello di Moriano prima di lasciare definitivamente la diocesi. È un dettaglio interessante per collegare la sua vicenda al territorio fuori dalle mura urbane.",
+     "Un importante autore di diritto canonico: Anselmo compose la Collectio canonum, un'opera in tredici libri destinata a sostenere le posizioni della riforma ecclesiastica. Il testo difendeva l'autorità del pontefice romano e la necessità di una vita più rigorosa per il clero.",
+     "Il rapporto con Matilde di Canossa: fu consigliere spirituale della contessa e collaborò con lei nell'attività a sostegno di Gregorio VII. Il loro rapporto fu sia religioso sia politico.",
+     "Un santo legato soprattutto a Mantova: anche se viene ricordato come vescovo di Lucca, Anselmo morì e fu sepolto a Mantova. Oggi è venerato come patrono della città e della diocesi mantovana."
+    ],
+    "en": [
+     "A bishop forced to leave his city: his story shows how deep the political and religious divisions were in 11th-century Lucca. The conflict between supporters of the pope and supporters of the emperor directly involved the population and the city's clergy.",
+     "Refuge at the Castle of Moriano: Lucca's ecclesiastical historical tradition recalls that Anselm first found refuge in the Castle of Moriano before leaving the diocese for good. It is an interesting detail linking his story to the territory outside the city walls.",
+     "An important author of canon law: Anselm composed the Collectio canonum, a work in thirteen books meant to support the positions of church reform. The text defended the authority of the Roman pontiff and the need for a stricter life for the clergy.",
+     "The relationship with Matilda of Canossa: he was the countess's spiritual adviser and worked with her in support of Gregory VII. Their relationship was both religious and political.",
+     "A saint tied above all to Mantua: although remembered as bishop of Lucca, Anselm died and was buried in Mantua. Today he is venerated as patron of the city and of the diocese of Mantua."
+    ],
+    "fr": [
+     "Un évêque contraint de quitter sa ville : son histoire montre combien les divisions politiques et religieuses étaient profondes dans la Lucques du XIe siècle. Le conflit entre partisans du pape et partisans de l'empereur impliqua directement la population et le clergé de la ville.",
+     "Le refuge au château de Moriano : la tradition historique ecclésiastique lucquoise rappelle qu'Anselme trouva d'abord refuge au château de Moriano avant de quitter définitivement le diocèse. C'est un détail intéressant pour relier son histoire au territoire hors des murs de la ville.",
+     "Un important auteur de droit canonique : Anselme composa la Collectio canonum, une œuvre en treize livres destinée à soutenir les positions de la réforme ecclésiastique. Le texte défendait l'autorité du pontife romain et la nécessité d'une vie plus rigoureuse pour le clergé.",
+     "Le lien avec Mathilde de Canossa : il fut conseiller spirituel de la comtesse et collabora avec elle en soutien à Grégoire VII. Leur relation fut à la fois religieuse et politique.",
+     "Un saint lié surtout à Mantoue : bien qu'on se souvienne de lui comme évêque de Lucques, Anselme mourut et fut enterré à Mantoue. Il y est aujourd'hui vénéré comme patron de la ville et du diocèse."
+    ],
+    "de": [
+     "Ein Bischof, der seine Stadt verlassen musste: Seine Geschichte zeigt, wie tief die politischen und religiösen Spaltungen im Lucca des 11. Jahrhunderts waren. Der Konflikt zwischen Anhängern des Papstes und Anhängern des Kaisers betraf unmittelbar die Bevölkerung und den Klerus der Stadt.",
+     "Die Zuflucht in der Burg von Moriano: Die kirchliche Geschichtsüberlieferung Luccas erinnert daran, dass Anselm zunächst in der Burg von Moriano Zuflucht fand, bevor er das Bistum endgültig verließ. Es ist ein interessantes Detail, das seine Geschichte mit dem Gebiet außerhalb der Stadtmauern verbindet.",
+     "Ein bedeutender Autor des Kirchenrechts: Anselm verfasste die Collectio canonum, ein Werk in dreizehn Büchern, das die Positionen der Kirchenreform stützen sollte. Der Text verteidigte die Autorität des römischen Pontifex und die Notwendigkeit eines strengeren Lebens für den Klerus.",
+     "Die Beziehung zu Mathilde von Canossa: Er war geistlicher Berater der Gräfin und arbeitete mit ihr zur Unterstützung Gregors VII. zusammen. Ihre Beziehung war ebenso religiös wie politisch.",
+     "Ein Heiliger, der vor allem mit Mantua verbunden ist: Obwohl man sich an ihn als Bischof von Lucca erinnert, starb Anselm in Mantua und wurde dort begraben. Heute wird er als Patron der Stadt und des Bistums Mantua verehrt."
+    ],
+    "es": [
+     "Un obispo obligado a abandonar su ciudad: su historia demuestra lo profundas que eran las divisiones políticas y religiosas en la Lucca del siglo XI. El conflicto entre partidarios del papa y partidarios del emperador implicó directamente a la población y al clero de la ciudad.",
+     "El refugio en el castillo de Moriano: la tradición histórica eclesiástica lucense recuerda que Anselmo encontró al principio refugio en el castillo de Moriano antes de dejar definitivamente la diócesis. Es un detalle interesante para vincular su historia con el territorio fuera de las murallas urbanas.",
+     "Un importante autor de derecho canónico: Anselmo compuso la Collectio canonum, una obra en trece libros destinada a respaldar las posiciones de la reforma eclesiástica. El texto defendía la autoridad del pontífice romano y la necesidad de una vida más rigurosa para el clero.",
+     "La relación con Matilde de Canossa: fue consejero espiritual de la condesa y colaboró con ella en apoyo de Gregorio VII. Su relación fue tanto religiosa como política.",
+     "Un santo ligado sobre todo a Mantua: aunque se le recuerda como obispo de Lucca, Anselmo murió y fue sepultado en Mantua. Hoy es venerado como patrono de la ciudad y de la diócesis mantuana."
+    ]
+   },
+   "luoghi": [
+    "cattedrale-di-san-martino"
+   ],
+   "luoghiNote": {
+    "cattedrale-di-san-martino": {
+     "tipo": {
+      "it": "Legame diretto – sede episcopale",
+      "en": "Direct link – episcopal seat",
+      "fr": "Lien direct – siège épiscopal",
+      "de": "Direkter Bezug – Bischofssitz",
+      "es": "Vínculo directo – sede episcopal"
+     },
+     "testo": {
+      "it": "Fu la sede della sua attività episcopale. Qui si concentrava il suo ruolo religioso e istituzionale e da qui si svilupparono le tensioni che portarono al suo allontanamento.",
+      "en": "It was the seat of his episcopal activity. His religious and institutional role was centred here, and from here developed the tensions that led to his removal.",
+      "fr": "Ce fut le siège de son activité épiscopale. Son rôle religieux et institutionnel s'y concentrait, et c'est de là que se développèrent les tensions qui conduisirent à son éloignement.",
+      "de": "Hier war der Sitz seiner bischöflichen Tätigkeit. Seine religiöse und institutionelle Rolle konzentrierte sich hier, und von hier aus entwickelten sich die Spannungen, die zu seiner Vertreibung führten.",
+      "es": "Fue la sede de su actividad episcopal. Aquí se concentraba su papel religioso e institucional y de aquí partieron las tensiones que llevaron a su alejamiento."
+     }
+    }
+   },
+   "collegati": [
+    {
+     "id": "alessandro-ii",
+     "testo": {
+      "it": "È suo zio e predecessore alla guida della diocesi: fu lui a designarlo vescovo di Lucca.",
+      "en": "He is his uncle and predecessor at the head of the diocese: it was he who designated him bishop of Lucca.",
+      "fr": "C'est son oncle et prédécesseur à la tête du diocèse : c'est lui qui le désigna évêque de Lucques.",
+      "de": "Er ist sein Onkel und Vorgänger an der Spitze des Bistums: Er bestimmte ihn zum Bischof von Lucca.",
+      "es": "Es su tío y predecesor al frente de la diócesis: fue él quien lo designó obispo de Lucca."
+     }
+    }
+   ]
+  }
+ ]
 }
