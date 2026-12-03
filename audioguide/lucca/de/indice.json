@@ -1,5 +1,5 @@
 {
- "versione": "eab645d0f7d3",
+ "versione": "6836f5b4c232",
  "voce": "de-DE-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -176,6 +176,30 @@
      "secondi": 639,
      "sha256": "a979123ee8bb07668ab58113db3b3a99cc4dd953780736891162aef235e42f63",
      "testo": "394fa76362d417b9"
+    }
+   ]
+  },
+  "orto-botanico-di-lucca": {
+   "byte": 6545752,
+   "secondi": 1091,
+   "tracce": [
+    {
+     "id": "due-secoli-di-scienza-e-natura",
+     "titolo": "Der Botanische Garten: zwei Jahrhunderte Wissenschaft und Natur",
+     "file": "orto-botanico-di-lucca__due-secoli-di-scienza-e-natura.mp3",
+     "byte": 2987468,
+     "secondi": 498,
+     "sha256": "20ef49846e4c449278062f1b26ab58585e3447c520b58731cea90d0d312be5e8",
+     "testo": "0f48d060375c530c"
+    },
+    {
+     "id": "un-viaggio-tra-alberi-piante-e-collezioni",
+     "titolo": "Eine Reise durch Bäume, Pflanzen und Sammlungen",
+     "file": "orto-botanico-di-lucca__un-viaggio-tra-alberi-piante-e-collezioni.mp3",
+     "byte": 3558284,
+     "secondi": 593,
+     "sha256": "493509ae8f86e71aee3bf567004cdb97ad0ab86568a99a332f872932928f90ac",
+     "testo": "3e8c3270640976b0"
     }
    ]
   },

@@ -1,5 +1,5 @@
 {
- "versione": "4133b8a848e1",
+ "versione": "d6d104746e23",
  "voce": "it-IT-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -176,6 +176,30 @@
      "secondi": 651,
      "sha256": "d176ddc8bf9219b415fb76e6b3c9d444929c655765fc105901dc99babd1d1e80",
      "testo": "c696cd2e8c80cb75"
+    }
+   ]
+  },
+  "orto-botanico-di-lucca": {
+   "byte": 6725608,
+   "secondi": 1121,
+   "tracce": [
+    {
+     "id": "due-secoli-di-scienza-e-natura",
+     "titolo": "L'Orto Botanico: due secoli di scienza e natura",
+     "file": "orto-botanico-di-lucca__due-secoli-di-scienza-e-natura.mp3",
+     "byte": 3034412,
+     "secondi": 506,
+     "sha256": "e01b3a0ea281f32449aa61cb8dde99225b4919a62515c990f89d3ba2df025d5b",
+     "testo": "3b50e26142495703"
+    },
+    {
+     "id": "un-viaggio-tra-alberi-piante-e-collezioni",
+     "titolo": "Un viaggio tra alberi, piante e collezioni",
+     "file": "orto-botanico-di-lucca__un-viaggio-tra-alberi-piante-e-collezioni.mp3",
+     "byte": 3691196,
+     "secondi": 615,
+     "sha256": "c045ddb3832cf0b41ffba27384e9c736cf61adb20b70152e10d9e338c962893b",
+     "testo": "9c8a99d64f55669d"
     }
    ]
   },
