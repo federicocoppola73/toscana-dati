@@ -1,5 +1,5 @@
 {
- "versione": "ef82ca6840c4",
+ "versione": "6206dd4a3b37",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -18,6 +18,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/.gitkeep",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "byte": 0
+  },
+  {
+   "path": "assets/luoghi/acquedotto-del-nottolini.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/acquedotto-del-nottolini.webp",
+   "sha256": "36e9500daf42984978a2c87d9c049e897821c19a91367a30fff80478c6719704",
+   "byte": 227908
+  },
+  {
+   "path": "assets/luoghi/acquedotto-del-nottolini_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/acquedotto-del-nottolini_2.webp",
+   "sha256": "beb21e5d29f313303b7bcea3dcb6735aeae4325345bd64861c66ca0c1f9bc45a",
+   "byte": 191174
+  },
+  {
+   "path": "assets/luoghi/acquedotto-del-nottolini_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/acquedotto-del-nottolini_3.webp",
+   "sha256": "a112f3f7926dc45ef95af69d4aa9c9ec3848c06295389e76c160d681185595df",
+   "byte": 227452
   },
   {
    "path": "assets/luoghi/chiesa-dei-santi-giovanni-e-reparata.webp",
@@ -4066,8 +4084,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "6cd5c10fc8f35d0deca8f38230d57c19ecc7f24e4dc3140e43183297d029cf41",
-   "byte": 315
+   "sha256": "261a3462e0eb105d2f2b030e64851c7e5ff7eb6c7fa77d533d3a53d71e388771",
+   "byte": 348
   },
   {
    "path": "dati/itinerari.json",
@@ -4078,8 +4096,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "c70ba92ff61890c5b1cbbb8b70531107af260b7a1f7cff643879ee760555c790",
-   "byte": 221537
+   "sha256": "98c649eef7f441f6002e6b2dd0b00dd803d422606da2954d74e042eeb79254fe",
+   "byte": 221664
   },
   {
    "path": "dati/mappa.json",
@@ -4143,12 +4161,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "de76589b33c1",
-   "da": "3514b46bc7dd",
-   "data": "2026-12-03",
-   "byte": 49809
-  },
   {
    "versione": "6bd69f4c05c3",
    "da": "de76589b33c1",
@@ -4338,6 +4350,17 @@
    ],
    "foto_nuove": 3,
    "byte": 489866
+  },
+  {
+   "versione": "6206dd4a3b37",
+   "da": "ef82ca6840c4",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 3,
+   "byte": 868546
   }
  ]
 }
