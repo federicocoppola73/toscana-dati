@@ -2283,7 +2283,11 @@
       "es": "Compositor lucense y amigo de Puccini durante los años milaneses."
      }
     }
-   ]
+   ],
+   "ritratto": {
+    "autore": "Autore ignoto",
+    "licenza": "Pubblico dominio"
+   }
   },
   {
    "id": "alfredo-catalani",
@@ -2383,7 +2387,11 @@
       "es": "Amigo y colega, ambos exponentes de la tradición musical lucense."
      }
     }
-   ]
+   ],
+   "ritratto": {
+    "autore": "Archivio Storico Ricordi",
+    "licenza": "CC BY-SA 4.0"
+   }
   },
   {
    "id": "carlo-del-prete",
@@ -2472,7 +2480,11 @@
    },
    "luoghi": [],
    "luoghiNote": {},
-   "collegati": []
+   "collegati": [],
+   "ritratto": {
+    "autore": "Autore ignoto (aeronautica.difesa.it)",
+    "licenza": "Pubblico dominio"
+   }
   },
   {
    "id": "carlo-ludovico-ragghianti",
@@ -2561,7 +2573,11 @@
    },
    "luoghi": [],
    "luoghiNote": {},
-   "collegati": []
+   "collegati": [],
+   "ritratto": {
+    "autore": "Autore ignoto",
+    "licenza": "Pubblico dominio"
+   }
   },
   {
    "id": "mario-tobino",
@@ -2650,7 +2666,11 @@
    },
    "luoghi": [],
    "luoghiNote": {},
-   "collegati": []
+   "collegati": [],
+   "ritratto": {
+    "autore": "Sergio Del Grande (Mondadori)",
+    "licenza": "Pubblico dominio"
+   }
   }
  ]
 }

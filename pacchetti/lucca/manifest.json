@@ -1,5 +1,5 @@
 {
- "versione": "59f928d15abe",
+ "versione": "efeb3674c354",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3782,10 +3782,28 @@
    "byte": 72330
   },
   {
+   "path": "assets/personaggi/alfredo-catalani.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/alfredo-catalani.webp",
+   "sha256": "632bc6f607e496626dfdf1d806ca82d3a328fa9b4123c9de52b36ec39e06c926",
+   "byte": 47232
+  },
+  {
+   "path": "assets/personaggi/carlo-del-prete.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/carlo-del-prete.webp",
+   "sha256": "1ae1713c04e04539fcbce5ef76661f5968c32a379d675ef5d5252bc47cef5fb6",
+   "byte": 11196
+  },
+  {
    "path": "assets/personaggi/carlo-ludovico-di-borbone.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/carlo-ludovico-di-borbone.webp",
    "sha256": "c0cc0db79cede74edf7c2dd638d87858e4920eba5ef17daaaeba0a8ab8525602",
    "byte": 31658
+  },
+  {
+   "path": "assets/personaggi/carlo-ludovico-ragghianti.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/carlo-ludovico-ragghianti.webp",
+   "sha256": "03f7ee02ea893fcbb613e5f01965a38f37c53417942d2ae58a3db6b8bbe92432",
+   "byte": 13948
   },
   {
    "path": "assets/personaggi/castruccio-castracani.webp",
@@ -3812,6 +3830,12 @@
    "byte": 50204
   },
   {
+   "path": "assets/personaggi/giacomo-puccini.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/giacomo-puccini.webp",
+   "sha256": "bea1cf445fdd50407bce4889d075dfda4a165f59d76a8a9dad5e67e8de61d48d",
+   "byte": 36980
+  },
+  {
    "path": "assets/personaggi/lorenzo-nottolini.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/lorenzo-nottolini.webp",
    "sha256": "5bd41f277600d41ab8e388eaec8fe42ea0f02af3d5b438431c706f0645ef7f09",
@@ -3828,6 +3852,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/maria-luisa-di-borbone.webp",
    "sha256": "753d26e423febdf71bf1cb11dade9b5d4f051bfb610e42387248cf0b41373691",
    "byte": 124826
+  },
+  {
+   "path": "assets/personaggi/mario-tobino.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/mario-tobino.webp",
+   "sha256": "a622b8696a9ea1dd54b27db792bb3cdd3aa4be73f800f3affa0a787016df605d",
+   "byte": 57246
   },
   {
    "path": "assets/personaggi/matteo-civitali.webp",
@@ -3940,8 +3970,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/personaggi.json",
-   "sha256": "a8d8bf206e05cca6a88b1ed8906b22a4973f4942202a264e1c1e41b2d1ca501e",
-   "byte": 333140
+   "sha256": "f141bc71711cd8cb36fe1ba39d7a80d5011ec3ccbf2fc7fa82359be796c9f1a4",
+   "byte": 333627
   },
   {
    "path": "dati/principali.json",
@@ -4117,6 +4147,12 @@
     "altro"
    ],
    "byte": 488925
+  },
+  {
+   "versione": "efeb3674c354",
+   "da": "59f928d15abe",
+   "data": "2026-12-03",
+   "byte": 500229
   }
  ]
 }
