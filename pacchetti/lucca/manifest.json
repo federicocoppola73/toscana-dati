@@ -1,5 +1,5 @@
 {
- "versione": "96b7df6315c5",
+ "versione": "8f269ef6efb9",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -292,8 +292,8 @@
   {
    "path": "assets/luoghi/museo-nazionale-di-palazzo-mansi_4.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/museo-nazionale-di-palazzo-mansi_4.webp",
-   "sha256": "2d22f680f136e204197d2ca5649fa89eb9f659cd94eaf0c253e6bdd56a659b61",
-   "byte": 151318
+   "sha256": "7384bfa1dd1ee9105d14d26b156ef3e041245e9157d3d7e5954f65131d4ca793",
+   "byte": 195128
   },
   {
    "path": "assets/luoghi/museo-nazionale-di-palazzo-mansi_5.webp",
@@ -4624,17 +4624,6 @@
  ],
  "novita": [
   {
-   "versione": "678f8f0e734a",
-   "da": "56f6d3b08541",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 4,
-   "byte": 881334
-  },
-  {
    "versione": "aa8ecd3de6e1",
    "da": "678f8f0e734a",
    "data": "2026-12-03",
@@ -4820,6 +4809,12 @@
    ],
    "foto_nuove": 5,
    "byte": 869018
+  },
+  {
+   "versione": "8f269ef6efb9",
+   "da": "96b7df6315c5",
+   "data": "2026-12-03",
+   "byte": 195128
   }
  ]
 }
