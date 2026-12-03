@@ -1,5 +1,5 @@
 {
- "versione": "f73fdc3f6389",
+ "versione": "d91c54124534",
  "voce": "es-ES-Chirp3-HD-Kore",
  "luoghi": {
   "basilica-di-san-frediano": {
@@ -44,6 +44,30 @@
      "secondi": 191,
      "sha256": "8db44f6e6d890beb4693bca9eabfba0e8a0c41591b5d58d9903ab2d4eae0e526",
      "testo": "437046d22353a749"
+    }
+   ]
+  },
+  "museo-nazionale-di-villa-guinigi": {
+   "byte": 5981992,
+   "secondi": 997,
+   "tracce": [
+    {
+     "id": "la-villa-e-paolo-guinigi",
+     "titolo": "La residencia del señor de Lucca",
+     "file": "museo-nazionale-di-villa-guinigi__la-villa-e-paolo-guinigi.mp3",
+     "byte": 2327804,
+     "secondi": 388,
+     "sha256": "9107ab8d712fb33886d243157bda24d439ffd133ed80d43209acc2a25471ab56",
+     "testo": "cfe6b9f0784df7e1"
+    },
+    {
+     "id": "il-museo",
+     "titolo": "El Museo de Villa Guinigi: un viaje por la historia de Lucca a través del arte",
+     "file": "museo-nazionale-di-villa-guinigi__il-museo.mp3",
+     "byte": 3654188,
+     "secondi": 609,
+     "sha256": "2d5bd4cae01f28e7ca189934e0b2d12d7f6b5cfeab3c211915f6171221d5286f",
+     "testo": "1cdc220826c44ae6"
     }
    ]
   },

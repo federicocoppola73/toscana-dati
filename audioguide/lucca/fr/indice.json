@@ -1,5 +1,5 @@
 {
- "versione": "25bc5001ba34",
+ "versione": "c90beb2005fa",
  "voce": "fr-FR-Chirp3-HD-Kore",
  "luoghi": {
   "basilica-di-san-frediano": {
@@ -44,6 +44,30 @@
      "secondi": 179,
      "sha256": "a769df5d22e04ad5cd9441871b4371226648464d132d5e979c92bb4772cf2453",
      "testo": "500a0e11079b6937"
+    }
+   ]
+  },
+  "museo-nazionale-di-villa-guinigi": {
+   "byte": 5859448,
+   "secondi": 976,
+   "tracce": [
+    {
+     "id": "la-villa-e-paolo-guinigi",
+     "titolo": "La demeure du seigneur de Lucques",
+     "file": "museo-nazionale-di-villa-guinigi__la-villa-e-paolo-guinigi.mp3",
+     "byte": 2292956,
+     "secondi": 382,
+     "sha256": "7386017ccc842085f82caa1bd616665d2528cdc5d7a4b98bdff902661e5297e8",
+     "testo": "983e6974bb4dd361"
+    },
+    {
+     "id": "il-museo",
+     "titolo": "Le musée de la Villa Guinigi : un voyage dans l'histoire de Lucques à travers l'art",
+     "file": "museo-nazionale-di-villa-guinigi__il-museo.mp3",
+     "byte": 3566492,
+     "secondi": 594,
+     "sha256": "399035a7d79e1b261f7edd985ce4f98d51ce63c6854a8c5c737a8cb406ca9529",
+     "testo": "ad250cd22392bee7"
     }
    ]
   },

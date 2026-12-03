@@ -1,5 +1,5 @@
 {
- "versione": "f207033dfc03",
+ "versione": "e2bfb80f40c2",
  "voce": "it-IT-Chirp3-HD-Kore",
  "luoghi": {
   "basilica-di-san-frediano": {
@@ -44,6 +44,30 @@
      "secondi": 202,
      "sha256": "5f5ced1c039b2ae23ca7539ea3a818b5dcacc89805e511162563de8f57de4885",
      "testo": "2de60577c7ac6a2c"
+    }
+   ]
+  },
+  "museo-nazionale-di-villa-guinigi": {
+   "byte": 6382024,
+   "secondi": 1064,
+   "tracce": [
+    {
+     "id": "la-villa-e-paolo-guinigi",
+     "titolo": "La dimora del signore di Lucca",
+     "file": "museo-nazionale-di-villa-guinigi__la-villa-e-paolo-guinigi.mp3",
+     "byte": 2476124,
+     "secondi": 413,
+     "sha256": "6258a69eb09a60fe8bec913d0062ebe0ca76e2c7191561b2fac9ead117021948",
+     "testo": "5e3b6e3c9eb9820a"
+    },
+    {
+     "id": "il-museo",
+     "titolo": "Il Museo di Villa Guinigi: un viaggio nella storia di Lucca attraverso l'arte",
+     "file": "museo-nazionale-di-villa-guinigi__il-museo.mp3",
+     "byte": 3905900,
+     "secondi": 651,
+     "sha256": "d176ddc8bf9219b415fb76e6b3c9d444929c655765fc105901dc99babd1d1e80",
+     "testo": "c696cd2e8c80cb75"
     }
    ]
   },
