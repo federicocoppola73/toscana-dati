@@ -1,5 +1,5 @@
 {
- "versione": "678f8f0e734a",
+ "versione": "aa8ecd3de6e1",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -54,6 +54,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/archivio-di-stato-di-lucca_3.webp",
    "sha256": "b414025b2ff8da733345b5c09fc9d09753090cf3884f9c14122b593a9cc7fef1",
    "byte": 163296
+  },
+  {
+   "path": "assets/luoghi/cattedrale-di-san-martino.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/cattedrale-di-san-martino.webp",
+   "sha256": "401686c1219ba33483b551bfbf2d793516fb46af2accc1c752e67c9ef34e17ea",
+   "byte": 192350
+  },
+  {
+   "path": "assets/luoghi/cattedrale-di-san-martino_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/cattedrale-di-san-martino_2.webp",
+   "sha256": "eb9f526f783ac78bb17544a7f6819baae5e88e7622c03400b08fe62c6ccf2b6d",
+   "byte": 117958
+  },
+  {
+   "path": "assets/luoghi/cattedrale-di-san-martino_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/cattedrale-di-san-martino_3.webp",
+   "sha256": "9fa3aeac489f7a30ca1516ba9e8e4925f9dada85bf96181ed9ac4b8d561752f2",
+   "byte": 113926
+  },
+  {
+   "path": "assets/luoghi/cattedrale-di-san-martino_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/cattedrale-di-san-martino_4.webp",
+   "sha256": "f8fa6405a84ea2df934456832f3cd0ef18aeb5f971943cd2405c3f70d652392b",
+   "byte": 180078
+  },
+  {
+   "path": "assets/luoghi/cattedrale-di-san-martino_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/cattedrale-di-san-martino_5.webp",
+   "sha256": "15f3c971a0990b79177c3c0c10b9510ef6337665316c3908c80152387ddbc56e",
+   "byte": 134106
   },
   {
    "path": "assets/luoghi/chiesa-dei-santi-giovanni-e-reparata.webp",
@@ -4210,8 +4240,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "3199b282db726e0658475d8a91dd093fe79b131007b0008decd66c6bfa4aefb2",
-   "byte": 575
+   "sha256": "faf182de25bb240799065e55864d8fa5e27e96688d9b85a3501ceead6c3fabc2",
+   "byte": 609
   },
   {
    "path": "dati/itinerari.json",
@@ -4222,8 +4252,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "2be6dba77bd5b6bb38088a688ee9c8cbf22bc32111c8b4d5bbf7382132e181ec",
-   "byte": 222319
+   "sha256": "c613e5ac1ffdb8c278d316f8149a58a9128be0c597658032068f4184c78a9f79",
+   "byte": 222421
   },
   {
    "path": "dati/mappa.json",
@@ -4287,12 +4317,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "cc69c63871d2",
-   "da": "8fa51270f913",
-   "data": "2026-12-03",
-   "byte": 599203
-  },
   {
    "versione": "59f928d15abe",
    "da": "cc69c63871d2",
@@ -4501,6 +4525,17 @@
    ],
    "foto_nuove": 4,
    "byte": 881334
+  },
+  {
+   "versione": "aa8ecd3de6e1",
+   "da": "678f8f0e734a",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 961448
   }
  ]
 }
