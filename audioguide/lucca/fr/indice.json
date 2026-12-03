@@ -1,5 +1,5 @@
 {
- "versione": "d04cdeaf29eb",
+ "versione": "0a00222bc1bf",
  "voce": "fr-FR-Chirp3-HD-Kore",
  "luoghi": {
   "basilica-di-san-frediano": {
@@ -153,17 +153,17 @@
    ]
   },
   "storia-04": {
-   "byte": 782108,
-   "secondi": 130,
+   "byte": 773612,
+   "secondi": 129,
    "tracce": [
     {
      "id": null,
      "titolo": null,
      "file": "storia-04.mp3",
-     "byte": 782108,
-     "secondi": 130,
-     "sha256": "d1e5e50d6c5692b108e2724d84b38051f3b5c0eb7b7845485cd99ea080288c8b",
-     "testo": "e259015d4857e553"
+     "byte": 773612,
+     "secondi": 129,
+     "sha256": "694538215fd361c5b7858694cda94051fd6ba3f9d0af52c1af771e59f1b4b6c4",
+     "testo": "41f938d671827d1b"
     }
    ]
   },
@@ -183,17 +183,17 @@
    ]
   },
   "storia-06": {
-   "byte": 874124,
-   "secondi": 146,
+   "byte": 909260,
+   "secondi": 152,
    "tracce": [
     {
      "id": null,
      "titolo": null,
      "file": "storia-06.mp3",
-     "byte": 874124,
-     "secondi": 146,
-     "sha256": "4f03043d411f335b77601294152f7af7f67e8560233788614f62d826da4df66a",
-     "testo": "4e9cf0e08ed648b0"
+     "byte": 909260,
+     "secondi": 152,
+     "sha256": "6dc3d9bce7ffe21899460a75c3a0ec8998ae158ca8b6fb3c3d39ec29a995ce54",
+     "testo": "b2afbf3ce4c18b76"
     }
    ]
   },
