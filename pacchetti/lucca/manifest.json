@@ -1,5 +1,5 @@
 {
- "versione": "a9d219ff34db",
+ "versione": "99d75da4abc3",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -330,6 +330,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/museo-nazionale-di-villa-guinigi_5.webp",
    "sha256": "1ac1a96d3bc4ba6cd1974682f7a2624d8578ffc533baa2a0a70b80e88d519405",
    "byte": 70190
+  },
+  {
+   "path": "assets/luoghi/oratorio-degli-angeli-custodi.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/oratorio-degli-angeli-custodi.webp",
+   "sha256": "847061f98952a930da2796a17bad7b48ea05ff903edf037fbd93b64b7b88a616",
+   "byte": 113404
+  },
+  {
+   "path": "assets/luoghi/oratorio-degli-angeli-custodi_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/oratorio-degli-angeli-custodi_2.webp",
+   "sha256": "ed7d45aad22a2da6c687ae7346d2424ead823ff9547fd102e2b00845d47bea06",
+   "byte": 118102
+  },
+  {
+   "path": "assets/luoghi/oratorio-degli-angeli-custodi_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/oratorio-degli-angeli-custodi_3.webp",
+   "sha256": "dcaa536aa3c959035ca609fe28bb33adb4471069dd6f7d8fdb79220a1992171e",
+   "byte": 62850
   },
   {
    "path": "assets/luoghi/orto-botanico-di-lucca.webp",
@@ -4534,8 +4552,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/curiosita.json",
-   "sha256": "64ce9d4066be6a3730567929abcdff81c019ad095b3c6e05d6889b66e2834af5",
-   "byte": 8309
+   "sha256": "1b29d7218eb1cc3f2b43107bbff17cea531f712455c19d4a882a614fb2191799",
+   "byte": 8360
   },
   {
    "path": "dati/eventi.json",
@@ -4546,8 +4564,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "4b38c124d57bedde72c9e9f8b5af3f8f41f92a37e3e7ebb36d606d5080f9738f",
-   "byte": 972
+   "sha256": "0a5a2b6ed653adbb9eeb8f2b51275fbe2cf441b4b668e09c28a7e14c568a0fe4",
+   "byte": 1010
   },
   {
    "path": "dati/itinerari.json",
@@ -4558,8 +4576,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "b43641d629055bcc31bdd1c76870b08a1a9356fecb1cfa2ec0ad5597c067300c",
-   "byte": 288342
+   "sha256": "d1de54f6074f7a8ec83a1f6251762df311eae1a19ec5905d644f395b636516d1",
+   "byte": 303652
   },
   {
    "path": "dati/mappa.json",
@@ -4623,17 +4641,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "2fa444b1e789",
-   "da": "aa8ecd3de6e1",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1080580
-  },
   {
    "versione": "ab6d591d7033",
    "da": "2fa444b1e789",
@@ -4811,6 +4818,16 @@
    "data": "2026-12-03",
    "curiosita_nuove": 5,
    "byte": 8309
+  },
+  {
+   "versione": "99d75da4abc3",
+   "da": "a9d219ff34db",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Oratorio degli Angeli Custodi"
+   ],
+   "foto_nuove": 3,
+   "byte": 607378
   }
  ]
 }
