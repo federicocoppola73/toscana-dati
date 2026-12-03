@@ -1,5 +1,5 @@
 {
- "versione": "113dfffed902",
+ "versione": "8d27d9656494",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -1638,6 +1638,30 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/museo-stibbert_5.webp",
    "sha256": "cf2ede9224105429f3d0940374558df4f0d190a55e750e3ea29a99ac6670a819",
    "byte": 145898
+  },
+  {
+   "path": "assets/luoghi/officina-profumo-farmaceutica-di-santa-maria-novella.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/officina-profumo-farmaceutica-di-santa-maria-novella.webp",
+   "sha256": "801bca2f27b4a75db617c11790eaf56051b1f88d3375e35e35fcd3f7d39599cc",
+   "byte": 387594
+  },
+  {
+   "path": "assets/luoghi/officina-profumo-farmaceutica-di-santa-maria-novella_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/officina-profumo-farmaceutica-di-santa-maria-novella_2.webp",
+   "sha256": "5fb73b67b7c1a9eaf037e29960e96e24ac2c7ed95512c68f6620729a98b06457",
+   "byte": 74992
+  },
+  {
+   "path": "assets/luoghi/officina-profumo-farmaceutica-di-santa-maria-novella_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/officina-profumo-farmaceutica-di-santa-maria-novella_3.webp",
+   "sha256": "c2e4a2d805288968286422d7753351a15e22b0729996e39bcddba6d134256087",
+   "byte": 152746
+  },
+  {
+   "path": "assets/luoghi/officina-profumo-farmaceutica-di-santa-maria-novella_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/officina-profumo-farmaceutica-di-santa-maria-novella_4.webp",
+   "sha256": "93037391583ffa1db05cc4ac6d2b9aba7f4473d5353a0baeb3bb591a62b97d9b",
+   "byte": 137720
   },
   {
    "path": "assets/luoghi/opificio-delle-pietre-dure.webp",
@@ -6268,8 +6292,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/immagini.json",
-   "sha256": "d8ff352c88812e52079b706b0eef6ebe1b33884641c66521496d1ebf92abe248",
-   "byte": 3295
+   "sha256": "49d813148a53689f8911f7d6c479a2a279b7e9be2e415af90d2332c73ac96274",
+   "byte": 3356
   },
   {
    "path": "dati/itinerari.json",
@@ -6280,8 +6304,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/luoghi.json",
-   "sha256": "f39b73e044b58cdf010db51d2c8b4fe761df373b173688ece8579a69c6cc70fd",
-   "byte": 1865389
+   "sha256": "b6f5dff7e86119c0e3e5d787fb2cd8b89027249f3c96c9034e605dc80bcf0c2a",
+   "byte": 1866036
   },
   {
    "path": "dati/mappa.json",
@@ -6345,17 +6369,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "7679ad4cbacd",
-   "da": "1340f88e6020",
-   "data": "2026-11-26",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 2564499
-  },
   {
    "versione": "749fb1fb0598",
    "da": "7679ad4cbacd",
@@ -6517,6 +6530,17 @@
     "Museo Stefano Bardini"
    ],
    "byte": 1865389
+  },
+  {
+   "versione": "8d27d9656494",
+   "da": "113dfffed902",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 4,
+   "byte": 2622444
   }
  ]
 }
