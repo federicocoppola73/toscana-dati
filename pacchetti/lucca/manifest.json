@@ -1,5 +1,5 @@
 {
- "versione": "10972d656ce9",
+ "versione": "338ce4edae50",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -84,6 +84,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-giovanni-e-reparata_5.webp",
    "sha256": "2c9d3a5031c0c827cb04ddcb1fffa712e6a5fbd77bda19f21ebcd873907f56ca",
    "byte": 278036
+  },
+  {
+   "path": "assets/luoghi/chiesa-di-san-francesco.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-di-san-francesco.webp",
+   "sha256": "fd817d136e1d4eb13fa5d10092c409be15d3e748931c026ea21fc5797d35d34e",
+   "byte": 232742
+  },
+  {
+   "path": "assets/luoghi/chiesa-di-san-francesco_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-di-san-francesco_2.webp",
+   "sha256": "ce52f4d35fea05419e3511a35fb1f65f740cd0b502fd07dd73148da3b644d495",
+   "byte": 83180
+  },
+  {
+   "path": "assets/luoghi/chiesa-di-san-francesco_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-di-san-francesco_3.webp",
+   "sha256": "ddb390cf917c364b267364b841b3f470a76a0b9db0e4e2fe2ebac684f1f2c123",
+   "byte": 102838
   },
   {
    "path": "assets/luoghi/complesso-di-san-micheletto-fondazione-ragghianti.webp",
@@ -4126,8 +4144,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "490acf610b1991b7ba2efa04980a855108d810230ac64d79f7cdd7548098b412",
-   "byte": 408
+   "sha256": "57318865c08e7a516b2b729c8128e5eaae06149894eba858ee75f026fa28111f",
+   "byte": 440
   },
   {
    "path": "dati/itinerari.json",
@@ -4138,8 +4156,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "b68d879b657b9b7e7a2f8c989db1a4bed29370f73c223254fe1c7490a82764bc",
-   "byte": 221876
+   "sha256": "73fe5f7c304e4e2e3b52714da7c6be14e2c18c9f03c774b975a4cbda3d3bc4a1",
+   "byte": 221985
   },
   {
    "path": "dati/mappa.json",
@@ -4203,12 +4221,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "b1d1dfbc07a9",
-   "da": "09dbace743e7",
-   "data": "2026-12-03",
-   "byte": 275064
-  },
   {
    "versione": "bc5183f93a22",
    "da": "b1d1dfbc07a9",
@@ -4405,6 +4417,17 @@
    ],
    "foto_nuove": 4,
    "byte": 634244
+  },
+  {
+   "versione": "338ce4edae50",
+   "da": "10972d656ce9",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 3,
+   "byte": 641185
   }
  ]
 }

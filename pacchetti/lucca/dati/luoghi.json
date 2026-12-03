@@ -1898,7 +1898,11 @@
       "audioCollegato": null,
       "personaggio": [
         "luigi-boccherini"
-      ]
+      ],
+      "immagine": {
+        "autore": "Zairon, Mongolo1984, Geobia",
+        "licenza": "CC BY 3.0"
+      }
     },
     {
       "id": "chiesa-dei-santi-paolino-e-donato",
