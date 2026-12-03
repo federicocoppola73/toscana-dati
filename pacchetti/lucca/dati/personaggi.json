@@ -2038,7 +2038,8 @@
     "piazza-napoleone",
     "mura-urbane-di-lucca",
     "palazzo-ducale",
-    "porta-elisa"
+    "porta-elisa",
+    "orto-botanico-di-lucca"
    ],
    "luoghiNote": {
     "piazza-napoleone": {
@@ -2103,6 +2104,22 @@
       "fr": "Elle fut construite entre 1809 et 1811 par sa volonté et porte son nom.",
       "de": "Es wurde zwischen 1809 und 1811 auf ihren Wunsch errichtet und trägt ihren Namen.",
       "es": "Se construyó entre 1809 y 1811 por su voluntad y lleva su nombre."
+     }
+    },
+    "orto-botanico-di-lucca": {
+     "tipo": {
+      "it": "Un progetto rimasto incompiuto",
+      "en": "An unfinished project",
+      "fr": "Un projet resté inachevé",
+      "de": "Ein unvollendetes Projekt",
+      "es": "Un proyecto inconcluso"
+     },
+     "testo": {
+      "it": "Nel 1814 promosse la creazione di un orto botanico, senza riuscire a portarla a compimento: il progetto fu poi ripreso con la fondazione del 1820.",
+      "en": "In 1814 she promoted the creation of a botanical garden without managing to complete it: the project was later taken up again with the foundation of 1820.",
+      "fr": "En 1814, elle promut la création d'un jardin botanique sans parvenir à la mener à terme : le projet fut repris ensuite avec la fondation de 1820.",
+      "de": "1814 förderte sie die Anlage eines botanischen Gartens, ohne sie vollenden zu können: Das Projekt wurde später mit der Gründung von 1820 wieder aufgegriffen.",
+      "es": "En 1814 promovió la creación de un jardín botánico sin lograr llevarla a término: el proyecto se retomó después con la fundación de 1820."
      }
     }
    },
@@ -2227,7 +2244,8 @@
     "piazza-napoleone",
     "palazzo-ducale",
     "acquedotto-del-nottolini",
-    "archivio-di-stato-di-lucca"
+    "archivio-di-stato-di-lucca",
+    "orto-botanico-di-lucca"
    ],
    "luoghiNote": {
     "piazza-napoleone": {
@@ -2292,6 +2310,22 @@
       "fr": "En 1822, elle acheta le Palazzo Guidiccioni pour y installer les Archives d'État.",
       "de": "1822 kaufte sie den Palazzo Guidiccioni, um das Staatsarchiv dort unterzubringen.",
       "es": "En 1822 compró el Palazzo Guidiccioni para destinarlo al Archivo de Estado."
+     }
+    },
+    "orto-botanico-di-lucca": {
+     "tipo": {
+      "it": "L'Orto da lei voluto",
+      "en": "The garden she founded",
+      "fr": "Le jardin qu'elle a voulu",
+      "de": "Der von ihr gewollte Garten",
+      "es": "El jardín que ella quiso"
+     },
+     "testo": {
+      "it": "Fondato nel 1820 per sua volontà, nacque come struttura scientifica e didattica collegata all'istruzione universitaria lucchese.",
+      "en": "Founded in 1820 at her wish, it began as a scientific and teaching facility linked to university education in Lucca.",
+      "fr": "Fondé en 1820 par sa volonté, il naquit comme structure scientifique et pédagogique liée à l'enseignement universitaire lucquois.",
+      "de": "1820 auf ihren Wunsch gegründet, entstand er als wissenschaftliche und didaktische Einrichtung im Zusammenhang mit der universitären Ausbildung in Lucca.",
+      "es": "Fundado en 1820 por su voluntad, nació como estructura científica y didáctica vinculada a la enseñanza universitaria lucense."
      }
     }
    },

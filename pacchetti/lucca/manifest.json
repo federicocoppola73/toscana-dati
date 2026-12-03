@@ -1,5 +1,5 @@
 {
- "versione": "7aac11766dc6",
+ "versione": "7640fff3ee12",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -300,6 +300,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/museo-nazionale-di-villa-guinigi_5.webp",
    "sha256": "1ac1a96d3bc4ba6cd1974682f7a2624d8578ffc533baa2a0a70b80e88d519405",
    "byte": 70190
+  },
+  {
+   "path": "assets/luoghi/orto-botanico-di-lucca.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/orto-botanico-di-lucca.webp",
+   "sha256": "cde8c0340d83bad2526bca3207d0a82e5cff163cfee0c41b87768732941d12a8",
+   "byte": 186102
+  },
+  {
+   "path": "assets/luoghi/orto-botanico-di-lucca_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/orto-botanico-di-lucca_2.webp",
+   "sha256": "64845b0b7187f7171af51f74624d200d6fde86546e457673fec15855b28c8016",
+   "byte": 230542
+  },
+  {
+   "path": "assets/luoghi/orto-botanico-di-lucca_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/orto-botanico-di-lucca_3.webp",
+   "sha256": "0a2ceb844028791a6533ea2ea0d4b8e8dfe670d5507ff933f27a6916aad3e424",
+   "byte": 203950
+  },
+  {
+   "path": "assets/luoghi/orto-botanico-di-lucca_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/orto-botanico-di-lucca_4.webp",
+   "sha256": "f0bb35e86b6f1df13a06eb8ef30c26db4ef1bd28add45aeb0196f2c075b63174",
+   "byte": 130378
+  },
+  {
+   "path": "assets/luoghi/orto-botanico-di-lucca_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/orto-botanico-di-lucca_5.webp",
+   "sha256": "1246def135326e48d9a7d900c64b80d23e3e60ee9ae40e62aad3b36e843d7365",
+   "byte": 139716
   },
   {
    "path": "assets/luoghi/palazzo-ducale.webp",
@@ -4486,8 +4516,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "ff5157adc32b75eb8740bc9aaf1cc978648d1ff64da92587da0495e8704f98ee",
-   "byte": 900
+   "sha256": "a858c7b2ff43e114160d763a5a526a535da183dfa8d49a8bb097ac95562a7f72",
+   "byte": 931
   },
   {
    "path": "dati/itinerari.json",
@@ -4498,8 +4528,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "12cb00ee0f1ecc8eafd4a7e352a91c83d0e4ab585dd10e860fe1ef95c65b345f",
-   "byte": 251744
+   "sha256": "a0bce39ac2ebef7f7154b5827ad7cb99f637a2d8a87f4995f460d212cffb3e0b",
+   "byte": 269898
   },
   {
    "path": "dati/mappa.json",
@@ -4522,8 +4552,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/personaggi.json",
-   "sha256": "688ed801b18d69c16a56773a9648494e39a71c2aa420231821a2bf55fa5721b9",
-   "byte": 410964
+   "sha256": "c115b92192a88d9c54cdb760dca215ec38cf282217bbd73a31a05403e79cbf39",
+   "byte": 413170
   },
   {
    "path": "dati/principali.json",
@@ -4563,17 +4593,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "184c52aeb4f3",
-   "da": "338ce4edae50",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 804225
-  },
   {
    "versione": "c29ed812ced9",
    "da": "184c52aeb4f3",
@@ -4758,6 +4777,16 @@
     "descrizioni"
    ],
    "byte": 251744
+  },
+  {
+   "versione": "7640fff3ee12",
+   "da": "7aac11766dc6",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Orto Botanico di Lucca"
+   ],
+   "foto_nuove": 5,
+   "byte": 1574687
   }
  ]
 }
