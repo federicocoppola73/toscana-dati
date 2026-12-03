@@ -1,5 +1,5 @@
 {
- "versione": "034efa9a3748",
+ "versione": "c73869de8320",
  "voce": "es-ES-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -296,6 +296,30 @@
      "secondi": 199,
      "sha256": "e00799048c15e87c0af4cb670ad23ed761ca232c24556482c5d8ffea19b42a67",
      "testo": "707e34b553cf1616"
+    }
+   ]
+  },
+  "piazza-e-chiesa-di-san-michele-in-foro": {
+   "byte": 6688168,
+   "secondi": 1115,
+   "tracce": [
+    {
+     "id": "la-chiesa-nel-cuore-della-citta-romana",
+     "titolo": "San Michele in Foro: la iglesia en el corazón de la ciudad romana",
+     "file": "piazza-e-chiesa-di-san-michele-in-foro__la-chiesa-nel-cuore-della-citta-romana.mp3",
+     "byte": 2817980,
+     "secondi": 470,
+     "sha256": "0dcb6ea29bd794e769bf0d3931e105b559634dd97d528c6e5a6bde0ced8e7478",
+     "testo": "cbd19cd710b3703a"
+    },
+    {
+     "id": "la-facciata-l-arcangelo-e-i-tesori",
+     "titolo": "La fachada, el arcángel y los tesoros de la iglesia",
+     "file": "piazza-e-chiesa-di-san-michele-in-foro__la-facciata-l-arcangelo-e-i-tesori.mp3",
+     "byte": 3870188,
+     "secondi": 645,
+     "sha256": "f564ea41a82d1e039fdbed2b6bac9725132c295d168f831ac3328bfa30a97996",
+     "testo": "8455e5beb9c97723"
     }
    ]
   },
