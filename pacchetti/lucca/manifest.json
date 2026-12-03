@@ -1,5 +1,5 @@
 {
- "versione": "229711701610",
+ "versione": "b99f81a61ce3",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -54,6 +54,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/archivio-di-stato-di-lucca_3.webp",
    "sha256": "b414025b2ff8da733345b5c09fc9d09753090cf3884f9c14122b593a9cc7fef1",
    "byte": 163296
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-frediano.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/basilica-di-san-frediano.webp",
+   "sha256": "ebbdadbf5c014fe959081d7b5cf312ef2fea9cc6aa4ede34eedde6761c136f8a",
+   "byte": 110550
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-frediano_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/basilica-di-san-frediano_2.webp",
+   "sha256": "fff0fb1e917a27a4b6889650d9a0b1963f4df4031a5af00effa2fada541ccd00",
+   "byte": 122610
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-frediano_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/basilica-di-san-frediano_3.webp",
+   "sha256": "e6ced799b0b3c100ae1d4dd19a5b9523e510d56ee87e277a7dabc42d8858808f",
+   "byte": 123598
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-frediano_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/basilica-di-san-frediano_4.webp",
+   "sha256": "baefff537ad44f3afc4965e73c6772bb8b8c33f1d7fc03af2a1c3ca9099de393",
+   "byte": 73572
+  },
+  {
+   "path": "assets/luoghi/basilica-di-san-frediano_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/basilica-di-san-frediano_5.webp",
+   "sha256": "b2151c88788416bf4070fbd43aadcb938719793897a47a7dbe59e96ae431b699",
+   "byte": 108798
   },
   {
    "path": "assets/luoghi/cattedrale-di-san-martino.webp",
@@ -4270,8 +4300,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "99fcfd8013db93445b1c09591c4f57179888f0edfb153a43f6e64141bcc6bd65",
-   "byte": 656
+   "sha256": "6d06aef4f8f7997825ebc2b2dfe9f12e16b788141ed956b2647a74d713e5cf0b",
+   "byte": 689
   },
   {
    "path": "dati/itinerari.json",
@@ -4282,8 +4312,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "42d9baf459e838d7fecf03913af3460ff47a4440ad9e5d3ea824e6f59f706dbf",
-   "byte": 222542
+   "sha256": "e4f3cb59dc23d820edcae740a48c2c4ed6e3b48fa91de6dd6ac2f30a7b5e0039",
+   "byte": 222655
   },
   {
    "path": "dati/mappa.json",
@@ -4347,29 +4377,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "5dd9923b7c8e",
-   "da": "3e1846172c04",
-   "data": "2026-12-03",
-   "luoghi_nuovi": [
-    "Palazzo Ducale",
-    "Porta Elisa",
-    "Acquedotto del Nottolini",
-    "Archivio di Stato – Palazzo Guidiccioni",
-    "Museo Nazionale di Villa Guinigi",
-    "Palazzo Pretorio",
-    "Chiesa dei Santi Giovanni e Reparata",
-    "Chiesa di San Francesco",
-    "Chiesa dei Santi Paolino e Donato",
-    "Istituto Superiore di Studi Musicali Luigi Boccherini",
-    "Complesso monumentale di San Micheletto – Fondazione Ragghianti"
-   ],
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "altro"
-   ],
-   "byte": 566948
-  },
   {
    "versione": "c8196d140c33",
    "da": "5dd9923b7c8e",
@@ -4563,6 +4570,17 @@
    "da": "ab6d591d7033",
    "data": "2026-12-03",
    "byte": 244636
+  },
+  {
+   "versione": "b99f81a61ce3",
+   "da": "229711701610",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 762472
   }
  ]
 }

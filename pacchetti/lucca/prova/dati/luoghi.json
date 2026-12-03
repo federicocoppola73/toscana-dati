@@ -544,7 +544,11 @@
    "personaggio": [
     "san-frediano",
     "uguccione-della-faggiola"
-   ]
+   ],
+   "immagine": {
+    "autore": "Myrabella, Zairon, Ingo Mehling",
+    "licenza": "CC BY 3.0"
+   }
   },
   {
    "id": "torre-guinigi",
