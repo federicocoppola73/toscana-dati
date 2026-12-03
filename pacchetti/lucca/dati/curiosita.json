@@ -55,7 +55,8 @@
         "fr": "Un petit puits encastré dans le mur, avec une niche et un bas-relief du XVIIe siècle lié à la figure de sainte Zita. Il se trouve près de la maison où la tradition situe la vie de la sainte lucquoise.",
         "de": "Ein kleiner, in die Mauer eingelassener Brunnen mit einem Bildstock und einem Basrelief aus dem 17. Jahrhundert, das mit der Gestalt der heiligen Zita verbunden ist. Er befindet sich in der Nähe des Hauses, in dem die Überlieferung das Leben der Lucceser Heiligen ansiedelt.",
         "es": "Un pequeño pozo encajado en el muro, con una hornacina y un bajorrelieve del siglo XVII ligado a la figura de Santa Zita. Se encuentra cerca de la casa en la que la tradición sitúa la vida de la santa lucense."
-      }
+      },
+      "luogo_id": "pozzo-di-santa-zita-presso-casa-fatinelli"
     },
     {
       "id": "sortita-del-baluardo-san-paolino",

@@ -1,5 +1,5 @@
 {
- "versione": "8865299b404c",
+ "versione": "5f8cc1c6755b",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -582,6 +582,18 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/porta-elisa_3.webp",
    "sha256": "593b43c395c391efaf6859c4d6f858f575b9f87827755223145d32afd3266275",
    "byte": 50184
+  },
+  {
+   "path": "assets/luoghi/pozzo-di-santa-zita-presso-casa-fatinelli.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/pozzo-di-santa-zita-presso-casa-fatinelli.webp",
+   "sha256": "35d2b24e91512571741bc6ac124c5aac7c89d211e0a60422d85ac5a91a8ed6fc",
+   "byte": 118966
+  },
+  {
+   "path": "assets/luoghi/pozzo-di-santa-zita-presso-casa-fatinelli_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/pozzo-di-santa-zita-presso-casa-fatinelli_2.webp",
+   "sha256": "0611a560c178be0a1e531a9607e55bcc65ce77a254000e6ba13d462c55526191",
+   "byte": 98398
   },
   {
    "path": "assets/luoghi/puccini-museum-casa-natale.webp",
@@ -4594,8 +4606,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/curiosita.json",
-   "sha256": "0a27cc57014e3dcffe4fd1723e10a16d5f5cee95e707fb6ac09469a7932f3d7c",
-   "byte": 8520
+   "sha256": "36911a3ace134d2f8c3b06c4cfbe27eaa3fa7e05ec12312f738d10994b881489",
+   "byte": 8583
   },
   {
    "path": "dati/eventi.json",
@@ -4606,8 +4618,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "f684e7b2cb3ab42cf01fba98cc93eab0d4a39ed678d7495cc0f945b6cfa7fea1",
-   "byte": 1131
+   "sha256": "0210f9cb9f8a4ba4962ae43802975cfb293a506d5c68ddf35a1ee855676a264d",
+   "byte": 1181
   },
   {
    "path": "dati/itinerari.json",
@@ -4618,8 +4630,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "6c7917339474660464b521dd06a8758bedde0b5a16f9918bc507d2867fbc75b0",
-   "byte": 337353
+   "sha256": "0a307d73335ec4b620ec76ac7a8958802435057252917d4b7b3b75620da93e29",
+   "byte": 344035
   },
   {
    "path": "dati/mappa.json",
@@ -4683,17 +4695,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "1dd314b0a720",
-   "da": "b99f81a61ce3",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 1274176
-  },
   {
    "versione": "723e422bccd7",
    "da": "1dd314b0a720",
@@ -4881,6 +4882,16 @@
    ],
    "foto_nuove": 2,
    "byte": 639180
+  },
+  {
+   "versione": "5f8cc1c6755b",
+   "da": "8865299b404c",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Pozzo di Santa Zita"
+   ],
+   "foto_nuove": 2,
+   "byte": 571163
   }
  ]
 }

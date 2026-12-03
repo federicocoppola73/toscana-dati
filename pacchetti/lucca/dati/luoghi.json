@@ -2948,6 +2948,72 @@
         "autore": "Sailko",
         "licenza": "CC BY 3.0"
       }
+    },
+    {
+      "id": "pozzo-di-santa-zita-presso-casa-fatinelli",
+      "nome": "Pozzo di Santa Zita",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.8445,
+      "longitudine": 10.5045,
+      "descrizione": {
+        "it": "Nel centro storico di Lucca, sulla facciata di un edificio di via Fontana, si trova il cosiddetto Pozzo di Santa Zita, legato alla memoria della santa lucchese vissuta nel XIII secolo.\n\nZita lavorava come domestica presso la famiglia Fatinelli ed è ricordata per la sua umiltà, la generosità e l'attenzione verso i poveri. La tradizione popolare le attribuisce numerosi episodi miracolosi, che contribuirono alla diffusione della sua fama religiosa.",
+        "en": "In Lucca's historic center, on the facade of a building in Via Fontana, stands the so-called Well of Saint Zita, tied to the memory of the Lucchese saint who lived in the 13th century.\n\nZita worked as a domestic servant for the Fatinelli family and is remembered for her humility, generosity and care for the poor. Popular tradition attributes many miraculous episodes to her, which helped spread her religious fame.",
+        "fr": "Dans le centre historique de Lucques, sur la façade d'un édifice de la via Fontana, se trouve le soi-disant Puits de sainte Zita, lié à la mémoire de la sainte lucquoise qui vécut au XIIIe siècle.\n\nZita travaillait comme domestique chez la famille Fatinelli et reste connue pour son humilité, sa générosité et son attention envers les pauvres. La tradition populaire lui attribue de nombreux épisodes miraculeux, qui contribuèrent à la diffusion de sa renommée religieuse.",
+        "de": "In der Altstadt von Lucca, an der Fassade eines Gebäudes in der Via Fontana, befindet sich der sogenannte Brunnen der heiligen Zita, der an die Lucceser Heilige erinnert, die im 13. Jahrhundert lebte.\n\nZita arbeitete als Dienstmagd bei der Familie Fatinelli und ist für ihre Demut, ihre Großzügigkeit und ihre Fürsorge für die Armen in Erinnerung geblieben. Die Volksüberlieferung schreibt ihr zahlreiche Wunder zu, die zur Verbreitung ihres religiösen Rufs beitrugen.",
+        "es": "En el centro histórico de Lucca, en la fachada de un edificio de la Via Fontana, se encuentra el llamado Pozo de Santa Zita, ligado a la memoria de la santa lucense que vivió en el siglo XIII.\n\nZita trabajaba como criada en casa de la familia Fatinelli y se la recuerda por su humildad, su generosidad y su atención a los pobres. La tradición popular le atribuye numerosos episodios milagrosos, que contribuyeron a difundir su fama religiosa."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Il pozzo miracoloso",
+            "en": "The miraculous well",
+            "fr": "Le puits miraculeux",
+            "de": "Der wundertätige Brunnen",
+            "es": "El pozo milagroso"
+          },
+          "testo": {
+            "it": "Il pozzo è ricordato come miracoloso e viene associato alla tradizione secondo la quale Santa Zita avrebbe compiuto un gesto prodigioso legato all'acqua. La sua figura è legata anche ad altri racconti popolari, come il celebre miracolo del pane trasformato in fiori.",
+            "en": "The well is remembered as miraculous and is linked to the tradition that Saint Zita performed a prodigious act connected with water. Her figure is also tied to other popular tales, such as the famous miracle of the bread turned into flowers.",
+            "fr": "Le puits est resté célèbre comme miraculeux et il est associé à la tradition selon laquelle sainte Zita aurait accompli un geste prodigieux lié à l'eau. Sa figure est aussi liée à d'autres récits populaires, comme le célèbre miracle du pain transformé en fleurs.",
+            "de": "Der Brunnen gilt als wundertätig und wird mit der Überlieferung verbunden, nach der die heilige Zita eine wundersame Tat im Zusammenhang mit Wasser vollbracht haben soll. Ihre Gestalt ist auch mit anderen Volkserzählungen verknüpft, etwa dem berühmten Wunder des in Blumen verwandelten Brotes.",
+            "es": "El pozo se recuerda como milagroso y se asocia a la tradición según la cual Santa Zita habría realizado un gesto prodigioso ligado al agua. Su figura está ligada también a otros relatos populares, como el célebre milagro del pan convertido en flores."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Devozione popolare",
+            "en": "Popular devotion",
+            "fr": "Dévotion populaire",
+            "de": "Volksfrömmigkeit",
+            "es": "Devoción popular"
+          },
+          "testo": {
+            "it": "Il pozzo rappresenta una piccola testimonianza della devozione popolare lucchese e permette di collegare la visita della città alla storia quotidiana dei suoi abitanti medievali.",
+            "en": "The well is a small testimony to Lucchese popular devotion and lets you connect a visit to the city with the everyday history of its medieval inhabitants.",
+            "fr": "Le puits est un petit témoignage de la dévotion populaire lucquoise et permet de relier la visite de la ville à l'histoire quotidienne de ses habitants médiévaux.",
+            "de": "Der Brunnen ist ein kleines Zeugnis der Lucceser Volksfrömmigkeit und verbindet den Besuch der Stadt mit der Alltagsgeschichte ihrer mittelalterlichen Bewohner.",
+            "es": "El pozo es un pequeño testimonio de la devoción popular lucense y permite unir la visita a la ciudad con la historia cotidiana de sus habitantes medievales."
+          }
+        }
+      ],
+      "nota": {
+        "it": "Via Fontana, presso Palazzo Fatinelli. Si vede dall'esterno, sulla facciata dell'edificio, ed è sempre osservabile dalla strada.",
+        "en": "Via Fontana, near Palazzo Fatinelli. It can be seen from outside, on the building's facade, and can always be viewed from the street.",
+        "fr": "Via Fontana, près du Palazzo Fatinelli. Il se voit de l'extérieur, sur la façade de l'édifice, et peut toujours être observé depuis la rue.",
+        "de": "Via Fontana, beim Palazzo Fatinelli. Er ist von außen an der Fassade des Gebäudes zu sehen und von der Straße aus jederzeit zu betrachten.",
+        "es": "Via Fontana, junto al Palazzo Fatinelli. Se ve desde el exterior, en la fachada del edificio, y puede observarse siempre desde la calle."
+      },
+      "nomi": {
+        "en": "Well of Saint Zita",
+        "fr": "Puits de sainte Zita",
+        "de": "Brunnen der heiligen Zita",
+        "es": "Pozo de Santa Zita"
+      },
+      "immagine": {
+        "autore": "Sailko",
+        "licenza": "CC BY 3.0"
+      }
     }
   ]
 }
