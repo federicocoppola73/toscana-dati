@@ -1,5 +1,5 @@
 {
- "versione": "184c52aeb4f3",
+ "versione": "c29ed812ced9",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -100,14 +100,14 @@
   {
    "path": "assets/luoghi/chiesa-dei-santi-paolino-e-donato_3.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-paolino-e-donato_3.webp",
-   "sha256": "d6e45aad50bfebdb905052cd9b68259f01016d08e744255635f0dbf4941fcaf0",
-   "byte": 126254
+   "sha256": "62a59294bd12aec2afb51a7fd1d6f18275cab6d5b9d4d7e717d36d75e595a8db",
+   "byte": 149272
   },
   {
    "path": "assets/luoghi/chiesa-dei-santi-paolino-e-donato_4.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/chiesa-dei-santi-paolino-e-donato_4.webp",
-   "sha256": "32058c04dc1bc45ab26b246ef5deb45941fddb39ab3417ef3420146ec1267d1d",
-   "byte": 153408
+   "sha256": "6cab7c79a48b190fbea86da7bb500234ff6dfb6aa00f66e356ca05e07a785017",
+   "byte": 156436
   },
   {
    "path": "assets/luoghi/chiesa-dei-santi-paolino-e-donato_5.webp",
@@ -4252,16 +4252,6 @@
  ],
  "novita": [
   {
-   "versione": "773f9a72041c",
-   "da": "bc5183f93a22",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 2,
-   "aspetti": [
-    "altro"
-   ],
-   "byte": 371855
-  },
-  {
    "versione": "9cbd58586637",
    "da": "773f9a72041c",
    "data": "2026-12-03",
@@ -4463,6 +4453,12 @@
    ],
    "foto_nuove": 5,
    "byte": 804225
+  },
+  {
+   "versione": "c29ed812ced9",
+   "da": "184c52aeb4f3",
+   "data": "2026-12-03",
+   "byte": 305708
   }
  ]
 }
