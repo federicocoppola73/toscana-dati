@@ -1609,7 +1609,11 @@
       "es": "Arquitecto e ingeniero formado profesionalmente también en el contexto de la corte napoleónica lucense."
      }
     }
-   ]
+   ],
+   "ritratto": {
+    "autore": "Joseph Franque",
+    "licenza": "Pubblico dominio"
+   }
   },
   {
    "id": "maria-luisa-di-borbone",
@@ -1748,7 +1752,11 @@
       "es": "Arquitecto regio encargado de numerosas obras públicas durante su gobierno."
      }
     }
-   ]
+   ],
+   "ritratto": {
+    "autore": "François-Xavier Fabre",
+    "licenza": "Pubblico dominio"
+   }
   },
   {
    "id": "carlo-ludovico-di-borbone",
@@ -1868,7 +1876,11 @@
       "es": "Participó en los movimientos de 1847 que contribuyeron a la partida del duque y al paso de Lucca a Toscana."
      }
     }
-   ]
+   ],
+   "ritratto": {
+    "autore": "Luigi Norfini",
+    "licenza": "Pubblico dominio"
+   }
   },
   {
    "id": "lorenzo-nottolini",
@@ -2024,7 +2036,11 @@
       "es": "El duque con el que colaboró durante casi toda la fase final de su carrera."
      }
     }
-   ]
+   ],
+   "ritratto": {
+    "autore": "Sailko",
+    "licenza": "CC BY 3.0"
+   }
   },
   {
    "id": "francesco-carrara",
@@ -2144,7 +2160,11 @@
       "es": "La soberana durante cuyo gobierno Carrara se formó y comenzó su carrera."
      }
     }
-   ]
+   ],
+   "ritratto": {
+    "autore": "Autore ignoto",
+    "licenza": "Pubblico dominio"
+   }
   }
  ]
 }
