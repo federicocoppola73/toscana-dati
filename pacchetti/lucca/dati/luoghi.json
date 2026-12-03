@@ -91,7 +91,11 @@
       "personaggio": [
         "elisa-bonaparte-baciocchi",
         "lorenzo-nottolini"
-      ]
+      ],
+      "immagine": {
+        "autore": "Zairon, Fedispili, Gianni Careddu",
+        "licenza": "CC BY 3.0"
+      }
     },
     {
       "id": "piazza-dell-anfiteatro",

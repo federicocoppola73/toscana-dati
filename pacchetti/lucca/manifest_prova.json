@@ -1,5 +1,5 @@
 {
- "versione": "0641513c8353",
+ "versione": "c76064ba07b8",
  "tipo": "prova",
  "file": [
   {
@@ -61,6 +61,30 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/cattedrale-di-san-martino_5.webp",
    "sha256": "15f3c971a0990b79177c3c0c10b9510ef6337665316c3908c80152387ddbc56e",
    "byte": 134106
+  },
+  {
+   "path": "assets/luoghi/mura-urbane-di-lucca.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/mura-urbane-di-lucca.webp",
+   "sha256": "43d2321ec2c7c3b5257c78f59342440a0b2a4ba12e11afed283bf0475fa419c2",
+   "byte": 180388
+  },
+  {
+   "path": "assets/luoghi/mura-urbane-di-lucca_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/mura-urbane-di-lucca_2.webp",
+   "sha256": "5f566c8122282ef44dadc4310e8ad0a5ca7cb7358d5c7a68f89ac24e77a8f800",
+   "byte": 181546
+  },
+  {
+   "path": "assets/luoghi/mura-urbane-di-lucca_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/mura-urbane-di-lucca_3.webp",
+   "sha256": "35242d6740923fcd0ba3c9991364da6183abf34ab0309cec0ee5800d016028e4",
+   "byte": 322768
+  },
+  {
+   "path": "assets/luoghi/mura-urbane-di-lucca_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/mura-urbane-di-lucca_4.webp",
+   "sha256": "e563089963c5cf50e62a06a0bd580c3de3ff7b0ad116cdf78dfc3266762ef11c",
+   "byte": 205784
   },
   {
    "path": "assets/luoghi/palazzo-pfanner.webp",
@@ -4043,8 +4067,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/immagini.json",
-   "sha256": "a275f907ebafccf01e5972ea5bcf97e913afc5cd1ff39f4253ccfa1de41f7d1e",
-   "byte": 403
+   "sha256": "ad70da3bd8552f5a88f0ebc041e3de5a0cb913d32632f7c677e47acfbde472b8",
+   "byte": 432
   },
   {
    "path": "dati/itinerari.json",
@@ -4055,8 +4079,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/luoghi.json",
-   "sha256": "b6fbe000a6aa7c3b900a705b02559a10e9014e5387de6dbbf6a669e26ec9e8e4",
-   "byte": 101412
+   "sha256": "f6fa9980a62f873f4e7a8e9fa33034954a35c058412c5798c4c5d806a22974d0",
+   "byte": 101513
   },
   {
    "path": "dati/mappa.json",

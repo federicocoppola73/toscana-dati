@@ -1,5 +1,5 @@
 {
- "versione": "88fb41553cbe",
+ "versione": "594148761b3d",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -228,6 +228,30 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/istituto-superiore-di-studi-musicali-luigi-boccherini_2.webp",
    "sha256": "5d2cf66b976ce6889a93c7630119205083885eae320437ff770a269efbc866d7",
    "byte": 70396
+  },
+  {
+   "path": "assets/luoghi/mura-urbane-di-lucca.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/mura-urbane-di-lucca.webp",
+   "sha256": "43d2321ec2c7c3b5257c78f59342440a0b2a4ba12e11afed283bf0475fa419c2",
+   "byte": 180388
+  },
+  {
+   "path": "assets/luoghi/mura-urbane-di-lucca_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/mura-urbane-di-lucca_2.webp",
+   "sha256": "5f566c8122282ef44dadc4310e8ad0a5ca7cb7358d5c7a68f89ac24e77a8f800",
+   "byte": 181546
+  },
+  {
+   "path": "assets/luoghi/mura-urbane-di-lucca_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/mura-urbane-di-lucca_3.webp",
+   "sha256": "35242d6740923fcd0ba3c9991364da6183abf34ab0309cec0ee5800d016028e4",
+   "byte": 322768
+  },
+  {
+   "path": "assets/luoghi/mura-urbane-di-lucca_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/mura-urbane-di-lucca_4.webp",
+   "sha256": "e563089963c5cf50e62a06a0bd580c3de3ff7b0ad116cdf78dfc3266762ef11c",
+   "byte": 205784
   },
   {
    "path": "assets/luoghi/museo-nazionale-di-villa-guinigi.webp",
@@ -4432,8 +4456,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "0647141020b70624df67411df961feca7eb50e5fd37c483b8cf5c1785c058f8b",
-   "byte": 819
+   "sha256": "6430f44063ac7e1fe247eb127122bd9ec1ef03d679cf998364dccb767fa765ff",
+   "byte": 848
   },
   {
    "path": "dati/itinerari.json",
@@ -4444,8 +4468,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "7033525888dc445707df58df0d6fdfa3bcbc3452fb2f923aa90fe3cfd893381d",
-   "byte": 223221
+   "sha256": "5f7df4c3a63616824a44988f86815e05c5c31819abdae35ed8c3b70151f7231e",
+   "byte": 223336
   },
   {
    "path": "dati/mappa.json",
@@ -4509,17 +4533,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "557680015dfa",
-   "da": "0ba313c6f536",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 4,
-   "byte": 518858
-  },
   {
    "versione": "ef82ca6840c4",
    "da": "557680015dfa",
@@ -4713,6 +4726,17 @@
    ],
    "foto_nuove": 4,
    "byte": 986004
+  },
+  {
+   "versione": "594148761b3d",
+   "da": "88fb41553cbe",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 4,
+   "byte": 1114670
   }
  ]
 }
