@@ -1,5 +1,5 @@
 {
- "versione": "373e9920824b",
+ "versione": "42b56103e892",
  "voce": "de-DE-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -77,6 +77,30 @@
      "secondi": 322,
      "sha256": "1b9f9e36767268208fd97628954ffa4678f7545091b6e99bd0867a64147cc58c",
      "testo": "a64a3605c429c4dc"
+    }
+   ]
+  },
+  "domus-romana-casa-del-fanciullo-sul-delfino": {
+   "byte": 4815880,
+   "secondi": 803,
+   "tracce": [
+    {
+     "id": "una-casa-nella-lucca-antica",
+     "titolo": "Die Römische Domus: ein Haus im antiken Lucca",
+     "file": "domus-romana-casa-del-fanciullo-sul-delfino__una-casa-nella-lucca-antica.mp3",
+     "byte": 2217500,
+     "secondi": 370,
+     "sha256": "fb67a71836c5e5df238c6dc1308ba36eeaa72e51f453c4bdf6881299462525d6",
+     "testo": "88a93ebb96e784c6"
+    },
+    {
+     "id": "duemila-anni-sotto-palazzo-orsucci",
+     "titolo": "Zweitausend Jahre unter dem Palazzo Orsucci",
+     "file": "domus-romana-casa-del-fanciullo-sul-delfino__duemila-anni-sotto-palazzo-orsucci.mp3",
+     "byte": 2598380,
+     "secondi": 433,
+     "sha256": "88a1640197bc8d76291a221c4594fd6fab07e21891f216c990653a57c675ca3c",
+     "testo": "eb2f52c086dedeb7"
     }
    ]
   },
