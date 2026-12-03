@@ -302,7 +302,9 @@
    "personaggio": [
     "san-frediano",
     "alessandro-ii",
-    "sant-anselmo-ii-da-baggio"
+    "sant-anselmo-ii-da-baggio",
+    "paolo-guinigi",
+    "matteo-civitali"
    ]
   },
   {
@@ -615,7 +617,10 @@
     "de": "Guinigi-Turm",
     "es": "Torre Guinigi"
    },
-   "audioCollegato": "torri-di-lucca"
+   "audioCollegato": "torri-di-lucca",
+   "personaggio": [
+    "paolo-guinigi"
+   ]
   },
   {
    "id": "torre-delle-ore",

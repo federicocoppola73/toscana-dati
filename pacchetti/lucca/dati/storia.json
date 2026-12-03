@@ -156,7 +156,13 @@
     "torre-delle-ore",
     "palazzo-pfanner"
    ],
-   "personaggi": []
+   "personaggi": [
+    "giovanni-sercambi",
+    "paolo-guinigi",
+    "matteo-civitali",
+    "francesco-burlamacchi",
+    "luigi-boccherini"
+   ]
   },
   {
    "id": "05",
