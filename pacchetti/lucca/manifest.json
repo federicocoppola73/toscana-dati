@@ -1,5 +1,5 @@
 {
- "versione": "b1d1dfbc07a9",
+ "versione": "bc5183f93a22",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3782,6 +3782,12 @@
    "byte": 72330
   },
   {
+   "path": "assets/personaggi/castruccio-castracani.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/castruccio-castracani.webp",
+   "sha256": "67271094a0219b53d3b43fbc5724d506ab3507b47d0ddd65fad77986413d10c4",
+   "byte": 92284
+  },
+  {
    "path": "assets/personaggi/san-frediano.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/san-frediano.webp",
    "sha256": "f1cd2d7a2bf5d9fd688dd1e543c76d1c1aefab6a5317661f5f6ec66167484643",
@@ -3792,6 +3798,12 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/sant-anselmo-ii-da-baggio.webp",
    "sha256": "7230be96abdc2dd54ed12a56c5bb50ecbbaa5eb1d33d67d3680b22b781bbb8c8",
    "byte": 28544
+  },
+  {
+   "path": "assets/personaggi/uguccione-della-faggiola.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/uguccione-della-faggiola.webp",
+   "sha256": "ba3b0d0b0c8c892245e4b413835b09fecb211ee9f01de67766b72cb6771f17b6",
+   "byte": 76716
   },
   {
    "path": "dati/aguzza.json",
@@ -3874,8 +3886,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/personaggi.json",
-   "sha256": "6c57e9f4ce48c7bd5ce847f6e3e0d6924dbffa670e6bd9304add3f73d1165fbd",
-   "byte": 138558
+   "sha256": "7f55d94ba883bee49dc68a7c7b3e069adfc0a131b0d4ce7db6a8282663f7e170",
+   "byte": 138722
   },
   {
    "path": "dati/principali.json",
@@ -4003,6 +4015,12 @@
    "da": "09dbace743e7",
    "data": "2026-12-03",
    "byte": 275064
+  },
+  {
+   "versione": "bc5183f93a22",
+   "da": "b1d1dfbc07a9",
+   "data": "2026-12-03",
+   "byte": 307722
   }
  ]
 }

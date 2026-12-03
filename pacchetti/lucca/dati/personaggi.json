@@ -585,7 +585,11 @@
       "es": "Representante del grupo popular que había dominado la política lucense antes de la llegada de Uguccione. Su influencia pertenece a la fase anterior a la señoría de Castruccio."
      }
     }
-   ]
+   ],
+   "ritratto": {
+    "autore": "Davipar",
+    "licenza": "Pubblico dominio"
+   }
   },
   {
    "id": "uguccione-della-faggiola",
@@ -709,7 +713,11 @@
       "es": "Representa al grupo político popular que había gobernado Lucca antes de la ocupación pisana."
      }
     }
-   ]
+   ],
+   "ritratto": {
+    "autore": "Davipar",
+    "licenza": "Pubblico dominio"
+   }
   },
   {
    "id": "bonturo-dati",
