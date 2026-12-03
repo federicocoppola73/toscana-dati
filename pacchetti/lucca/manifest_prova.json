@@ -1,5 +1,5 @@
 {
- "versione": "4eba0b9b0ae0",
+ "versione": "03e8f5561c8c",
  "tipo": "prova",
  "file": [
   {
@@ -3857,8 +3857,8 @@
   {
    "path": "dati/storia.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/storia.json",
-   "sha256": "1157a1f365ac9b5caad213110f4f47224110fc74763c1d9a004b32a9b55dc837",
-   "byte": 19
+   "sha256": "78d4a62d40b877be99bd1aaffcebe7c1a60497082044657bb857956ff53296ed",
+   "byte": 49634
   },
   {
    "path": "dati/tessere.json",
