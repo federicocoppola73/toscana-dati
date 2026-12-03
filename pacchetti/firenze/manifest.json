@@ -1,5 +1,5 @@
 {
- "versione": "59c803910194",
+ "versione": "c4a7c8bd7bb0",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -690,6 +690,30 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/cenacolo-di-sant-apollonia_4.webp",
    "sha256": "57574e90035083d34b6619ab179825f71fae0dbac21fbba130621845942cfdc6",
    "byte": 196958
+  },
+  {
+   "path": "assets/luoghi/cenacolo-di-santo-spirito.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/cenacolo-di-santo-spirito.webp",
+   "sha256": "8cb09c09b0f775bc9d952e47dae0e243efc9d3789a69746bcdf17fa64d60f134",
+   "byte": 79414
+  },
+  {
+   "path": "assets/luoghi/cenacolo-di-santo-spirito_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/cenacolo-di-santo-spirito_2.webp",
+   "sha256": "06c7538a51edf71b4488575b3914c5769b9a5e4e5549f0108b69824c5b5d83d7",
+   "byte": 83856
+  },
+  {
+   "path": "assets/luoghi/cenacolo-di-santo-spirito_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/cenacolo-di-santo-spirito_3.webp",
+   "sha256": "a10c6d523916889c1b47e73c7c43fe74852dde959fa506a0dd7eec0b1822d291",
+   "byte": 64502
+  },
+  {
+   "path": "assets/luoghi/cenacolo-di-santo-spirito_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/cenacolo-di-santo-spirito_4.webp",
+   "sha256": "8855f4c9c96a6e259078a93b1511bff0bdafaf481026e355aa08962e5372473b",
+   "byte": 102350
   },
   {
    "path": "assets/luoghi/chiesa-dei-santi-apostoli.webp",
@@ -6340,8 +6364,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/immagini.json",
-   "sha256": "76e8ad6ee02f766986a51fc948723dadb78ba3f2dc55ef51153a553964b2586b",
-   "byte": 3418
+   "sha256": "29dd7413526a0f52de09a7301d645006fcd6be2f4d64260134f5f3fc977d7d9a",
+   "byte": 3452
   },
   {
    "path": "dati/itinerari.json",
@@ -6352,8 +6376,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/luoghi.json",
-   "sha256": "3c13ee6a3be1f67e3eeaa613c88ef4ef2cb58556fc3676922850ff3ad39ed466",
-   "byte": 1900593
+   "sha256": "8cab35a5596cd80fbb6308776132f3055ac64c3c6d73fcdd8741477e20e41219",
+   "byte": 1901166
   },
   {
    "path": "dati/mappa.json",
@@ -6417,17 +6441,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "71d69932a57c",
-   "da": "94b3ea01cd28",
-   "data": "2026-11-26",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 2673219
-  },
   {
    "versione": "9e8b051556f3",
    "da": "71d69932a57c",
@@ -6588,6 +6601,17 @@
    ],
    "foto_nuove": 4,
    "byte": 2282015
+  },
+  {
+   "versione": "c4a7c8bd7bb0",
+   "da": "59c803910194",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 4,
+   "byte": 2234740
   }
  ]
 }
