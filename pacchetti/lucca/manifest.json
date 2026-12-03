@@ -1,5 +1,5 @@
 {
- "versione": "7c074c8cc944",
+ "versione": "cee22052a76b",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -18,6 +18,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/.gitkeep",
    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
    "byte": 0
+  },
+  {
+   "path": "assets/luoghi/museo-nazionale-di-villa-guinigi.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/museo-nazionale-di-villa-guinigi.webp",
+   "sha256": "203981916d46b323f6179a04b12691a6a5e9ca3053aac3ce82d716df0c783c03",
+   "byte": 144794
+  },
+  {
+   "path": "assets/luoghi/museo-nazionale-di-villa-guinigi_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/museo-nazionale-di-villa-guinigi_2.webp",
+   "sha256": "3f5b6941b443dfa61521876209644576d1fa77a2b21f1fa564b152685d9d08bc",
+   "byte": 162548
+  },
+  {
+   "path": "assets/luoghi/museo-nazionale-di-villa-guinigi_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/museo-nazionale-di-villa-guinigi_3.webp",
+   "sha256": "f8f3f83ebe61ebf93c7abaf6ab5cf065fc375c5ed0d39d30e48719cf3b5080ac",
+   "byte": 59626
+  },
+  {
+   "path": "assets/luoghi/museo-nazionale-di-villa-guinigi_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/museo-nazionale-di-villa-guinigi_4.webp",
+   "sha256": "6a51fa6240fa5dfa6480ae263c37de92a389cbb666f11fd9c6a9a008b135761a",
+   "byte": 57518
+  },
+  {
+   "path": "assets/luoghi/museo-nazionale-di-villa-guinigi_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/museo-nazionale-di-villa-guinigi_5.webp",
+   "sha256": "1ac1a96d3bc4ba6cd1974682f7a2624d8578ffc533baa2a0a70b80e88d519405",
+   "byte": 70190
   },
   {
    "path": "assets/luoghi/palazzo-ducale.webp",
@@ -3964,8 +3994,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "96ec16276dfd1256404a64a9407f21bf69fd8dccb29d4bd0157d262c16f353c6",
-   "byte": 151
+   "sha256": "3f7b28fb5320c377616658f74d71febc04abf48dd0f8ee9f5ce8163e3c582b77",
+   "byte": 192
   },
   {
    "path": "dati/itinerari.json",
@@ -3976,8 +4006,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "6d4076193f57351d8b74d7a3ed89531e86cd8dbabf41e88544758e6e8aa3ab19",
-   "byte": 221042
+   "sha256": "82a32815bd9fdb13a0c6e88d7170ba97fa1abcdf51c6f4e1f4759f9a61368846",
+   "byte": 221197
   },
   {
    "path": "dati/mappa.json",
@@ -4041,20 +4071,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "41f76fc00602",
-   "da": "8775caec5379",
-   "data": "2026-12-02",
-   "luoghi_aggiornati": 10,
-   "aspetti": [
-    "orari",
-    "descrizioni",
-    "accessibilita",
-    "prezzi",
-    "altro"
-   ],
-   "byte": 81118
-  },
   {
    "versione": "e6f2835609bb",
    "da": "41f76fc00602",
@@ -4228,6 +4244,17 @@
    ],
    "foto_nuove": 5,
    "byte": 703677
+  },
+  {
+   "versione": "cee22052a76b",
+   "da": "7c074c8cc944",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 716065
   }
  ]
 }
