@@ -426,7 +426,11 @@
         "castruccio-castracani",
         "bonagiunta-orbicciani",
         "francesco-burlamacchi"
-      ]
+      ],
+      "immagine": {
+        "autore": "Spike, Holger Uwe Schmitt, Sgado walter",
+        "licenza": "CC BY 3.0"
+      }
     },
     {
       "id": "basilica-di-san-frediano",

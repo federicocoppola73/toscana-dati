@@ -1,5 +1,5 @@
 {
- "versione": "aa8ecd3de6e1",
+ "versione": "2fa444b1e789",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -306,6 +306,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-dell-anfiteatro_4.webp",
    "sha256": "e5360944bafc7ab9953bfd4baedc5b91fbbc05289447b5642fde4fa04cd4bbb3",
    "byte": 89394
+  },
+  {
+   "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro.webp",
+   "sha256": "3a71002307cec2749887c472c926e91a15e0304f05cbfcf80c6efe1043d9e398",
+   "byte": 101134
+  },
+  {
+   "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_2.webp",
+   "sha256": "0bb72e285186562409f23fc5763a6c9790d0bebee91fdff7af1f520f439f0be7",
+   "byte": 173730
+  },
+  {
+   "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_3.webp",
+   "sha256": "2dfdf7c393da920414e4bffa7e18735b742cead6166859924a93b25534130112",
+   "byte": 232480
+  },
+  {
+   "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_4.webp",
+   "sha256": "166682db046c80b9964320efd7a1fcc2f859bfb9f7a4883e32e944ef1e71e70a",
+   "byte": 180390
+  },
+  {
+   "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_5.webp",
+   "sha256": "929ba9ead38e00642d6e3869a89ef68be9e08f2325e31303fe469c5621de8c87",
+   "byte": 169648
   },
   {
    "path": "assets/luoghi/porta-elisa.webp",
@@ -4240,8 +4270,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "faf182de25bb240799065e55864d8fa5e27e96688d9b85a3501ceead6c3fabc2",
-   "byte": 609
+   "sha256": "99fcfd8013db93445b1c09591c4f57179888f0edfb153a43f6e64141bcc6bd65",
+   "byte": 656
   },
   {
    "path": "dati/itinerari.json",
@@ -4252,8 +4282,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "c613e5ac1ffdb8c278d316f8149a58a9128be0c597658032068f4184c78a9f79",
-   "byte": 222421
+   "sha256": "42d9baf459e838d7fecf03913af3460ff47a4440ad9e5d3ea824e6f59f706dbf",
+   "byte": 222542
   },
   {
    "path": "dati/mappa.json",
@@ -4317,16 +4347,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "59f928d15abe",
-   "da": "cc69c63871d2",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "altro"
-   ],
-   "byte": 488925
-  },
   {
    "versione": "efeb3674c354",
    "da": "59f928d15abe",
@@ -4536,6 +4556,17 @@
    ],
    "foto_nuove": 5,
    "byte": 961448
+  },
+  {
+   "versione": "2fa444b1e789",
+   "da": "aa8ecd3de6e1",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 1080580
   }
  ]
 }

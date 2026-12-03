@@ -1,5 +1,5 @@
 {
- "versione": "a0631bf1e347",
+ "versione": "8383d95f033e",
  "tipo": "prova",
  "file": [
   {
@@ -55,6 +55,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-dell-anfiteatro_4.webp",
    "sha256": "e5360944bafc7ab9953bfd4baedc5b91fbbc05289447b5642fde4fa04cd4bbb3",
    "byte": 89394
+  },
+  {
+   "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro.webp",
+   "sha256": "3a71002307cec2749887c472c926e91a15e0304f05cbfcf80c6efe1043d9e398",
+   "byte": 101134
+  },
+  {
+   "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_2.webp",
+   "sha256": "0bb72e285186562409f23fc5763a6c9790d0bebee91fdff7af1f520f439f0be7",
+   "byte": 173730
+  },
+  {
+   "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_3.webp",
+   "sha256": "2dfdf7c393da920414e4bffa7e18735b742cead6166859924a93b25534130112",
+   "byte": 232480
+  },
+  {
+   "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_4.webp",
+   "sha256": "166682db046c80b9964320efd7a1fcc2f859bfb9f7a4883e32e944ef1e71e70a",
+   "byte": 180390
+  },
+  {
+   "path": "assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_5.webp",
+   "sha256": "929ba9ead38e00642d6e3869a89ef68be9e08f2325e31303fe469c5621de8c87",
+   "byte": 169648
   },
   {
    "path": "assets/mappa-lucca.webp",
@@ -3851,8 +3881,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/immagini.json",
-   "sha256": "7480ee07396db27d5b7bb851e72c85b12b1c0f4bb1cb93d08fb1bc7503dae422",
-   "byte": 193
+   "sha256": "f4a3dec1ea8b0213802491f5976cef4674bb1e5913bc4d6e853a37efa6fb69fa",
+   "byte": 240
   },
   {
    "path": "dati/itinerari.json",
@@ -3863,8 +3893,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/luoghi.json",
-   "sha256": "99f5dcdbd313cfceb3ebf1f7052984bb887618abb55c672c07bf3084251ec437",
-   "byte": 100710
+   "sha256": "8f9fd6602d58a79c863c2bc66043a7fe8df2f214ad9a2731093eb3a20d74de46",
+   "byte": 100817
   },
   {
    "path": "dati/mappa.json",
