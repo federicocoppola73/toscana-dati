@@ -12523,6 +12523,28 @@
     "es": "Via dell'Oriuolo 24. Entrada gratuita; las consumiciones de la cafetería son de pago. El horario de los espacios exteriores y de la cafetería puede diferir del de la biblioteca: consulta la web antes de ir."
    },
    "sito": "https://cultura.comune.fi.it/biblioteca-delle-oblate",
+   "immagine": {
+    "autore": "Giaccai",
+    "licenza": "CC BY-SA 4.0",
+    "fonte": "https://commons.wikimedia.org/wiki/User:Giaccai"
+   },
+   "galleria": [
+    {
+     "autore": "Gunnar Klack",
+     "licenza": "CC BY-SA 4.0",
+     "fonte": "https://commons.wikimedia.org/wiki/User:Gunnar_Klack"
+    },
+    {
+     "autore": "Sailko",
+     "licenza": "CC BY-SA 4.0",
+     "fonte": "https://commons.wikimedia.org/wiki/User:Sailko"
+    },
+    {
+     "autore": "Sailko",
+     "licenza": "CC BY-SA 4.0",
+     "fonte": "https://commons.wikimedia.org/wiki/User:Sailko"
+    }
+   ],
    "nomi": {
     "it": "Biblioteca delle Oblate",
     "en": "Biblioteca delle Oblate",

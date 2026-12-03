@@ -1,5 +1,5 @@
 {
- "versione": "a697d66c99f6",
+ "versione": "59c803910194",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -468,6 +468,30 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/battistero-di-san-giovanni_5.webp",
    "sha256": "9657d73476c8459c033385949af033baa617220b771139d34fbb7388fe674d57",
    "byte": 169430
+  },
+  {
+   "path": "assets/luoghi/biblioteca-delle-oblate.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/biblioteca-delle-oblate.webp",
+   "sha256": "f4d8a0ad8977beea968e196b306f99f7ef8a6e3f0678eb0a8935e5dd083a0d74",
+   "byte": 103516
+  },
+  {
+   "path": "assets/luoghi/biblioteca-delle-oblate_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/biblioteca-delle-oblate_2.webp",
+   "sha256": "0bd95c4f519fe1ce93d84ea2959aaa8cee20af3e7ffa12e12a826e553163a864",
+   "byte": 161708
+  },
+  {
+   "path": "assets/luoghi/biblioteca-delle-oblate_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/biblioteca-delle-oblate_3.webp",
+   "sha256": "5bfb06b40842e5286084cff6bf177085ac810cb18600f9bf98d356d278df064a",
+   "byte": 60478
+  },
+  {
+   "path": "assets/luoghi/biblioteca-delle-oblate_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/assets/luoghi/biblioteca-delle-oblate_4.webp",
+   "sha256": "b8c991e437bc6fb63fc558c16f5d02247fd308f036540047df88193c2759caf5",
+   "byte": 52302
   },
   {
    "path": "assets/luoghi/campanile-di-giotto.webp",
@@ -6316,8 +6340,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/immagini.json",
-   "sha256": "9db35280bd89e1bed01c24b0df0458c392c53ba107ddee4399219a8689b4659a",
-   "byte": 3386
+   "sha256": "76e8ad6ee02f766986a51fc948723dadb78ba3f2dc55ef51153a553964b2586b",
+   "byte": 3418
   },
   {
    "path": "dati/itinerari.json",
@@ -6328,8 +6352,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/luoghi.json",
-   "sha256": "f4c34cd9208d46e1df251944dc799c594a475c7ca1420b86ec83c05c4ffc41c5",
-   "byte": 1900018
+   "sha256": "3c13ee6a3be1f67e3eeaa613c88ef4ef2cb58556fc3676922850ff3ad39ed466",
+   "byte": 1900593
   },
   {
    "path": "dati/mappa.json",
@@ -6393,17 +6417,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "94b3ea01cd28",
-   "da": "429743aa09e4",
-   "data": "2026-11-26",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 3,
-   "byte": 2426988
-  },
   {
    "versione": "71d69932a57c",
    "da": "94b3ea01cd28",
@@ -6564,6 +6577,17 @@
    ],
    "curiosita_nuove": 2,
    "byte": 1917474
+  },
+  {
+   "versione": "59c803910194",
+   "da": "a697d66c99f6",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 4,
+   "byte": 2282015
   }
  ]
 }
