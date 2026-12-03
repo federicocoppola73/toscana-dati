@@ -500,6 +500,22 @@
             "de": "Eine Überlieferung erzählt, dass eine Glocke der Basilika 1223 von selbst läutete, um die Geburt der Heiligen zu verkünden, und dann die anderen Glocken zu einem festlichen Konzert mitriss.",
             "es": "Una tradición cuenta que una campana de la basílica sonó espontáneamente en 1223 para anunciar el nacimiento de la santa, arrastrando luego a las demás campanas en un festivo concierto."
           }
+        },
+        {
+          "titolo": {
+            "it": "Il fonte battesimale e la fontana lustrale",
+            "en": "The baptismal font and the lustral basin",
+            "fr": "Les fonts baptismaux et la vasque lustrale",
+            "de": "Das Taufbecken und das Weihwasserbecken",
+            "es": "La pila bautismal y la fuente lustral"
+          },
+          "testo": {
+            "it": "Nella basilica si trovano due opere romaniche da non confondere: il fonte battesimale del XII secolo, dove si riceveva il battesimo, e la fontana lustrale, che ha una funzione diversa.",
+            "en": "The basilica holds two Romanesque works that should not be confused: the twelfth-century baptismal font, where baptism was received, and the lustral basin, which has a different function.",
+            "fr": "La basilique abrite deux œuvres romanes à ne pas confondre : les fonts baptismaux du XIIe siècle, où l'on recevait le baptême, et la vasque lustrale, qui a une fonction différente.",
+            "de": "In der Basilika befinden sich zwei romanische Werke, die man nicht verwechseln sollte: das Taufbecken aus dem zwölften Jahrhundert, an dem die Taufe gespendet wurde, und das Weihwasserbecken, das eine andere Funktion hat.",
+            "es": "En la basílica hay dos obras románicas que no deben confundirse: la pila bautismal del siglo XII, donde se recibía el bautismo, y la fuente lustral, que tiene una función distinta."
+          }
         }
       ],
       "orari": [
