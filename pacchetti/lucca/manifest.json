@@ -1,5 +1,5 @@
 {
- "versione": "477ae2945f5a",
+ "versione": "4a9e8c8123c8",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -216,6 +216,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/complesso-di-san-micheletto-fondazione-ragghianti_4.webp",
    "sha256": "f3dc8700a8ad40d14896e9d5d775d739b3ddf64fdeec90d5131da5096463b9a2",
    "byte": 137800
+  },
+  {
+   "path": "assets/luoghi/domus-romana-casa-del-fanciullo-sul-delfino.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/domus-romana-casa-del-fanciullo-sul-delfino.webp",
+   "sha256": "f0a8f486a8e083740dae54cb51b933a09db80e7ed526d83e06dfa04ce1e9e0a1",
+   "byte": 121908
+  },
+  {
+   "path": "assets/luoghi/domus-romana-casa-del-fanciullo-sul-delfino_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/domus-romana-casa-del-fanciullo-sul-delfino_2.webp",
+   "sha256": "b4c074b80500a37773b04e0051bdb0b11840c9d9468508034d0b1c517c3af80f",
+   "byte": 172474
+  },
+  {
+   "path": "assets/luoghi/domus-romana-casa-del-fanciullo-sul-delfino_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/domus-romana-casa-del-fanciullo-sul-delfino_3.webp",
+   "sha256": "c278d43e60aa0eb497b0439506b2c8da43e457c765ab3ddd2759f2bb2424935b",
+   "byte": 207674
   },
   {
    "path": "assets/luoghi/istituto-superiore-di-studi-musicali-luigi-boccherini.webp",
@@ -4456,8 +4474,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "6430f44063ac7e1fe247eb127122bd9ec1ef03d679cf998364dccb767fa765ff",
-   "byte": 848
+   "sha256": "ff5157adc32b75eb8740bc9aaf1cc978648d1ff64da92587da0495e8704f98ee",
+   "byte": 900
   },
   {
    "path": "dati/itinerari.json",
@@ -4468,8 +4486,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "d292be6efd22149d3e9f8f36cec1fec99e1849d34195ffab5e97771e6a40120e",
-   "byte": 222791
+   "sha256": "c7d00ee26a01afe1900eb35f754c86e6703bef612bad9d901e0719d71d8bcebd",
+   "byte": 250148
   },
   {
    "path": "dati/mappa.json",
@@ -4533,17 +4551,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "6206dd4a3b37",
-   "da": "ef82ca6840c4",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 3,
-   "byte": 868546
-  },
   {
    "versione": "1ae49380818e",
    "da": "6206dd4a3b37",
@@ -4736,6 +4743,16 @@
     "descrizioni"
    ],
    "byte": 577630
+  },
+  {
+   "versione": "4a9e8c8123c8",
+   "da": "477ae2945f5a",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Domus Romana – Casa del Fanciullo sul Delfino"
+   ],
+   "foto_nuove": 3,
+   "byte": 753104
   }
  ]
 }
