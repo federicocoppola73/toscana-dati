@@ -1685,7 +1685,11 @@
       "personaggio": [
         "matteo-civitali",
         "francesco-burlamacchi"
-      ]
+      ],
+      "immagine": {
+        "autore": "Sailko, Wwikiwalter",
+        "licenza": "CC BY 3.0"
+      }
     },
     {
       "id": "chiesa-dei-santi-giovanni-e-reparata",
