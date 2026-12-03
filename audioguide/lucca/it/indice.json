@@ -1,5 +1,5 @@
 {
- "versione": "d6d104746e23",
+ "versione": "ec7ae617b02c",
  "voce": "it-IT-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -152,6 +152,39 @@
      "secondi": 202,
      "sha256": "5f5ced1c039b2ae23ca7539ea3a818b5dcacc89805e511162563de8f57de4885",
      "testo": "2de60577c7ac6a2c"
+    }
+   ]
+  },
+  "museo-nazionale-di-palazzo-mansi": {
+   "byte": 9975012,
+   "secondi": 1663,
+   "tracce": [
+    {
+     "id": "dimora-dei-mercanti-di-seta",
+     "titolo": "Palazzo Mansi: la dimora dei mercanti di seta",
+     "file": "museo-nazionale-di-palazzo-mansi__dimora-dei-mercanti-di-seta.mp3",
+     "byte": 2909708,
+     "secondi": 485,
+     "sha256": "70881cc5b9aefd58975ff35ef5dea08258ddc4eb13fcfdbeff9ef39669becf51",
+     "testo": "4b122b1b60dcd880"
+    },
+    {
+     "id": "palazzo-di-rappresentanza",
+     "titolo": "Il palazzo di rappresentanza: sale, affreschi, arredi e arazzi",
+     "file": "museo-nazionale-di-palazzo-mansi__palazzo-di-rappresentanza.mp3",
+     "byte": 3177116,
+     "secondi": 530,
+     "sha256": "83108a5cb53133492c7438c7d63ae40277d4fb8d43b88e956cb178f8bdc0b7e0",
+     "testo": "418d00d8b3757ef1"
+    },
+    {
+     "id": "pinacoteca-e-collezioni-tessili",
+     "titolo": "La Pinacoteca e le collezioni tessili",
+     "file": "museo-nazionale-di-palazzo-mansi__pinacoteca-e-collezioni-tessili.mp3",
+     "byte": 3888188,
+     "secondi": 648,
+     "sha256": "6ad5300297a771b4766de48b5c8b0e444d2b08b0fdedfdce5ec58f06ea4701f5",
+     "testo": "942379436d15f791"
     }
    ]
   },

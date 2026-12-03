@@ -1,5 +1,5 @@
 {
- "versione": "75f6a1d0e9d8",
+ "versione": "520096eee533",
  "voce": "en-GB-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -152,6 +152,39 @@
      "secondi": 164,
      "sha256": "db43271963c98b048a410cd9d0e6cc95c8ae6fbecb529a8f15eaed3fae7a2d2d",
      "testo": "236ded8a2000bcbe"
+    }
+   ]
+  },
+  "museo-nazionale-di-palazzo-mansi": {
+   "byte": 8380212,
+   "secondi": 1397,
+   "tracce": [
+    {
+     "id": "dimora-dei-mercanti-di-seta",
+     "titolo": "Palazzo Mansi: the home of the silk merchants",
+     "file": "museo-nazionale-di-palazzo-mansi__dimora-dei-mercanti-di-seta.mp3",
+     "byte": 2437388,
+     "secondi": 406,
+     "sha256": "d4b1197665f66dd3e2303acd045508d9712bf722352eea185fa9cfd7c4007b91",
+     "testo": "2ec3f5700a53c393"
+    },
+    {
+     "id": "palazzo-di-rappresentanza",
+     "titolo": "The palace of display: rooms, frescoes, furnishings and tapestries",
+     "file": "museo-nazionale-di-palazzo-mansi__palazzo-di-rappresentanza.mp3",
+     "byte": 2673404,
+     "secondi": 446,
+     "sha256": "c4e65fcf86f27a5ad41c10f7b2facd0380d20d37a6a0ad88c9e77fcd19897768",
+     "testo": "d1fd55d5bf1115bc"
+    },
+    {
+     "id": "pinacoteca-e-collezioni-tessili",
+     "titolo": "The Pinacoteca and the textile collections",
+     "file": "museo-nazionale-di-palazzo-mansi__pinacoteca-e-collezioni-tessili.mp3",
+     "byte": 3269420,
+     "secondi": 545,
+     "sha256": "006a0a83adeaf26652370adb928632e0a649edc736093f213748d247a36d8cb4",
+     "testo": "c246cf74eab3e9e6"
     }
    ]
   },

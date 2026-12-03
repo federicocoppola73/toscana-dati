@@ -1,5 +1,5 @@
 {
- "versione": "943df2c5521c",
+ "versione": "034efa9a3748",
  "voce": "es-ES-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -152,6 +152,39 @@
      "secondi": 191,
      "sha256": "8db44f6e6d890beb4693bca9eabfba0e8a0c41591b5d58d9903ab2d4eae0e526",
      "testo": "437046d22353a749"
+    }
+   ]
+  },
+  "museo-nazionale-di-palazzo-mansi": {
+   "byte": 9477060,
+   "secondi": 1580,
+   "tracce": [
+    {
+     "id": "dimora-dei-mercanti-di-seta",
+     "titolo": "El Palazzo Mansi: la casa de los mercaderes de la seda",
+     "file": "museo-nazionale-di-palazzo-mansi__dimora-dei-mercanti-di-seta.mp3",
+     "byte": 2803292,
+     "secondi": 467,
+     "sha256": "1ba29f100ee078296e6130e4a5b23c2b0fdc8b61e9e11971113f49a67dee6878",
+     "testo": "ae14cf6c71357715"
+    },
+    {
+     "id": "palazzo-di-rappresentanza",
+     "titolo": "El palacio de representación: salas, frescos, mobiliario y tapices",
+     "file": "museo-nazionale-di-palazzo-mansi__palazzo-di-rappresentanza.mp3",
+     "byte": 3010076,
+     "secondi": 502,
+     "sha256": "ffa03fc635cef3a26727e5b834922bc78c58ef0f259e9f8e13801ed941e9c56a",
+     "testo": "0525cd905e265806"
+    },
+    {
+     "id": "pinacoteca-e-collezioni-tessili",
+     "titolo": "La Pinacoteca y las colecciones textiles",
+     "file": "museo-nazionale-di-palazzo-mansi__pinacoteca-e-collezioni-tessili.mp3",
+     "byte": 3663692,
+     "secondi": 611,
+     "sha256": "b9f5cb46be1eaea31f2343c73821d91e264278584bd67b8bf2a9294b36d017b2",
+     "testo": "dc2d55d1a0fc6f87"
     }
    ]
   },
