@@ -1,5 +1,5 @@
 {
- "versione": "09dbace743e7",
+ "versione": "b1d1dfbc07a9",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3776,6 +3776,24 @@
    "byte": 0
   },
   {
+   "path": "assets/personaggi/alessandro-ii.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/alessandro-ii.webp",
+   "sha256": "ff9b46965162bacb261594e5f9470b506ea1ae0a3657f73d54a0bb6e834b2f50",
+   "byte": 72330
+  },
+  {
+   "path": "assets/personaggi/san-frediano.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/san-frediano.webp",
+   "sha256": "f1cd2d7a2bf5d9fd688dd1e543c76d1c1aefab6a5317661f5f6ec66167484643",
+   "byte": 35632
+  },
+  {
+   "path": "assets/personaggi/sant-anselmo-ii-da-baggio.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/sant-anselmo-ii-da-baggio.webp",
+   "sha256": "7230be96abdc2dd54ed12a56c5bb50ecbbaa5eb1d33d67d3680b22b781bbb8c8",
+   "byte": 28544
+  },
+  {
    "path": "dati/aguzza.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/aguzza.json",
    "sha256": "1c2b53b9b4f53f435972b8df813c8d047478d97b55d5b3cfe230e780626107c6",
@@ -3856,8 +3874,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/personaggi.json",
-   "sha256": "c10ba835357073d257df9bc74c245382a9fc2954b24c1d3f1d77a16e3ef9ebb3",
-   "byte": 138259
+   "sha256": "6c57e9f4ce48c7bd5ce847f6e3e0d6924dbffa670e6bd9304add3f73d1165fbd",
+   "byte": 138558
   },
   {
    "path": "dati/principali.json",
@@ -3979,6 +3997,12 @@
     "altro"
    ],
    "byte": 293250
+  },
+  {
+   "versione": "b1d1dfbc07a9",
+   "da": "09dbace743e7",
+   "data": "2026-12-03",
+   "byte": 275064
   }
  ]
 }

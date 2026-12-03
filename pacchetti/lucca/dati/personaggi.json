@@ -117,7 +117,11 @@
      }
     }
    },
-   "collegati": []
+   "collegati": [],
+   "ritratto": {
+    "autore": "Filippo Lippi (dettaglio); foto Oursana",
+    "licenza": "Pubblico dominio"
+   }
   },
   {
    "id": "adalberto-i-di-toscana",
@@ -313,7 +317,11 @@
       "es": "Es su sobrino: en 1073 Alejandro II le encomendó la sucesión en la diócesis de Lucca. La relación es familiar e institucional."
      }
     }
-   ]
+   ],
+   "ritratto": {
+    "autore": "Autore sconosciuto",
+    "licenza": "Pubblico dominio"
+   }
   },
   {
    "id": "sant-anselmo-ii-da-baggio",
@@ -432,7 +440,11 @@
       "es": "Es su tío y predecesor al frente de la diócesis: fue él quien lo designó obispo de Lucca."
      }
     }
-   ]
+   ],
+   "ritratto": {
+    "autore": "Francesco Borgani",
+    "licenza": "Pubblico dominio"
+   }
   },
   {
    "id": "castruccio-castracani",
