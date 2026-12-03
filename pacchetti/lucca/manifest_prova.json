@@ -1,5 +1,5 @@
 {
- "versione": "fabfe9d9390e",
+ "versione": "7639e7928318",
  "tipo": "prova",
  "file": [
   {
@@ -115,6 +115,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_5.webp",
    "sha256": "929ba9ead38e00642d6e3869a89ef68be9e08f2325e31303fe469c5621de8c87",
    "byte": 169648
+  },
+  {
+   "path": "assets/luoghi/puccini-museum-casa-natale.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/puccini-museum-casa-natale.webp",
+   "sha256": "01c5d0e2f9b92af548109e8d2fa4b0cdbadac2d2404c07fb590fe7c622fc304a",
+   "byte": 160736
+  },
+  {
+   "path": "assets/luoghi/puccini-museum-casa-natale_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/puccini-museum-casa-natale_2.webp",
+   "sha256": "bf841a824e40d241315e16204f0917ed61921630d2b17e8c2fe1127b151fba94",
+   "byte": 93176
+  },
+  {
+   "path": "assets/luoghi/puccini-museum-casa-natale_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/puccini-museum-casa-natale_3.webp",
+   "sha256": "b17ab160f89efd0c53925f622b847703550554ad9e5cdab7996b9680b0253b1a",
+   "byte": 75134
+  },
+  {
+   "path": "assets/luoghi/puccini-museum-casa-natale_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/puccini-museum-casa-natale_4.webp",
+   "sha256": "bb0e6f7bfc292a89bfe3634a2bb1f62f669b931acd9573e22f7b0ad057a46203",
+   "byte": 141542
+  },
+  {
+   "path": "assets/luoghi/puccini-museum-casa-natale_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/puccini-museum-casa-natale_5.webp",
+   "sha256": "51a139d498e03e6d7723cbe1a930064008f5967b02791750294f0f81f78ec84d",
+   "byte": 33074
   },
   {
    "path": "assets/luoghi/torre-delle-ore.webp",
@@ -3959,8 +3989,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/immagini.json",
-   "sha256": "efac161bc3b542768d709d6922dc7cc0bdd712600740afefdc9086318fe5637c",
-   "byte": 319
+   "sha256": "1445a773e463897ef5031526d350c1b82d11b801ed498e4c1589a5f4f06562b3",
+   "byte": 354
   },
   {
    "path": "dati/itinerari.json",
@@ -3971,8 +4001,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/luoghi.json",
-   "sha256": "83cb43d1e7b67c0d7d888c909f79bc865e732672373068e8c79b8a955129b548",
-   "byte": 101140
+   "sha256": "911123ed147ff2d7fd438e5006d9e63cd670ea00ccbcc3669952c948b195c0d0",
+   "byte": 101225
   },
   {
    "path": "dati/mappa.json",

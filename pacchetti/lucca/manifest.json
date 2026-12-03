@@ -1,5 +1,5 @@
 {
- "versione": "723e422bccd7",
+ "versione": "f7fd5af00370",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -384,6 +384,36 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/porta-elisa_3.webp",
    "sha256": "593b43c395c391efaf6859c4d6f858f575b9f87827755223145d32afd3266275",
    "byte": 50184
+  },
+  {
+   "path": "assets/luoghi/puccini-museum-casa-natale.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/puccini-museum-casa-natale.webp",
+   "sha256": "01c5d0e2f9b92af548109e8d2fa4b0cdbadac2d2404c07fb590fe7c622fc304a",
+   "byte": 160736
+  },
+  {
+   "path": "assets/luoghi/puccini-museum-casa-natale_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/puccini-museum-casa-natale_2.webp",
+   "sha256": "bf841a824e40d241315e16204f0917ed61921630d2b17e8c2fe1127b151fba94",
+   "byte": 93176
+  },
+  {
+   "path": "assets/luoghi/puccini-museum-casa-natale_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/puccini-museum-casa-natale_3.webp",
+   "sha256": "b17ab160f89efd0c53925f622b847703550554ad9e5cdab7996b9680b0253b1a",
+   "byte": 75134
+  },
+  {
+   "path": "assets/luoghi/puccini-museum-casa-natale_4.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/puccini-museum-casa-natale_4.webp",
+   "sha256": "bb0e6f7bfc292a89bfe3634a2bb1f62f669b931acd9573e22f7b0ad057a46203",
+   "byte": 141542
+  },
+  {
+   "path": "assets/luoghi/puccini-museum-casa-natale_5.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/puccini-museum-casa-natale_5.webp",
+   "sha256": "51a139d498e03e6d7723cbe1a930064008f5967b02791750294f0f81f78ec84d",
+   "byte": 33074
   },
   {
    "path": "assets/luoghi/torre-delle-ore.webp",
@@ -4348,8 +4378,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "355eb1435f7edbd10fa69f5f9737e84d0a4e5a2aadcf25f43ce44af4fd924525",
-   "byte": 735
+   "sha256": "cebed0548ec62fd84e9baecc9d79c74458c5ad1dc5c1d6ae51736182ff0bea31",
+   "byte": 770
   },
   {
    "path": "dati/itinerari.json",
@@ -4360,8 +4390,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "9e8450f3690aac792db5eee81632ac6d7e12066dbc9d39f8774dd24bf057711b",
-   "byte": 222907
+   "sha256": "2a82fa3835c0a3818443c43ee45bc31b277e4d481e277cbef7b1c7971bc60dcb",
+   "byte": 223006
   },
   {
    "path": "dati/mappa.json",
@@ -4425,17 +4455,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "7c074c8cc944",
-   "da": "1afc68b435b3",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 703677
-  },
   {
    "versione": "cee22052a76b",
    "da": "7c074c8cc944",
@@ -4629,6 +4648,17 @@
    ],
    "foto_nuove": 3,
    "byte": 824900
+  },
+  {
+   "versione": "f7fd5af00370",
+   "da": "723e422bccd7",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 5,
+   "byte": 727438
   }
  ]
 }

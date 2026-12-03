@@ -893,7 +893,11 @@
    },
    "personaggio": [
     "giacomo-puccini"
-   ]
+   ],
+   "immagine": {
+    "autore": "TeKappa, Palickap",
+    "licenza": "CC BY 3.0"
+   }
   },
   {
    "id": "palazzo-pfanner",
