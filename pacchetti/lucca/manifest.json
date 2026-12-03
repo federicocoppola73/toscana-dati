@@ -1,5 +1,5 @@
 {
- "versione": "3e1846172c04",
+ "versione": "5dd9923b7c8e",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -3946,8 +3946,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "78bb0e2d2223a7233d6ee7429ed71164a7a18d30c45925baae51d7197b0c0e54",
-   "byte": 105416
+   "sha256": "fdb778bd6c9e7b84818c7ef6343207066afa2eeb0d19fad2371ff569fe093345",
+   "byte": 211556
   },
   {
    "path": "dati/mappa.json",
@@ -3970,8 +3970,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/personaggi.json",
-   "sha256": "f141bc71711cd8cb36fe1ba39d7a80d5011ec3ccbf2fc7fa82359be796c9f1a4",
-   "byte": 333627
+   "sha256": "71256f3bd9f26f6e860faba0ac1abefb26f641e81a69511433f33de2ee37074d",
+   "byte": 355392
   },
   {
    "path": "dati/principali.json",
@@ -4163,6 +4163,29 @@
     "altro"
    ],
    "byte": 105416
+  },
+  {
+   "versione": "5dd9923b7c8e",
+   "da": "3e1846172c04",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Palazzo Ducale",
+    "Porta Elisa",
+    "Acquedotto del Nottolini",
+    "Archivio di Stato – Palazzo Guidiccioni",
+    "Museo Nazionale di Villa Guinigi",
+    "Palazzo Pretorio",
+    "Chiesa dei Santi Giovanni e Reparata",
+    "Chiesa di San Francesco",
+    "Chiesa dei Santi Paolino e Donato",
+    "Istituto Superiore di Studi Musicali Luigi Boccherini",
+    "Complesso monumentale di San Micheletto – Fondazione Ragghianti"
+   ],
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "altro"
+   ],
+   "byte": 566948
   }
  ]
 }

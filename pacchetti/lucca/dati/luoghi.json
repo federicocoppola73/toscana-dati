@@ -416,7 +416,8 @@
       },
       "personaggio": [
         "castruccio-castracani",
-        "bonagiunta-orbicciani"
+        "bonagiunta-orbicciani",
+        "francesco-burlamacchi"
       ]
     },
     {
@@ -1077,6 +1078,980 @@
         "castruccio-castracani",
         "elisa-bonaparte-baciocchi",
         "maria-luisa-di-borbone"
+      ]
+    },
+    {
+      "id": "palazzo-ducale",
+      "nome": "Palazzo Ducale",
+      "categoria": "palazzi",
+      "sestiere": "Centro",
+      "latitudine": 43.84143,
+      "longitudine": 10.50203,
+      "descrizione": {
+        "it": "Il Palazzo Ducale è uno degli edifici più importanti della storia politica e istituzionale di Lucca. Si affaccia sul lato occidentale di Piazza Napoleone e fu per secoli il centro del potere cittadino, ospitando prima le istituzioni della Repubblica e poi le residenze e gli uffici dei governanti.\n\nLe sue origini sono legate al palazzo della famiglia Castruccio Castracani e alle trasformazioni della cittadella di Augusta. Nel corso dei secoli l'edificio fu ampliato e modificato, fino all'aspetto monumentale che conserva oggi. Durante il periodo napoleonico fu residenza di Elisa Bonaparte Baciocchi; con la Restaurazione divenne sede della corte di Maria Luisa di Borbone e di Carlo Ludovico, e gli interventi di Lorenzo Nottolini ne fecero una residenza di rappresentanza.\n\nIl complesso comprende diversi ambienti e cortili. Il Cortile Carrara prende il nome dal giurista lucchese Francesco Carrara, al quale è dedicato il monumento al centro. Il Cortile degli Svizzeri ricorda il corpo militare che proteggeva la Repubblica. All'interno si trova anche la Cappella Palatina.",
+        "en": "The Ducal Palace is one of the most important buildings in Lucca's political and institutional history. It stands on the western side of Piazza Napoleone and for centuries was the centre of civic power, housing first the institutions of the Republic and then the residences and offices of its rulers.\n\nIts origins are tied to the palace of the Castruccio Castracani family and to the transformations of the Augusta citadel. Over the centuries the building was enlarged and altered, taking on the monumental appearance it keeps today. In the Napoleonic period it was the residence of Elisa Bonaparte Baciocchi; with the Restoration it became the seat of the court of Maria Luisa of Bourbon and Carlo Ludovico, and Lorenzo Nottolini's works turned it into a representative residence.\n\nThe complex includes several rooms and courtyards. The Carrara Courtyard is named after the Lucchese jurist Francesco Carrara, to whom the monument at its centre is dedicated. The Swiss Courtyard recalls the military corps that protected the Republic. Inside is also the Palatine Chapel.",
+        "fr": "Le Palais Ducal est l'un des édifices les plus importants de l'histoire politique et institutionnelle de Lucques. Il se dresse sur le côté ouest de la place Napoléon et fut pendant des siècles le centre du pouvoir de la cité, abritant d'abord les institutions de la République puis les résidences et bureaux de ses gouvernants.\n\nSes origines sont liées au palais de la famille Castruccio Castracani et aux transformations de la citadelle d'Augusta. Au fil des siècles, le bâtiment fut agrandi et modifié, jusqu'à l'aspect monumental qu'il conserve aujourd'hui. À l'époque napoléonienne, il fut la résidence d'Elisa Bonaparte Baciocchi ; avec la Restauration, il devint le siège de la cour de Maria Luisa de Bourbon et de Carlo Ludovico, et les interventions de Lorenzo Nottolini en firent une résidence de représentation.\n\nL'ensemble comprend plusieurs salles et cours. La cour Carrara porte le nom du juriste lucquois Francesco Carrara, auquel est dédié le monument au centre. La cour des Suisses rappelle le corps militaire qui protégeait la République. À l'intérieur se trouve aussi la Chapelle Palatine.",
+        "de": "Der Herzogspalast ist eines der wichtigsten Gebäude der politischen und institutionellen Geschichte Luccas. Er liegt an der Westseite der Piazza Napoleone und war jahrhundertelang das Zentrum der städtischen Macht; zunächst beherbergte er die Institutionen der Republik, dann die Residenzen und Büros der Herrscher.\n\nSeine Ursprünge hängen mit dem Palast der Familie Castruccio Castracani und mit den Umgestaltungen der Zitadelle von Augusta zusammen. Im Lauf der Jahrhunderte wurde das Gebäude erweitert und verändert, bis es sein heutiges monumentales Aussehen erhielt. In napoleonischer Zeit war es die Residenz von Elisa Bonaparte Baciocchi; mit der Restauration wurde es Sitz des Hofes von Maria Luisa von Bourbon und Carlo Ludovico, und Lorenzo Nottolinis Eingriffe machten es zu einer Repräsentationsresidenz.\n\nDer Komplex umfasst mehrere Räume und Höfe. Der Cortile Carrara ist nach dem lucchesischen Juristen Francesco Carrara benannt, dem das Denkmal in der Mitte gewidmet ist. Der Schweizerhof erinnert an das Militärkorps, das die Republik schützte. Im Inneren befindet sich auch die Cappella Palatina.",
+        "es": "El Palacio Ducal es uno de los edificios más importantes de la historia política e institucional de Lucca. Se alza en el lado occidental de la Piazza Napoleone y durante siglos fue el centro del poder ciudadano, albergando primero las instituciones de la República y después las residencias y oficinas de los gobernantes.\n\nSus orígenes están ligados al palacio de la familia Castruccio Castracani y a las transformaciones de la ciudadela de Augusta. A lo largo de los siglos el edificio fue ampliado y modificado, hasta adquirir el aspecto monumental que conserva hoy. En la época napoleónica fue residencia de Elisa Bonaparte Baciocchi; con la Restauración se convirtió en sede de la corte de Maria Luisa de Borbón y de Carlo Ludovico, y las intervenciones de Lorenzo Nottolini lo convirtieron en residencia de representación.\n\nEl complejo comprende varias estancias y patios. El Cortile Carrara toma su nombre del jurista lucense Francesco Carrara, al que está dedicado el monumento del centro. El Patio de los Suizos recuerda al cuerpo militar que protegía la República. En el interior se encuentra también la Capilla Palatina."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Un palazzo di molte trasformazioni",
+            "en": "A palace of many transformations",
+            "fr": "Un palais aux nombreuses transformations",
+            "de": "Ein Palast vieler Umbauten",
+            "es": "Un palacio de muchas transformaciones"
+          },
+          "testo": {
+            "it": "Il palazzo è il risultato di numerose trasformazioni architettoniche, non di un unico progetto.",
+            "en": "The palace is the result of numerous architectural transformations, not of a single design.",
+            "fr": "Le palais est le résultat de nombreuses transformations architecturales, non d'un projet unique.",
+            "de": "Der Palast ist das Ergebnis zahlreicher architektonischer Umgestaltungen, nicht eines einzigen Entwurfs.",
+            "es": "El palacio es el resultado de numerosas transformaciones arquitectónicas, no de un único proyecto."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Il Cortile degli Svizzeri",
+            "en": "The Swiss Courtyard",
+            "fr": "La cour des Suisses",
+            "de": "Der Schweizerhof",
+            "es": "El Patio de los Suizos"
+          },
+          "testo": {
+            "it": "Era destinato alle guardie svizzere al servizio della Repubblica lucchese. Il Passaggio delle Carrozze, progettato da Nottolini, collega i due principali cortili.",
+            "en": "It was intended for the Swiss guards in the service of the Lucchese Republic. The Carriage Passage, designed by Nottolini, links the two main courtyards.",
+            "fr": "Il était destiné aux gardes suisses au service de la République lucquoise. Le Passage des Carrosses, conçu par Nottolini, relie les deux cours principales.",
+            "de": "Er war für die Schweizergarde im Dienst der Republik Lucca bestimmt. Die von Nottolini entworfene Kutschendurchfahrt verbindet die beiden Haupthöfe.",
+            "es": "Estaba destinado a la guardia suiza al servicio de la República lucense. El Pasaje de los Carruajes, proyectado por Nottolini, une los dos patios principales."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Musei nel palazzo",
+            "en": "Museums in the palace",
+            "fr": "Des musées dans le palais",
+            "de": "Museen im Palast",
+            "es": "Museos en el palacio"
+          },
+          "testo": {
+            "it": "Nel palazzo si trovano il Museo del Risorgimento e il Museo Paolo Cresci per la storia dell'emigrazione italiana. Piazza Napoleone fu creata sotto Elisa Baciocchi per dare risalto alla residenza principesca.",
+            "en": "The palace houses the Risorgimento Museum and the Paolo Cresci Museum of Italian emigration. Piazza Napoleone was created under Elisa Baciocchi to give prominence to the princely residence.",
+            "fr": "Le palais abrite le Musée du Risorgimento et le Musée Paolo Cresci de l'émigration italienne. La place Napoléon fut créée sous Elisa Baciocchi pour mettre en valeur la résidence princière.",
+            "de": "Im Palast befinden sich das Museum des Risorgimento und das Museum Paolo Cresci zur Geschichte der italienischen Auswanderung. Die Piazza Napoleone wurde unter Elisa Baciocchi angelegt, um die fürstliche Residenz hervorzuheben.",
+            "es": "En el palacio se encuentran el Museo del Risorgimento y el Museo Paolo Cresci de la emigración italiana. La Piazza Napoleone se creó bajo Elisa Baciocchi para dar realce a la residencia principesca."
+          }
+        }
+      ],
+      "orari": null,
+      "biglietto": null,
+      "nota": {
+        "it": "Piazza Napoleone. Il palazzo è una sede istituzionale e culturale, non un museo con un percorso sempre aperto: l'accesso agli ambienti interni dipende da mostre, manifestazioni e aperture specifiche. Alcuni spazi esterni e cortili possono essere accessibili secondo le condizioni di apertura del complesso, in genere gratuitamente; mostre e musei ospitati possono prevedere un biglietto.",
+        "en": "Piazza Napoleone. The palace is an institutional and cultural venue, not a museum with an always-open route: access to the interior depends on exhibitions, events and special openings. Some outdoor spaces and courtyards may be accessible according to the complex's opening conditions, generally free of charge; exhibitions and museums hosted here may charge a ticket.",
+        "fr": "Piazza Napoleone. Le palais est un siège institutionnel et culturel, non un musée au parcours toujours ouvert : l'accès aux espaces intérieurs dépend des expositions, manifestations et ouvertures spécifiques. Certains espaces extérieurs et cours peuvent être accessibles selon les conditions d'ouverture du complexe, en général gratuitement ; les expositions et musées hébergés peuvent exiger un billet.",
+        "de": "Piazza Napoleone. Der Palast ist ein institutioneller und kultureller Sitz, kein Museum mit stets geöffnetem Rundgang: Der Zugang zu den Innenräumen hängt von Ausstellungen, Veranstaltungen und besonderen Öffnungen ab. Einige Außenbereiche und Höfe können je nach Öffnungsbedingungen des Komplexes zugänglich sein, in der Regel kostenlos; Ausstellungen und Museen im Haus können Eintritt verlangen.",
+        "es": "Piazza Napoleone. El palacio es una sede institucional y cultural, no un museo con recorrido siempre abierto: el acceso a los interiores depende de exposiciones, eventos y aperturas específicas. Algunos espacios exteriores y patios pueden ser accesibles según las condiciones de apertura del complejo, por lo general gratis; las exposiciones y museos alojados pueden requerir entrada."
+      },
+      "sito": "https://turismo.lucca.it/le-attrazioni-di-lucca/palazzi/palazzo-ducale/",
+      "nomi": {
+        "en": "Ducal Palace",
+        "fr": "Palais Ducal",
+        "de": "Herzogspalast",
+        "es": "Palacio Ducal"
+      },
+      "audioCollegato": null,
+      "personaggio": [
+        "elisa-bonaparte-baciocchi",
+        "maria-luisa-di-borbone",
+        "carlo-ludovico-di-borbone",
+        "lorenzo-nottolini",
+        "francesco-carrara",
+        "matteo-civitali"
+      ]
+    },
+    {
+      "id": "porta-elisa",
+      "nome": "Porta Elisa",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.84312,
+      "longitudine": 10.51424,
+      "descrizione": {
+        "it": "Porta Elisa è una delle porte monumentali delle Mura di Lucca e una delle testimonianze più riconoscibili dell'età napoleonica in città.\n\nFu costruita tra il 1809 e il 1811 per volere di Elisa Bonaparte Baciocchi, principessa di Lucca e sorella di Napoleone. La porta aprì un nuovo accesso sul lato orientale delle mura, in direzione di Firenze, modificando l'antico sistema di ingressi alla città.\n\nL'architettura neoclassica, dalle forme sobrie e monumentali, si distingue nettamente dalle porte più antiche della cinta. La sua realizzazione si inseriva in un più ampio progetto di rinnovamento urbano e di miglioramento dei collegamenti con il territorio circostante.",
+        "en": "Porta Elisa is one of the monumental gates of the Walls of Lucca and one of the most recognisable testimonies to the Napoleonic age in the city.\n\nIt was built between 1809 and 1811 at the wish of Elisa Bonaparte Baciocchi, princess of Lucca and sister of Napoleon. The gate opened a new entrance on the eastern side of the walls, towards Florence, changing the old system of entrances to the city.\n\nIts neoclassical architecture, with sober and monumental forms, stands clearly apart from the older gates of the circuit. Its construction was part of a broader project of urban renewal and of improving connections with the surrounding territory.",
+        "fr": "La Porta Elisa est l'une des portes monumentales des Remparts de Lucques et l'un des témoignages les plus reconnaissables de l'époque napoléonienne dans la ville.\n\nElle fut construite entre 1809 et 1811 par la volonté d'Elisa Bonaparte Baciocchi, princesse de Lucques et sœur de Napoléon. La porte ouvrit un nouvel accès sur le côté est des remparts, en direction de Florence, modifiant l'ancien système d'entrées de la ville.\n\nSon architecture néoclassique, aux formes sobres et monumentales, se distingue nettement des portes plus anciennes de l'enceinte. Sa réalisation s'inscrivait dans un projet plus large de rénovation urbaine et d'amélioration des liaisons avec le territoire environnant.",
+        "de": "Die Porta Elisa ist eines der monumentalen Tore der Stadtmauern von Lucca und eines der erkennbarsten Zeugnisse der napoleonischen Zeit in der Stadt.\n\nSie wurde zwischen 1809 und 1811 auf Wunsch von Elisa Bonaparte Baciocchi, Fürstin von Lucca und Schwester Napoleons, errichtet. Das Tor öffnete einen neuen Zugang an der Ostseite der Mauern in Richtung Florenz und veränderte das alte System der Stadteingänge.\n\nDie klassizistische Architektur mit nüchternen, monumentalen Formen unterscheidet sich deutlich von den älteren Toren des Mauerrings. Ihr Bau gehörte zu einem umfassenderen Projekt der Stadterneuerung und der Verbesserung der Verbindungen zum Umland.",
+        "es": "La Porta Elisa es una de las puertas monumentales de las Murallas de Lucca y uno de los testimonios más reconocibles de la época napoleónica en la ciudad.\n\nFue construida entre 1809 y 1811 por voluntad de Elisa Bonaparte Baciocchi, princesa de Lucca y hermana de Napoleón. La puerta abrió un nuevo acceso en el lado oriental de las murallas, en dirección a Florencia, modificando el antiguo sistema de entradas a la ciudad.\n\nSu arquitectura neoclásica, de formas sobrias y monumentales, se distingue claramente de las puertas más antiguas del recinto. Su construcción formaba parte de un proyecto más amplio de renovación urbana y de mejora de las comunicaciones con el territorio circundante."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Il nome di Elisa",
+            "en": "Elisa's name",
+            "fr": "Le nom d'Elisa",
+            "de": "Elisas Name",
+            "es": "El nombre de Elisa"
+          },
+          "testo": {
+            "it": "Il nome deriva direttamente da Elisa Bonaparte Baciocchi.",
+            "en": "The name comes directly from Elisa Bonaparte Baciocchi.",
+            "fr": "Le nom vient directement d'Elisa Bonaparte Baciocchi.",
+            "de": "Der Name stammt direkt von Elisa Bonaparte Baciocchi.",
+            "es": "El nombre procede directamente de Elisa Bonaparte Baciocchi."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Un lato senza porte",
+            "en": "A side without gates",
+            "fr": "Un côté sans porte",
+            "de": "Eine Seite ohne Tor",
+            "es": "Un lado sin puertas"
+          },
+          "testo": {
+            "it": "Prima della sua costruzione, il lato orientale delle Mura non disponeva di un accesso diretto equivalente.",
+            "en": "Before it was built, the eastern side of the Walls had no equivalent direct access.",
+            "fr": "Avant sa construction, le côté est des Remparts ne disposait pas d'un accès direct équivalent.",
+            "de": "Vor ihrem Bau gab es an der Ostseite der Mauern keinen vergleichbaren direkten Zugang.",
+            "es": "Antes de su construcción, el lado oriental de las Murallas no disponía de un acceso directo equivalente."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Verso il centro",
+            "en": "Towards the centre",
+            "fr": "Vers le centre",
+            "de": "Richtung Zentrum",
+            "es": "Hacia el centro"
+          },
+          "testo": {
+            "it": "Da qui si raggiungono facilmente Via Elisa e il settore orientale del centro storico. È una delle testimonianze architettoniche più evidenti del periodo napoleonico a Lucca.",
+            "en": "From here Via Elisa and the eastern part of the old town are easily reached. It is one of the most evident architectural testimonies of the Napoleonic period in Lucca.",
+            "fr": "D'ici, on rejoint facilement la via Elisa et le secteur est du centre historique. C'est l'un des témoignages architecturaux les plus évidents de la période napoléonienne à Lucques.",
+            "de": "Von hier gelangt man leicht in die Via Elisa und den östlichen Teil der Altstadt. Sie ist eines der augenfälligsten architektonischen Zeugnisse der napoleonischen Zeit in Lucca.",
+            "es": "Desde aquí se llega fácilmente a Via Elisa y al sector oriental del casco antiguo. Es uno de los testimonios arquitectónicos más evidentes del periodo napoleónico en Lucca."
+          }
+        }
+      ],
+      "orari": [
+        {
+          "giorni": "tutti",
+          "ore": "sempre"
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Via Elisa. Sempre visibile dall'esterno e attraversabile secondo la normale viabilità pedonale e veicolare. Ingresso gratuito.",
+        "en": "Via Elisa. Always visible from outside and crossable according to normal pedestrian and vehicle traffic. Free of charge.",
+        "fr": "Via Elisa. Toujours visible de l'extérieur et traversable selon la circulation piétonne et automobile normale. Gratuit.",
+        "de": "Via Elisa. Von außen jederzeit sichtbar und im normalen Fußgänger- und Fahrzeugverkehr passierbar. Kostenlos.",
+        "es": "Via Elisa. Siempre visible desde el exterior y transitable según la circulación peatonal y de vehículos habitual. Gratuito."
+      },
+      "sito": "https://it.wikipedia.org/wiki/Porta_Elisa",
+      "nomi": {
+        "en": "Porta Elisa (Elisa's Gate)",
+        "fr": "Porta Elisa",
+        "de": "Porta Elisa",
+        "es": "Puerta Elisa"
+      },
+      "audioCollegato": null,
+      "personaggio": [
+        "elisa-bonaparte-baciocchi"
+      ]
+    },
+    {
+      "id": "acquedotto-del-nottolini",
+      "nome": "Acquedotto del Nottolini",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.8367,
+      "longitudine": 10.5039,
+      "descrizione": {
+        "it": "L'Acquedotto del Nottolini è una delle più importanti opere di ingegneria idraulica dell'Ottocento toscano. Progettato dall'architetto e ingegnere lucchese Lorenzo Nottolini, fu realizzato per portare a Lucca acqua potabile dalle sorgenti dei Monti Pisani.\n\nLa costruzione fu deliberata nel 1822 da Maria Luisa di Borbone. I lavori iniziarono nel 1823 e proseguirono, con interruzioni, fino al 1851.\n\nL'opera si distingue per la successione di arcate in laterizio e pietra, che si sviluppano per circa tre chilometri nella campagna a sud della città, in un linguaggio architettonico ispirato agli acquedotti romani. Oggi non svolge più la funzione originaria, ma è un importante patrimonio storico e paesaggistico.",
+        "en": "The Nottolini Aqueduct is one of the most important works of hydraulic engineering of 19th-century Tuscany. Designed by the Lucchese architect and engineer Lorenzo Nottolini, it was built to bring drinking water to Lucca from the springs of the Monti Pisani.\n\nIts construction was decreed in 1822 by Maria Luisa of Bourbon. Work began in 1823 and continued, with interruptions, until 1851.\n\nThe work stands out for its succession of brick-and-stone arches, stretching for about three kilometres across the countryside south of the city, in an architectural language inspired by Roman aqueducts. Today it no longer serves its original purpose, but it is an important historical and landscape heritage.",
+        "fr": "L'aqueduc de Nottolini est l'une des plus importantes œuvres d'ingénierie hydraulique de la Toscane du XIXe siècle. Conçu par l'architecte et ingénieur lucquois Lorenzo Nottolini, il fut réalisé pour amener à Lucques de l'eau potable depuis les sources des Monts Pisans.\n\nSa construction fut décidée en 1822 par Maria Luisa de Bourbon. Les travaux commencèrent en 1823 et se poursuivirent, avec des interruptions, jusqu'en 1851.\n\nL'ouvrage se distingue par la succession d'arcades en brique et en pierre, qui s'étendent sur environ trois kilomètres dans la campagne au sud de la ville, dans un langage architectural inspiré des aqueducs romains. Aujourd'hui, il ne remplit plus sa fonction d'origine, mais constitue un important patrimoine historique et paysager.",
+        "de": "Der Nottolini-Aquädukt ist eines der bedeutendsten wasserbaulichen Werke der Toskana des 19. Jahrhunderts. Vom lucchesischen Architekten und Ingenieur Lorenzo Nottolini entworfen, wurde er gebaut, um Trinkwasser aus den Quellen der Monti Pisani nach Lucca zu leiten.\n\nDer Bau wurde 1822 von Maria Luisa von Bourbon beschlossen. Die Arbeiten begannen 1823 und dauerten mit Unterbrechungen bis 1851.\n\nDas Werk zeichnet sich durch eine Folge von Bögen aus Backstein und Stein aus, die sich über rund drei Kilometer durch die Landschaft südlich der Stadt ziehen, in einer an römische Aquädukte angelehnten Formensprache. Heute erfüllt er seine ursprüngliche Aufgabe nicht mehr, ist aber ein bedeutendes historisches und landschaftliches Erbe.",
+        "es": "El Acueducto de Nottolini es una de las obras de ingeniería hidráulica más importantes de la Toscana del siglo XIX. Proyectado por el arquitecto e ingeniero lucense Lorenzo Nottolini, se construyó para llevar a Lucca agua potable de los manantiales de los Montes Pisanos.\n\nSu construcción fue decidida en 1822 por Maria Luisa de Borbón. Las obras comenzaron en 1823 y continuaron, con interrupciones, hasta 1851.\n\nLa obra se distingue por la sucesión de arcos de ladrillo y piedra, que se extienden unos tres kilómetros por el campo al sur de la ciudad, en un lenguaje arquitectónico inspirado en los acueductos romanos. Hoy ya no cumple su función original, pero es un importante patrimonio histórico y paisajístico."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Un problema concreto",
+            "en": "A very concrete problem",
+            "fr": "Un problème très concret",
+            "de": "Ein ganz konkretes Problem",
+            "es": "Un problema muy concreto"
+          },
+          "testo": {
+            "it": "Il progetto rispondeva alla qualità spesso insufficiente dell'acqua dei pozzi cittadini: le arcate richiamano l'architettura romana, ma l'esigenza era portare in città acqua potabile di buona qualità.",
+            "en": "The project answered the often poor quality of the city's well water: the arches recall Roman architecture, but the need was to bring good drinking water to the city.",
+            "fr": "Le projet répondait à la qualité souvent insuffisante de l'eau des puits de la ville : les arcades rappellent l'architecture romaine, mais le besoin était d'amener en ville une eau potable de bonne qualité.",
+            "de": "Das Projekt reagierte auf die oft unzureichende Qualität des Brunnenwassers der Stadt: Die Bögen erinnern an römische Architektur, doch es ging darum, gutes Trinkwasser in die Stadt zu bringen.",
+            "es": "El proyecto respondía a la calidad a menudo insuficiente del agua de los pozos de la ciudad: los arcos recuerdan la arquitectura romana, pero la necesidad era llevar a la ciudad agua potable de buena calidad."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Due tempietti",
+            "en": "Two small temples",
+            "fr": "Deux petits temples",
+            "de": "Zwei Tempelchen",
+            "es": "Dos templetes"
+          },
+          "testo": {
+            "it": "Il Tempietto di San Concordio segna il punto di arrivo dell'acqua verso la città; il Tempietto di Guamo, presso le sorgenti, aveva funzione di raccolta e filtraggio.",
+            "en": "The Tempietto di San Concordio marks the point where the water reached the city; the Tempietto di Guamo, near the springs, served for collection and filtering.",
+            "fr": "Le Tempietto di San Concordio marque le point d'arrivée de l'eau vers la ville ; le Tempietto di Guamo, près des sources, servait à la collecte et à la filtration.",
+            "de": "Das Tempietto di San Concordio markiert den Punkt, an dem das Wasser die Stadt erreichte; das Tempietto di Guamo bei den Quellen diente zum Sammeln und Filtern.",
+            "es": "El Tempietto di San Concordio marca el punto de llegada del agua a la ciudad; el Tempietto di Guamo, junto a los manantiales, servía para recoger y filtrar."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Parole d'Oro",
+            "en": "Parole d'Oro",
+            "fr": "Parole d'Oro",
+            "de": "Parole d'Oro",
+            "es": "Parole d'Oro"
+          },
+          "testo": {
+            "it": "La località delle sorgenti è conosciuta come Parole d'Oro, nome legato alle iscrizioni presenti nell'area. L'acquedotto è ancora oggi uno degli esempi più suggestivi di architettura neoclassica nel paesaggio lucchese.",
+            "en": "The area of the springs is known as Parole d'Oro, a name tied to the inscriptions in the area. The aqueduct is still one of the most striking examples of neoclassical architecture in the Lucchese landscape.",
+            "fr": "La localité des sources est connue sous le nom de Parole d'Oro, nom lié aux inscriptions présentes dans la zone. L'aqueduc reste l'un des exemples les plus saisissants d'architecture néoclassique dans le paysage lucquois.",
+            "de": "Der Ort der Quellen heißt Parole d'Oro, ein Name, der mit den Inschriften in der Gegend zusammenhängt. Der Aquädukt ist noch heute eines der eindrucksvollsten Beispiele klassizistischer Architektur in der Landschaft von Lucca.",
+            "es": "El lugar de los manantiales se conoce como Parole d'Oro, nombre ligado a las inscripciones presentes en la zona. El acueducto sigue siendo uno de los ejemplos más sugestivos de arquitectura neoclásica en el paisaje lucense."
+          }
+        }
+      ],
+      "orari": [
+        {
+          "giorni": "tutti",
+          "ore": "sempre"
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Via del Tempietto. Accessibile liberamente all'aperto, senza orari di ingresso né chiusure da museo; il percorso si snoda nel Parco fluviale del Serchio. Conviene visitarlo nelle ore di luce e verificare eventuali limitazioni temporanee dei sentieri. Ingresso gratuito.",
+        "en": "Via del Tempietto. Freely accessible outdoors, with no entry hours or museum-style closures; the route runs through the Serchio river park. It is best visited in daylight, checking for any temporary path restrictions. Free of charge.",
+        "fr": "Via del Tempietto. Librement accessible en plein air, sans horaires d'entrée ni fermetures de type musée ; le parcours traverse le parc fluvial du Serchio. Il vaut mieux le visiter de jour et vérifier d'éventuelles limitations temporaires des sentiers. Gratuit.",
+        "de": "Via del Tempietto. Im Freien frei zugänglich, ohne Eintrittszeiten oder museumsübliche Schließzeiten; der Weg führt durch den Flusspark des Serchio. Am besten bei Tageslicht besuchen und eventuelle vorübergehende Wegsperrungen prüfen. Kostenlos.",
+        "es": "Via del Tempietto. De libre acceso al aire libre, sin horarios de entrada ni cierres como los de un museo; el recorrido discurre por el Parque fluvial del Serchio. Conviene visitarlo con luz del día y comprobar posibles limitaciones temporales de los senderos. Gratuito."
+      },
+      "sito": "https://www.comune.lucca.it/vivere-il-comune/luoghi/lacquedotto-del-nottolini/",
+      "nomi": {
+        "en": "Nottolini Aqueduct",
+        "fr": "Aqueduc de Nottolini",
+        "de": "Nottolini-Aquädukt",
+        "es": "Acueducto de Nottolini"
+      },
+      "audioCollegato": null,
+      "personaggio": [
+        "maria-luisa-di-borbone",
+        "carlo-ludovico-di-borbone",
+        "lorenzo-nottolini"
+      ]
+    },
+    {
+      "id": "archivio-di-stato-di-lucca",
+      "nome": "Archivio di Stato – Palazzo Guidiccioni",
+      "categoria": "palazzi",
+      "sestiere": "Centro",
+      "latitudine": 43.84403,
+      "longitudine": 10.5048,
+      "descrizione": {
+        "it": "L'Archivio di Stato di Lucca conserva una parte fondamentale della memoria documentaria della città e del suo territorio. La sede principale è il cinquecentesco Palazzo Guidiccioni, che si affaccia sull'omonima piazza nel centro storico.\n\nLa storia dell'istituzione risale al periodo napoleonico: nel 1804 fu decretato un Archivio dello Stato per raccogliere la documentazione della Repubblica lucchese. Nel 1822 Maria Luisa di Borbone acquistò Palazzo Guidiccioni per destinarlo a questa funzione.\n\nL'apertura al pubblico avvenne nel 1860, grazie soprattutto al lavoro dell'archivista Salvatore Bongi. Oggi l'Archivio conserva fondi relativi alle istituzioni cittadine, alle famiglie, alle attività economiche, ai tribunali e alla storia amministrativa del territorio.",
+        "en": "The State Archives of Lucca preserve a fundamental part of the documentary memory of the city and its territory. The main seat is the 16th-century Palazzo Guidiccioni, which faces the square of the same name in the old town.\n\nThe institution's history goes back to the Napoleonic period: in 1804 a State Archive was decreed to gather the documents of the Lucchese Republic. In 1822 Maria Luisa of Bourbon bought Palazzo Guidiccioni to house it.\n\nIt opened to the public in 1860, thanks above all to the work of the archivist Salvatore Bongi. Today the Archives hold collections relating to civic institutions, families, economic activities, courts and the administrative history of the territory.",
+        "fr": "Les Archives d'État de Lucques conservent une part fondamentale de la mémoire documentaire de la ville et de son territoire. Le siège principal est le Palazzo Guidiccioni du XVIe siècle, qui donne sur la place du même nom dans le centre historique.\n\nL'histoire de l'institution remonte à la période napoléonienne : en 1804, une Archive de l'État fut décrétée pour rassembler la documentation de la République lucquoise. En 1822, Maria Luisa de Bourbon acheta le Palazzo Guidiccioni pour l'y installer.\n\nL'ouverture au public eut lieu en 1860, grâce surtout au travail de l'archiviste Salvatore Bongi. Aujourd'hui, les Archives conservent des fonds relatifs aux institutions de la cité, aux familles, aux activités économiques, aux tribunaux et à l'histoire administrative du territoire.",
+        "de": "Das Staatsarchiv von Lucca bewahrt einen grundlegenden Teil des dokumentarischen Gedächtnisses der Stadt und ihres Gebiets. Hauptsitz ist der Palazzo Guidiccioni aus dem 16. Jahrhundert, der an dem gleichnamigen Platz in der Altstadt liegt.\n\nDie Geschichte der Einrichtung reicht in die napoleonische Zeit zurück: 1804 wurde ein Staatsarchiv beschlossen, um die Unterlagen der Republik Lucca zu sammeln. 1822 kaufte Maria Luisa von Bourbon den Palazzo Guidiccioni, um es dort unterzubringen.\n\nFür die Öffentlichkeit öffnete es 1860, vor allem dank der Arbeit des Archivars Salvatore Bongi. Heute bewahrt das Archiv Bestände zu städtischen Institutionen, Familien, Wirtschaftstätigkeiten, Gerichten und zur Verwaltungsgeschichte des Gebiets.",
+        "es": "El Archivo de Estado de Lucca conserva una parte fundamental de la memoria documental de la ciudad y de su territorio. La sede principal es el Palazzo Guidiccioni, del siglo XVI, que da a la plaza del mismo nombre en el casco antiguo.\n\nLa historia de la institución se remonta al periodo napoleónico: en 1804 se decretó un Archivo del Estado para reunir la documentación de la República lucense. En 1822 Maria Luisa de Borbón compró el Palazzo Guidiccioni para destinarlo a esa función.\n\nLa apertura al público tuvo lugar en 1860, gracias sobre todo al trabajo del archivero Salvatore Bongi. Hoy el Archivo conserva fondos relativos a las instituciones ciudadanas, las familias, las actividades económicas, los tribunales y la historia administrativa del territorio."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Un palazzo, una famiglia",
+            "en": "A palace, a family",
+            "fr": "Un palais, une famille",
+            "de": "Ein Palast, eine Familie",
+            "es": "Un palacio, una familia"
+          },
+          "testo": {
+            "it": "La famiglia Guidiccioni era presente a Lucca da molti secoli e possedeva nell'area anche una torre medievale.",
+            "en": "The Guidiccioni family had been present in Lucca for many centuries and also owned a medieval tower in the area.",
+            "fr": "La famille Guidiccioni était présente à Lucques depuis de nombreux siècles et possédait aussi dans la zone une tour médiévale.",
+            "de": "Die Familie Guidiccioni war seit vielen Jahrhunderten in Lucca ansässig und besaß in der Gegend auch einen mittelalterlichen Turm.",
+            "es": "La familia Guidiccioni estaba presente en Lucca desde hacía muchos siglos y poseía en la zona también una torre medieval."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Quasi quarant'anni di attesa",
+            "en": "Almost forty years of waiting",
+            "fr": "Presque quarante ans d'attente",
+            "de": "Fast vierzig Jahre Wartezeit",
+            "es": "Casi cuarenta años de espera"
+          },
+          "testo": {
+            "it": "L'acquisto del palazzo da parte di Maria Luisa precedette di quasi quarant'anni l'apertura dell'Archivio al pubblico.",
+            "en": "Maria Luisa's purchase of the palace came almost forty years before the Archives opened to the public.",
+            "fr": "L'achat du palais par Maria Luisa précéda de près de quarante ans l'ouverture des Archives au public.",
+            "de": "Maria Luisas Kauf des Palastes ging der Öffnung des Archivs für die Öffentlichkeit um fast vierzig Jahre voraus.",
+            "es": "La compra del palacio por parte de Maria Luisa precedió en casi cuarenta años a la apertura del Archivo al público."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Salvatore Bongi",
+            "en": "Salvatore Bongi",
+            "fr": "Salvatore Bongi",
+            "de": "Salvatore Bongi",
+            "es": "Salvatore Bongi"
+          },
+          "testo": {
+            "it": "È considerato una figura fondamentale per la moderna organizzazione archivistica lucchese. I documenti conservati permettono di ricostruire la vita quotidiana, economica e politica della città attraverso i secoli.",
+            "en": "He is considered a fundamental figure for Lucca's modern archival organisation. The preserved documents allow us to reconstruct the daily, economic and political life of the city over the centuries.",
+            "fr": "Il est considéré comme une figure fondamentale de l'organisation archivistique moderne de Lucques. Les documents conservés permettent de reconstituer la vie quotidienne, économique et politique de la ville à travers les siècles.",
+            "de": "Er gilt als grundlegende Gestalt der modernen Archivorganisation in Lucca. Die bewahrten Dokumente erlauben es, das tägliche, wirtschaftliche und politische Leben der Stadt über die Jahrhunderte zu rekonstruieren.",
+            "es": "Se le considera una figura fundamental de la organización archivística moderna lucense. Los documentos conservados permiten reconstruir la vida cotidiana, económica y política de la ciudad a lo largo de los siglos."
+          }
+        }
+      ],
+      "orari": [
+        {
+          "giorni": "lun-mer",
+          "ore": "08:00–13:30"
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Piazza Guidiccioni 8. Non è un museo: la sede centrale ospita la sala di studio, aperta lunedì, martedì e mercoledì 8:00–13:30 (giovedì e venerdì l'Archivio è aperto nella sede degli ex Macelli pubblici, su prenotazione). Ingresso gratuito per la consultazione, previa registrazione e secondo le modalità dell'istituto.",
+        "en": "Piazza Guidiccioni 8. It is not a museum: the main seat houses the study room, open Monday, Tuesday and Wednesday 8:00–13:30 (on Thursday and Friday the Archives are open at the former public slaughterhouses site, by reservation). Free entry for consultation, after registration and according to the institute's rules.",
+        "fr": "Piazza Guidiccioni 8. Ce n'est pas un musée : le siège central abrite la salle d'étude, ouverte le lundi, mardi et mercredi de 8h00 à 13h30 (le jeudi et le vendredi, les Archives sont ouvertes au siège des anciens abattoirs publics, sur réservation). Entrée gratuite pour la consultation, après inscription et selon les modalités de l'institut.",
+        "de": "Piazza Guidiccioni 8. Es ist kein Museum: Der Hauptsitz beherbergt den Studiensaal, geöffnet Montag, Dienstag und Mittwoch 8:00–13:30 (donnerstags und freitags ist das Archiv am Standort der ehemaligen öffentlichen Schlachthöfe nach Anmeldung geöffnet). Kostenloser Zutritt zur Einsichtnahme, nach Registrierung und gemäß den Regeln des Instituts.",
+        "es": "Piazza Guidiccioni 8. No es un museo: la sede central alberga la sala de estudio, abierta lunes, martes y miércoles de 8:00 a 13:30 (los jueves y viernes el Archivo está abierto en la sede de los antiguos Mataderos públicos, con reserva). Entrada gratuita para la consulta, previo registro y según las normas del instituto."
+      },
+      "sito": "https://archiviodistatoinlucca.cultura.gov.it/istituto/sedi",
+      "nomi": {
+        "en": "State Archives – Palazzo Guidiccioni",
+        "fr": "Archives d'État – Palazzo Guidiccioni",
+        "de": "Staatsarchiv – Palazzo Guidiccioni",
+        "es": "Archivo de Estado – Palazzo Guidiccioni"
+      },
+      "audioCollegato": null,
+      "personaggio": [
+        "maria-luisa-di-borbone",
+        "carlo-ludovico-di-borbone",
+        "francesco-carrara",
+        "giovanni-sercambi"
+      ]
+    },
+    {
+      "id": "museo-nazionale-di-villa-guinigi",
+      "nome": "Museo Nazionale di Villa Guinigi",
+      "categoria": "musei",
+      "sestiere": "Centro",
+      "latitudine": 43.8451,
+      "longitudine": 10.5123,
+      "descrizione": {
+        "it": "Il Museo Nazionale di Villa Guinigi è uno dei principali musei d'arte della città. Ha sede in una villa tardogotica costruita a partire dal 1413 per volontà di Paolo Guinigi, signore di Lucca dal 1400 al 1430.\n\nL'edificio, nato come residenza suburbana della famiglia Guinigi, ha una facciata con un elegante loggiato e finestre trifore con archi trilobati: una testimonianza importante dell'architettura residenziale lucchese del primo Quattrocento.\n\nIl percorso museale racconta la storia artistica del territorio con reperti archeologici, sculture, dipinti e opere provenienti da chiese ed edifici cittadini, dall'antichità al Settecento. Tra le opere più significative la Croce dipinta di Berlinghiero, la Pietà di Matteo Civitali, opere di Fra Bartolomeo e dipinti del lucchese Pompeo Batoni.",
+        "en": "The Villa Guinigi National Museum is one of the city's main art museums. It is housed in a late Gothic villa built from 1413 at the wish of Paolo Guinigi, lord of Lucca from 1400 to 1430.\n\nThe building, originally a suburban residence of the Guinigi family, has a façade with an elegant loggia and three-light windows with trefoil arches: an important testimony to Lucchese residential architecture of the early 15th century.\n\nThe museum route tells the artistic history of the territory through archaeological finds, sculptures, paintings and works from churches and buildings of the city, from antiquity to the 18th century. Among the most significant works are Berlinghiero's painted Cross, Matteo Civitali's Pietà, works by Fra Bartolomeo and paintings by the Lucchese Pompeo Batoni.",
+        "fr": "Le Musée national de la Villa Guinigi est l'un des principaux musées d'art de la ville. Il est installé dans une villa de style gothique tardif construite à partir de 1413 par la volonté de Paolo Guinigi, seigneur de Lucques de 1400 à 1430.\n\nLe bâtiment, conçu comme résidence suburbaine de la famille Guinigi, a une façade ornée d'une élégante loggia et de fenêtres à trois lumières à arcs trilobés : un témoignage important de l'architecture résidentielle lucquoise du début du XVe siècle.\n\nLe parcours muséal raconte l'histoire artistique du territoire à travers des vestiges archéologiques, des sculptures, des peintures et des œuvres provenant d'églises et d'édifices de la ville, de l'Antiquité au XVIIIe siècle. Parmi les œuvres les plus significatives figurent la Croix peinte de Berlinghiero, la Pietà de Matteo Civitali, des œuvres de Fra Bartolomeo et des peintures du Lucquois Pompeo Batoni.",
+        "de": "Das Nationalmuseum Villa Guinigi ist eines der wichtigsten Kunstmuseen der Stadt. Es befindet sich in einer spätgotischen Villa, die ab 1413 auf Wunsch von Paolo Guinigi, Herr von Lucca von 1400 bis 1430, erbaut wurde.\n\nDas Gebäude, ursprünglich als Vorstadtresidenz der Familie Guinigi gedacht, hat eine Fassade mit elegantem Säulengang und dreibogigen Fenstern mit Dreipassbögen: ein wichtiges Zeugnis der lucchesischen Wohnarchitektur des frühen 15. Jahrhunderts.\n\nDer Museumsrundgang erzählt die Kunstgeschichte des Gebiets anhand archäologischer Funde, Skulpturen, Gemälde und Werken aus Kirchen und Gebäuden der Stadt, von der Antike bis ins 18. Jahrhundert. Zu den bedeutendsten Werken zählen das gemalte Kreuz des Berlinghiero, die Pietà von Matteo Civitali, Werke von Fra Bartolomeo und Gemälde des Lucchesen Pompeo Batoni.",
+        "es": "El Museo Nacional de Villa Guinigi es uno de los principales museos de arte de la ciudad. Tiene su sede en una villa tardogótica construida a partir de 1413 por voluntad de Paolo Guinigi, señor de Lucca de 1400 a 1430.\n\nEl edificio, concebido como residencia suburbana de la familia Guinigi, presenta una fachada con una elegante logia y ventanas trífora con arcos trilobulados: un testimonio importante de la arquitectura residencial lucense de principios del siglo XV.\n\nEl recorrido museístico cuenta la historia artística del territorio con hallazgos arqueológicos, esculturas, pinturas y obras procedentes de iglesias y edificios de la ciudad, desde la antigüedad hasta el siglo XVIII. Entre las obras más significativas están la Cruz pintada de Berlinghiero, la Piedad de Matteo Civitali, obras de Fra Bartolomeo y pinturas del lucense Pompeo Batoni."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Fuori dalle mura",
+            "en": "Outside the walls",
+            "fr": "Hors des remparts",
+            "de": "Außerhalb der Mauern",
+            "es": "Fuera de las murallas"
+          },
+          "testo": {
+            "it": "La villa fu costruita fuori dalla cerchia muraria medievale, come residenza di rappresentanza della famiglia Guinigi, voluta da Paolo Guinigi.",
+            "en": "The villa was built outside the medieval walls as the Guinigi family's representative residence, commissioned by Paolo Guinigi.",
+            "fr": "La villa fut construite hors de l'enceinte médiévale, comme résidence de représentation de la famille Guinigi, voulue par Paolo Guinigi.",
+            "de": "Die Villa wurde außerhalb des mittelalterlichen Mauerrings als Repräsentationsresidenz der Familie Guinigi errichtet, in Auftrag gegeben von Paolo Guinigi.",
+            "es": "La villa se construyó fuera del recinto amurallado medieval, como residencia de representación de la familia Guinigi, por voluntad de Paolo Guinigi."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Dagli Etruschi al Settecento",
+            "en": "From the Etruscans to the 18th century",
+            "fr": "Des Étrusques au XVIIIe siècle",
+            "de": "Von den Etruskern bis zum 18. Jahrhundert",
+            "es": "De los etruscos al siglo XVIII"
+          },
+          "testo": {
+            "it": "La collezione comprende reperti etruschi e romani provenienti dal territorio e permette di seguire l'evoluzione artistica della città attraverso opere di numerose chiese e istituzioni.",
+            "en": "The collection includes Etruscan and Roman finds from the territory and lets visitors follow the city's artistic evolution through works from many churches and institutions.",
+            "fr": "La collection comprend des vestiges étrusques et romains provenant du territoire et permet de suivre l'évolution artistique de la ville à travers des œuvres de nombreuses églises et institutions.",
+            "de": "Die Sammlung umfasst etruskische und römische Funde aus dem Gebiet und erlaubt es, die künstlerische Entwicklung der Stadt anhand von Werken aus zahlreichen Kirchen und Einrichtungen zu verfolgen.",
+            "es": "La colección incluye hallazgos etruscos y romanos del territorio y permite seguir la evolución artística de la ciudad a través de obras de numerosas iglesias e instituciones."
+          }
+        },
+        {
+          "titolo": {
+            "it": "La Pietà di Civitali",
+            "en": "Civitali's Pietà",
+            "fr": "La Pietà de Civitali",
+            "de": "Civitalis Pietà",
+            "es": "La Piedad de Civitali"
+          },
+          "testo": {
+            "it": "La Pietà di Matteo Civitali è una delle opere più importanti della scultura rinascimentale lucchese.",
+            "en": "Matteo Civitali's Pietà is one of the most important works of Lucchese Renaissance sculpture.",
+            "fr": "La Pietà de Matteo Civitali est l'une des œuvres les plus importantes de la sculpture lucquoise de la Renaissance.",
+            "de": "Matteo Civitalis Pietà ist eines der wichtigsten Werke der lucchesischen Renaissanceskulptur.",
+            "es": "La Piedad de Matteo Civitali es una de las obras más importantes de la escultura renacentista lucense."
+          }
+        }
+      ],
+      "orari": [
+        {
+          "giorni": "mar-sab",
+          "ore": "12:00–19:30"
+        },
+        {
+          "giorni": "dom",
+          "ore": "09:00–19:30"
+        }
+      ],
+      "biglietto": {
+        "intero": 6,
+        "ridotto": 2
+      },
+      "nota": {
+        "it": "Via della Quarquonia. Lunedì chiuso; ultimo ingresso alle 18:00. Biglietto cumulativo con Palazzo Mansi 10 € (valido 3 giorni). Gratuità e agevolazioni secondo le disposizioni del Ministero della Cultura; ogni prima domenica del mese l'ingresso ai musei statali è gratuito. Gli orari possono variare: verifica il sito ufficiale prima della visita.",
+        "en": "Via della Quarquonia. Closed on Monday; last entry at 18:00. Combined ticket with Palazzo Mansi €10 (valid 3 days). Free entry and concessions according to the Ministry of Culture's rules; on the first Sunday of each month entry to state museums is free. Hours may change: check the official website before visiting.",
+        "fr": "Via della Quarquonia. Fermé le lundi ; dernière entrée à 18h00. Billet combiné avec le Palazzo Mansi 10 € (valable 3 jours). Gratuités et réductions selon les dispositions du ministère de la Culture ; le premier dimanche de chaque mois, l'entrée aux musées d'État est gratuite. Les horaires peuvent varier : vérifiez le site officiel avant la visite.",
+        "de": "Via della Quarquonia. Montags geschlossen; letzter Einlass um 18:00 Uhr. Kombiticket mit dem Palazzo Mansi 10 € (3 Tage gültig). Freier Eintritt und Ermäßigungen nach den Bestimmungen des Kulturministeriums; am ersten Sonntag im Monat ist der Eintritt in die staatlichen Museen frei. Die Zeiten können sich ändern: Vor dem Besuch die offizielle Website prüfen.",
+        "es": "Via della Quarquonia. Cerrado los lunes; última entrada a las 18:00. Entrada combinada con el Palazzo Mansi 10 € (válida 3 días). Gratuidades y reducciones según las disposiciones del Ministerio de Cultura; el primer domingo de cada mes la entrada a los museos estatales es gratuita. Los horarios pueden variar: consulta el sitio oficial antes de la visita."
+      },
+      "sito": "https://www.comune.lucca.it/vivere-il-comune/luoghi/museo-nazionale-di-villa-guinigi/",
+      "nomi": {
+        "en": "Villa Guinigi National Museum",
+        "fr": "Musée national de la Villa Guinigi",
+        "de": "Nationalmuseum Villa Guinigi",
+        "es": "Museo Nacional de Villa Guinigi"
+      },
+      "audioCollegato": null,
+      "personaggio": [
+        "paolo-guinigi",
+        "matteo-civitali"
+      ]
+    },
+    {
+      "id": "palazzo-pretorio",
+      "nome": "Palazzo Pretorio",
+      "categoria": "palazzi",
+      "sestiere": "Centro",
+      "latitudine": 43.84264,
+      "longitudine": 10.50232,
+      "descrizione": {
+        "it": "Palazzo Pretorio si affaccia sul lato meridionale di Piazza San Michele ed è uno degli edifici più significativi del Rinascimento lucchese.\n\nLe sue origini risalgono al Trecento, quando l'edificio ospitava il tribunale cittadino. Nel 1492 la Repubblica di Lucca deliberò un importante intervento di ristrutturazione e ampliamento, che portò alla struttura rinascimentale visibile oggi.\n\nLa facciata è caratterizzata da una loggia porticata al piano terreno e da una raffinata composizione di elementi in pietra e laterizio. Il palazzo è tradizionalmente associato a Matteo Civitali, a cui viene attribuito il progetto della ristrutturazione. La loggia ospita occasionalmente esposizioni e iniziative culturali.",
+        "en": "Palazzo Pretorio overlooks the southern side of Piazza San Michele and is one of the most significant buildings of the Lucchese Renaissance.\n\nIts origins go back to the 14th century, when the building housed the city court. In 1492 the Republic of Lucca decided on a major renovation and enlargement, which produced the Renaissance structure seen today.\n\nThe façade is marked by an arcaded loggia on the ground floor and a refined composition of stone and brick elements. The palace is traditionally associated with Matteo Civitali, to whom the design of the renovation is attributed. The loggia occasionally hosts exhibitions and cultural initiatives.",
+        "fr": "Le Palazzo Pretorio donne sur le côté sud de la place San Michele et est l'un des édifices les plus significatifs de la Renaissance lucquoise.\n\nSes origines remontent au XIVe siècle, quand le bâtiment abritait le tribunal de la ville. En 1492, la République de Lucques décida d'une importante rénovation et d'un agrandissement, qui donnèrent la structure renaissante visible aujourd'hui.\n\nLa façade se caractérise par une loggia à portique au rez-de-chaussée et une composition raffinée d'éléments en pierre et en brique. Le palais est traditionnellement associé à Matteo Civitali, à qui l'on attribue le projet de la rénovation. La loggia accueille occasionnellement des expositions et des initiatives culturelles.",
+        "de": "Der Palazzo Pretorio liegt an der Südseite der Piazza San Michele und ist eines der bedeutendsten Gebäude der lucchesischen Renaissance.\n\nSeine Ursprünge reichen ins 14. Jahrhundert zurück, als das Gebäude das Stadtgericht beherbergte. Im Jahr 1492 beschloss die Republik Lucca einen bedeutenden Umbau und eine Erweiterung, die zur heute sichtbaren Renaissancestruktur führten.\n\nDie Fassade zeichnet sich durch eine Bogenhalle im Erdgeschoss und eine feine Komposition aus Stein- und Backsteinelementen aus. Der Palast wird traditionell mit Matteo Civitali in Verbindung gebracht, dem der Entwurf des Umbaus zugeschrieben wird. Die Loggia beherbergt gelegentlich Ausstellungen und kulturelle Veranstaltungen.",
+        "es": "El Palazzo Pretorio da al lado sur de la Piazza San Michele y es uno de los edificios más significativos del Renacimiento lucense.\n\nSus orígenes se remontan al siglo XIV, cuando el edificio albergaba el tribunal de la ciudad. En 1492 la República de Lucca decidió una importante reforma y ampliación, que dio lugar a la estructura renacentista visible hoy.\n\nLa fachada se caracteriza por una logia porticada en la planta baja y una refinada composición de elementos de piedra y ladrillo. El palacio se asocia tradicionalmente a Matteo Civitali, a quien se atribuye el proyecto de la reforma. La logia acoge ocasionalmente exposiciones e iniciativas culturales."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Nato come tribunale",
+            "en": "Born as a court",
+            "fr": "Né comme tribunal",
+            "de": "Als Gericht entstanden",
+            "es": "Nacido como tribunal"
+          },
+          "testo": {
+            "it": "L'edificio nacque come sede del tribunale e degli uffici del podestà; la ristrutturazione rinascimentale fu deliberata nel 1492.",
+            "en": "The building began as the seat of the court and of the podestà's offices; the Renaissance renovation was decided in 1492.",
+            "fr": "Le bâtiment naquit comme siège du tribunal et des bureaux du podestat ; la rénovation renaissante fut décidée en 1492.",
+            "de": "Das Gebäude entstand als Sitz des Gerichts und der Ämter des Podestà; der Renaissance-Umbau wurde 1492 beschlossen.",
+            "es": "El edificio nació como sede del tribunal y de las oficinas del podestà; la reforma renacentista fue decidida en 1492."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Civitali, ma senza certezze",
+            "en": "Civitali, but not certain",
+            "fr": "Civitali, mais sans certitude",
+            "de": "Civitali, aber nicht gesichert",
+            "es": "Civitali, pero sin certeza"
+          },
+          "testo": {
+            "it": "L'attribuzione del progetto a Matteo Civitali è tradizionale e non va presentata come certezza assoluta. Sotto la loggia si trovano opere e testimonianze dedicate a personalità lucchesi.",
+            "en": "The attribution of the design to Matteo Civitali is traditional and should not be presented as absolute certainty. Under the loggia are works and memorials dedicated to Lucchese figures.",
+            "fr": "L'attribution du projet à Matteo Civitali est traditionnelle et ne doit pas être présentée comme une certitude absolue. Sous la loggia se trouvent des œuvres et témoignages dédiés à des personnalités lucquoises.",
+            "de": "Die Zuschreibung des Entwurfs an Matteo Civitali ist traditionell und nicht als absolute Gewissheit darzustellen. Unter der Loggia befinden sich Werke und Zeugnisse für lucchesische Persönlichkeiten.",
+            "es": "La atribución del proyecto a Matteo Civitali es tradicional y no debe presentarse como certeza absoluta. Bajo la logia se encuentran obras y testimonios dedicados a personalidades lucenses."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Il monumento a Burlamacchi",
+            "en": "The Burlamacchi monument",
+            "fr": "Le monument à Burlamacchi",
+            "de": "Das Burlamacchi-Denkmal",
+            "es": "El monumento a Burlamacchi"
+          },
+          "testo": {
+            "it": "La piazza antistante conserva al centro il monumento a Francesco Burlamacchi, opera di Ulisse Cambi inaugurata nel 1863.",
+            "en": "The square in front keeps at its centre the monument to Francesco Burlamacchi, by Ulisse Cambi, unveiled in 1863.",
+            "fr": "La place devant le palais conserve en son centre le monument à Francesco Burlamacchi, œuvre d'Ulisse Cambi inaugurée en 1863.",
+            "de": "Der Platz davor bewahrt in der Mitte das Denkmal für Francesco Burlamacchi von Ulisse Cambi, 1863 eingeweiht.",
+            "es": "La plaza frente al palacio conserva en el centro el monumento a Francesco Burlamacchi, obra de Ulisse Cambi inaugurada en 1863."
+          }
+        }
+      ],
+      "orari": null,
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Piazza San Michele. Il palazzo ospita funzioni istituzionali e non ha un normale orario di visita turistica: facciata e loggia sono visibili dalla piazza, l'accesso agli spazi interni non è garantito. Gratuito per la visita esterna; mostre o manifestazioni possono prevedere condizioni di accesso specifiche.",
+        "en": "Piazza San Michele. The palace houses institutional functions and has no normal tourist visiting hours: the façade and loggia can be seen from the square, and access to the interior is not guaranteed. Free for the exterior visit; exhibitions or events may have specific access conditions.",
+        "fr": "Piazza San Michele. Le palais abrite des fonctions institutionnelles et n'a pas d'horaires de visite touristique habituels : la façade et la loggia sont visibles depuis la place, l'accès aux espaces intérieurs n'est pas garanti. Gratuit pour la visite extérieure ; les expositions ou manifestations peuvent prévoir des conditions d'accès spécifiques.",
+        "de": "Piazza San Michele. Der Palast beherbergt institutionelle Funktionen und hat keine üblichen touristischen Besuchszeiten: Fassade und Loggia sind vom Platz aus sichtbar, der Zugang zu den Innenräumen ist nicht gewährleistet. Kostenlos für den Besuch von außen; Ausstellungen oder Veranstaltungen können besondere Zugangsbedingungen haben.",
+        "es": "Piazza San Michele. El palacio alberga funciones institucionales y no tiene un horario de visita turística habitual: la fachada y la logia son visibles desde la plaza, el acceso a los interiores no está garantizado. Gratuito para la visita exterior; las exposiciones o eventos pueden prever condiciones de acceso específicas."
+      },
+      "sito": "https://turismo.lucca.it/le-attrazioni-di-lucca/monumenti-e-piazze/piazza-san-michele/",
+      "nomi": {
+        "en": "Palazzo Pretorio",
+        "fr": "Palazzo Pretorio",
+        "de": "Palazzo Pretorio",
+        "es": "Palazzo Pretorio"
+      },
+      "audioCollegato": null,
+      "personaggio": [
+        "matteo-civitali",
+        "francesco-burlamacchi"
+      ]
+    },
+    {
+      "id": "chiesa-dei-santi-giovanni-e-reparata",
+      "nome": "Chiesa dei Santi Giovanni e Reparata",
+      "categoria": "chiese",
+      "sestiere": "Centro",
+      "latitudine": 43.8416,
+      "longitudine": 10.5015,
+      "descrizione": {
+        "it": "La Chiesa dei Santi Giovanni e Reparata è uno dei luoghi più importanti per comprendere le origini cristiane e la storia archeologica di Lucca.\n\nL'edificio sorge in un'area che ha restituito testimonianze di epoca romana, paleocristiana e medievale. Gli scavi sotto la chiesa hanno portato alla luce una complessa stratificazione di strutture, pavimenti e resti architettonici che documentano la trasformazione dell'area nei secoli.\n\nLa prima basilica cristiana risale al V secolo e fu a lungo la cattedrale della città, prima che la funzione passasse a San Martino. Il complesso comprende la chiesa, il battistero e un'area archeologica sotterranea: il percorso permette di osservare le diverse fasi edilizie.",
+        "en": "The Church of Santi Giovanni e Reparata is one of the most important places for understanding Lucca's Christian origins and archaeological history.\n\nThe building stands in an area that has yielded Roman, early Christian and medieval remains. Excavations under the church have uncovered a complex stratification of structures, floors and architectural remains that document the area's transformation over the centuries.\n\nThe first Christian basilica dates to the 5th century and for a long time was the city's cathedral, before that role passed to San Martino. The complex includes the church, the baptistery and an underground archaeological area: the route lets visitors see the different building phases.",
+        "fr": "L'église des Saints-Jean-et-Reparata est l'un des lieux les plus importants pour comprendre les origines chrétiennes et l'histoire archéologique de Lucques.\n\nL'édifice s'élève dans une zone qui a livré des vestiges de l'époque romaine, paléochrétienne et médiévale. Les fouilles sous l'église ont mis au jour une stratification complexe de structures, de sols et de restes architecturaux qui documentent la transformation de la zone au fil des siècles.\n\nLa première basilique chrétienne remonte au Ve siècle et fut longtemps la cathédrale de la ville, avant que cette fonction ne passe à San Martino. L'ensemble comprend l'église, le baptistère et une zone archéologique souterraine : le parcours permet d'observer les différentes phases de construction.",
+        "de": "Die Kirche Santi Giovanni e Reparata ist einer der wichtigsten Orte, um die christlichen Ursprünge und die archäologische Geschichte Luccas zu verstehen.\n\nDas Gebäude steht in einem Gebiet, das Zeugnisse aus römischer, frühchristlicher und mittelalterlicher Zeit geliefert hat. Die Ausgrabungen unter der Kirche haben eine komplexe Schichtung von Strukturen, Böden und Architekturresten freigelegt, die die Umgestaltung des Areals über die Jahrhunderte dokumentieren.\n\nDie erste christliche Basilika stammt aus dem 5. Jahrhundert und war lange die Kathedrale der Stadt, bevor diese Funktion auf San Martino überging. Der Komplex umfasst die Kirche, das Baptisterium und einen unterirdischen archäologischen Bereich: Der Rundgang erlaubt es, die verschiedenen Bauphasen zu betrachten.",
+        "es": "La Iglesia de los Santos Juan y Reparata es uno de los lugares más importantes para comprender los orígenes cristianos y la historia arqueológica de Lucca.\n\nEl edificio se alza en un área que ha restituido testimonios de época romana, paleocristiana y medieval. Las excavaciones bajo la iglesia han sacado a la luz una compleja estratificación de estructuras, pavimentos y restos arquitectónicos que documentan la transformación de la zona a lo largo de los siglos.\n\nLa primera basílica cristiana se remonta al siglo V y fue durante mucho tiempo la catedral de la ciudad, antes de que la función pasara a San Martino. El complejo comprende la iglesia, el baptisterio y un área arqueológica subterránea: el recorrido permite observar las distintas fases constructivas."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Prima di San Martino",
+            "en": "Before San Martino",
+            "fr": "Avant San Martino",
+            "de": "Vor San Martino",
+            "es": "Antes de San Martino"
+          },
+          "testo": {
+            "it": "Prima della costruzione dell'attuale Cattedrale di San Martino, quest'area era il principale centro episcopale cittadino; la basilica paleocristiana risale al V secolo.",
+            "en": "Before the present Cathedral of San Martino was built, this area was the city's main episcopal centre; the early Christian basilica dates to the 5th century.",
+            "fr": "Avant la construction de l'actuelle cathédrale San Martino, cette zone était le principal centre épiscopal de la ville ; la basilique paléochrétienne remonte au Ve siècle.",
+            "de": "Vor dem Bau des heutigen Doms San Martino war dieses Gebiet das wichtigste Bischofszentrum der Stadt; die frühchristliche Basilika stammt aus dem 5. Jahrhundert.",
+            "es": "Antes de la construcción de la actual catedral de San Martino, esta zona era el principal centro episcopal de la ciudad; la basílica paleocristiana se remonta al siglo V."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Strati di storia",
+            "en": "Layers of history",
+            "fr": "Strates d'histoire",
+            "de": "Geschichtsschichten",
+            "es": "Capas de historia"
+          },
+          "testo": {
+            "it": "Gli scavi hanno rivelato più livelli archeologici, dalla fase romana alle trasformazioni medievali; il battistero ha una storia architettonica strettamente legata a quella della basilica.",
+            "en": "The excavations revealed several archaeological levels, from the Roman phase to medieval transformations; the baptistery has an architectural history closely tied to that of the basilica.",
+            "fr": "Les fouilles ont révélé plusieurs niveaux archéologiques, de la phase romaine aux transformations médiévales ; le baptistère a une histoire architecturale étroitement liée à celle de la basilique.",
+            "de": "Die Ausgrabungen haben mehrere archäologische Schichten freigelegt, von der römischen Phase bis zu den mittelalterlichen Umbauten; das Baptisterium hat eine Baugeschichte, die eng mit der der Basilika verbunden ist.",
+            "es": "Las excavaciones han revelado varios niveles arqueológicos, desde la fase romana hasta las transformaciones medievales; el baptisterio tiene una historia arquitectónica estrechamente ligada a la de la basílica."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Dalla città romana a quella cristiana",
+            "en": "From the Roman to the Christian city",
+            "fr": "De la ville romaine à la ville chrétienne",
+            "de": "Von der römischen zur christlichen Stadt",
+            "es": "De la ciudad romana a la cristiana"
+          },
+          "testo": {
+            "it": "Il complesso è uno dei luoghi più adatti per capire come la città romana si trasformò nella città cristiana medievale.",
+            "en": "The complex is one of the best places to understand how the Roman city turned into the medieval Christian one.",
+            "fr": "L'ensemble est l'un des lieux les plus adaptés pour comprendre comment la ville romaine s'est transformée en ville chrétienne médiévale.",
+            "de": "Der Komplex ist einer der besten Orte, um zu verstehen, wie sich die römische Stadt in die mittelalterliche christliche Stadt verwandelte.",
+            "es": "El complejo es uno de los lugares más adecuados para entender cómo la ciudad romana se transformó en la ciudad cristiana medieval."
+          }
+        }
+      ],
+      "orari": [
+        {
+          "giorni": "lun-ven",
+          "ore": "10:00–17:00"
+        },
+        {
+          "giorni": "sab",
+          "ore": "10:00–18:00"
+        },
+        {
+          "giorni": "dom",
+          "ore": "10:00–17:00"
+        }
+      ],
+      "biglietto": {
+        "intero": 4
+      },
+      "nota": {
+        "it": "Piazza San Giovanni. Orari del Complesso Museale e Archeologico della Cattedrale; ultimo ingresso 30 minuti prima della chiusura. Biglietto intero 4 €, gratuito sotto i 6 anni e per le categorie indicate dal gestore. Biglietto combinato 10 € per Cattedrale, campanile, Museo della Cattedrale e Chiesa dei Santi Giovanni e Reparata con battistero e area archeologica. Gli orari possono variare in occasione di festività o iniziative.",
+        "en": "Piazza San Giovanni. Hours of the Cathedral Museum and Archaeological Complex; last entry 30 minutes before closing. Full ticket €4, free under 6 and for the categories listed by the operator. Combined ticket €10 for the Cathedral, bell tower, Cathedral Museum and the Church of Santi Giovanni e Reparata with baptistery and archaeological area. Hours may vary on holidays or special events.",
+        "fr": "Piazza San Giovanni. Horaires du Complexe muséal et archéologique de la cathédrale ; dernière entrée 30 minutes avant la fermeture. Billet plein tarif 4 €, gratuit pour les moins de 6 ans et pour les catégories indiquées par le gestionnaire. Billet combiné 10 € pour la cathédrale, le campanile, le Musée de la cathédrale et l'église des Saints-Jean-et-Reparata avec baptistère et zone archéologique. Les horaires peuvent varier lors des fêtes ou d'événements particuliers.",
+        "de": "Piazza San Giovanni. Zeiten des Museums- und Archäologiekomplexes des Doms; letzter Einlass 30 Minuten vor Schließung. Eintritt 4 €, kostenlos für Kinder unter 6 Jahren und für die vom Betreiber genannten Gruppen. Kombiticket 10 € für Dom, Glockenturm, Dommuseum und die Kirche Santi Giovanni e Reparata mit Baptisterium und archäologischem Bereich. Die Zeiten können an Feiertagen oder bei besonderen Veranstaltungen abweichen.",
+        "es": "Piazza San Giovanni. Horarios del Complejo Museístico y Arqueológico de la Catedral; última entrada 30 minutos antes del cierre. Entrada general 4 €, gratuita para menores de 6 años y para las categorías indicadas por el gestor. Entrada combinada 10 € para Catedral, campanario, Museo de la Catedral e Iglesia de los Santos Juan y Reparata con baptisterio y área arqueológica. Los horarios pueden variar en festivos o iniciativas especiales."
+      },
+      "sito": "https://www.comune.lucca.it/vivere-il-comune/luoghi/chiesa-dei-santi-giovanni-e-reparata/",
+      "nomi": {
+        "en": "Church of Santi Giovanni e Reparata",
+        "fr": "Église des Saints-Jean-et-Reparata",
+        "de": "Kirche Santi Giovanni e Reparata",
+        "es": "Iglesia de los Santos Juan y Reparata"
+      },
+      "audioCollegato": null,
+      "personaggio": [
+        "francesco-burlamacchi"
+      ]
+    },
+    {
+      "id": "chiesa-di-san-francesco",
+      "nome": "Chiesa di San Francesco",
+      "categoria": "chiese",
+      "sestiere": "Centro",
+      "latitudine": 43.845,
+      "longitudine": 10.5089,
+      "descrizione": {
+        "it": "La Chiesa di San Francesco è uno dei principali edifici religiosi medievali di Lucca. La sua costruzione è legata alla presenza francescana in città e si sviluppò nel Duecento e nel Trecento, con successive modifiche e ampliamenti.\n\nLa facciata, con fasce alternate di marmo bianco e pietra scura, presenta un grande rosone centrale e un profilo a capanna. L'interno, a navata unica, conserva un'atmosfera sobria e monumentale, coerente con la tradizione architettonica degli ordini mendicanti.\n\nLa chiesa è legata alla memoria di molte personalità lucchesi e ospita monumenti funebri e testimonianze artistiche di grande interesse. Tra i personaggi che vi riposano c'è Luigi Boccherini, le cui spoglie furono trasferite qui nel 1927.",
+        "en": "The Church of San Francesco is one of the main medieval religious buildings of Lucca. Its construction is tied to the Franciscan presence in the city and developed in the 13th and 14th centuries, with later changes and enlargements.\n\nThe façade, with alternating bands of white marble and dark stone, has a large central rose window and a gabled profile. The single-nave interior keeps a sober, monumental atmosphere, consistent with the architectural tradition of the mendicant orders.\n\nThe church is tied to the memory of many Lucchese figures and houses funerary monuments and artistic testimonies of great interest. Among those who rest here is Luigi Boccherini, whose remains were transferred here in 1927.",
+        "fr": "L'église San Francesco est l'un des principaux édifices religieux médiévaux de Lucques. Sa construction est liée à la présence franciscaine dans la ville et se développa aux XIIIe et XIVe siècles, avec des modifications et agrandissements ultérieurs.\n\nLa façade, aux bandes alternées de marbre blanc et de pierre sombre, présente un grand rosace central et un profil à pignon. L'intérieur, à nef unique, conserve une atmosphère sobre et monumentale, cohérente avec la tradition architecturale des ordres mendiants.\n\nL'église est liée à la mémoire de nombreuses personnalités lucquoises et abrite des monuments funéraires et des témoignages artistiques du plus grand intérêt. Parmi ceux qui y reposent figure Luigi Boccherini, dont les restes furent transférés ici en 1927.",
+        "de": "Die Kirche San Francesco ist eines der wichtigsten mittelalterlichen Sakralgebäude Luccas. Ihr Bau ist mit der Präsenz der Franziskaner in der Stadt verbunden und entwickelte sich im 13. und 14. Jahrhundert, mit späteren Änderungen und Erweiterungen.\n\nDie Fassade mit abwechselnden Streifen aus weißem Marmor und dunklem Stein zeigt eine große zentrale Fensterrose und ein Giebelprofil. Der einschiffige Innenraum bewahrt eine nüchterne, monumentale Atmosphäre, im Einklang mit der architektonischen Tradition der Bettelorden.\n\nDie Kirche ist mit der Erinnerung an viele lucchesische Persönlichkeiten verbunden und beherbergt Grabmäler und Kunstzeugnisse von großem Interesse. Zu denen, die hier ruhen, gehört Luigi Boccherini, dessen sterbliche Überreste 1927 hierher überführt wurden.",
+        "es": "La Iglesia de San Francesco es uno de los principales edificios religiosos medievales de Lucca. Su construcción está ligada a la presencia franciscana en la ciudad y se desarrolló en los siglos XIII y XIV, con modificaciones y ampliaciones posteriores.\n\nLa fachada, con bandas alternas de mármol blanco y piedra oscura, presenta un gran rosetón central y un perfil a dos aguas. El interior, de nave única, conserva una atmósfera sobria y monumental, coherente con la tradición arquitectónica de las órdenes mendicantes.\n\nLa iglesia está ligada a la memoria de muchas personalidades lucenses y alberga monumentos funerarios y testimonios artísticos de gran interés. Entre quienes descansan aquí está Luigi Boccherini, cuyos restos fueron trasladados en 1927."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Una facciata bicroma",
+            "en": "A two-tone façade",
+            "fr": "Une façade bicolore",
+            "de": "Eine zweifarbige Fassade",
+            "es": "Una fachada bicroma"
+          },
+          "testo": {
+            "it": "La costruzione si sviluppò in più fasi nel Medioevo e la facciata presenta una caratteristica bicromia marmorea.",
+            "en": "Construction proceeded in several phases in the Middle Ages and the façade shows a characteristic two-tone marble pattern.",
+            "fr": "La construction se déroula en plusieurs phases au Moyen Âge et la façade présente une bichromie de marbre caractéristique.",
+            "de": "Der Bau zog sich im Mittelalter über mehrere Phasen hin, und die Fassade zeigt eine charakteristische zweifarbige Marmorierung.",
+            "es": "La construcción se desarrolló en varias fases en la Edad Media y la fachada presenta una característica bicromía marmórea."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Monumenti funebri",
+            "en": "Funerary monuments",
+            "fr": "Monuments funéraires",
+            "de": "Grabmäler",
+            "es": "Monumentos funerarios"
+          },
+          "testo": {
+            "it": "L'interno conserva monumenti funebri dedicati a personaggi della storia lucchese. Il complesso conventuale ha avuto una nuova funzione culturale e universitaria dopo i restauri.",
+            "en": "The interior keeps funerary monuments dedicated to figures of Lucchese history. After restoration the convent complex took on a new cultural and university function.",
+            "fr": "L'intérieur conserve des monuments funéraires dédiés à des personnages de l'histoire lucquoise. Après restauration, l'ensemble conventuel a trouvé une nouvelle fonction culturelle et universitaire.",
+            "de": "Im Inneren sind Grabmäler für Persönlichkeiten der lucchesischen Geschichte erhalten. Nach der Restaurierung erhielt der Konventskomplex eine neue kulturelle und universitäre Funktion.",
+            "es": "El interior conserva monumentos funerarios dedicados a personajes de la historia lucense. Tras las restauraciones, el complejo conventual ha adquirido una nueva función cultural y universitaria."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Il ritorno di Boccherini",
+            "en": "Boccherini's return",
+            "fr": "Le retour de Boccherini",
+            "de": "Boccherinis Rückkehr",
+            "es": "El regreso de Boccherini"
+          },
+          "testo": {
+            "it": "Le spoglie di Luigi Boccherini furono trasferite qui nel 1927, dalla Spagna, dove il compositore era morto.",
+            "en": "Luigi Boccherini's remains were transferred here in 1927 from Spain, where the composer had died.",
+            "fr": "Les restes de Luigi Boccherini furent transférés ici en 1927, depuis l'Espagne, où le compositeur était mort.",
+            "de": "Luigi Boccherinis sterbliche Überreste wurden 1927 aus Spanien, wo der Komponist gestorben war, hierher überführt.",
+            "es": "Los restos de Luigi Boccherini fueron trasladados aquí en 1927 desde España, donde el compositor había muerto."
+          }
+        }
+      ],
+      "orari": [
+        {
+          "giorni": "sab-dom",
+          "ore": "10:00–19:00"
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Piazza San Francesco. Il Comune indica l'apertura gratuita il sabato, la domenica e nei festivi dalle 10:00 alle 19:00. Per visite guidate e aperture in altri giorni conviene verificare direttamente con il Complesso conventuale. Ingresso gratuito negli orari di apertura ordinaria.",
+        "en": "Piazza San Francesco. The Municipality indicates free opening on Saturdays, Sundays and holidays from 10:00 to 19:00. For guided visits and openings on other days, check directly with the convent complex. Free entry during ordinary opening hours.",
+        "fr": "Piazza San Francesco. La commune indique une ouverture gratuite le samedi, le dimanche et les jours fériés de 10h00 à 19h00. Pour les visites guidées et les ouvertures d'autres jours, mieux vaut vérifier directement auprès de l'ensemble conventuel. Entrée gratuite pendant les horaires d'ouverture ordinaires.",
+        "de": "Piazza San Francesco. Die Gemeinde nennt freie Öffnung samstags, sonntags und an Feiertagen von 10:00 bis 19:00 Uhr. Für Führungen und Öffnungen an anderen Tagen empfiehlt sich eine direkte Nachfrage beim Konventskomplex. Eintritt frei zu den regulären Öffnungszeiten.",
+        "es": "Piazza San Francesco. El Ayuntamiento indica apertura gratuita los sábados, domingos y festivos de 10:00 a 19:00. Para visitas guiadas y aperturas otros días conviene consultar directamente con el complejo conventual. Entrada gratuita en el horario de apertura ordinario."
+      },
+      "sito": "https://www.comune.lucca.it/vivere-il-comune/luoghi/chiesa-di-s-francesco/",
+      "nomi": {
+        "en": "Church of San Francesco",
+        "fr": "Église San Francesco",
+        "de": "Kirche San Francesco",
+        "es": "Iglesia de San Francesco"
+      },
+      "audioCollegato": null,
+      "personaggio": [
+        "luigi-boccherini"
+      ]
+    },
+    {
+      "id": "chiesa-dei-santi-paolino-e-donato",
+      "nome": "Chiesa dei Santi Paolino e Donato",
+      "categoria": "chiese",
+      "sestiere": "Centro",
+      "latitudine": 43.8413,
+      "longitudine": 10.501,
+      "descrizione": {
+        "it": "La Chiesa dei Santi Paolino e Donato è una delle chiese storiche di Lucca, legata alle origini cristiane della città e alla venerazione di san Paolino, tradizionalmente ricordato come primo vescovo lucchese.\n\nNel corso dei secoli l'edificio ha subito molte trasformazioni: l'aspetto attuale è il risultato di ricostruzioni e ampliamenti, con un interno ampio che riflette il gusto dell'età moderna.\n\nLa chiesa è conosciuta anche per il suo legame con la vita musicale lucchese. Qui sono state eseguite composizioni di musicisti locali, tra cui Giacomo Puccini e Alfredo Catalani, ancora giovani e legati agli ambienti musicali religiosi della città.",
+        "en": "The Church of Santi Paolino e Donato is one of Lucca's historic churches, tied to the city's Christian origins and to the veneration of Saint Paulinus, traditionally remembered as Lucca's first bishop.\n\nOver the centuries the building has undergone many transformations: its present appearance is the result of reconstructions and enlargements, with a spacious interior reflecting early modern taste.\n\nThe church is also known for its link with Lucca's musical life. Compositions by local musicians were performed here, including Giacomo Puccini and Alfredo Catalani, still young and connected to the city's religious musical circles.",
+        "fr": "L'église des Saints-Paulin-et-Donat est l'une des églises historiques de Lucques, liée aux origines chrétiennes de la ville et à la vénération de saint Paulin, traditionnellement rappelé comme premier évêque lucquois.\n\nAu fil des siècles, l'édifice a subi de nombreuses transformations : son aspect actuel est le résultat de reconstructions et d'agrandissements, avec un vaste intérieur qui reflète le goût de l'époque moderne.\n\nL'église est aussi connue pour son lien avec la vie musicale lucquoise. Des compositions de musiciens locaux y ont été exécutées, dont celles de Giacomo Puccini et d'Alfredo Catalani, encore jeunes et liés aux milieux musicaux religieux de la ville.",
+        "de": "Die Kirche Santi Paolino e Donato ist eine der historischen Kirchen Luccas, verbunden mit den christlichen Ursprüngen der Stadt und der Verehrung des heiligen Paulinus, der traditionell als erster Bischof von Lucca gilt.\n\nIm Lauf der Jahrhunderte wurde das Gebäude vielfach umgestaltet: Sein heutiges Aussehen ist das Ergebnis von Neubauten und Erweiterungen, mit einem geräumigen Innenraum im Geschmack der Neuzeit.\n\nDie Kirche ist auch für ihre Verbindung zum Musikleben Luccas bekannt. Hier wurden Kompositionen einheimischer Musiker aufgeführt, darunter von Giacomo Puccini und Alfredo Catalani, die noch jung waren und mit den kirchenmusikalischen Kreisen der Stadt verbunden waren.",
+        "es": "La Iglesia de los Santos Paolino y Donato es una de las iglesias históricas de Lucca, ligada a los orígenes cristianos de la ciudad y a la veneración de san Paulino, tradicionalmente recordado como primer obispo lucense.\n\nA lo largo de los siglos el edificio ha sufrido muchas transformaciones: su aspecto actual es el resultado de reconstrucciones y ampliaciones, con un interior amplio que refleja el gusto de la edad moderna.\n\nLa iglesia es conocida también por su vínculo con la vida musical lucense. Aquí se interpretaron composiciones de músicos locales, entre ellos Giacomo Puccini y Alfredo Catalani, aún jóvenes y ligados a los ambientes musicales religiosos de la ciudad."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Un vescovo delle origini",
+            "en": "A bishop of the origins",
+            "fr": "Un évêque des origines",
+            "de": "Ein Bischof der Anfänge",
+            "es": "Un obispo de los orígenes"
+          },
+          "testo": {
+            "it": "San Paolino è tradizionalmente ricordato come il primo vescovo di Lucca e la sua memoria è legata alle origini cristiane della città.",
+            "en": "Saint Paulinus is traditionally remembered as Lucca's first bishop, and his memory is tied to the city's Christian origins.",
+            "fr": "Saint Paulin est traditionnellement rappelé comme le premier évêque de Lucques et sa mémoire est liée aux origines chrétiennes de la ville.",
+            "de": "Der heilige Paulinus gilt traditionell als erster Bischof von Lucca, und sein Gedenken ist mit den christlichen Ursprüngen der Stadt verbunden.",
+            "es": "San Paulino es recordado tradicionalmente como el primer obispo de Lucca y su memoria está ligada a los orígenes cristianos de la ciudad."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Musica sacra",
+            "en": "Sacred music",
+            "fr": "Musique sacrée",
+            "de": "Geistliche Musik",
+            "es": "Música sacra"
+          },
+          "testo": {
+            "it": "Le chiese lucchesi furono per secoli luoghi di formazione e di esecuzione musicale. Qui si esibirono musicisti locali, tra cui il giovane Puccini e Catalani, in particolare con composizioni di musica sacra.",
+            "en": "For centuries Lucca's churches were places of musical training and performance. Local musicians performed here, including the young Puccini and Catalani, notably with sacred compositions.",
+            "fr": "Pendant des siècles, les églises de Lucques furent des lieux de formation et d'exécution musicale. Des musiciens locaux s'y produisirent, dont le jeune Puccini et Catalani, notamment avec des compositions de musique sacrée.",
+            "de": "Jahrhundertelang waren Luccas Kirchen Orte der musikalischen Ausbildung und Aufführung. Hier traten einheimische Musiker auf, darunter der junge Puccini und Catalani, besonders mit geistlichen Kompositionen.",
+            "es": "Durante siglos las iglesias de Lucca fueron lugares de formación e interpretación musical. Aquí actuaron músicos locales, entre ellos el joven Puccini y Catalani, en particular con composiciones de música sacra."
+          }
+        }
+      ],
+      "orari": [
+        {
+          "giorni": "dom",
+          "ore": "19:00"
+        }
+      ],
+      "biglietto": {
+        "gratuito": true
+      },
+      "nota": {
+        "it": "Via San Paolino. Non ha un normale orario di apertura turistica: l'apertura è sporadica; è prevista la Messa domenicale alle 19:00. Ingresso gratuito, nel rispetto delle funzioni religiose. Conviene verificare le aperture con la parrocchia.",
+        "en": "Via San Paolino. It has no regular tourist opening hours: opening is sporadic; Sunday Mass is at 19:00. Free entry, respecting religious services. It is best to check openings with the parish.",
+        "fr": "Via San Paolino. Elle n'a pas d'horaires d'ouverture touristiques réguliers : l'ouverture est sporadique ; la messe dominicale a lieu à 19h00. Entrée gratuite, dans le respect des offices religieux. Mieux vaut vérifier les ouvertures auprès de la paroisse.",
+        "de": "Via San Paolino. Es gibt keine regulären touristischen Öffnungszeiten: Die Öffnung ist sporadisch; die Sonntagsmesse findet um 19:00 Uhr statt. Eintritt frei, unter Beachtung der Gottesdienste. Öffnungen am besten bei der Pfarrei erfragen.",
+        "es": "Via San Paolino. No tiene un horario de apertura turística regular: la apertura es esporádica; la misa dominical es a las 19:00. Entrada gratuita, respetando las celebraciones religiosas. Conviene comprobar las aperturas con la parroquia."
+      },
+      "sito": "https://turismo.lucca.it/le-attrazioni-di-lucca/chiese/chiesa-dei-ss-paolino-e-donato/",
+      "nomi": {
+        "en": "Church of Santi Paolino e Donato",
+        "fr": "Église des Saints-Paulin-et-Donat",
+        "de": "Kirche Santi Paolino e Donato",
+        "es": "Iglesia de los Santos Paolino y Donato"
+      },
+      "audioCollegato": null,
+      "personaggio": [
+        "giacomo-puccini",
+        "alfredo-catalani"
+      ]
+    },
+    {
+      "id": "istituto-superiore-di-studi-musicali-luigi-boccherini",
+      "nome": "Istituto Superiore di Studi Musicali Luigi Boccherini",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.8429,
+      "longitudine": 10.503,
+      "descrizione": {
+        "it": "L'Istituto Superiore di Studi Musicali Luigi Boccherini è la principale istituzione musicale di alta formazione della città. Si trova in Piazza del Suffragio, nel centro storico, e porta il nome del grande compositore lucchese Luigi Boccherini.\n\nL'istituto affonda le sue radici nell'Ottocento: fu fondato nel 1842 dal compositore Giovanni Pacini, con il sostegno del duca Carlo Ludovico di Borbone, come scuola musicale cittadina. Nei decenni successivi formò generazioni di musicisti: tra i suoi allievi più illustri ci furono Alfredo Catalani e Giacomo Puccini.\n\nOggi è un'istituzione di alta formazione artistica e musicale, con corsi, concerti e attività didattiche: non è un museo e non offre un percorso di visita aperto al pubblico.",
+        "en": "The Luigi Boccherini Higher Institute of Musical Studies is the city's main institution of advanced musical education. It is in Piazza del Suffragio, in the old town, and bears the name of the great Lucchese composer Luigi Boccherini.\n\nThe institute has roots in the 19th century: it was founded in 1842 by the composer Giovanni Pacini, with the support of Duke Carlo Ludovico of Bourbon, as the city's music school. In the following decades it trained generations of musicians: among its most illustrious pupils were Alfredo Catalani and Giacomo Puccini.\n\nToday it is an institution of higher artistic and musical education, with courses, concerts and teaching activities: it is not a museum and offers no visiting route open to the public.",
+        "fr": "L'Institut supérieur d'études musicales Luigi Boccherini est la principale institution de formation musicale supérieure de la ville. Il se trouve place du Suffragio, dans le centre historique, et porte le nom du grand compositeur lucquois Luigi Boccherini.\n\nL'institut plonge ses racines dans le XIXe siècle : il fut fondé en 1842 par le compositeur Giovanni Pacini, avec le soutien du duc Carlo Ludovico de Bourbon, comme école de musique de la ville. Dans les décennies suivantes, il forma des générations de musiciens : parmi ses élèves les plus illustres figurent Alfredo Catalani et Giacomo Puccini.\n\nAujourd'hui, c'est une institution de formation artistique et musicale supérieure, avec cours, concerts et activités d'enseignement : ce n'est pas un musée et il n'offre pas de parcours de visite ouvert au public.",
+        "de": "Das Höhere Institut für Musikstudien Luigi Boccherini ist die wichtigste Einrichtung der musikalischen Hochschulbildung der Stadt. Es liegt an der Piazza del Suffragio in der Altstadt und trägt den Namen des großen lucchesischen Komponisten Luigi Boccherini.\n\nDas Institut hat seine Wurzeln im 19. Jahrhundert: Es wurde 1842 vom Komponisten Giovanni Pacini mit Unterstützung von Herzog Carlo Ludovico von Bourbon als städtische Musikschule gegründet. In den folgenden Jahrzehnten bildete es Generationen von Musikern aus: Zu seinen berühmtesten Schülern gehörten Alfredo Catalani und Giacomo Puccini.\n\nHeute ist es eine Einrichtung der künstlerischen und musikalischen Hochschulbildung mit Kursen, Konzerten und Lehrveranstaltungen: Es ist kein Museum und bietet keinen öffentlichen Besichtigungsrundgang.",
+        "es": "El Instituto Superior de Estudios Musicales Luigi Boccherini es la principal institución de formación musical superior de la ciudad. Se encuentra en la Piazza del Suffragio, en el casco antiguo, y lleva el nombre del gran compositor lucense Luigi Boccherini.\n\nEl instituto tiene raíces en el siglo XIX: fue fundado en 1842 por el compositor Giovanni Pacini, con el apoyo del duque Carlo Ludovico de Borbón, como escuela de música de la ciudad. En las décadas siguientes formó generaciones de músicos: entre sus alumnos más ilustres estuvieron Alfredo Catalani y Giacomo Puccini.\n\nHoy es una institución de enseñanza artística y musical superior, con cursos, conciertos y actividades didácticas: no es un museo y no ofrece un recorrido de visita abierto al público."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Fondato da Pacini",
+            "en": "Founded by Pacini",
+            "fr": "Fondé par Pacini",
+            "de": "Von Pacini gegründet",
+            "es": "Fundado por Pacini"
+          },
+          "testo": {
+            "it": "Giovanni Pacini, compositore originario di Catania ma legato a Lucca, fondò la scuola nel 1842.",
+            "en": "Giovanni Pacini, a composer born in Catania but tied to Lucca, founded the school in 1842.",
+            "fr": "Giovanni Pacini, compositeur originaire de Catane mais lié à Lucques, fonda l'école en 1842.",
+            "de": "Giovanni Pacini, ein aus Catania stammender, aber mit Lucca verbundener Komponist, gründete die Schule 1842.",
+            "es": "Giovanni Pacini, compositor originario de Catania pero ligado a Lucca, fundó la escuela en 1842."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Una scuola di grandi allievi",
+            "en": "A school of great pupils",
+            "fr": "Une école de grands élèves",
+            "de": "Eine Schule großer Schüler",
+            "es": "Una escuela de grandes alumnos"
+          },
+          "testo": {
+            "it": "Tra i suoi allievi ci furono Alfredo Catalani e Giacomo Puccini. Il nome di Boccherini lega l'istituto alla più alta tradizione musicale della città.",
+            "en": "Its pupils included Alfredo Catalani and Giacomo Puccini. The name of Boccherini ties the institute to the city's highest musical tradition.",
+            "fr": "Parmi ses élèves figurent Alfredo Catalani et Giacomo Puccini. Le nom de Boccherini lie l'institut à la plus haute tradition musicale de la ville.",
+            "de": "Zu seinen Schülern zählten Alfredo Catalani und Giacomo Puccini. Der Name Boccherinis verbindet das Institut mit der höchsten musikalischen Tradition der Stadt.",
+            "es": "Entre sus alumnos estuvieron Alfredo Catalani y Giacomo Puccini. El nombre de Boccherini une el instituto a la más alta tradición musical de la ciudad."
+          }
+        }
+      ],
+      "orari": null,
+      "biglietto": null,
+      "nota": {
+        "it": "Piazza del Suffragio. Istituto di formazione musicale: non è un museo e non ha orari di visita turistica. L'accesso è legato a lezioni, concerti ed eventi. Per informazioni e appuntamenti consulta il sito ufficiale.",
+        "en": "Piazza del Suffragio. A music education institute: it is not a museum and has no tourist visiting hours. Access is tied to lessons, concerts and events. For information and appointments, check the official website.",
+        "fr": "Piazza del Suffragio. Institut de formation musicale : ce n'est pas un musée et il n'a pas d'horaires de visite touristique. L'accès est lié aux cours, concerts et événements. Pour informations et rendez-vous, consultez le site officiel.",
+        "de": "Piazza del Suffragio. Musikbildungsinstitut: kein Museum und ohne touristische Besuchszeiten. Der Zugang ist an Unterricht, Konzerte und Veranstaltungen gebunden. Informationen und Termine auf der offiziellen Website.",
+        "es": "Piazza del Suffragio. Instituto de formación musical: no es un museo y no tiene horarios de visita turística. El acceso está ligado a clases, conciertos y eventos. Para información y citas, consulta el sitio oficial."
+      },
+      "sito": "https://www.boccherini.it",
+      "nomi": {
+        "en": "Luigi Boccherini Higher Institute of Musical Studies",
+        "fr": "Institut supérieur d'études musicales Luigi Boccherini",
+        "de": "Höheres Institut für Musikstudien Luigi Boccherini",
+        "es": "Instituto Superior de Estudios Musicales Luigi Boccherini"
+      },
+      "audioCollegato": null,
+      "personaggio": [
+        "carlo-ludovico-di-borbone",
+        "giacomo-puccini",
+        "alfredo-catalani"
+      ]
+    },
+    {
+      "id": "complesso-di-san-micheletto-fondazione-ragghianti",
+      "nome": "Complesso monumentale di San Micheletto – Fondazione Ragghianti",
+      "categoria": "altri",
+      "sestiere": "Centro",
+      "latitudine": 43.8453,
+      "longitudine": 10.5091,
+      "descrizione": {
+        "it": "Il Complesso monumentale di San Micheletto è la sede della Fondazione Centro Studi sull'Arte Licia e Carlo Ludovico Ragghianti. Si trova nel centro storico di Lucca, in un edificio di origine medievale legato all'antica chiesa di San Michele.\n\nIl complesso fu per secoli luogo religioso e conventuale e ha attraversato diverse trasformazioni; oggi è un centro di ricerca, mostre e attività culturali dedicato alla storia dell'arte e alla cultura visiva.\n\nLa Fondazione porta il nome di Carlo Ludovico Ragghianti, storico dell'arte, intellettuale e protagonista della Resistenza, e di sua moglie Licia. Ospita la biblioteca, l'archivio e le collezioni, oltre a mostre temporanee e iniziative di studio.",
+        "en": "The San Micheletto Monumental Complex is the seat of the Licia and Carlo Ludovico Ragghianti Art Studies Centre Foundation. It stands in Lucca's old town, in a building of medieval origin linked to the ancient church of San Michele.\n\nFor centuries the complex was a religious and conventual site and went through several transformations; today it is a centre for research, exhibitions and cultural activities devoted to art history and visual culture.\n\nThe Foundation bears the name of Carlo Ludovico Ragghianti, art historian, intellectual and protagonist of the Resistance, and of his wife Licia. It houses the library, the archive and the collections, as well as temporary exhibitions and study initiatives.",
+        "fr": "L'ensemble monumental de San Micheletto est le siège de la Fondation Centre d'études sur l'art Licia et Carlo Ludovico Ragghianti. Il se trouve dans le centre historique de Lucques, dans un bâtiment d'origine médiévale lié à l'ancienne église de San Michele.\n\nL'ensemble fut pendant des siècles un lieu religieux et conventuel et connut plusieurs transformations ; aujourd'hui, c'est un centre de recherche, d'expositions et d'activités culturelles consacré à l'histoire de l'art et à la culture visuelle.\n\nLa Fondation porte le nom de Carlo Ludovico Ragghianti, historien de l'art, intellectuel et protagoniste de la Résistance, et de son épouse Licia. Elle abrite la bibliothèque, les archives et les collections, ainsi que des expositions temporaires et des initiatives d'étude.",
+        "de": "Der Denkmalkomplex San Micheletto ist Sitz der Stiftung Studienzentrum für Kunst Licia und Carlo Ludovico Ragghianti. Er liegt in der Altstadt von Lucca, in einem Gebäude mittelalterlichen Ursprungs, das mit der alten Kirche San Michele verbunden ist.\n\nDer Komplex war jahrhundertelang ein religiöser und klösterlicher Ort und durchlief mehrere Umgestaltungen; heute ist er ein Zentrum für Forschung, Ausstellungen und kulturelle Aktivitäten zu Kunstgeschichte und visueller Kultur.\n\nDie Stiftung trägt den Namen von Carlo Ludovico Ragghianti, Kunsthistoriker, Intellektueller und Protagonist der Resistenza, und seiner Frau Licia. Sie beherbergt die Bibliothek, das Archiv und die Sammlungen sowie Wechselausstellungen und Studienveranstaltungen.",
+        "es": "El Complejo monumental de San Micheletto es la sede de la Fundación Centro de Estudios sobre el Arte Licia y Carlo Ludovico Ragghianti. Se encuentra en el casco antiguo de Lucca, en un edificio de origen medieval ligado a la antigua iglesia de San Michele.\n\nEl complejo fue durante siglos un lugar religioso y conventual y pasó por varias transformaciones; hoy es un centro de investigación, exposiciones y actividades culturales dedicado a la historia del arte y la cultura visual.\n\nLa Fundación lleva el nombre de Carlo Ludovico Ragghianti, historiador del arte, intelectual y protagonista de la Resistencia, y de su esposa Licia. Alberga la biblioteca, el archivo y las colecciones, además de exposiciones temporales e iniciativas de estudio."
+      },
+      "lo_sapevi_che": [
+        {
+          "titolo": {
+            "it": "Un centro per l'arte",
+            "en": "A centre for art",
+            "fr": "Un centre pour l'art",
+            "de": "Ein Zentrum für die Kunst",
+            "es": "Un centro para el arte"
+          },
+          "testo": {
+            "it": "La Fondazione è un punto di riferimento per gli studi di storia dell'arte e per la cultura visiva, con biblioteca specializzata e archivio.",
+            "en": "The Foundation is a reference point for art-history studies and visual culture, with a specialised library and archive.",
+            "fr": "La Fondation est un point de référence pour les études d'histoire de l'art et la culture visuelle, avec une bibliothèque spécialisée et des archives.",
+            "de": "Die Stiftung ist ein Bezugspunkt für kunstgeschichtliche Studien und visuelle Kultur, mit spezialisierter Bibliothek und Archiv.",
+            "es": "La Fundación es un punto de referencia para los estudios de historia del arte y la cultura visual, con biblioteca especializada y archivo."
+          }
+        },
+        {
+          "titolo": {
+            "it": "Mostre",
+            "en": "Exhibitions",
+            "fr": "Expositions",
+            "de": "Ausstellungen",
+            "es": "Exposiciones"
+          },
+          "testo": {
+            "it": "Il complesso ospita mostre temporanee: «Lo spazio esteso. Percorsi d'arte negli anni Ottanta» è in programma dal 14 novembre 2026 al 10 gennaio 2027.",
+            "en": "The complex hosts temporary exhibitions: \"Lo spazio esteso. Percorsi d'arte negli anni Ottanta\" runs from 14 November 2026 to 10 January 2027.",
+            "fr": "L'ensemble accueille des expositions temporaires : « Lo spazio esteso. Percorsi d'arte negli anni Ottanta » est programmée du 14 novembre 2026 au 10 janvier 2027.",
+            "de": "Der Komplex beherbergt Wechselausstellungen: „Lo spazio esteso. Percorsi d'arte negli anni Ottanta“ läuft vom 14. November 2026 bis 10. Januar 2027.",
+            "es": "El complejo acoge exposiciones temporales: «Lo spazio esteso. Percorsi d'arte negli anni Ottanta» está programada del 14 de noviembre de 2026 al 10 de enero de 2027."
+          }
+        }
+      ],
+      "orari": [
+        {
+          "giorni": "lun-ven",
+          "ore": "09:00–13:00 · 15:00–18:00"
+        }
+      ],
+      "biglietto": {
+        "intero": 7,
+        "ridotto": 4
+      },
+      "nota": {
+        "it": "Via San Micheletto 3. Segreteria: lunedì–venerdì 9:00–13:00 e 15:00–18:00; biblioteca: lunedì–venerdì 15:00–18:00 (martedì anche 9:00–13:00). Biglietto per la mostra in corso: intero 7 €, ridotto 4 €. Gli orari di apertura delle mostre possono differire: verifica il sito ufficiale.",
+        "en": "Via San Micheletto 3. Secretary's office: Monday–Friday 9:00–13:00 and 15:00–18:00; library: Monday–Friday 15:00–18:00 (Tuesday also 9:00–13:00). Ticket for the current exhibition: full €7, reduced €4. Exhibition opening hours may differ: check the official website.",
+        "fr": "Via San Micheletto 3. Secrétariat : du lundi au vendredi 9h00–13h00 et 15h00–18h00 ; bibliothèque : du lundi au vendredi 15h00–18h00 (le mardi aussi 9h00–13h00). Billet pour l'exposition en cours : plein tarif 7 €, tarif réduit 4 €. Les horaires des expositions peuvent différer : vérifiez le site officiel.",
+        "de": "Via San Micheletto 3. Sekretariat: Montag–Freitag 9:00–13:00 und 15:00–18:00 Uhr; Bibliothek: Montag–Freitag 15:00–18:00 Uhr (dienstags auch 9:00–13:00). Eintritt zur laufenden Ausstellung: 7 €, ermäßigt 4 €. Die Öffnungszeiten der Ausstellungen können abweichen: offizielle Website prüfen.",
+        "es": "Via San Micheletto 3. Secretaría: lunes a viernes 9:00–13:00 y 15:00–18:00; biblioteca: lunes a viernes 15:00–18:00 (martes también 9:00–13:00). Entrada a la exposición en curso: general 7 €, reducida 4 €. Los horarios de las exposiciones pueden diferir: consulta el sitio oficial."
+      },
+      "sito": "https://www.fondazioneragghianti.it",
+      "nomi": {
+        "en": "San Micheletto Monumental Complex – Ragghianti Foundation",
+        "fr": "Ensemble monumental de San Micheletto – Fondation Ragghianti",
+        "de": "Denkmalkomplex San Micheletto – Stiftung Ragghianti",
+        "es": "Complejo monumental de San Micheletto – Fundación Ragghianti"
+      },
+      "audioCollegato": null,
+      "personaggio": [
+        "carlo-ludovico-ragghianti"
       ]
     }
   ]

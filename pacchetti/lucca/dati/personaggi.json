@@ -1003,8 +1003,27 @@
      "Contó la peste de 1374: sus novelas se introducen con un marco narrativo que evoca la peste y una brigada de personas obligadas a alejarse de Lucca. La peste se convierte así en el telón de fondo de relatos que reflexionan sobre la sociedad de la época."
     ]
    },
-   "luoghi": [],
-   "luoghiNote": {},
+   "luoghi": [
+    "archivio-di-stato-di-lucca"
+   ],
+   "luoghiNote": {
+    "archivio-di-stato-di-lucca": {
+     "tipo": {
+      "it": "Le Croniche",
+      "en": "The Chronicles",
+      "fr": "Les Chroniques",
+      "de": "Die Chroniken",
+      "es": "Las Crónicas"
+     },
+     "testo": {
+      "it": "L'Archivio conserva il patrimonio documentario della città in cui visse e che raccontò nelle sue Croniche.",
+      "en": "The Archives preserve the documentary heritage of the city in which he lived and which he described in his Chronicles.",
+      "fr": "Les Archives conservent le patrimoine documentaire de la ville où il vécut et qu'il raconta dans ses Chroniques.",
+      "de": "Das Archiv bewahrt das Dokumentenerbe der Stadt, in der er lebte und die er in seinen Chroniken beschrieb.",
+      "es": "El Archivo conserva el patrimonio documental de la ciudad en la que vivió y que narró en sus Crónicas."
+     }
+    }
+   },
    "collegati": [
     {
      "id": "paolo-guinigi",
@@ -1119,7 +1138,8 @@
    },
    "luoghi": [
     "torre-guinigi",
-    "cattedrale-di-san-martino"
+    "cattedrale-di-san-martino",
+    "museo-nazionale-di-villa-guinigi"
    ],
    "luoghiNote": {
     "torre-guinigi": {
@@ -1152,6 +1172,22 @@
       "fr": "Paolo commanda à Jacopo della Quercia le monument funéraire de son épouse. C'est l'un des témoignages les plus importants de son mécénat.",
       "de": "Paolo gab bei Jacopo della Quercia das Grabmal seiner Frau in Auftrag. Es ist eines der wichtigsten Zeugnisse seines Mäzenatentums.",
       "es": "Paolo encargó a Jacopo della Quercia el monumento funerario de su esposa. Es uno de los testimonios más importantes de su mecenazgo."
+     }
+    },
+    "museo-nazionale-di-villa-guinigi": {
+     "tipo": {
+      "it": "La villa di Paolo",
+      "en": "Paolo's villa",
+      "fr": "La villa de Paolo",
+      "de": "Paolos Villa",
+      "es": "La villa de Paolo"
+     },
+     "testo": {
+      "it": "La villa fu costruita a partire dal 1413 per sua volontà, fuori dalle mura medievali.",
+      "en": "The villa was built from 1413 at his wish, outside the medieval walls.",
+      "fr": "La villa fut construite à partir de 1413 par sa volonté, hors des remparts médiévaux.",
+      "de": "Die Villa wurde ab 1413 auf seinen Wunsch außerhalb der mittelalterlichen Mauern errichtet.",
+      "es": "La villa se construyó a partir de 1413 por su voluntad, fuera de las murallas medievales."
      }
     }
    },
@@ -1263,7 +1299,10 @@
     ]
    },
    "luoghi": [
-    "cattedrale-di-san-martino"
+    "cattedrale-di-san-martino",
+    "museo-nazionale-di-villa-guinigi",
+    "palazzo-pretorio",
+    "palazzo-ducale"
    ],
    "luoghiNote": {
     "cattedrale-di-san-martino": {
@@ -1280,6 +1319,54 @@
       "fr": "C'est le lieu le plus important pour connaître Civitali. On y trouve certaines de ses œuvres principales, dont l'autel de San Regolo et la chapelle du Volto Santo.",
       "de": "Es ist der wichtigste Ort, um Civitali kennenzulernen. Hier befinden sich einige seiner Hauptwerke, darunter der Altar des San Regolo und die Kapelle des Volto Santo.",
       "es": "Es el lugar más importante para conocer a Civitali. Aquí se encuentran algunas de sus obras principales, entre ellas el altar de San Regolo y la capilla del Volto Santo."
+     }
+    },
+    "museo-nazionale-di-villa-guinigi": {
+     "tipo": {
+      "it": "La Pietà",
+      "en": "The Pietà",
+      "fr": "La Pietà",
+      "de": "Die Pietà",
+      "es": "La Piedad"
+     },
+     "testo": {
+      "it": "Il museo conserva la sua Pietà, una delle opere più importanti della scultura rinascimentale lucchese.",
+      "en": "The museum keeps his Pietà, one of the most important works of Lucchese Renaissance sculpture.",
+      "fr": "Le musée conserve sa Pietà, l'une des œuvres les plus importantes de la sculpture lucquoise de la Renaissance.",
+      "de": "Das Museum bewahrt seine Pietà, eines der wichtigsten Werke der lucchesischen Renaissanceskulptur.",
+      "es": "El museo conserva su Piedad, una de las obras más importantes de la escultura renacentista lucense."
+     }
+    },
+    "palazzo-pretorio": {
+     "tipo": {
+      "it": "Attribuzione tradizionale",
+      "en": "Traditional attribution",
+      "fr": "Attribution traditionnelle",
+      "de": "Traditionelle Zuschreibung",
+      "es": "Atribución tradicional"
+     },
+     "testo": {
+      "it": "La ristrutturazione rinascimentale del palazzo è tradizionalmente attribuita a lui.",
+      "en": "The palace's Renaissance renovation is traditionally attributed to him.",
+      "fr": "La rénovation renaissante du palais lui est traditionnellement attribuée.",
+      "de": "Der Renaissance-Umbau des Palastes wird ihm traditionell zugeschrieben.",
+      "es": "La reforma renacentista del palacio se le atribuye tradicionalmente."
+     }
+    },
+    "palazzo-ducale": {
+     "tipo": {
+      "it": "Palazzo Ducale – Cappella Palatina",
+      "en": "Ducal Palace – Palatine Chapel",
+      "fr": "Palais Ducal – Chapelle Palatine",
+      "de": "Herzogspalast – Cappella Palatina",
+      "es": "Palacio Ducal – Capilla Palatina"
+     },
+     "testo": {
+      "it": "Nella Cappella Palatina all'interno del palazzo si conserva un'opera legata alla sua attività.",
+      "en": "In the Palatine Chapel inside the palace is a work linked to his activity.",
+      "fr": "Dans la Chapelle Palatine à l'intérieur du palais se conserve une œuvre liée à son activité.",
+      "de": "In der Cappella Palatina im Inneren des Palastes befindet sich ein mit seinem Wirken verbundenes Werk.",
+      "es": "En la Capilla Palatina, en el interior del palacio, se conserva una obra ligada a su actividad."
      }
     }
    },
@@ -1369,8 +1456,61 @@
      "Un proceso bajo autoridad imperial: su historia muestra los límites de la autonomía lucense en el siglo XVI. Aun siendo una República independiente, Lucca debía moverse en un sistema dominado por potencias mucho mayores, como el Imperio y el Ducado de Florencia."
     ]
    },
-   "luoghi": [],
-   "luoghiNote": {},
+   "luoghi": [
+    "palazzo-pretorio",
+    "piazza-e-chiesa-di-san-michele-in-foro",
+    "chiesa-dei-santi-giovanni-e-reparata"
+   ],
+   "luoghiNote": {
+    "palazzo-pretorio": {
+     "tipo": {
+      "it": "Il monumento",
+      "en": "The monument",
+      "fr": "Le monument",
+      "de": "Das Denkmal",
+      "es": "El monumento"
+     },
+     "testo": {
+      "it": "Nella piazza davanti al palazzo sorge il monumento a lui dedicato, opera di Ulisse Cambi, inaugurato nel 1863.",
+      "en": "In the square in front of the palace stands the monument to him by Ulisse Cambi, unveiled in 1863.",
+      "fr": "Sur la place devant le palais se dresse le monument qui lui est dédié, œuvre d'Ulisse Cambi, inauguré en 1863.",
+      "de": "Auf dem Platz vor dem Palast steht das ihm gewidmete Denkmal von Ulisse Cambi, 1863 eingeweiht.",
+      "es": "En la plaza frente al palacio se alza el monumento dedicado a él, obra de Ulisse Cambi, inaugurado en 1863."
+     }
+    },
+    "piazza-e-chiesa-di-san-michele-in-foro": {
+     "tipo": {
+      "it": "Il monumento",
+      "en": "The monument",
+      "fr": "Le monument",
+      "de": "Das Denkmal",
+      "es": "El monumento"
+     },
+     "testo": {
+      "it": "La statua che lo ricorda si trova al centro di Piazza San Michele.",
+      "en": "The statue commemorating him stands at the centre of Piazza San Michele.",
+      "fr": "La statue qui le commémore se trouve au centre de la place San Michele.",
+      "de": "Die Statue, die an ihn erinnert, steht in der Mitte der Piazza San Michele.",
+      "es": "La estatua que lo recuerda se encuentra en el centro de la Piazza San Michele."
+     }
+    },
+    "chiesa-dei-santi-giovanni-e-reparata": {
+     "tipo": {
+      "it": "Il battesimo",
+      "en": "The baptism",
+      "fr": "Le baptême",
+      "de": "Die Taufe",
+      "es": "El bautismo"
+     },
+     "testo": {
+      "it": "Fu battezzato il 18 settembre 1498 nella chiesa di San Giovanni, il battistero legato a questo complesso.",
+      "en": "He was baptised on 18 September 1498 in the church of San Giovanni, the baptistery tied to this complex.",
+      "fr": "Il fut baptisé le 18 septembre 1498 dans l'église San Giovanni, le baptistère lié à cet ensemble.",
+      "de": "Er wurde am 18. September 1498 in der Kirche San Giovanni getauft, dem mit diesem Komplex verbundenen Baptisterium.",
+      "es": "Fue bautizado el 18 de septiembre de 1498 en la iglesia de San Giovanni, el baptisterio ligado a este complejo."
+     }
+    }
+   },
    "collegati": [],
    "ritratto": {
     "autore": "Statua in piazza San Michele, Lucca; foto da Wikimedia Commons",
@@ -1457,8 +1597,27 @@
      "El regreso a Lucca: en 1927 sus restos fueron trasladados a la iglesia de San Francesco, donde hoy reposa."
     ]
    },
-   "luoghi": [],
-   "luoghiNote": {},
+   "luoghi": [
+    "chiesa-di-san-francesco"
+   ],
+   "luoghiNote": {
+    "chiesa-di-san-francesco": {
+     "tipo": {
+      "it": "Le spoglie",
+      "en": "His remains",
+      "fr": "Ses restes",
+      "de": "Seine sterblichen Überreste",
+      "es": "Sus restos"
+     },
+     "testo": {
+      "it": "Le sue spoglie furono trasferite qui nel 1927, dalla Spagna dove era morto.",
+      "en": "His remains were transferred here in 1927 from Spain, where he had died.",
+      "fr": "Ses restes furent transférés ici en 1927, depuis l'Espagne où il était mort.",
+      "de": "Seine sterblichen Überreste wurden 1927 aus Spanien, wo er gestorben war, hierher überführt.",
+      "es": "Sus restos fueron trasladados aquí en 1927 desde España, donde había muerto."
+     }
+    }
+   },
    "collegati": [],
    "ritratto": {
     "autore": "Pompeo Batoni (dettaglio)",
@@ -1552,7 +1711,9 @@
    },
    "luoghi": [
     "piazza-napoleone",
-    "mura-urbane-di-lucca"
+    "mura-urbane-di-lucca",
+    "palazzo-ducale",
+    "porta-elisa"
    ],
    "luoghiNote": {
     "piazza-napoleone": {
@@ -1585,6 +1746,38 @@
       "fr": "Pendant son gouvernement, le projet de transformer les Remparts en promenade publique fut lancé.",
       "de": "Während ihrer Regierung begann das Projekt, die Mauern in eine öffentliche Promenade zu verwandeln.",
       "es": "Durante su gobierno se inició el proyecto de transformar las Murallas en paseo público."
+     }
+    },
+    "palazzo-ducale": {
+     "tipo": {
+      "it": "Residenza",
+      "en": "Residence",
+      "fr": "Résidence",
+      "de": "Residenz",
+      "es": "Residencia"
+     },
+     "testo": {
+      "it": "Il palazzo fu la sua residenza di principessa di Lucca; sotto di lei fu creata anche la vicina Piazza Napoleone.",
+      "en": "The palace was her residence as princess of Lucca; the nearby Piazza Napoleone was also created under her.",
+      "fr": "Le palais fut sa résidence de princesse de Lucques ; la proche place Napoléon fut aussi créée sous son règne.",
+      "de": "Der Palast war ihre Residenz als Fürstin von Lucca; unter ihr entstand auch die nahe Piazza Napoleone.",
+      "es": "El palacio fue su residencia como princesa de Lucca; bajo su gobierno se creó también la cercana Piazza Napoleone."
+     }
+    },
+    "porta-elisa": {
+     "tipo": {
+      "it": "La porta che porta il suo nome",
+      "en": "The gate bearing her name",
+      "fr": "La porte qui porte son nom",
+      "de": "Das Tor mit ihrem Namen",
+      "es": "La puerta que lleva su nombre"
+     },
+     "testo": {
+      "it": "Fu costruita tra il 1809 e il 1811 per sua volontà e ne porta il nome.",
+      "en": "It was built between 1809 and 1811 at her wish and bears her name.",
+      "fr": "Elle fut construite entre 1809 et 1811 par sa volonté et porte son nom.",
+      "de": "Es wurde zwischen 1809 und 1811 auf ihren Wunsch errichtet und trägt ihren Namen.",
+      "es": "Se construyó entre 1809 y 1811 por su voluntad y lleva su nombre."
      }
     }
    },
@@ -1701,7 +1894,10 @@
     ]
    },
    "luoghi": [
-    "piazza-napoleone"
+    "piazza-napoleone",
+    "palazzo-ducale",
+    "acquedotto-del-nottolini",
+    "archivio-di-stato-di-lucca"
    ],
    "luoghiNote": {
     "piazza-napoleone": {
@@ -1718,6 +1914,54 @@
       "fr": "La place abrite le monument à Maria Luisa, œuvre de Lorenzo Bartolini.",
       "de": "Auf dem Platz steht das Denkmal für Maria Luisa, ein Werk von Lorenzo Bartolini.",
       "es": "La plaza alberga el monumento a Maria Luisa, obra de Lorenzo Bartolini."
+     }
+    },
+    "palazzo-ducale": {
+     "tipo": {
+      "it": "Sede della corte",
+      "en": "Seat of the court",
+      "fr": "Siège de la cour",
+      "de": "Sitz des Hofes",
+      "es": "Sede de la corte"
+     },
+     "testo": {
+      "it": "Il palazzo fu la sede della sua corte e del governo del ducato.",
+      "en": "The palace was the seat of her court and of the duchy's government.",
+      "fr": "Le palais fut le siège de sa cour et du gouvernement du duché.",
+      "de": "Der Palast war Sitz ihres Hofes und der Regierung des Herzogtums.",
+      "es": "El palacio fue la sede de su corte y del gobierno del ducado."
+     }
+    },
+    "acquedotto-del-nottolini": {
+     "tipo": {
+      "it": "L'opera che volle",
+      "en": "The work she commissioned",
+      "fr": "L'ouvrage qu'elle voulut",
+      "de": "Das von ihr gewollte Werk",
+      "es": "La obra que quiso"
+     },
+     "testo": {
+      "it": "Ne deliberò la costruzione nel 1822, affidandone il progetto a Lorenzo Nottolini.",
+      "en": "She decreed its construction in 1822, entrusting the design to Lorenzo Nottolini.",
+      "fr": "Elle en décida la construction en 1822, confiant le projet à Lorenzo Nottolini.",
+      "de": "Sie beschloss 1822 den Bau und vertraute den Entwurf Lorenzo Nottolini an.",
+      "es": "Decidió su construcción en 1822, confiando el proyecto a Lorenzo Nottolini."
+     }
+    },
+    "archivio-di-stato-di-lucca": {
+     "tipo": {
+      "it": "Il palazzo per l'Archivio",
+      "en": "The palace for the Archives",
+      "fr": "Le palais pour les Archives",
+      "de": "Der Palast für das Archiv",
+      "es": "El palacio para el Archivo"
+     },
+     "testo": {
+      "it": "Nel 1822 acquistò Palazzo Guidiccioni per destinarlo all'Archivio di Stato.",
+      "en": "In 1822 she bought Palazzo Guidiccioni to house the State Archives.",
+      "fr": "En 1822, elle acheta le Palazzo Guidiccioni pour y installer les Archives d'État.",
+      "de": "1822 kaufte sie den Palazzo Guidiccioni, um das Staatsarchiv dort unterzubringen.",
+      "es": "En 1822 compró el Palazzo Guidiccioni para destinarlo al Archivo de Estado."
      }
     }
    },
@@ -1843,8 +2087,78 @@
      "El paso de Lucca a Toscana se selló el 4 de octubre de 1847: el fin de la autonomía lucense no coincidió, pues, con la Unidad de Italia, sino que la precedió en más de una década."
     ]
    },
-   "luoghi": [],
-   "luoghiNote": {},
+   "luoghi": [
+    "palazzo-ducale",
+    "acquedotto-del-nottolini",
+    "archivio-di-stato-di-lucca",
+    "istituto-superiore-di-studi-musicali-luigi-boccherini"
+   ],
+   "luoghiNote": {
+    "palazzo-ducale": {
+     "tipo": {
+      "it": "Residenza ducale",
+      "en": "Ducal residence",
+      "fr": "Résidence ducale",
+      "de": "Herzogliche Residenz",
+      "es": "Residencia ducal"
+     },
+     "testo": {
+      "it": "Fu la sua residenza e la sede della corte ducale.",
+      "en": "It was his residence and the seat of the ducal court.",
+      "fr": "Ce fut sa résidence et le siège de la cour ducale.",
+      "de": "Er war seine Residenz und Sitz des herzoglichen Hofes.",
+      "es": "Fue su residencia y la sede de la corte ducal."
+     }
+    },
+    "acquedotto-del-nottolini": {
+     "tipo": {
+      "it": "L'opera completata",
+      "en": "The completed work",
+      "fr": "L'ouvrage achevé",
+      "de": "Das vollendete Werk",
+      "es": "La obra completada"
+     },
+     "testo": {
+      "it": "Ereditò i lavori avviati dalla madre Maria Luisa e ne vide la prosecuzione fino al compimento dell'opera.",
+      "en": "He inherited the works begun by his mother Maria Luisa and saw them through to completion.",
+      "fr": "Il hérita des travaux commencés par sa mère Maria Luisa et en vit l'achèvement.",
+      "de": "Er erbte die von seiner Mutter Maria Luisa begonnenen Arbeiten und erlebte ihre Vollendung.",
+      "es": "Heredó las obras iniciadas por su madre Maria Luisa y vio su finalización."
+     }
+    },
+    "archivio-di-stato-di-lucca": {
+     "tipo": {
+      "it": "Memoria dello Stato",
+      "en": "Memory of the State",
+      "fr": "Mémoire de l'État",
+      "de": "Gedächtnis des Staates",
+      "es": "Memoria del Estado"
+     },
+     "testo": {
+      "it": "Le carte dello Stato lucchese, conservate qui, documentano anche il suo governo.",
+      "en": "The papers of the Lucchese state, kept here, also document his government.",
+      "fr": "Les papiers de l'État lucquois, conservés ici, documentent aussi son gouvernement.",
+      "de": "Die hier bewahrten Akten des lucchesischen Staates dokumentieren auch seine Regierung.",
+      "es": "Los papeles del Estado lucense, conservados aquí, documentan también su gobierno."
+     }
+    },
+    "istituto-superiore-di-studi-musicali-luigi-boccherini": {
+     "tipo": {
+      "it": "La scuola di musica",
+      "en": "The music school",
+      "fr": "L'école de musique",
+      "de": "Die Musikschule",
+      "es": "La escuela de música"
+     },
+     "testo": {
+      "it": "L'istituto fu fondato nel 1842 da Giovanni Pacini con il suo sostegno.",
+      "en": "The institute was founded in 1842 by Giovanni Pacini with his support.",
+      "fr": "L'institut fut fondé en 1842 par Giovanni Pacini avec son soutien.",
+      "de": "Das Institut wurde 1842 von Giovanni Pacini mit seiner Unterstützung gegründet.",
+      "es": "El instituto fue fundado en 1842 por Giovanni Pacini con su apoyo."
+     }
+    }
+   },
    "collegati": [
     {
      "id": "maria-luisa-di-borbone",
@@ -1969,7 +2283,9 @@
    },
    "luoghi": [
     "mura-urbane-di-lucca",
-    "piazza-dell-anfiteatro"
+    "piazza-dell-anfiteatro",
+    "palazzo-ducale",
+    "acquedotto-del-nottolini"
    ],
    "luoghiNote": {
     "mura-urbane-di-lucca": {
@@ -2002,6 +2318,38 @@
       "fr": "Il intervint dans la transformation de la zone de l'amphithéâtre romain en marché public, avant la configuration du XIXe siècle de la place.",
       "de": "Er wirkte an der Umwandlung des Areals des römischen Amphitheaters in einen öffentlichen Markt mit, vor der Gestaltung des Platzes im 19. Jahrhundert.",
       "es": "Intervino en la transformación del área del anfiteatro romano en mercado público, antes de la configuración decimonónica de la plaza."
+     }
+    },
+    "palazzo-ducale": {
+     "tipo": {
+      "it": "Interventi nel palazzo",
+      "en": "Works on the palace",
+      "fr": "Interventions dans le palais",
+      "de": "Eingriffe im Palast",
+      "es": "Intervenciones en el palacio"
+     },
+     "testo": {
+      "it": "Intervenne sul complesso, tra l'altro con il Passaggio delle Carrozze tra i cortili.",
+      "en": "He worked on the complex, among other things with the Carriage Passage between the courtyards.",
+      "fr": "Il intervint sur l'ensemble, notamment avec le Passage des Carrosses entre les cours.",
+      "de": "Er griff in den Komplex ein, unter anderem mit der Kutschendurchfahrt zwischen den Höfen.",
+      "es": "Intervino en el complejo, entre otras cosas con el Pasaje de los Carruajes entre los patios."
+     }
+    },
+    "acquedotto-del-nottolini": {
+     "tipo": {
+      "it": "La sua opera maggiore",
+      "en": "His greatest work",
+      "fr": "Son œuvre majeure",
+      "de": "Sein Hauptwerk",
+      "es": "Su obra mayor"
+     },
+     "testo": {
+      "it": "Lo progettò per portare in città acqua potabile; l'opera porta il suo nome.",
+      "en": "He designed it to bring drinking water to the city; the work bears his name.",
+      "fr": "Il le conçut pour amener en ville de l'eau potable ; l'ouvrage porte son nom.",
+      "de": "Er entwarf ihn, um Trinkwasser in die Stadt zu bringen; das Werk trägt seinen Namen.",
+      "es": "Lo proyectó para llevar agua potable a la ciudad; la obra lleva su nombre."
      }
     }
    },
@@ -2127,8 +2475,44 @@
      "En los últimos años de su vida quedó casi completamente ciego, pero siguió trabajando en sus escritos con la ayuda de un secretario y de su hijo."
     ]
    },
-   "luoghi": [],
-   "luoghiNote": {},
+   "luoghi": [
+    "palazzo-ducale",
+    "archivio-di-stato-di-lucca"
+   ],
+   "luoghiNote": {
+    "palazzo-ducale": {
+     "tipo": {
+      "it": "Il Cortile Carrara",
+      "en": "The Carrara Courtyard",
+      "fr": "La cour Carrara",
+      "de": "Der Cortile Carrara",
+      "es": "El Cortile Carrara"
+     },
+     "testo": {
+      "it": "Il cortile del palazzo porta il suo nome e ospita un monumento a lui dedicato, opera di Augusto Passaglia.",
+      "en": "The palace courtyard bears his name and holds a monument to him by Augusto Passaglia.",
+      "fr": "La cour du palais porte son nom et abrite un monument qui lui est dédié, œuvre d'Augusto Passaglia.",
+      "de": "Der Hof des Palastes trägt seinen Namen und beherbergt ein ihm gewidmetes Denkmal von Augusto Passaglia.",
+      "es": "El patio del palacio lleva su nombre y alberga un monumento dedicado a él, obra de Augusto Passaglia."
+     }
+    },
+    "archivio-di-stato-di-lucca": {
+     "tipo": {
+      "it": "Carte e memoria",
+      "en": "Papers and memory",
+      "fr": "Papiers et mémoire",
+      "de": "Akten und Erinnerung",
+      "es": "Papeles y memoria"
+     },
+     "testo": {
+      "it": "L'Archivio conserva documenti della storia giuridica e amministrativa lucchese, il mondo in cui si formò il giurista.",
+      "en": "The Archives hold documents on Lucca's legal and administrative history, the world in which the jurist was formed.",
+      "fr": "Les Archives conservent des documents de l'histoire juridique et administrative lucquoise, le monde où se forma le juriste.",
+      "de": "Das Archiv bewahrt Dokumente zur Rechts- und Verwaltungsgeschichte Luccas, die Welt, in der der Jurist geprägt wurde.",
+      "es": "El Archivo conserva documentos de la historia jurídica y administrativa lucense, el mundo en que se formó el jurista."
+     }
+    }
+   },
    "collegati": [
     {
      "id": "carlo-ludovico-di-borbone",
@@ -2252,7 +2636,9 @@
     ]
    },
    "luoghi": [
-    "puccini-museum-casa-natale"
+    "puccini-museum-casa-natale",
+    "chiesa-dei-santi-paolino-e-donato",
+    "istituto-superiore-di-studi-musicali-luigi-boccherini"
    ],
    "luoghiNote": {
     "puccini-museum-casa-natale": {
@@ -2269,6 +2655,38 @@
       "fr": "C'est le lieu de sa naissance, aujourd'hui musée consacré à sa vie.",
       "de": "Es ist sein Geburtsort, heute ein seinem Leben gewidmetes Museum.",
       "es": "Es el lugar de su nacimiento, hoy museo dedicado a su vida."
+     }
+    },
+    "chiesa-dei-santi-paolino-e-donato": {
+     "tipo": {
+      "it": "Musica sacra giovanile",
+      "en": "Youthful sacred music",
+      "fr": "Musique sacrée de jeunesse",
+      "de": "Geistliche Jugendmusik",
+      "es": "Música sacra juvenil"
+     },
+     "testo": {
+      "it": "Da giovane vi fece eseguire composizioni di musica sacra, tra cui la sua Messa.",
+      "en": "As a young man he had sacred compositions performed here, including his Mass.",
+      "fr": "Jeune, il y fit exécuter des compositions de musique sacrée, dont sa Messe.",
+      "de": "Als junger Mann ließ er hier geistliche Kompositionen aufführen, darunter seine Messe.",
+      "es": "De joven hizo interpretar aquí composiciones de música sacra, entre ellas su Misa."
+     }
+    },
+    "istituto-superiore-di-studi-musicali-luigi-boccherini": {
+     "tipo": {
+      "it": "La formazione",
+      "en": "His training",
+      "fr": "La formation",
+      "de": "Die Ausbildung",
+      "es": "La formación"
+     },
+     "testo": {
+      "it": "Si formò nella scuola musicale cittadina da cui nasce l'istituto.",
+      "en": "He trained in the city music school from which the institute descends.",
+      "fr": "Il se forma à l'école de musique de la ville dont est issu l'institut.",
+      "de": "Er studierte an der städtischen Musikschule, aus der das Institut hervorgeht.",
+      "es": "Se formó en la escuela de música de la ciudad de la que procede el instituto."
      }
     }
    },
@@ -2374,8 +2792,44 @@
      "Puccini estuvo cerca de él durante los años de formación milaneses; los dos compositores tuvieron una relación de amistad y estima, aunque siguieron caminos artísticos distintos."
     ]
    },
-   "luoghi": [],
-   "luoghiNote": {},
+   "luoghi": [
+    "chiesa-dei-santi-paolino-e-donato",
+    "istituto-superiore-di-studi-musicali-luigi-boccherini"
+   ],
+   "luoghiNote": {
+    "chiesa-dei-santi-paolino-e-donato": {
+     "tipo": {
+      "it": "Musica sacra giovanile",
+      "en": "Youthful sacred music",
+      "fr": "Musique sacrée de jeunesse",
+      "de": "Geistliche Jugendmusik",
+      "es": "Música sacra juvenil"
+     },
+     "testo": {
+      "it": "Da giovane vi furono eseguite sue composizioni di musica sacra, tra cui una Messa.",
+      "en": "As a young man his sacred compositions were performed here, including a Mass.",
+      "fr": "Jeune, ses compositions de musique sacrée y furent exécutées, dont une Messe.",
+      "de": "Als junger Mann wurden hier seine geistlichen Kompositionen aufgeführt, darunter eine Messe.",
+      "es": "De joven se interpretaron aquí sus composiciones de música sacra, entre ellas una Misa."
+     }
+    },
+    "istituto-superiore-di-studi-musicali-luigi-boccherini": {
+     "tipo": {
+      "it": "La formazione",
+      "en": "His training",
+      "fr": "La formation",
+      "de": "Die Ausbildung",
+      "es": "La formación"
+     },
+     "testo": {
+      "it": "Si formò nella scuola musicale cittadina da cui nasce l'istituto.",
+      "en": "He trained in the city music school from which the institute descends.",
+      "fr": "Il se forma à l'école de musique de la ville dont est issu l'institut.",
+      "de": "Er studierte an der städtischen Musikschule, aus der das Institut hervorgeht.",
+      "es": "Se formó en la escuela de música de la ciudad de la que procede el instituto."
+     }
+    }
+   },
    "collegati": [
     {
      "id": "giacomo-puccini",
@@ -2571,8 +3025,27 @@
      "La Fundación que lleva su nombre nació gracias a la donación de un patrimonio de libros, fotografías y documentos de gran valor."
     ]
    },
-   "luoghi": [],
-   "luoghiNote": {},
+   "luoghi": [
+    "complesso-di-san-micheletto-fondazione-ragghianti"
+   ],
+   "luoghiNote": {
+    "complesso-di-san-micheletto-fondazione-ragghianti": {
+     "tipo": {
+      "it": "La Fondazione",
+      "en": "The Foundation",
+      "fr": "La Fondation",
+      "de": "Die Stiftung",
+      "es": "La Fundación"
+     },
+     "testo": {
+      "it": "Ha sede qui la fondazione che porta il suo nome e quello della moglie Licia, con biblioteca, archivio e mostre.",
+      "en": "The foundation bearing his name and that of his wife Licia is based here, with library, archive and exhibitions.",
+      "fr": "La fondation qui porte son nom et celui de son épouse Licia y a son siège, avec bibliothèque, archives et expositions.",
+      "de": "Hier hat die Stiftung ihren Sitz, die seinen Namen und den seiner Frau Licia trägt, mit Bibliothek, Archiv und Ausstellungen.",
+      "es": "Aquí tiene su sede la fundación que lleva su nombre y el de su esposa Licia, con biblioteca, archivo y exposiciones."
+     }
+    }
+   },
    "collegati": [],
    "ritratto": {
     "autore": "Autore ignoto",
