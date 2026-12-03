@@ -1,7 +1,31 @@
 {
- "versione": "9252de326ce4",
+ "versione": "3cfe2ad5d303",
  "voce": "en-GB-Chirp3-HD-Kore",
  "luoghi": {
+  "acquedotto-del-nottolini": {
+   "byte": 3494968,
+   "secondi": 582,
+   "tracce": [
+    {
+     "id": "lacqua-per-la-citta",
+     "titolo": "Water for the city",
+     "file": "acquedotto-del-nottolini__lacqua-per-la-citta.mp3",
+     "byte": 1520972,
+     "secondi": 253,
+     "sha256": "164fe78db3277fa2794ca0441d382051b8ef9820713969dc391133c807f61627",
+     "testo": "57b4df18b9162f0b"
+    },
+    {
+     "id": "il-percorso-dellacqua",
+     "titolo": "The path of the water",
+     "file": "acquedotto-del-nottolini__il-percorso-dellacqua.mp3",
+     "byte": 1973996,
+     "secondi": 329,
+     "sha256": "25956ec18ecbeb87ab7c15065cc829db193d833be8efec7ea36ededed98bb3bd",
+     "testo": "77a1732650b6d7f6"
+    }
+   ]
+  },
   "basilica-di-san-frediano": {
    "byte": 958796,
    "secondi": 160,
