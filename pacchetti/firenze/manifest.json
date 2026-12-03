@@ -1,5 +1,5 @@
 {
- "versione": "ee257c6a2dc8",
+ "versione": "1b08b362fe06",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -6256,8 +6256,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/curiosita.json",
-   "sha256": "2398f2e46336b17f4d3aa38619f6c6aebd599880b434262314bf7e96a34b78a1",
-   "byte": 12692
+   "sha256": "11879d65a3eaf97646a89ea3aec1cf2c443361bed60002307d3b397aec5a87eb",
+   "byte": 14567
   },
   {
    "path": "dati/eventi.json",
@@ -6280,8 +6280,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/firenze/dati/luoghi.json",
-   "sha256": "5793593c5a0c402ae6c42d9b74196310b5bf8c15557b98bb34cb23ebd39cd58d",
-   "byte": 1842922
+   "sha256": "736279a9840d572d77e06c4aa58ba1e9ca4709bb0dee47200ca5fb85a8099f77",
+   "byte": 1853186
   },
   {
    "path": "dati/mappa.json",
@@ -6345,17 +6345,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "3962120d96c5",
-   "da": "ff86bb622aec",
-   "data": "2026-11-26",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 2351948
-  },
   {
    "versione": "1340f88e6020",
    "da": "3962120d96c5",
@@ -6520,6 +6509,16 @@
    "da": "705a5b5fd67b",
    "data": "2026-11-30",
    "byte": 1842922
+  },
+  {
+   "versione": "1b08b362fe06",
+   "da": "ee257c6a2dc8",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Officina Profumo-Farmaceutica di Santa Maria Novella"
+   ],
+   "curiosita_nuove": 1,
+   "byte": 1867753
   }
  ]
 }

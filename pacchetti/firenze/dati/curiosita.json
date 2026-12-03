@@ -95,6 +95,25 @@
     "es": "En San Niccolò, un túnel antiaéreo proyectado en 1943 es hoy un espacio de arte digital y fotografía, con 16 pantallas 4K a lo largo del recorrido. La rehabilitación es del estudio Archea Associati; el espacio lo gestiona la Associazione Rifugio Digitale ETS. La entrada es gratuita de miércoles a sábado: los detalles están en la ficha del lugar."
    },
    "luogo_id": "rifugio-digitale"
+  },
+  {
+   "id": "officina-profumo-farmaceutica-di-santa-maria-novella",
+   "titolo": {
+    "it": "Officina di Santa Maria Novella: la farmacia dei frati domenicani",
+    "en": "The Officina of Santa Maria Novella: the Dominican friars' pharmacy",
+    "fr": "L'Officina de Santa Maria Novella : la pharmacie des frères dominicains",
+    "de": "Die Officina von Santa Maria Novella: die Apotheke der Dominikanermönche",
+    "es": "La Officina de Santa Maria Novella: la farmacia de los frailes dominicos"
+   },
+   "sestiere": "Santa Maria Novella",
+   "testo": {
+    "it": "Una delle realtà storiche più particolari della città: tradizione farmaceutica, profumeria, erboristeria e ambienti storici. Non è semplicemente un negozio, ma un pezzo della storia commerciale e scientifica fiorentina.",
+    "en": "One of the city's most distinctive historic institutions: pharmaceutical tradition, perfumery, herbalism and historic rooms. It is not simply a shop, but a piece of Florence's commercial and scientific history.",
+    "fr": "L'une des réalités historiques les plus singulières de la ville : tradition pharmaceutique, parfumerie, herboristerie et salles historiques. Ce n'est pas simplement un magasin, mais un morceau de l'histoire commerciale et scientifique florentine.",
+    "de": "Eine der besonderen historischen Einrichtungen der Stadt: pharmazeutische Tradition, Parfümerie, Kräuterkunde und historische Räume. Sie ist nicht einfach ein Geschäft, sondern ein Stück florentinischer Handels- und Wissenschaftsgeschichte.",
+    "es": "Una de las realidades históricas más singulares de la ciudad: tradición farmacéutica, perfumería, herboristería y ambientes históricos. No es simplemente una tienda, sino un pedazo de la historia comercial y científica florentina."
+   },
+   "luogo_id": "officina-profumo-farmaceutica-di-santa-maria-novella"
   }
  ]
 }
