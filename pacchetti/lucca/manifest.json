@@ -1,5 +1,5 @@
 {
- "versione": "7640fff3ee12",
+ "versione": "91986278d3ab",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -4528,8 +4528,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "a0bce39ac2ebef7f7154b5827ad7cb99f637a2d8a87f4995f460d212cffb3e0b",
-   "byte": 269898
+   "sha256": "862fa907b97de4b7c0051d54ceaca26ff6e50b5f704ae676058e5f3490515951",
+   "byte": 288220
   },
   {
    "path": "dati/mappa.json",
@@ -4593,12 +4593,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "c29ed812ced9",
-   "da": "184c52aeb4f3",
-   "data": "2026-12-03",
-   "byte": 305708
-  },
   {
    "versione": "56f6d3b08541",
    "da": "c29ed812ced9",
@@ -4787,6 +4781,15 @@
    ],
    "foto_nuove": 5,
    "byte": 1574687
+  },
+  {
+   "versione": "91986278d3ab",
+   "da": "7640fff3ee12",
+   "data": "2026-12-03",
+   "luoghi_nuovi": [
+    "Museo Nazionale di Palazzo Mansi"
+   ],
+   "byte": 288220
   }
  ]
 }
