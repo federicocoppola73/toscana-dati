@@ -1,5 +1,5 @@
 {
- "versione": "8f269ef6efb9",
+ "versione": "a9d219ff34db",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -4534,8 +4534,8 @@
   {
    "path": "dati/curiosita.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/curiosita.json",
-   "sha256": "87e9b5413db39ccf605c00aaeed3dd13d4cd33a07bf696f92f66ddf004678fb8",
-   "byte": 56
+   "sha256": "64ce9d4066be6a3730567929abcdff81c019ad095b3c6e05d6889b66e2834af5",
+   "byte": 8309
   },
   {
    "path": "dati/eventi.json",
@@ -4623,17 +4623,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "aa8ecd3de6e1",
-   "da": "678f8f0e734a",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 5,
-   "byte": 961448
-  },
   {
    "versione": "2fa444b1e789",
    "da": "aa8ecd3de6e1",
@@ -4815,6 +4804,13 @@
    "da": "96b7df6315c5",
    "data": "2026-12-03",
    "byte": 195128
+  },
+  {
+   "versione": "a9d219ff34db",
+   "da": "8f269ef6efb9",
+   "data": "2026-12-03",
+   "curiosita_nuove": 5,
+   "byte": 8309
   }
  ]
 }

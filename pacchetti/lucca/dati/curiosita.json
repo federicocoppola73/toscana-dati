@@ -1,4 +1,95 @@
 {
- "_nota": "Lucca: luoghi curiosi",
- "curiosita": []
+  "_nota": "Lucca: luoghi curiosi",
+  "curiosita": [
+    {
+      "id": "oratorio-degli-angeli-custodi",
+      "titolo": {
+        "it": "Oratorio degli Angeli Custodi",
+        "en": "Oratory of the Guardian Angels",
+        "fr": "Oratoire des Anges Gardiens",
+        "de": "Oratorium der Schutzengel",
+        "es": "Oratorio de los Ángeles Custodios"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Una piccola porta anonima in via dell'Angelo Custode nasconde un interno barocco ricchissimo, con dipinti seicenteschi, stucchi e decorazioni illusionistiche. Il contrasto fra l'esterno discreto e l'interno sorprendente è il suo punto di forza.",
+        "en": "A small, anonymous door on via dell'Angelo Custode hides a richly decorated Baroque interior, with seventeenth-century paintings, stuccoes and illusionistic decoration. The contrast between the discreet exterior and the surprising interior is its great strength.",
+        "fr": "Une petite porte anonyme de la via dell'Angelo Custode cache un intérieur baroque très riche, avec des peintures du XVIIe siècle, des stucs et des décors en trompe-l'œil. Le contraste entre l'extérieur discret et l'intérieur surprenant fait toute sa force.",
+        "de": "Eine kleine, unscheinbare Tür in der Via dell'Angelo Custode verbirgt einen überaus reich ausgestatteten barocken Innenraum mit Gemälden des 17. Jahrhunderts, Stuckarbeiten und illusionistischen Dekorationen. Der Kontrast zwischen dem unauffälligen Äußeren und dem überraschenden Inneren ist seine große Stärke.",
+        "es": "Una pequeña puerta anónima en la via dell'Angelo Custode esconde un interior barroco riquísimo, con pinturas del siglo XVII, estucos y decoraciones ilusionistas. El contraste entre el exterior discreto y el interior sorprendente es su mayor atractivo."
+      }
+    },
+    {
+      "id": "pietra-del-diavolo-di-palazzo-bernardini",
+      "titolo": {
+        "it": "Pietra del Diavolo di Palazzo Bernardini",
+        "en": "Devil's Stone of Palazzo Bernardini",
+        "fr": "Pierre du Diable du Palazzo Bernardini",
+        "de": "Teufelsstein am Palazzo Bernardini",
+        "es": "Piedra del Diablo del Palazzo Bernardini"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Una pietra dello stipite di una finestra presenta una curvatura davvero insolita. La tradizione popolare la collega a una leggenda: il diavolo avrebbe maledetto il palazzo dopo la distruzione di un'immagine sacra per costruirlo.",
+        "en": "A stone in a window jamb has a truly unusual curve. Popular tradition links it to a legend: the devil is said to have cursed the palace after a sacred image was destroyed to build it.",
+        "fr": "Une pierre du chambranle d'une fenêtre présente une courbure vraiment inhabituelle. La tradition populaire la relie à une légende : le diable aurait maudit le palais après la destruction d'une image sacrée pour le construire.",
+        "de": "Ein Stein im Fensterpfosten weist eine wirklich ungewöhnliche Krümmung auf. Die Volksüberlieferung verbindet ihn mit einer Legende: Der Teufel soll den Palast verflucht haben, nachdem für seinen Bau ein heiliges Bild zerstört worden war.",
+        "es": "Una piedra de la jamba de una ventana presenta una curvatura realmente insólita. La tradición popular la vincula a una leyenda: el diablo habría maldecido el palacio tras la destrucción de una imagen sagrada para construirlo."
+      }
+    },
+    {
+      "id": "pozzo-di-santa-zita-presso-casa-fatinelli",
+      "titolo": {
+        "it": "Pozzo di Santa Zita presso Casa Fatinelli",
+        "en": "Saint Zita's Well near Casa Fatinelli",
+        "fr": "Puits de sainte Zita près de la Casa Fatinelli",
+        "de": "Brunnen der heiligen Zita bei der Casa Fatinelli",
+        "es": "Pozo de Santa Zita junto a la Casa Fatinelli"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Un piccolo pozzo incastonato nel muro, con un'edicola e un bassorilievo seicentesco legato alla figura di Santa Zita. Si trova vicino alla casa nella quale la tradizione colloca la vita della santa lucchese.",
+        "en": "A small well set into the wall, with a shrine and a seventeenth-century bas-relief linked to the figure of Saint Zita. It stands near the house where tradition places the life of the Lucchese saint.",
+        "fr": "Un petit puits encastré dans le mur, avec une niche et un bas-relief du XVIIe siècle lié à la figure de sainte Zita. Il se trouve près de la maison où la tradition situe la vie de la sainte lucquoise.",
+        "de": "Ein kleiner, in die Mauer eingelassener Brunnen mit einem Bildstock und einem Basrelief aus dem 17. Jahrhundert, das mit der Gestalt der heiligen Zita verbunden ist. Er befindet sich in der Nähe des Hauses, in dem die Überlieferung das Leben der Lucceser Heiligen ansiedelt.",
+        "es": "Un pequeño pozo encajado en el muro, con una hornacina y un bajorrelieve del siglo XVII ligado a la figura de Santa Zita. Se encuentra cerca de la casa en la que la tradición sitúa la vida de la santa lucense."
+      }
+    },
+    {
+      "id": "sortita-del-baluardo-san-paolino",
+      "titolo": {
+        "it": "Sortita del Baluardo San Paolino",
+        "en": "Sally Port of the San Paolino Bastion",
+        "fr": "Poterne du bastion San Paolino",
+        "de": "Ausfalltor der Bastion San Paolino",
+        "es": "Poterna del baluarte de San Paolino"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Una delle uscite militari nascoste nelle mura rinascimentali: un passaggio interno che permetteva ai difensori di muoversi in modo protetto. È un modo diverso di conoscere le fortificazioni, entrando idealmente nel loro funzionamento.",
+        "en": "One of the military exits hidden in the Renaissance walls: an inner passage that let the defenders move under cover. It is a different way to get to know the fortifications, stepping ideally into how they worked.",
+        "fr": "L'une des sorties militaires cachées dans les remparts de la Renaissance : un passage intérieur qui permettait aux défenseurs de se déplacer à couvert. C'est une autre façon de découvrir les fortifications, en entrant idéalement dans leur fonctionnement.",
+        "de": "Einer der in den Renaissancemauern verborgenen militärischen Ausgänge: ein innerer Gang, der den Verteidigern erlaubte, sich geschützt zu bewegen. Es ist eine andere Art, die Befestigungen kennenzulernen, und man taucht gedanklich in ihre Funktionsweise ein.",
+        "es": "Una de las salidas militares escondidas en las murallas renacentistas: un paso interior que permitía a los defensores moverse protegidos. Es una forma distinta de conocer las fortificaciones, entrando idealmente en su funcionamiento."
+      }
+    },
+    {
+      "id": "chiesa-di-santa-giulia",
+      "titolo": {
+        "it": "Chiesa di Santa Giulia",
+        "en": "Church of Santa Giulia",
+        "fr": "Église Santa Giulia",
+        "de": "Kirche Santa Giulia",
+        "es": "Iglesia de Santa Giulia"
+      },
+      "sestiere": "Centro",
+      "testo": {
+        "it": "Una chiesa meno conosciuta, con una facciata medievale molto particolare e una storia che risale almeno all'Alto Medioevo. Il suo aspetto attuale racconta diverse fasi di trasformazione architettonica.",
+        "en": "A lesser-known church, with a very distinctive medieval facade and a history going back at least to the early Middle Ages. Its present appearance tells of several phases of architectural transformation.",
+        "fr": "Une église moins connue, avec une façade médiévale très particulière et une histoire qui remonte au moins au haut Moyen Âge. Son aspect actuel raconte plusieurs phases de transformation architecturale.",
+        "de": "Eine weniger bekannte Kirche mit einer sehr eigentümlichen mittelalterlichen Fassade und einer Geschichte, die mindestens bis ins Frühmittelalter zurückreicht. Ihr heutiges Erscheinungsbild erzählt von mehreren Phasen architektonischer Umgestaltung.",
+        "es": "Una iglesia menos conocida, con una fachada medieval muy particular y una historia que se remonta al menos a la Alta Edad Media. Su aspecto actual refleja varias fases de transformación arquitectónica."
+      }
+    }
+  ]
 }
