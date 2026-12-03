@@ -1539,10 +1539,6 @@
         {
           "giorni": "mar-sab",
           "ore": "12:00–19:30"
-        },
-        {
-          "giorni": "dom",
-          "ore": "09:00–19:30"
         }
       ],
       "biglietto": {
@@ -1550,11 +1546,11 @@
         "ridotto": 2
       },
       "nota": {
-        "it": "Via della Quarquonia. Lunedì chiuso; ultimo ingresso alle 18:00. Biglietto cumulativo con Palazzo Mansi 10 € (valido 3 giorni). Gratuità e agevolazioni secondo le disposizioni del Ministero della Cultura; ogni prima domenica del mese l'ingresso ai musei statali è gratuito. Gli orari possono variare: verifica il sito ufficiale prima della visita.",
-        "en": "Via della Quarquonia. Closed on Monday; last entry at 18:00. Combined ticket with Palazzo Mansi €10 (valid 3 days). Free entry and concessions according to the Ministry of Culture's rules; on the first Sunday of each month entry to state museums is free. Hours may change: check the official website before visiting.",
-        "fr": "Via della Quarquonia. Fermé le lundi ; dernière entrée à 18h00. Billet combiné avec le Palazzo Mansi 10 € (valable 3 jours). Gratuités et réductions selon les dispositions du ministère de la Culture ; le premier dimanche de chaque mois, l'entrée aux musées d'État est gratuite. Les horaires peuvent varier : vérifiez le site officiel avant la visite.",
-        "de": "Via della Quarquonia. Montags geschlossen; letzter Einlass um 18:00 Uhr. Kombiticket mit dem Palazzo Mansi 10 € (3 Tage gültig). Freier Eintritt und Ermäßigungen nach den Bestimmungen des Kulturministeriums; am ersten Sonntag im Monat ist der Eintritt in die staatlichen Museen frei. Die Zeiten können sich ändern: Vor dem Besuch die offizielle Website prüfen.",
-        "es": "Via della Quarquonia. Cerrado los lunes; última entrada a las 18:00. Entrada combinada con el Palazzo Mansi 10 € (válida 3 días). Gratuidades y reducciones según las disposiciones del Ministerio de Cultura; el primer domingo de cada mes la entrada a los museos estatales es gratuita. Los horarios pueden variar: consulta el sitio oficial antes de la visita."
+        "it": "Via della Quarquonia 40. Lunedì chiuso; ultimo ingresso alle 18:00. Aperto anche la prima e la terza domenica del mese, 9:00–19:30; ingresso gratuito la prima domenica del mese. Biglietto cumulativo con Palazzo Mansi 10 € (valido 3 giorni). Gli orari possono variare: verifica il sito ufficiale prima della visita.",
+        "en": "Via della Quarquonia 40. Closed on Monday; last entry at 18:00. Also open on the first and third Sunday of the month, 9:00–19:30; free entry on the first Sunday of the month. Combined ticket with Palazzo Mansi €10 (valid 3 days). Hours may change: check the official website before visiting.",
+        "fr": "Via della Quarquonia 40. Fermé le lundi ; dernière entrée à 18h00. Ouvert aussi les premier et troisième dimanches du mois, 9h00–19h30 ; entrée gratuite le premier dimanche du mois. Billet combiné avec le Palazzo Mansi 10 € (valable 3 jours). Les horaires peuvent varier : vérifiez le site officiel avant la visite.",
+        "de": "Via della Quarquonia 40. Montags geschlossen; letzter Einlass um 18:00 Uhr. Auch am ersten und dritten Sonntag des Monats geöffnet, 9:00–19:30 Uhr; am ersten Sonntag des Monats freier Eintritt. Kombiticket mit dem Palazzo Mansi 10 € (3 Tage gültig). Die Zeiten können sich ändern: Vor dem Besuch die offizielle Website prüfen.",
+        "es": "Via della Quarquonia 40. Cerrado los lunes; última entrada a las 18:00. Abierto también el primer y el tercer domingo del mes, de 9:00 a 19:30; entrada gratuita el primer domingo del mes. Entrada combinada con el Palazzo Mansi 10 € (válida 3 días). Los horarios pueden variar: consulta el sitio oficial antes de la visita."
       },
       "sito": "https://www.comune.lucca.it/vivere-il-comune/luoghi/museo-nazionale-di-villa-guinigi/",
       "nomi": {
@@ -1675,8 +1671,8 @@
       "nome": "Chiesa dei Santi Giovanni e Reparata",
       "categoria": "chiese",
       "sestiere": "Centro",
-      "latitudine": 43.8416,
-      "longitudine": 10.5015,
+      "latitudine": 43.84133263706041,
+      "longitudine": 10.504456613537773,
       "descrizione": {
         "it": "La Chiesa dei Santi Giovanni e Reparata è uno dei luoghi più importanti per comprendere le origini cristiane e la storia archeologica di Lucca.\n\nL'edificio sorge in un'area che ha restituito testimonianze di epoca romana, paleocristiana e medievale. Gli scavi sotto la chiesa hanno portato alla luce una complessa stratificazione di strutture, pavimenti e resti architettonici che documentano la trasformazione dell'area nei secoli.\n\nLa prima basilica cristiana risale al V secolo e fu a lungo la cattedrale della città, prima che la funzione passasse a San Martino. Il complesso comprende la chiesa, il battistero e un'area archeologica sotterranea: il percorso permette di osservare le diverse fasi edilizie.",
         "en": "The Church of Santi Giovanni e Reparata is one of the most important places for understanding Lucca's Christian origins and archaeological history.\n\nThe building stands in an area that has yielded Roman, early Christian and medieval remains. Excavations under the church have uncovered a complex stratification of structures, floors and architectural remains that document the area's transformation over the centuries.\n\nThe first Christian basilica dates to the 5th century and for a long time was the city's cathedral, before that role passed to San Martino. The complex includes the church, the baptistery and an underground archaeological area: the route lets visitors see the different building phases.",
@@ -1880,8 +1876,8 @@
       "nome": "Chiesa dei Santi Paolino e Donato",
       "categoria": "chiese",
       "sestiere": "Centro",
-      "latitudine": 43.8413,
-      "longitudine": 10.501,
+      "latitudine": 43.843093470572676,
+      "longitudine": 10.499979109833557,
       "descrizione": {
         "it": "La Chiesa dei Santi Paolino e Donato è una delle chiese storiche di Lucca, legata alle origini cristiane della città e alla venerazione di san Paolino, tradizionalmente ricordato come primo vescovo lucchese.\n\nNel corso dei secoli l'edificio ha subito molte trasformazioni: l'aspetto attuale è il risultato di ricostruzioni e ampliamenti, con un interno ampio che riflette il gusto dell'età moderna.\n\nLa chiesa è conosciuta anche per il suo legame con la vita musicale lucchese. Qui sono state eseguite composizioni di musicisti locali, tra cui Giacomo Puccini e Alfredo Catalani, ancora giovani e legati agli ambienti musicali religiosi della città.",
         "en": "The Church of Santi Paolino e Donato is one of Lucca's historic churches, tied to the city's Christian origins and to the veneration of Saint Paulinus, traditionally remembered as Lucca's first bishop.\n\nOver the centuries the building has undergone many transformations: its present appearance is the result of reconstructions and enlargements, with a spacious interior reflecting early modern taste.\n\nThe church is also known for its link with Lucca's musical life. Compositions by local musicians were performed here, including Giacomo Puccini and Alfredo Catalani, still young and connected to the city's religious musical circles.",
@@ -1957,8 +1953,8 @@
       "nome": "Istituto Superiore di Studi Musicali Luigi Boccherini",
       "categoria": "altri",
       "sestiere": "Centro",
-      "latitudine": 43.8429,
-      "longitudine": 10.503,
+      "latitudine": 43.84303512782238,
+      "longitudine": 10.506639936480877,
       "descrizione": {
         "it": "L'Istituto Superiore di Studi Musicali Luigi Boccherini è la principale istituzione musicale di alta formazione della città. Si trova in Piazza del Suffragio, nel centro storico, e porta il nome del grande compositore lucchese Luigi Boccherini.\n\nL'istituto affonda le sue radici nell'Ottocento: fu fondato nel 1842 dal compositore Giovanni Pacini, con il sostegno del duca Carlo Ludovico di Borbone, come scuola musicale cittadina. Nei decenni successivi formò generazioni di musicisti: tra i suoi allievi più illustri ci furono Alfredo Catalani e Giacomo Puccini.\n\nOggi è un'istituzione di alta formazione artistica e musicale, con corsi, concerti e attività didattiche: non è un museo e non offre un percorso di visita aperto al pubblico.",
         "en": "The Luigi Boccherini Higher Institute of Musical Studies is the city's main institution of advanced musical education. It is in Piazza del Suffragio, in the old town, and bears the name of the great Lucchese composer Luigi Boccherini.\n\nThe institute has roots in the 19th century: it was founded in 1842 by the composer Giovanni Pacini, with the support of Duke Carlo Ludovico of Bourbon, as the city's music school. In the following decades it trained generations of musicians: among its most illustrious pupils were Alfredo Catalani and Giacomo Puccini.\n\nToday it is an institution of higher artistic and musical education, with courses, concerts and teaching activities: it is not a museum and offers no visiting route open to the public.",
@@ -2028,8 +2024,8 @@
       "nome": "Complesso monumentale di San Micheletto – Fondazione Ragghianti",
       "categoria": "altri",
       "sestiere": "Centro",
-      "latitudine": 43.8453,
-      "longitudine": 10.5091,
+      "latitudine": 43.84264792099246,
+      "longitudine": 10.510718060766076,
       "descrizione": {
         "it": "Il Complesso monumentale di San Micheletto è la sede della Fondazione Centro Studi sull'Arte Licia e Carlo Ludovico Ragghianti. Si trova nel centro storico di Lucca, in un edificio di origine medievale legato all'antica chiesa di San Michele.\n\nIl complesso fu per secoli luogo religioso e conventuale e ha attraversato diverse trasformazioni; oggi è un centro di ricerca, mostre e attività culturali dedicato alla storia dell'arte e alla cultura visiva.\n\nLa Fondazione porta il nome di Carlo Ludovico Ragghianti, storico dell'arte, intellettuale e protagonista della Resistenza, e di sua moglie Licia. Ospita la biblioteca, l'archivio e le collezioni, oltre a mostre temporanee e iniziative di studio.",
         "en": "The San Micheletto Monumental Complex is the seat of the Licia and Carlo Ludovico Ragghianti Art Studies Centre Foundation. It stands in Lucca's old town, in a building of medieval origin linked to the ancient church of San Michele.\n\nFor centuries the complex was a religious and conventual site and went through several transformations; today it is a centre for research, exhibitions and cultural activities devoted to art history and visual culture.\n\nThe Foundation bears the name of Carlo Ludovico Ragghianti, art historian, intellectual and protagonist of the Resistance, and of his wife Licia. It houses the library, the archive and the collections, as well as temporary exhibitions and study initiatives.",
