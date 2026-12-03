@@ -1,5 +1,5 @@
 {
- "versione": "27b881b42579",
+ "versione": "fabfe9d9390e",
  "tipo": "prova",
  "file": [
   {
@@ -115,6 +115,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/piazza-e-chiesa-di-san-michele-in-foro_5.webp",
    "sha256": "929ba9ead38e00642d6e3869a89ef68be9e08f2325e31303fe469c5621de8c87",
    "byte": 169648
+  },
+  {
+   "path": "assets/luoghi/torre-delle-ore.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-delle-ore.webp",
+   "sha256": "55ec8f2bf91b39af33f1c8d16c5268bfbfcbe3dfbbf3dc44f9d4eb988fa84991",
+   "byte": 222282
+  },
+  {
+   "path": "assets/luoghi/torre-delle-ore_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-delle-ore_2.webp",
+   "sha256": "a72937a2b4c64cda0ae23419e5f05b1c6c1053a69aaede201836ed166972b651",
+   "byte": 98928
+  },
+  {
+   "path": "assets/luoghi/torre-delle-ore_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-delle-ore_3.webp",
+   "sha256": "d34a10d3e76d7bd301c3e7d5ab33f97fe9a3dd5ad3660a212266cc4e2d716ef2",
+   "byte": 280048
   },
   {
    "path": "assets/luoghi/torre-guinigi.webp",
@@ -3941,8 +3959,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/immagini.json",
-   "sha256": "08055262f5fa1439cf6b55ac7215430354875ef5c15521f8634c249cacb180d4",
-   "byte": 295
+   "sha256": "efac161bc3b542768d709d6922dc7cc0bdd712600740afefdc9086318fe5637c",
+   "byte": 319
   },
   {
    "path": "dati/itinerari.json",
@@ -3953,8 +3971,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/prova/dati/luoghi.json",
-   "sha256": "1a5b627db0218ec3e07ba80f507db13caac9c11f33048d53fb70e394bf0826b3",
-   "byte": 101024
+   "sha256": "83cb43d1e7b67c0d7d888c909f79bc865e732672373068e8c79b8a955129b548",
+   "byte": 101140
   },
   {
    "path": "dati/mappa.json",

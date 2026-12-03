@@ -1,5 +1,5 @@
 {
- "versione": "1dd314b0a720",
+ "versione": "723e422bccd7",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -384,6 +384,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/porta-elisa_3.webp",
    "sha256": "593b43c395c391efaf6859c4d6f858f575b9f87827755223145d32afd3266275",
    "byte": 50184
+  },
+  {
+   "path": "assets/luoghi/torre-delle-ore.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-delle-ore.webp",
+   "sha256": "55ec8f2bf91b39af33f1c8d16c5268bfbfcbe3dfbbf3dc44f9d4eb988fa84991",
+   "byte": 222282
+  },
+  {
+   "path": "assets/luoghi/torre-delle-ore_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-delle-ore_2.webp",
+   "sha256": "a72937a2b4c64cda0ae23419e5f05b1c6c1053a69aaede201836ed166972b651",
+   "byte": 98928
+  },
+  {
+   "path": "assets/luoghi/torre-delle-ore_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/torre-delle-ore_3.webp",
+   "sha256": "d34a10d3e76d7bd301c3e7d5ab33f97fe9a3dd5ad3660a212266cc4e2d716ef2",
+   "byte": 280048
   },
   {
    "path": "assets/luoghi/torre-guinigi.webp",
@@ -4330,8 +4348,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "99879b8d4ecbc24e063a7e320151fabb396b90bb608770815409910aee4abfda",
-   "byte": 711
+   "sha256": "355eb1435f7edbd10fa69f5f9737e84d0a4e5a2aadcf25f43ce44af4fd924525",
+   "byte": 735
   },
   {
    "path": "dati/itinerari.json",
@@ -4342,8 +4360,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "d8a62376ee0d799ad1025e3d846b5983e2504ce1ddb82ed0718cc51ef56b10f8",
-   "byte": 222777
+   "sha256": "9e8450f3690aac792db5eee81632ac6d7e12066dbc9d39f8774dd24bf057711b",
+   "byte": 222907
   },
   {
    "path": "dati/mappa.json",
@@ -4407,18 +4425,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "1afc68b435b3",
-   "da": "c8196d140c33",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 5,
-   "aspetti": [
-    "orari",
-    "descrizioni",
-    "altro"
-   ],
-   "byte": 220927
-  },
   {
    "versione": "7c074c8cc944",
    "da": "1afc68b435b3",
@@ -4612,6 +4618,17 @@
    ],
    "foto_nuove": 5,
    "byte": 1274176
+  },
+  {
+   "versione": "723e422bccd7",
+   "da": "1dd314b0a720",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 3,
+   "byte": 824900
   }
  ]
 }

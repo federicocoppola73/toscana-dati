@@ -741,7 +741,11 @@
     "de": "Uhrturm",
     "es": "Torre del Reloj"
    },
-   "audioCollegato": "torri-di-lucca"
+   "audioCollegato": "torri-di-lucca",
+   "immagine": {
+    "autore": "Ingo Mehling, Gianni Careddu, Holger Uwe Schmitt",
+    "licenza": "CC BY 3.0"
+   }
   },
   {
    "id": "puccini-museum-casa-natale",
