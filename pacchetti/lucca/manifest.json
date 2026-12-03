@@ -1,5 +1,5 @@
 {
- "versione": "557680015dfa",
+ "versione": "ef82ca6840c4",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -132,6 +132,24 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/palazzo-ducale_5.webp",
    "sha256": "fa730b6f2db8c1fc639ee3ca30b336916e42cfc0a488d91433bf0b0924a4430a",
    "byte": 122990
+  },
+  {
+   "path": "assets/luoghi/porta-elisa.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/porta-elisa.webp",
+   "sha256": "a79057a5518f7b59c72754300bcbd6faf7fb69519351dad8e809140c186157ea",
+   "byte": 83618
+  },
+  {
+   "path": "assets/luoghi/porta-elisa_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/porta-elisa_2.webp",
+   "sha256": "32ae6e1883807bf1c097d35153b43598a05b0622b9de6e2853c7890c7782bc1e",
+   "byte": 134212
+  },
+  {
+   "path": "assets/luoghi/porta-elisa_3.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/porta-elisa_3.webp",
+   "sha256": "593b43c395c391efaf6859c4d6f858f575b9f87827755223145d32afd3266275",
+   "byte": 50184
   },
   {
    "path": "assets/mappa-lucca.webp",
@@ -4048,8 +4066,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "5878201cd1788a09e893df59c6ac81139cb784ebbae4732dfb63dfbc6490ad31",
-   "byte": 295
+   "sha256": "6cd5c10fc8f35d0deca8f38230d57c19ecc7f24e4dc3140e43183297d029cf41",
+   "byte": 315
   },
   {
    "path": "dati/itinerari.json",
@@ -4060,8 +4078,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "a8d7e1844e74bd4ad11770fc8ed9d9b4704ad5e8a908ee2408f8b890e2dc699c",
-   "byte": 221427
+   "sha256": "c70ba92ff61890c5b1cbbb8b70531107af260b7a1f7cff643879ee760555c790",
+   "byte": 221537
   },
   {
    "path": "dati/mappa.json",
@@ -4125,12 +4143,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "3514b46bc7dd",
-   "da": "abb727837571",
-   "data": "2026-12-03",
-   "byte": 49634
-  },
   {
    "versione": "de76589b33c1",
    "da": "3514b46bc7dd",
@@ -4315,6 +4327,17 @@
    ],
    "foto_nuove": 4,
    "byte": 518858
+  },
+  {
+   "versione": "ef82ca6840c4",
+   "da": "557680015dfa",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 3,
+   "byte": 489866
   }
  ]
 }

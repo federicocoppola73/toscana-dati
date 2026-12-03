@@ -1284,7 +1284,11 @@
       "audioCollegato": null,
       "personaggio": [
         "elisa-bonaparte-baciocchi"
-      ]
+      ],
+      "immagine": {
+        "autore": "Sailko, Palickap, Paulusburg",
+        "licenza": "CC BY 3.0"
+      }
     },
     {
       "id": "acquedotto-del-nottolini",
