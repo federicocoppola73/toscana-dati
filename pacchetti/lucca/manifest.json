@@ -1,5 +1,5 @@
 {
- "versione": "456a8ee6cffc",
+ "versione": "d86be7860263",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -4376,6 +4376,18 @@
    "byte": 36980
   },
   {
+   "path": "assets/personaggi/ilaria-del-carretto.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/ilaria-del-carretto.webp",
+   "sha256": "0f3e98c24cf2dbde51ece9b6e978e6ae758f80014fc398a376b96ce752869bbf",
+   "byte": 18616
+  },
+  {
+   "path": "assets/personaggi/jacopo-della-quercia.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/jacopo-della-quercia.webp",
+   "sha256": "26a54dc296f3b15be8d9814015f0da76cc45edb8b7ad33037f3bd233c57b7bd3",
+   "byte": 32488
+  },
+  {
    "path": "assets/personaggi/lorenzo-nottolini.webp",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/personaggi/lorenzo-nottolini.webp",
    "sha256": "5bd41f277600d41ab8e388eaec8fe42ea0f02af3d5b438431c706f0645ef7f09",
@@ -4510,8 +4522,8 @@
   {
    "path": "dati/personaggi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/personaggi.json",
-   "sha256": "26729f9e03102ea2a86f4c5ee667b317eb82b8503f9650bfda34a0ab9f44d39a",
-   "byte": 410815
+   "sha256": "688ed801b18d69c16a56773a9648494e39a71c2aa420231821a2bf55fa5721b9",
+   "byte": 410964
   },
   {
    "path": "dati/principali.json",
@@ -4551,17 +4563,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "10972d656ce9",
-   "da": "1ae49380818e",
-   "data": "2026-12-03",
-   "luoghi_aggiornati": 1,
-   "aspetti": [
-    "foto"
-   ],
-   "foto_nuove": 4,
-   "byte": 634244
-  },
   {
    "versione": "338ce4edae50",
    "da": "10972d656ce9",
@@ -4752,6 +4753,12 @@
     "altro"
    ],
    "byte": 711573
+  },
+  {
+   "versione": "d86be7860263",
+   "da": "456a8ee6cffc",
+   "data": "2026-12-03",
+   "byte": 462068
   }
  ]
 }
