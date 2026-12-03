@@ -1,5 +1,5 @@
 {
- "versione": "c29ed812ced9",
+ "versione": "56f6d3b08541",
  "file": [
   {
    "path": "assets/aguzza/.gitkeep",
@@ -156,6 +156,18 @@
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/complesso-di-san-micheletto-fondazione-ragghianti_4.webp",
    "sha256": "f3dc8700a8ad40d14896e9d5d775d739b3ddf64fdeec90d5131da5096463b9a2",
    "byte": 137800
+  },
+  {
+   "path": "assets/luoghi/istituto-superiore-di-studi-musicali-luigi-boccherini.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/istituto-superiore-di-studi-musicali-luigi-boccherini.webp",
+   "sha256": "9be702af6794a7699915e595813d635817f0a292a08606131f896e748e4062a1",
+   "byte": 73216
+  },
+  {
+   "path": "assets/luoghi/istituto-superiore-di-studi-musicali-luigi-boccherini_2.webp",
+   "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/assets/luoghi/istituto-superiore-di-studi-musicali-luigi-boccherini_2.webp",
+   "sha256": "5d2cf66b976ce6889a93c7630119205083885eae320437ff770a269efbc866d7",
+   "byte": 70396
   },
   {
    "path": "assets/luoghi/museo-nazionale-di-villa-guinigi.webp",
@@ -4174,8 +4186,8 @@
   {
    "path": "dati/immagini.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/immagini.json",
-   "sha256": "475e040cf8556e259d9d536ff4a9d02310f937f6d01b85f905410e566603c410",
-   "byte": 482
+   "sha256": "66184a17a1a0b6675c144a89376311262cdadd65512c12150138d26a0b464a36",
+   "byte": 544
   },
   {
    "path": "dati/itinerari.json",
@@ -4186,8 +4198,8 @@
   {
    "path": "dati/luoghi.json",
    "url": "https://raw.githubusercontent.com/federicocoppola73/toscana-dati/main/pacchetti/lucca/dati/luoghi.json",
-   "sha256": "9ee53bc2f041b9f73031239bad1eb50481d3a9a13206c39f3ff1375fe09aa797",
-   "byte": 222081
+   "sha256": "0158a6a90dab9f0e0a74d49ea00a148efa5cec80e564fb786a66089a2c73916e",
+   "byte": 222183
   },
   {
    "path": "dati/mappa.json",
@@ -4251,12 +4263,6 @@
   }
  ],
  "novita": [
-  {
-   "versione": "9cbd58586637",
-   "da": "773f9a72041c",
-   "data": "2026-12-03",
-   "byte": 360501
-  },
   {
    "versione": "8fa51270f913",
    "da": "9cbd58586637",
@@ -4459,6 +4465,17 @@
    "da": "184c52aeb4f3",
    "data": "2026-12-03",
    "byte": 305708
+  },
+  {
+   "versione": "56f6d3b08541",
+   "da": "c29ed812ced9",
+   "data": "2026-12-03",
+   "luoghi_aggiornati": 1,
+   "aspetti": [
+    "foto"
+   ],
+   "foto_nuove": 2,
+   "byte": 366339
   }
  ]
 }
