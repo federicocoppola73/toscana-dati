@@ -1,5 +1,5 @@
 {
- "versione": "40f9039b793d",
+ "versione": "23caf11fd233",
  "voce": "en-GB-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -113,6 +113,36 @@
      "secondi": 277,
      "sha256": "57345d5952e4d869fd6f53c7db6d207768380acdb90be60483bdb2145dc60382",
      "testo": "4c7d1ed37cd71c98"
+    }
+   ]
+  },
+  "chiesa-dei-santi-paolino-e-donato": {
+   "byte": 2092940,
+   "secondi": 349,
+   "tracce": [
+    {
+     "id": "il-patrono-la-chiesa-rinascimentale-e-la-memoria-della-citta",
+     "titolo": "San Paolino: the patron saint, the Renaissance church and the memory of the city",
+     "file": "chiesa-dei-santi-paolino-e-donato__il-patrono-la-chiesa-rinascimentale-e-la-memoria-della-citta.mp3",
+     "byte": 2092940,
+     "secondi": 349,
+     "sha256": "fa03367f7310ea6becae7a34be46e573b510c9252a8e9a6b0beaa18f5820c1d6",
+     "testo": "d54a5549f1f8fe3e"
+    }
+   ]
+  },
+  "chiesa-di-san-francesco": {
+   "byte": 2232044,
+   "secondi": 372,
+   "tracce": [
+    {
+     "id": "la-chiesa-il-convento-e-il-pantheon-dei-lucchesi",
+     "titolo": "San Francesco: the church, the convent and the pantheon of the Lucchesi",
+     "file": "chiesa-di-san-francesco__la-chiesa-il-convento-e-il-pantheon-dei-lucchesi.mp3",
+     "byte": 2232044,
+     "secondi": 372,
+     "sha256": "66b17ca0ae99318c12433d025dd4894c34fe52588d2c09e8da4ba38e2cb27b36",
+     "testo": "cbbf10a17242dce5"
     }
    ]
   },
@@ -320,6 +350,21 @@
      "secondi": 574,
      "sha256": "c2eba3d9e52ac3f67d1d052288c3123c0c8d8d9d7b8f1ebe9c0dfd87fa02b93c",
      "testo": "9effaa1e8894ff50"
+    }
+   ]
+  },
+  "piazza-napoleone": {
+   "byte": 2163644,
+   "secondi": 361,
+   "tracce": [
+    {
+     "id": "il-potere-elisa-baciocchi-e-la-trasformazione-della-citta",
+     "titolo": "Piazza Napoleone: power, Elisa Baciocchi and the transformation of the city",
+     "file": "piazza-napoleone__il-potere-elisa-baciocchi-e-la-trasformazione-della-citta.mp3",
+     "byte": 2163644,
+     "secondi": 361,
+     "sha256": "a6327a459aa6e73fd7978cf16c3920e1643af026f83cdd39ecc850e1c467d5fd",
+     "testo": "cba1069aac313028"
     }
    ]
   },

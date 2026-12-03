@@ -1,5 +1,5 @@
 {
- "versione": "c73869de8320",
+ "versione": "d31255f9c79f",
  "voce": "es-ES-Chirp3-HD-Kore",
  "luoghi": {
   "acquedotto-del-nottolini": {
@@ -113,6 +113,36 @@
      "secondi": 308,
      "sha256": "120ea23e8be1480b66e027c415ec4541de84d614269051b29c7dcb0f4dfbf9fa",
      "testo": "d49d1dbadcf8ca77"
+    }
+   ]
+  },
+  "chiesa-dei-santi-paolino-e-donato": {
+   "byte": 2401820,
+   "secondi": 400,
+   "tracce": [
+    {
+     "id": "il-patrono-la-chiesa-rinascimentale-e-la-memoria-della-citta",
+     "titolo": "San Paolino: el patrono, la iglesia renacentista y la memoria de la ciudad",
+     "file": "chiesa-dei-santi-paolino-e-donato__il-patrono-la-chiesa-rinascimentale-e-la-memoria-della-citta.mp3",
+     "byte": 2401820,
+     "secondi": 400,
+     "sha256": "c5268f3dca3dfe4ff0f5bca628d788319265cfeb4db11cb6997d0b79f96ca911",
+     "testo": "f8bd0ba3475cc016"
+    }
+   ]
+  },
+  "chiesa-di-san-francesco": {
+   "byte": 2506652,
+   "secondi": 418,
+   "tracce": [
+    {
+     "id": "la-chiesa-il-convento-e-il-pantheon-dei-lucchesi",
+     "titolo": "San Francesco: la iglesia, el convento y el panteón de los lucenses",
+     "file": "chiesa-di-san-francesco__la-chiesa-il-convento-e-il-pantheon-dei-lucchesi.mp3",
+     "byte": 2506652,
+     "secondi": 418,
+     "sha256": "c95ea80903b427bbc2bf0858654e0f88db2112c24e5f60126bbffe386ce1500d",
+     "testo": "2d7320d1bc1200a2"
     }
    ]
   },
@@ -320,6 +350,21 @@
      "secondi": 645,
      "sha256": "f564ea41a82d1e039fdbed2b6bac9725132c295d168f831ac3328bfa30a97996",
      "testo": "8455e5beb9c97723"
+    }
+   ]
+  },
+  "piazza-napoleone": {
+   "byte": 2418956,
+   "secondi": 403,
+   "tracce": [
+    {
+     "id": "il-potere-elisa-baciocchi-e-la-trasformazione-della-citta",
+     "titolo": "Piazza Napoleone: el poder, Elisa Baciocchi y la transformación de la ciudad",
+     "file": "piazza-napoleone__il-potere-elisa-baciocchi-e-la-trasformazione-della-citta.mp3",
+     "byte": 2418956,
+     "secondi": 403,
+     "sha256": "0186e9110b1ad57a16c42a08cc721f6898164494d1ae5fba9fa999cae41c0629",
+     "testo": "f2d04d9d88997bb4"
     }
    ]
   },
