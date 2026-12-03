@@ -1481,7 +1481,11 @@
         "carlo-ludovico-di-borbone",
         "francesco-carrara",
         "giovanni-sercambi"
-      ]
+      ],
+      "immagine": {
+        "autore": "Chabe01, Deizenov, Lukas Beck",
+        "licenza": "CC BY 3.0"
+      }
     },
     {
       "id": "museo-nazionale-di-villa-guinigi",
