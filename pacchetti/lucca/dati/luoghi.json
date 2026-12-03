@@ -1168,7 +1168,27 @@
         "lorenzo-nottolini",
         "francesco-carrara",
         "matteo-civitali"
-      ]
+      ],
+      "accessibilita": {
+        "fonte": "https://www.luccaaccessibile.it/edifici-di-interesse-zona-sud/",
+        "verificato": "2026-12-03",
+        "voci": {
+          "motoria": {
+            "it": "Il Museo del Risorgimento ospitato nel palazzo è accessibile all'interno, ma l'ingresso dal Cortile degli Svizzeri non lo è per chi ha disabilità motoria: esiste un accesso senza dislivelli dal Cortile di Palazzo Ducale, attraverso la caffetteria (che al momento della rilevazione era chiusa per lavori). I cortili hanno pavimentazione in asfalto e lastroni di pietra, in parte usurata.",
+            "en": "The Risorgimento Museum inside the palace is accessible within, but the entrance from the Swiss Courtyard is not for people with mobility disabilities: there is a step-free access from the Palazzo Ducale courtyard through the café (closed for works at the time of the survey). The courtyards have asphalt and large stone-slab paving, partly worn.",
+            "fr": "Le Musée du Risorgimento hébergé dans le palais est accessible à l'intérieur, mais l'entrée par la cour des Suisses ne l'est pas pour les personnes à mobilité réduite : il existe un accès de plain-pied depuis la cour du Palazzo Ducale, par la cafétéria (fermée pour travaux lors du relevé). Les cours sont pavées d'asphalte et de grandes dalles de pierre, en partie usées.",
+            "de": "Das Museum des Risorgimento im Palast ist innen zugänglich, der Eingang vom Schweizerhof aus jedoch nicht für Menschen mit Gehbehinderung: Es gibt einen stufenlosen Zugang vom Hof des Palazzo Ducale durch das Café (zum Zeitpunkt der Erhebung wegen Bauarbeiten geschlossen). Die Höfe sind mit Asphalt und großen Steinplatten gepflastert, teils abgenutzt.",
+            "es": "El Museo del Risorgimento del palacio es accesible en su interior, pero la entrada desde el Patio de los Suizos no lo es para personas con discapacidad motora: hay un acceso sin desniveles desde el patio del Palazzo Ducale a través de la cafetería (cerrada por obras en el momento del relevamiento). Los patios tienen pavimento de asfalto y grandes losas de piedra, en parte desgastado."
+          },
+          "tattile": {
+            "it": "Il Museo del Risorgimento dispone di una mappa tattile e di testi descrittivi in rilievo e in caratteri leggibili; l'ingresso non è segnalato ai disabili visivi e nei cortili non ci sono guide tattili.",
+            "en": "The Risorgimento Museum has a tactile map and descriptive texts in relief and in clear, readable type; the entrance is not signposted for visually impaired visitors and there are no tactile guides in the courtyards.",
+            "fr": "Le Musée du Risorgimento dispose d'une carte tactile et de textes descriptifs en relief et en caractères lisibles ; l'entrée n'est pas signalée aux personnes malvoyantes et il n'y a pas de guides tactiles dans les cours.",
+            "de": "Das Museum des Risorgimento verfügt über eine taktile Karte und Beschreibungstexte in Reliefschrift und gut lesbarer Schrift; der Eingang ist für sehbehinderte Besucher nicht gekennzeichnet, und in den Höfen gibt es keine taktilen Leitsysteme.",
+            "es": "El Museo del Risorgimento cuenta con un mapa táctil y textos descriptivos en relieve y en caracteres legibles; la entrada no está señalizada para personas con discapacidad visual y en los patios no hay guías táctiles."
+          }
+        }
+      }
     },
     {
       "id": "porta-elisa",
@@ -1547,7 +1567,20 @@
       "personaggio": [
         "paolo-guinigi",
         "matteo-civitali"
-      ]
+      ],
+      "accessibilita": {
+        "fonte": "https://turismo.lucca.it/le-attrazioni-di-lucca/musei/museo-nazionale-villa-guinigi/",
+        "verificato": "2026-12-03",
+        "voci": {
+          "motoria": {
+            "it": "Il museo è in un edificio con vincolo monumentale: i piani superiori sono parzialmente accessibili alle persone con disabilità motorie, con l'aiuto del personale, tramite un ascensore e alcune rampe.",
+            "en": "The museum is in a listed monumental building: the upper floors are partially accessible to people with mobility disabilities, with the help of staff, by means of a lift and some ramps.",
+            "fr": "Le musée est installé dans un édifice protégé : les étages supérieurs sont partiellement accessibles aux personnes à mobilité réduite, avec l'aide du personnel, grâce à un ascenseur et à quelques rampes.",
+            "de": "Das Museum befindet sich in einem denkmalgeschützten Gebäude: Die oberen Stockwerke sind für Menschen mit Gehbehinderung mit Hilfe des Personals teilweise zugänglich, über einen Aufzug und einige Rampen.",
+            "es": "El museo está en un edificio con protección monumental: las plantas superiores son parcialmente accesibles para personas con discapacidad motora, con la ayuda del personal, mediante un ascensor y algunas rampas."
+          }
+        }
+      }
     },
     {
       "id": "palazzo-pretorio",
@@ -1735,7 +1768,20 @@
       "audioCollegato": null,
       "personaggio": [
         "francesco-burlamacchi"
-      ]
+      ],
+      "accessibilita": {
+        "fonte": "https://www.museocattedralelucca.it/san-giovanni-reparata/",
+        "verificato": "2026-12-03",
+        "voci": {
+          "motoria": {
+            "it": "L'area archeologica sotto la chiesa si percorre interamente su passerelle metalliche. Il sito ufficiale non pubblica informazioni su scale, rampe o ascensori: conviene contattare il complesso prima della visita. L'ingresso è gratuito per le persone con disabilità accompagnate.",
+            "en": "The archaeological area under the church is walked entirely on metal walkways. The official website does not publish information on stairs, ramps or lifts: it is best to contact the complex before visiting. Entry is free for people with disabilities accompanied by a companion.",
+            "fr": "La zone archéologique sous l'église se parcourt entièrement sur des passerelles métalliques. Le site officiel ne publie pas d'informations sur les escaliers, rampes ou ascenseurs : mieux vaut contacter l'ensemble avant la visite. L'entrée est gratuite pour les personnes handicapées accompagnées.",
+            "de": "Der archäologische Bereich unter der Kirche wird vollständig auf Metallstegen begangen. Die offizielle Website veröffentlicht keine Angaben zu Treppen, Rampen oder Aufzügen: Am besten vor dem Besuch den Komplex kontaktieren. Der Eintritt ist für Menschen mit Behinderung in Begleitung frei.",
+            "es": "El área arqueológica bajo la iglesia se recorre íntegramente sobre pasarelas metálicas. El sitio oficial no publica información sobre escaleras, rampas o ascensores: conviene contactar con el complejo antes de la visita. La entrada es gratuita para personas con discapacidad acompañadas."
+          }
+        }
+      }
     },
     {
       "id": "chiesa-di-san-francesco",
@@ -2052,7 +2098,34 @@
       "audioCollegato": null,
       "personaggio": [
         "carlo-ludovico-ragghianti"
-      ]
+      ],
+      "accessibilita": {
+        "fonte": "https://www.luccaaccessibile.it/edifici-di-interesse-zona-est/",
+        "verificato": "2026-12-03",
+        "voci": {
+          "motoria": {
+            "it": "Gli ambienti della Fondazione Cassa di Risparmio si raggiungono con una rampa di circa il 9%; i vialetti del giardino sono senza dislivelli ma in ghiaino. Verso la biblioteca della Fondazione Ragghianti c'è una soglia in pietra di circa 4 cm; la Sala Convegni si raggiunge con una rampa di circa l'8%.",
+            "en": "The offices of the Fondazione Cassa di Risparmio are reached by a ramp of about 9%; the garden paths are step-free but gravelled. Towards the Ragghianti Foundation library there is a stone threshold of about 4 cm; the Conference Hall is reached by a ramp of about 8%.",
+            "fr": "Les bureaux de la Fondazione Cassa di Risparmio s'atteignent par une rampe d'environ 9 % ; les allées du jardin sont de plain-pied mais en gravillon. Vers la bibliothèque de la Fondation Ragghianti, on trouve un seuil en pierre d'environ 4 cm ; la salle des conférences s'atteint par une rampe d'environ 8 %.",
+            "de": "Die Büros der Fondazione Cassa di Risparmio erreicht man über eine Rampe mit etwa 9 % Steigung; die Gartenwege sind stufenlos, aber mit Kies belegt. Zur Bibliothek der Fondazione Ragghianti gibt es eine Steinschwelle von etwa 4 cm; der Konferenzsaal ist über eine Rampe mit etwa 8 % erreichbar.",
+            "es": "A las oficinas de la Fondazione Cassa di Risparmio se llega por una rampa de aproximadamente el 9 %; los senderos del jardín no tienen desniveles pero son de gravilla. Hacia la biblioteca de la Fundación Ragghianti hay un umbral de piedra de unos 4 cm; la Sala de Conferencias se alcanza por una rampa de aproximadamente el 8 %."
+          },
+          "ascensore": {
+            "it": "Un ascensore porta al primo piano, spesso sede di mostre ed esposizioni.",
+            "en": "A lift serves the first floor, often used for exhibitions.",
+            "fr": "Un ascenseur dessert le premier étage, souvent utilisé pour des expositions.",
+            "de": "Ein Aufzug führt in das erste Obergeschoss, das häufig für Ausstellungen genutzt wird.",
+            "es": "Un ascensor lleva a la primera planta, a menudo sede de exposiciones."
+          },
+          "tattile": {
+            "it": "Non sono presenti guide tattili per disabili visivi né all'esterno né all'interno.",
+            "en": "There are no tactile guides for visually impaired visitors either outside or inside.",
+            "fr": "Il n'y a pas de guides tactiles pour les personnes malvoyantes, ni à l'extérieur ni à l'intérieur.",
+            "de": "Weder außen noch innen gibt es taktile Leitsysteme für sehbehinderte Besucher.",
+            "es": "No hay guías táctiles para personas con discapacidad visual ni en el exterior ni en el interior."
+          }
+        }
+      }
     }
   ]
 }
